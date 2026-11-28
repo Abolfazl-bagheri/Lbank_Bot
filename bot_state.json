@@ -32,64 +32,9 @@
       "last_leg_candle_ts": 1795851900,
       "dry_run": true,
       "order_id": "PAPER-VISTUSDT-1795850130"
-    },
-    {
-      "symbol": "LABUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03864,
-      "qty": 5175.9834,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.037674,
-      "tf": "1h",
-      "opened_at": 1795878054,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03864,
-          "ts": 1795878054
-        }
-      ],
-      "entry_candle_ts": 1795878000,
-      "last_leg_candle_ts": 1795878000,
-      "dry_run": true,
-      "order_id": "PAPER-LABUSDT-1795878054"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IRYSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01942,
-      "qty": 10298.6612,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0189345,
-      "tf": "15m",
-      "opened_at": 1795049114,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01942,
-          "ts": 1795049114
-        }
-      ],
-      "entry_candle_ts": 1795049100,
-      "last_leg_candle_ts": 1795049100,
-      "dry_run": true,
-      "order_id": "PAPER-IRYSUSDT-1795049114",
-      "closed_at": 1795049776,
-      "close_px": 0.02045,
-      "pnl_usdt": -10.60762100926879,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CROSSUSDT",
       "side": "SELL",
@@ -6606,19 +6551,39 @@
       "pnl_usdt": 39.611943081117126,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "LABUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03864,
+      "qty": 5175.9834,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.037674,
+      "tf": "1h",
+      "opened_at": 1795878054,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03864,
+          "ts": 1795878054
+        }
+      ],
+      "entry_candle_ts": 1795878000,
+      "last_leg_candle_ts": 1795878000,
+      "dry_run": true,
+      "order_id": "PAPER-LABUSDT-1795878054",
+      "closed_at": 1795879037,
+      "close_px": 0.04098,
+      "pnl_usdt": -12.111801242236034,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "IDOLUSDT",
-      "tf": "15m",
-      "candle_ts": 1795721400,
-      "side": "SELL",
-      "upper": 0.018347186519173664,
-      "open": 0.018469,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "IDOLUSDT",
       "tf": "15m",
@@ -9585,7 +9550,8 @@
       "side": "LONG",
       "upper": 0.021573380336500407,
       "open": 0.017765,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LABUSDT",
@@ -9603,6 +9569,15 @@
       "side": "SELL",
       "upper": 0.3846839184104871,
       "open": 0.3894,
+      "reported": false
+    },
+    {
+      "symbol": "BBUSDT",
+      "tf": "15m",
+      "candle_ts": 1795878900,
+      "side": "SELL",
+      "upper": 0.0051969615777335,
+      "open": 0.00525,
       "reported": false
     }
   ],
@@ -9951,7 +9926,6 @@
     "KNTQUSDT": 1795824116,
     "QUACKAIUSDT": 1795824326,
     "SAFE1USDT": 1795824320,
-    "OFCUSDT": 1795826934,
     "BEMUSDT": 1795851111,
     "TSTUSDT": 1795853065,
     "WOTAMALAILEUSDT": 1795853070,
@@ -9985,20 +9959,12 @@
     "ONSEMIUSDT": 1795919631,
     "RIOTUSDT": 1795919637,
     "RGTIUSDT": 1795920415,
-    "AEHRUSDT": 1795920544
+    "AEHRUSDT": 1795920544,
+    "OFCUSDT": 1795922221
   },
   "last_trade_report_ts": 1795878658,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795662265,
-      "kind": "gap_result",
-      "symbol": "SLXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795662269,
       "kind": "gap_result",
@@ -13583,6 +13549,15 @@
     },
     {
       "ts": 1795878236,
+      "kind": "gap_result",
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795879037,
       "kind": "gap_result",
       "symbol": "IDOLUSDT",
       "tf": "15m",
