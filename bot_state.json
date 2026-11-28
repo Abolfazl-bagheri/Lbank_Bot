@@ -6585,16 +6585,6 @@
   ],
   "pending": [
     {
-      "symbol": "SOFTBANKUSDT",
-      "tf": "15m",
-      "candle_ts": 1795735800,
-      "side": "LONG",
-      "upper": 18.819834147164897,
-      "open": 18.5,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1795736100,
@@ -9565,7 +9555,8 @@
       "side": "SELL",
       "upper": 52.41,
       "open": 52.41,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLURUSDT",
@@ -9574,6 +9565,16 @@
       "side": "LONG",
       "upper": 0.006105224594245741,
       "open": 0.00555,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "candle_ts": 1795884300,
+      "side": "SELL",
+      "upper": 52.41,
+      "open": 52.41,
       "reported": false
     }
   ],
@@ -9958,29 +9959,13 @@
     "AMDLUSDT": 1795925102,
     "HOTUSDT": 1795925149,
     "1000000BABYDOGEUSDT": 1795925152,
-    "HK1888USDT": 1795925821
+    "HK1888USDT": 1795925821,
+    "O1USDT": 1795927585,
+    "XZNUSDT": 1795927621
   },
   "last_trade_report_ts": 1795884013,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795666005,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795666008,
-      "kind": "gap_result",
-      "symbol": "DKNGUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795666011,
       "kind": "gap_result",
@@ -13558,6 +13543,24 @@
       "ts": 1795883531,
       "kind": "gap_result",
       "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795884444,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795884447,
+      "kind": "gap_result",
+      "symbol": "BLURUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
