@@ -34,42 +34,6 @@
       "order_id": "PAPER-VISTUSDT-1795850130"
     },
     {
-      "symbol": "GRVTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.14791443454065745,
-      "qty": 9464.9316,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.144216573677141,
-      "tf": "1h",
-      "opened_at": 1795892460,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.1469,
-        0.1501
-      ],
-      "steps": [
-        {
-          "px": 0.1442,
-          "ts": 1795892460
-        },
-        {
-          "px": 0.1465,
-          "ts": 1795892712
-        },
-        {
-          "px": 0.1496,
-          "ts": 1795893691
-        }
-      ],
-      "entry_candle_ts": 1795892400,
-      "last_leg_candle_ts": 1795893691,
-      "dry_run": true,
-      "order_id": "PAPER-GRVTUSDT-1795892460"
-    },
-    {
       "symbol": "BIDUUSDT",
       "side": "SELL",
       "status": "open",
@@ -100,36 +64,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "USUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004109,
-      "qty": 48673.6432,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.004006275,
-      "tf": "15m",
-      "opened_at": 1795074367,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.004109,
-          "ts": 1795074367
-        }
-      ],
-      "entry_candle_ts": 1795074300,
-      "last_leg_candle_ts": 1795074300,
-      "dry_run": true,
-      "order_id": "PAPER-USUSDT-1795074367",
-      "closed_at": 1795075597,
-      "close_px": 0.00398,
-      "pnl_usdt": 6.278899975663167,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ICNTUSDT",
       "side": "SELL",
@@ -6663,6 +6597,47 @@
       "pnl_usdt": -75.80108424877469,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "GRVTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.14791443454065745,
+      "qty": 9464.9316,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.144216573677141,
+      "tf": "1h",
+      "opened_at": 1795892460,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.1469,
+        0.1501
+      ],
+      "steps": [
+        {
+          "px": 0.1442,
+          "ts": 1795892460
+        },
+        {
+          "px": 0.1465,
+          "ts": 1795892712
+        },
+        {
+          "px": 0.1496,
+          "ts": 1795893691
+        }
+      ],
+      "entry_candle_ts": 1795892400,
+      "last_leg_candle_ts": 1795893691,
+      "dry_run": true,
+      "order_id": "PAPER-GRVTUSDT-1795892460",
+      "closed_at": 1795903554,
+      "close_px": 0.1419,
+      "pnl_usdt": 56.926211313108546,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10042,7 +10017,7 @@
     "MANCERUSDT": 1795938480,
     "PIPEDOGUSDT": 1795946739
   },
-  "last_trade_report_ts": 1795895305,
+  "last_trade_report_ts": 1795903556,
   "last_known_version": "2.10.0",
   "lessons": [
     {
