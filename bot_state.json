@@ -132,79 +132,9 @@
       "last_leg_candle_ts": 1795894200,
       "dry_run": true,
       "order_id": "PAPER-BIDUUSDT-1795893368"
-    },
-    {
-      "symbol": "ZCATUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.018157657863621002,
-      "qty": 77102.45509999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.017703716417030477,
-      "tf": "15m",
-      "opened_at": 1795894357,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01807,
-        0.01832
-      ],
-      "steps": [
-        {
-          "px": 0.01801,
-          "ts": 1795894357
-        },
-        {
-          "px": 0.01801,
-          "ts": 1795894472
-        },
-        {
-          "px": 0.01827,
-          "ts": 1795894526
-        }
-      ],
-      "entry_candle_ts": 1795894200,
-      "last_leg_candle_ts": 1795894526,
-      "dry_run": true,
-      "order_id": "PAPER-ZCATUSDT-1795894357"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IRYSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.023903723608327,
-      "qty": 25100.6918,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.023306130518118827,
-      "tf": "1h",
-      "opened_at": 1795052722,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02471,
-          "ts": 1795052722
-        },
-        {
-          "px": 0.02352,
-          "ts": 1795053645
-        }
-      ],
-      "entry_candle_ts": 1795052700,
-      "last_leg_candle_ts": 1795053600,
-      "dry_run": true,
-      "order_id": "PAPER-IRYSUSDT-1795052722",
-      "closed_at": 1795054837,
-      "close_px": 0.02525,
-      "pnl_usdt": -33.79246883202791,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "INITUSDT",
       "side": "SELL",
@@ -6717,6 +6647,47 @@
       "pnl_usdt": -7.82340254577746,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ZCATUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.018157657863621002,
+      "qty": 77102.45509999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.017703716417030477,
+      "tf": "15m",
+      "opened_at": 1795894357,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.01807,
+        0.01832
+      ],
+      "steps": [
+        {
+          "px": 0.01801,
+          "ts": 1795894357
+        },
+        {
+          "px": 0.01801,
+          "ts": 1795894472
+        },
+        {
+          "px": 0.01827,
+          "ts": 1795894526
+        }
+      ],
+      "entry_candle_ts": 1795894200,
+      "last_leg_candle_ts": 1795894526,
+      "dry_run": true,
+      "order_id": "PAPER-ZCATUSDT-1795894357",
+      "closed_at": 1795895436,
+      "close_px": 0.01715,
+      "pnl_usdt": 77.69289517762058,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10062,7 +10033,6 @@
     "PORTALUSDT": 1795881707,
     "LWLGUSDT": 1795894409,
     "POETUSDT": 1795895192,
-    "PIPEDOGUSDT": 1795895196,
     "AI1USDT": 1795895352,
     "DODOUSDT": 1795896093,
     "XPSTOCKUSDT": 1795896286,
