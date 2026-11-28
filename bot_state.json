@@ -137,24 +137,30 @@
       "symbol": "ZCATUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.01801,
-      "qty": 11104.9417,
-      "margin": 10.0,
+      "entry": 0.018009999999999998,
+      "qty": 33314.8251,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.017559750000000002,
+      "tp_price": 0.01755975,
       "tf": "15m",
       "opened_at": 1795894357,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01807
+      ],
       "steps": [
         {
           "px": 0.01801,
           "ts": 1795894357
+        },
+        {
+          "px": 0.01801,
+          "ts": 1795894472
         }
       ],
       "entry_candle_ts": 1795894200,
-      "last_leg_candle_ts": 1795894200,
+      "last_leg_candle_ts": 1795894472,
       "dry_run": true,
       "order_id": "PAPER-ZCATUSDT-1795894357"
     }
@@ -6710,16 +6716,6 @@
   ],
   "pending": [
     {
-      "symbol": "ONEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795743000,
-      "side": "SELL",
-      "upper": 0.001046087178713609,
-      "open": 0.001051,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EWZSUSDT",
       "tf": "15m",
       "candle_ts": 1795743000,
@@ -9703,6 +9699,15 @@
       "upper": 63.38810498760321,
       "open": 63.36,
       "reported": false
+    },
+    {
+      "symbol": "ZCATUSDT",
+      "tf": "15m",
+      "candle_ts": 1795894200,
+      "side": "SELL",
+      "upper": 0.01772878526650203,
+      "open": 0.01808,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10085,7 +10090,8 @@
     "XZNUSDT": 1795927621,
     "UP2USDT": 1795929399,
     "ARROWUSDT": 1795932246,
-    "AINBSCUSDT": 1795932252
+    "AINBSCUSDT": 1795932252,
+    "SPACE1USDT": 1795937655
   },
   "last_trade_report_ts": 1795893942,
   "last_known_version": "2.10.0",
