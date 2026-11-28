@@ -34,62 +34,32 @@
       "order_id": "PAPER-VISTUSDT-1795850130"
     },
     {
-      "symbol": "PARTIUSDT",
+      "symbol": "LABUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.04006,
-      "qty": 4992.5112,
+      "entry": 0.04053,
+      "qty": 4934.6163,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.039058499999999996,
-      "tf": "15m",
-      "opened_at": 1795880761,
+      "tp_price": 0.039516749999999996,
+      "tf": "1h",
+      "opened_at": 1795881658,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.04006,
-          "ts": 1795880761
+          "px": 0.04053,
+          "ts": 1795881658
         }
       ],
-      "entry_candle_ts": 1795880700,
-      "last_leg_candle_ts": 1795880700,
+      "entry_candle_ts": 1795881600,
+      "last_leg_candle_ts": 1795881600,
       "dry_run": true,
-      "order_id": "PAPER-PARTIUSDT-1795880761"
+      "order_id": "PAPER-LABUSDT-1795881658"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CROSSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.17595,
-      "qty": 1136.6866,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.17155125,
-      "tf": "15m",
-      "opened_at": 1795050082,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.17595,
-          "ts": 1795050082
-        }
-      ],
-      "entry_candle_ts": 1795050000,
-      "last_leg_candle_ts": 1795050000,
-      "dry_run": true,
-      "order_id": "PAPER-CROSSUSDT-1795050082",
-      "closed_at": 1795050342,
-      "close_px": 0.17015,
-      "pnl_usdt": 6.592782040352373,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "IRYSUSDT",
       "side": "SELL",
@@ -6606,29 +6576,39 @@
       "pnl_usdt": -12.111801242236034,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04006,
+      "qty": 4992.5112,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.039058499999999996,
+      "tf": "15m",
+      "opened_at": 1795880761,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04006,
+          "ts": 1795880761
+        }
+      ],
+      "entry_candle_ts": 1795880700,
+      "last_leg_candle_ts": 1795880700,
+      "dry_run": true,
+      "order_id": "PAPER-PARTIUSDT-1795880761",
+      "closed_at": 1795881330,
+      "close_px": 0.03797,
+      "pnl_usdt": 10.434348477284082,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "candle_ts": 1795722300,
-      "side": "SELL",
-      "upper": 0.18275822990803123,
-      "open": 0.1821,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795722300,
-      "side": "SELL",
-      "upper": 0.009234075485001695,
-      "open": 0.009059,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "KNTQUSDT",
       "tf": "1h",
@@ -9603,6 +9583,24 @@
       "upper": 52.41,
       "open": 52.41,
       "reported": false
+    },
+    {
+      "symbol": "MNTUSDT",
+      "tf": "1h",
+      "candle_ts": 1795881600,
+      "side": "SELL",
+      "upper": 0.3899964964424797,
+      "open": 0.3929,
+      "reported": false
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "tf": "1h",
+      "candle_ts": 1795881600,
+      "side": "SELL",
+      "upper": 0.03654904185997156,
+      "open": 0.03738,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -9954,7 +9952,6 @@
     "ARGUSUSDT": 1795855712,
     "HK0992USDT": 1795867451,
     "APROUSDT": 1795871819,
-    "PORUSDT": 1795880943,
     "PORTALUSDT": 1795881707,
     "NIULAIUSDT": 1795881910,
     "O1USDT": 1795883553,
