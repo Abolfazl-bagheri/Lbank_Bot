@@ -6589,16 +6589,6 @@
       "tf": "5m",
       "candle_ts": 1795721100,
       "side": "LONG",
-      "upper": 3567.6439409973705,
-      "open": 3563.75,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1795721100,
-      "side": "LONG",
       "upper": 3567.653535349444,
       "open": 3563.75,
       "reported": true,
@@ -9569,7 +9559,8 @@
       "side": "SELL",
       "upper": 0.3880679425822181,
       "open": 0.3925,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MNTUSDT",
@@ -9578,6 +9569,16 @@
       "side": "SELL",
       "upper": 0.38774368345301513,
       "open": 0.3925,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "candle_ts": 1795877100,
+      "side": "LONG",
+      "upper": 0.021310187508633373,
+      "open": 0.01896,
       "reported": false
     }
   ],
@@ -9911,7 +9912,6 @@
     "OROCHIUSDT": 1795717003,
     "ADISTOCKUSDT": 1795723431,
     "AMCUSDT": 1795724336,
-    "AEHRUSDT": 1795748652,
     "IRENONUSDT": 1795749393,
     "TQQQUSDT": 1795752214,
     "MURATAUSDT": 1795756709,
@@ -9960,29 +9960,13 @@
     "SIMOUSDT": 1795917858,
     "KOPNUSDT": 1795918616,
     "ONSEMIUSDT": 1795919631,
-    "RIOTUSDT": 1795919637
+    "RIOTUSDT": 1795919637,
+    "RGTIUSDT": 1795920415,
+    "AEHRUSDT": 1795920544
   },
   "last_trade_report_ts": 1795876570,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795662245,
-      "kind": "gap_result",
-      "symbol": "MEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795662249,
-      "kind": "gap_result",
-      "symbol": "MOCAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795662252,
       "kind": "gap_result",
@@ -13564,6 +13548,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1795877231,
+      "kind": "gap_result",
+      "symbol": "MNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1795877235,
+      "kind": "gap_result",
+      "symbol": "MNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
