@@ -108,24 +108,28 @@
       "symbol": "BIDUUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 64.47,
-      "qty": 3.1022,
-      "margin": 10.0,
+      "entry": 64.5233112518685,
+      "qty": 9.2989,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 62.85825,
+      "tp_price": 62.910228470571795,
       "tf": "15m",
       "opened_at": 1795893368,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 64.47,
           "ts": 1795893368
+        },
+        {
+          "px": 64.55,
+          "ts": 1795894285
         }
       ],
       "entry_candle_ts": 1795893300,
-      "last_leg_candle_ts": 1795893300,
+      "last_leg_candle_ts": 1795894200,
       "dry_run": true,
       "order_id": "PAPER-BIDUUSDT-1795893368"
     }
@@ -6681,16 +6685,6 @@
   ],
   "pending": [
     {
-      "symbol": "ONEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795743000,
-      "side": "SELL",
-      "upper": 0.001044229005266848,
-      "open": 0.001051,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EWZSUSDT",
       "tf": "15m",
       "candle_ts": 1795743000,
@@ -9672,6 +9666,15 @@
       "side": "SELL",
       "upper": 52.41,
       "open": 52.41,
+      "reported": false
+    },
+    {
+      "symbol": "ZCATUSDT",
+      "tf": "15m",
+      "candle_ts": 1795894200,
+      "side": "SELL",
+      "upper": 0.01767368869551668,
+      "open": 0.018,
       "reported": false
     }
   ],
