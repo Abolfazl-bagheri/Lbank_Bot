@@ -34,41 +34,6 @@
       "order_id": "PAPER-VISTUSDT-1795850130"
     },
     {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 2.5394072683634508,
-      "qty": 551.3098,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 2.4759220866543643,
-      "tf": "15m",
-      "opened_at": 1795887047,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        2.519
-      ],
-      "steps": [
-        {
-          "px": 2.4917,
-          "ts": 1795887047
-        },
-        {
-          "px": 2.5091,
-          "ts": 1795887340
-        },
-        {
-          "px": 2.5672,
-          "ts": 1795887938
-        }
-      ],
-      "entry_candle_ts": 1795887000,
-      "last_leg_candle_ts": 1795887900,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1795887047"
-    },
-    {
       "symbol": "GRVTUSDT",
       "side": "SELL",
       "status": "open",
@@ -135,36 +100,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.10559,
-      "qty": 1894.1188,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.10295025000000001,
-      "tf": "15m",
-      "opened_at": 1795074407,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.10559,
-          "ts": 1795074407
-        }
-      ],
-      "entry_candle_ts": 1795074300,
-      "last_leg_candle_ts": 1795074300,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1795074407",
-      "closed_at": 1795074971,
-      "close_px": 0.11083,
-      "pnl_usdt": -9.92518230893076,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "USUSDT",
       "side": "SELL",
@@ -6688,6 +6623,46 @@
       "pnl_usdt": 77.69289517762058,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 2.5394072683634508,
+      "qty": 551.3098,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 2.4759220866543643,
+      "tf": "15m",
+      "opened_at": 1795887047,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        2.519
+      ],
+      "steps": [
+        {
+          "px": 2.4917,
+          "ts": 1795887047
+        },
+        {
+          "px": 2.5091,
+          "ts": 1795887340
+        },
+        {
+          "px": 2.5672,
+          "ts": 1795887938
+        }
+      ],
+      "entry_candle_ts": 1795887000,
+      "last_leg_candle_ts": 1795887900,
+      "dry_run": true,
+      "order_id": "PAPER-EVAAUSDT-1795887047",
+      "closed_at": 1795903552,
+      "close_px": 2.6769,
+      "pnl_usdt": -75.80108424877469,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9576,7 +9551,8 @@
       "side": "SELL",
       "upper": 0.14161812850310734,
       "open": 0.1446,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "VISTUSDT",
@@ -10021,7 +9997,6 @@
     "FONEUSDT": 1795809877,
     "STONKBROKERUSDT": 1795812420,
     "FRONGUSDT": 1795817816,
-    "KNTQUSDT": 1795824116,
     "QUACKAIUSDT": 1795824326,
     "SAFE1USDT": 1795824320,
     "BEMUSDT": 1795851111,
@@ -10034,7 +10009,6 @@
     "LWLGUSDT": 1795894409,
     "POETUSDT": 1795895192,
     "AI1USDT": 1795895352,
-    "DODOUSDT": 1795896093,
     "XPSTOCKUSDT": 1795896286,
     "SKY1USDT": 1795896950,
     "FIGUSDT": 1795917790,
@@ -10065,20 +10039,12 @@
     "1000SATSUSDT": 1795938469,
     "NEIRO1USDT": 1795938471,
     "MEMECOINUSDT": 1795938475,
-    "MANCERUSDT": 1795938480
+    "MANCERUSDT": 1795938480,
+    "PIPEDOGUSDT": 1795946739
   },
   "last_trade_report_ts": 1795895305,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795674734,
-      "kind": "gap_result",
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795674737,
       "kind": "gap_result",
@@ -13666,6 +13632,15 @@
       "kind": "gap_result",
       "symbol": "ZCATUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1795903551,
+      "kind": "gap_result",
+      "symbol": "GRVTUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
