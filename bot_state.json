@@ -6610,26 +6610,6 @@
   ],
   "pending": [
     {
-      "symbol": "BULLAUSDT",
-      "tf": "4h",
-      "candle_ts": 1795737600,
-      "side": "SELL",
-      "upper": 0.05530475379463585,
-      "open": 0.055995,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "4h",
-      "candle_ts": 1795737600,
-      "side": "SELL",
-      "upper": 0.13955160324765803,
-      "open": 0.14038,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PBRUSDT",
       "tf": "1h",
       "candle_ts": 1795737600,
@@ -9584,7 +9564,8 @@
       "side": "LONG",
       "upper": 0.040400740523683656,
       "open": 0.03669,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PARTIUSDT",
@@ -9599,6 +9580,25 @@
       "symbol": "VISTUSDT",
       "tf": "15m",
       "candle_ts": 1795885200,
+      "side": "SELL",
+      "upper": 52.41,
+      "open": 52.41,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "candle_ts": 1795886100,
+      "side": "SELL",
+      "upper": 2.293451931114749,
+      "open": 2.3596,
+      "reported": false
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "candle_ts": 1795886100,
       "side": "SELL",
       "upper": 52.41,
       "open": 52.41,
@@ -9987,29 +9987,12 @@
     "1000000BABYDOGEUSDT": 1795925152,
     "HK1888USDT": 1795925821,
     "O1USDT": 1795927585,
-    "XZNUSDT": 1795927621
+    "XZNUSDT": 1795927621,
+    "UP2USDT": 1795929399
   },
   "last_trade_report_ts": 1795885869,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795666041,
-      "kind": "gap_result",
-      "symbol": "SLXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795666045,
-      "kind": "gap_result",
-      "symbol": "ELSAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795666625,
       "kind": "gap_result",
@@ -13585,6 +13568,24 @@
     },
     {
       "ts": 1795885453,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795886239,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795886250,
       "kind": "gap_result",
       "symbol": "VISTUSDT",
       "tf": "15m",
