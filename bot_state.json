@@ -9594,7 +9594,8 @@
       "side": "SELL",
       "upper": 9.86,
       "open": 9.86,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "VISTUSDT",
@@ -9603,7 +9604,8 @@
       "side": "SELL",
       "upper": 52.41,
       "open": 52.41,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9988,29 +9990,12 @@
     "FIGUSDT": 1795917790,
     "CRWDUSDT": 1795917844,
     "BBXUSDT": 1795917852,
-    "SIMOUSDT": 1795917858
+    "SIMOUSDT": 1795917858,
+    "KOPNUSDT": 1795918616
   },
   "last_trade_report_ts": 1795874748,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795662234,
-      "kind": "gap_result",
-      "symbol": "LAYERUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795662241,
-      "kind": "gap_result",
-      "symbol": "KIOXIAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795662245,
       "kind": "gap_result",
@@ -13592,6 +13577,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1795875437,
+      "kind": "gap_result",
+      "symbol": "LUNRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1795875446,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
