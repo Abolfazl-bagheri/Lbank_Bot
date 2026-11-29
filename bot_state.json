@@ -29,24 +29,30 @@
       "symbol": "SKUUUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 9.763,
-      "qty": 20.4855,
-      "margin": 10.0,
+      "entry": 9.765666302081552,
+      "qty": 61.4397,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 9.518925,
+      "tp_price": 9.521524644529514,
       "tf": "15m",
       "opened_at": 1795918565,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        9.801
+      ],
       "steps": [
         {
           "px": 9.763,
           "ts": 1795918565
+        },
+        {
+          "px": 9.767,
+          "ts": 1795918729
         }
       ],
       "entry_candle_ts": 1795918500,
-      "last_leg_candle_ts": 1795918500,
+      "last_leg_candle_ts": 1795918729,
       "dry_run": true,
       "order_id": "PAPER-SKUUUSDT-1795918565"
     }
@@ -6640,16 +6646,6 @@
   ],
   "pending": [
     {
-      "symbol": "HAEDALUSDT",
-      "tf": "15m",
-      "candle_ts": 1795749300,
-      "side": "SELL",
-      "upper": 0.02232497296793374,
-      "open": 0.02398,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "COLLECTUSDT",
       "tf": "15m",
       "candle_ts": 1795749300,
@@ -9633,6 +9629,15 @@
       "side": "SELL",
       "upper": 9.605392538557332,
       "open": 9.601,
+      "reported": false
+    },
+    {
+      "symbol": "UMCUSDT",
+      "tf": "15m",
+      "candle_ts": 1795918500,
+      "side": "SELL",
+      "upper": 13.260000062861096,
+      "open": 13.26,
       "reported": false
     }
   ],
