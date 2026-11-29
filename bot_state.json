@@ -6615,16 +6615,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "1h",
-      "candle_ts": 1795748400,
-      "side": "SELL",
-      "upper": 3621.682565071782,
-      "open": 3629.26,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "1h",
       "candle_ts": 1795748400,
@@ -9599,7 +9589,8 @@
       "side": "LONG",
       "upper": 2.8271583590883123,
       "open": 2.43,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EVAAUSDT",
@@ -9608,6 +9599,16 @@
       "side": "LONG",
       "upper": 2.8301986475656364,
       "open": 2.43,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "UMCUSDT",
+      "tf": "15m",
+      "candle_ts": 1795916700,
+      "side": "SELL",
+      "upper": 13.260000062861096,
+      "open": 13.26,
       "reported": false
     }
   ],
@@ -9946,7 +9947,6 @@
     "OROCHIUSDT": 1795717003,
     "AMCUSDT": 1795724336,
     "TQQQUSDT": 1795752214,
-    "MURATAUSDT": 1795756709,
     "HAJIMIUSDT": 1795766536,
     "GOATSEUSUSDT": 1795779209,
     "CITYUSDT": 1795781784,
@@ -10006,29 +10006,12 @@
     "XLIUSDT": 1795953860,
     "NGASUSDT": 1795953895,
     "JUVUSDT": 1795954591,
-    "KIMIUSDT": 1795955516
+    "KIMIUSDT": 1795955516,
+    "MURATAUSDT": 1795960010
   },
   "last_trade_report_ts": 1795916438,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795716190,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795717913,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795720623,
       "kind": "gap_result",
@@ -13610,6 +13593,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1795916828,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795916839,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
