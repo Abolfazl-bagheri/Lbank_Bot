@@ -6780,26 +6780,6 @@
   ],
   "pending": [
     {
-      "symbol": "MINIMAXUSDT",
-      "tf": "1h",
-      "candle_ts": 1795752000,
-      "side": "SELL",
-      "upper": 13.14831833684859,
-      "open": 13.36,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "SKUUUSDT",
-      "tf": "1h",
-      "candle_ts": 1795752000,
-      "side": "SELL",
-      "upper": 9.229989255223641,
-      "open": 9.399,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "RAMUSDT",
       "tf": "1h",
       "candle_ts": 1795752000,
@@ -9763,7 +9743,8 @@
       "side": "SELL",
       "upper": 0.16890558875921968,
       "open": 0.17,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CASHCATUSDT",
@@ -9772,6 +9753,25 @@
       "side": "SELL",
       "upper": 0.044058563190219724,
       "open": 0.04399,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "THEUSDT",
+      "tf": "15m",
+      "candle_ts": 1795944600,
+      "side": "SELL",
+      "upper": 0.03492198873664587,
+      "open": 0.036,
+      "reported": false
+    },
+    {
+      "symbol": "XALUSDT",
+      "tf": "15m",
+      "candle_ts": 1795944600,
+      "side": "LONG",
+      "upper": 2813.210013153684,
+      "open": 2813.21,
       "reported": false
     }
   ],
@@ -10172,27 +10172,9 @@
     "ARGUSDT": 1795986971,
     "PORUSDT": 1795986987
   },
-  "last_trade_report_ts": 1795943506,
+  "last_trade_report_ts": 1795944731,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795737855,
-      "kind": "gap_result",
-      "symbol": "SOPHUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795737857,
-      "kind": "gap_result",
-      "symbol": "PBRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795740946,
       "kind": "gap_result",
@@ -13770,6 +13752,24 @@
       "ts": 1795943811,
       "kind": "gap_result",
       "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795944715,
+      "kind": "gap_result",
+      "symbol": "DNAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795944726,
+      "kind": "gap_result",
+      "symbol": "CASHCATUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
