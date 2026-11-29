@@ -155,37 +155,6 @@
       "order_id": "PAPER-AVAAIUSDT-1795982445"
     },
     {
-      "symbol": "ROBOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.004363,
-      "qty": 137520.055,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0042539249999999995,
-      "tf": "4h",
-      "opened_at": 1795982465,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00438
-      ],
-      "steps": [
-        {
-          "px": 0.004363,
-          "ts": 1795982465
-        },
-        {
-          "px": 0.004363,
-          "ts": 1795982667
-        }
-      ],
-      "entry_candle_ts": 1795982400,
-      "last_leg_candle_ts": 1795982667,
-      "dry_run": true,
-      "order_id": "PAPER-ROBOUSDT-1795982465"
-    },
-    {
       "symbol": "EVAAUSDT",
       "side": "SELL",
       "status": "open",
@@ -243,47 +212,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.4216691227457117,
-      "qty": 3320.1387999999997,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.41112739467706894,
-      "tf": "1h",
-      "opened_at": 1795082455,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.4218,
-        0.4272
-      ],
-      "steps": [
-        {
-          "px": 0.4083,
-          "ts": 1795082455
-        },
-        {
-          "px": 0.4202,
-          "ts": 1795084525
-        },
-        {
-          "px": 0.4259,
-          "ts": 1795084826
-        }
-      ],
-      "entry_candle_ts": 1795082400,
-      "last_leg_candle_ts": 1795084826,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1795082455",
-      "closed_at": 1795088127,
-      "close_px": 0.4035,
-      "pnl_usdt": 60.32400873548444,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "HUTUSDT",
       "side": "SELL",
@@ -6853,19 +6781,45 @@
       "pnl_usdt": -9.177659275891104,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ROBOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.004363,
+      "qty": 137520.055,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0042539249999999995,
+      "tf": "4h",
+      "opened_at": 1795982465,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00438
+      ],
+      "steps": [
+        {
+          "px": 0.004363,
+          "ts": 1795982465
+        },
+        {
+          "px": 0.004363,
+          "ts": 1795982667
+        }
+      ],
+      "entry_candle_ts": 1795982400,
+      "last_leg_candle_ts": 1795982667,
+      "dry_run": true,
+      "order_id": "PAPER-ROBOUSDT-1795982465",
+      "closed_at": 1795983412,
+      "close_px": 0.004552,
+      "pnl_usdt": -25.99129039651615,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1795773900,
-      "side": "LONG",
-      "upper": 3679.4025798397943,
-      "open": 3664.16,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9827,7 +9781,8 @@
       "side": "SELL",
       "upper": 4.595240129549296,
       "open": 4.578,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVAUSDT",
@@ -9845,6 +9800,15 @@
       "side": "SELL",
       "upper": 0.007364993213009174,
       "open": 0.007468,
+      "reported": false
+    },
+    {
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1795983300,
+      "side": "SELL",
+      "upper": 4.594761132405202,
+      "open": 4.578,
       "reported": false
     }
   ],
@@ -10234,20 +10198,16 @@
     "FRONGUSDT": 1796023965,
     "OROCHIUSDT": 1796024806,
     "SPORTFUNUSDT": 1796025727,
-    "CZUSDT": 1796025962
+    "CZUSDT": 1796025962,
+    "1000WOJAKUSDT": 1796026548,
+    "NEIRO1USDT": 1796026594,
+    "1000SATSUSDT": 1796026596,
+    "MEMECOINUSDT": 1796026596,
+    "MANCERUSDT": 1796026598
   },
   "last_trade_report_ts": 1795982670,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795748607,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795748611,
       "kind": "gap_result",
@@ -13835,6 +13795,15 @@
       "kind": "gap_result",
       "symbol": "CASHCATUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795983409,
+      "kind": "gap_result",
+      "symbol": "RAMUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
