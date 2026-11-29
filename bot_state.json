@@ -57,37 +57,6 @@
       "order_id": "PAPER-SKUUUSDT-1795918565"
     },
     {
-      "symbol": "AKEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0010483197322281243,
-      "qty": 572344.4686,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.001022111738922421,
-      "tf": "15m",
-      "opened_at": 1795934874,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.0010525
-      ],
-      "steps": [
-        {
-          "px": 0.001043,
-          "ts": 1795934874
-        },
-        {
-          "px": 0.001051,
-          "ts": 1795936887
-        }
-      ],
-      "entry_candle_ts": 1795934700,
-      "last_leg_candle_ts": 1795936887,
-      "dry_run": true,
-      "order_id": "PAPER-AKEUSDT-1795934874"
-    },
-    {
       "symbol": "ICNTUSDT",
       "side": "SELL",
       "status": "open",
@@ -114,36 +83,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.3911,
-      "qty": 511.3782,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.3813225,
-      "tf": "15m",
-      "opened_at": 1795077163,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.3911,
-          "ts": 1795077163
-        }
-      ],
-      "entry_candle_ts": 1795077000,
-      "last_leg_candle_ts": 1795077000,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1795077163",
-      "closed_at": 1795077390,
-      "close_px": 0.3762,
-      "pnl_usdt": 7.619534645870632,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "INITUSDT",
       "side": "SELL",
@@ -6709,39 +6648,45 @@
       "pnl_usdt": 5.003507131166712,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0010483197322281243,
+      "qty": 572344.4686,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.001022111738922421,
+      "tf": "15m",
+      "opened_at": 1795934874,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0010525
+      ],
+      "steps": [
+        {
+          "px": 0.001043,
+          "ts": 1795934874
+        },
+        {
+          "px": 0.001051,
+          "ts": 1795936887
+        }
+      ],
+      "entry_candle_ts": 1795934700,
+      "last_leg_candle_ts": 1795936887,
+      "dry_run": true,
+      "order_id": "PAPER-AKEUSDT-1795934874",
+      "closed_at": 1795939593,
+      "close_px": 0.001019,
+      "pnl_usdt": 16.78098655978219,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "SKUUUSDT",
-      "tf": "15m",
-      "candle_ts": 1795750200,
-      "side": "SELL",
-      "upper": 9.284893412107328,
-      "open": 9.083,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795751100,
-      "side": "SELL",
-      "upper": 0.009030237834864407,
-      "open": 0.008869,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SNXXUSDT",
-      "tf": "1h",
-      "candle_ts": 1795752000,
-      "side": "SELL",
-      "upper": 1.684880544407034,
-      "open": 1.714,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "HAEDALUSDT",
       "tf": "1h",
@@ -9379,7 +9324,8 @@
       "side": "SELL",
       "upper": 0.04153486841929849,
       "open": 0.04274,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LUNRUSDT",
@@ -9688,7 +9634,8 @@
       "side": "SELL",
       "upper": 0.29306680655563555,
       "open": 0.3004,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ACEUSDT",
@@ -9709,6 +9656,33 @@
       "open": 0.0842,
       "reported": true,
       "filled": false
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "tf": "1h",
+      "candle_ts": 1795939200,
+      "side": "SELL",
+      "upper": 0.30255713345039464,
+      "open": 0.3079,
+      "reported": false
+    },
+    {
+      "symbol": "FOLKSUSDT",
+      "tf": "4h",
+      "candle_ts": 1795939200,
+      "side": "SELL",
+      "upper": 2.526053211534948,
+      "open": 2.552,
+      "reported": false
+    },
+    {
+      "symbol": "BASEDUSDT",
+      "tf": "1h",
+      "candle_ts": 1795939200,
+      "side": "SELL",
+      "upper": 0.037745161522142336,
+      "open": 0.03815,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10094,29 +10068,22 @@
     "OFCUSDT": 1795976215,
     "ARROWUSDT": 1795976223,
     "HK1888USDT": 1795976331,
-    "CYBERLEEKUSDT": 1795977086
+    "CYBERLEEKUSDT": 1795977086,
+    "CZUSDT": 1795982614,
+    "ACEUSDT": 1795982567,
+    "XZNUSDT": 1795982734,
+    "SAFE1USDT": 1795982738,
+    "1000WOJAKUSDT": 1795982756,
+    "1000SATSUSDT": 1795982758,
+    "NEIRO1USDT": 1795982761,
+    "MEMECOINUSDT": 1795982757,
+    "MANCERUSDT": 1795982766,
+    "HOTUSDT": 1795982735,
+    "1000000BABYDOGEUSDT": 1795982736
   },
   "last_trade_report_ts": 1795938108,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795723528,
-      "kind": "gap_result",
-      "symbol": "OPGUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795723530,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795723532,
       "kind": "gap_result",
@@ -13698,6 +13665,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1795939587,
+      "kind": "gap_result",
+      "symbol": "PARTIUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795939590,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
