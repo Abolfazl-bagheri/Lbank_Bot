@@ -111,23 +111,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.1729,
-      "qty": 1156.738,
-      "margin": 10.0,
+      "qty": 3470.214,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.1685775,
       "tf": "1h",
       "opened_at": 1795978889,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.1733
+      ],
       "steps": [
         {
           "px": 0.1729,
           "ts": 1795978889
+        },
+        {
+          "px": 0.1729,
+          "ts": 1795978984
         }
       ],
       "entry_candle_ts": 1795978800,
-      "last_leg_candle_ts": 1795978800,
+      "last_leg_candle_ts": 1795978984,
       "dry_run": true,
       "order_id": "PAPER-COAIUSDT-1795978889"
     }
@@ -6747,16 +6753,6 @@
   ],
   "pending": [
     {
-      "symbol": "UNITREEUSDT",
-      "tf": "4h",
-      "candle_ts": 1795766400,
-      "side": "SELL",
-      "upper": 113.82859691084805,
-      "open": 117.168,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "KSTRUSDT",
       "tf": "4h",
       "candle_ts": 1795766400,
@@ -9703,7 +9699,8 @@
       "side": "SELL",
       "upper": 0.0006831859328044582,
       "open": 0.000704,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TAGUSDT",
@@ -9739,6 +9736,15 @@
       "side": "SELL",
       "upper": 0.03661499740149176,
       "open": 0.037,
+      "reported": false
+    },
+    {
+      "symbol": "COAIUSDT",
+      "tf": "1h",
+      "candle_ts": 1795978800,
+      "side": "SELL",
+      "upper": 0.16922437235071855,
+      "open": 0.1708,
       "reported": false
     }
   ],
@@ -10139,15 +10145,6 @@
   "last_trade_report_ts": 1795978513,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795747621,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795747623,
       "kind": "gap_result",
@@ -13734,6 +13731,15 @@
       "ts": 1795953904,
       "kind": "gap_result",
       "symbol": "BTCUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795978980,
+      "kind": "gap_result",
+      "symbol": "TAGUSDT",
       "tf": "1h",
       "gap": 0.0,
       "filled": true,
