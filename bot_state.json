@@ -6725,36 +6725,6 @@
   ],
   "pending": [
     {
-      "symbol": "KAVAUSDT",
-      "tf": "1h",
-      "candle_ts": 1795784400,
-      "side": "SELL",
-      "upper": 0.026575222944180545,
-      "open": 0.02702,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "candle_ts": 1795784400,
-      "side": "SELL",
-      "upper": 0.16474852808165355,
-      "open": 0.167,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "THEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795807800,
-      "side": "SELL",
-      "upper": 0.03789867500038399,
-      "open": 0.0413,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "THEUSDT",
       "tf": "1h",
       "candle_ts": 1795809600,
@@ -9706,7 +9676,8 @@
       "side": "LONG",
       "upper": 4.1304804951690945,
       "open": 4.127,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "VISTUSDT",
@@ -9714,6 +9685,34 @@
       "candle_ts": 1795992300,
       "side": "SELL",
       "upper": 53.48,
+      "open": 53.48,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1795993200,
+      "side": "LONG",
+      "upper": 4.127000060943194,
+      "open": 4.127,
+      "reported": false
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "candle_ts": 1795993200,
+      "side": "SELL",
+      "upper": 53.48,
+      "open": 53.48,
+      "reported": false
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "1h",
+      "candle_ts": 1795993200,
+      "side": "SELL",
+      "upper": 54.163219948803544,
       "open": 53.48,
       "reported": false
     }
@@ -10085,7 +10084,6 @@
     "PORUSDT": 1795986987,
     "BTCDOMUSDT": 1795990725,
     "BARUSDT": 1795991477,
-    "AI1USDT": 1795992517,
     "BIANRENSHENGUSDT": 1795996971,
     "ARCSOLUSDT": 1795997000,
     "HAJIMIUSDT": 1795997070,
@@ -10109,29 +10107,12 @@
     "GOATSEUSUSDT": 1796027474,
     "FIGHT1USDT": 1796030150,
     "ARGUSDT": 1796031077,
-    "PIPEDOGUSDT": 1796033975
+    "PIPEDOGUSDT": 1796033975,
+    "AI1USDT": 1796036549
   },
-  "last_trade_report_ts": 1795992099,
+  "last_trade_report_ts": 1795993379,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795752295,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795752297,
-      "kind": "gap_result",
-      "symbol": "SOXLUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795752299,
       "kind": "gap_result",
@@ -13707,6 +13688,24 @@
     },
     {
       "ts": 1795992391,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795993373,
+      "kind": "gap_result",
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795993376,
       "kind": "gap_result",
       "symbol": "VISTUSDT",
       "tf": "15m",
