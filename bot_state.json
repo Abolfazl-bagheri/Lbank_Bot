@@ -9768,7 +9768,8 @@
       "side": "SELL",
       "upper": 4.594761132405202,
       "open": 4.578,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "RAMUSDT",
@@ -9777,7 +9778,8 @@
       "side": "SELL",
       "upper": 4.594761132405202,
       "open": 4.578,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10106,7 +10108,6 @@
     "SYNUSDT": 1795694599,
     "TRUMPSOLUSDT": 1795698304,
     "AMCUSDT": 1795724336,
-    "GOATSEUSUSDT": 1795779209,
     "FONEUSDT": 1795809877,
     "STONKBROKERUSDT": 1795812420,
     "QUACKAIUSDT": 1795824326,
@@ -10171,29 +10172,12 @@
     "NEIRO1USDT": 1796026594,
     "1000SATSUSDT": 1796026596,
     "MEMECOINUSDT": 1796026596,
-    "MANCERUSDT": 1796026598
+    "MANCERUSDT": 1796026598,
+    "GOATSEUSUSDT": 1796027474
   },
   "last_trade_report_ts": 1795983611,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795748611,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795748613,
-      "kind": "gap_result",
-      "symbol": "IDOLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795748615,
       "kind": "gap_result",
@@ -13775,6 +13759,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1795984284,
+      "kind": "gap_result",
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1795984286,
+      "kind": "gap_result",
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
