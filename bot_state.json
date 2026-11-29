@@ -190,23 +190,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.008219,
-      "qty": 24333.8606,
-      "margin": 10.0,
+      "qty": 73001.58170000001,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.008013525,
       "tf": "1h",
       "opened_at": 1795986043,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.008243
+      ],
       "steps": [
         {
           "px": 0.008219,
           "ts": 1795986043
+        },
+        {
+          "px": 0.008219,
+          "ts": 1795986173
         }
       ],
       "entry_candle_ts": 1795986000,
-      "last_leg_candle_ts": 1795986000,
+      "last_leg_candle_ts": 1795986173,
       "dry_run": true,
       "order_id": "PAPER-CLAUDIAUSDT-1795986043"
     }
@@ -6801,16 +6807,6 @@
   ],
   "pending": [
     {
-      "symbol": "KAVAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795778100,
-      "side": "SELL",
-      "upper": 0.02611556113490565,
-      "open": 0.02639,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "BULLAUSDT",
       "tf": "15m",
       "candle_ts": 1795778100,
@@ -9657,7 +9653,8 @@
       "side": "SELL",
       "upper": 0.0015886854304618804,
       "open": 0.001606,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9666,7 +9663,8 @@
       "side": "SELL",
       "upper": 0.007299916296022254,
       "open": 0.007468,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COAIUSDT",
@@ -9675,7 +9673,8 @@
       "side": "SELL",
       "upper": 0.17305892513523782,
       "open": 0.174,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ROBOUSDT",
@@ -9759,7 +9758,8 @@
       "side": "SELL",
       "upper": 7.764983759949985,
       "open": 8.5179,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9768,7 +9768,8 @@
       "side": "SELL",
       "upper": 0.008169453918534485,
       "open": 0.008333,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9786,6 +9787,15 @@
       "side": "SELL",
       "upper": 0.007542834687359628,
       "open": 0.007646,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "1h",
+      "candle_ts": 1795986000,
+      "side": "SELL",
+      "upper": 0.00799178560977171,
+      "open": 0.007868,
       "reported": false
     }
   ],
@@ -10185,51 +10195,6 @@
   "last_trade_report_ts": 1795985510,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795748615,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795748617,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795748620,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795748622,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795748624,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795748626,
       "kind": "gap_result",
@@ -13784,6 +13749,51 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1795986160,
+      "kind": "gap_result",
+      "symbol": "FOGOUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795986162,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795986164,
+      "kind": "gap_result",
+      "symbol": "COAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795986166,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795986168,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
