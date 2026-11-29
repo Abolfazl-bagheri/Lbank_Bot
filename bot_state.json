@@ -91,6 +91,31 @@
       "last_leg_candle_ts": 1795950232,
       "dry_run": true,
       "order_id": "PAPER-VISTUSDT-1795950126"
+    },
+    {
+      "symbol": "TAGUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.0007013,
+      "qty": 285184.6571,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0006837675,
+      "tf": "1h",
+      "opened_at": 1795953661,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0007013,
+          "ts": 1795953661
+        }
+      ],
+      "entry_candle_ts": 1795953600,
+      "last_leg_candle_ts": 1795953600,
+      "dry_run": true,
+      "order_id": "PAPER-TAGUSDT-1795953661"
     }
   ],
   "trade_history": [
@@ -9678,7 +9703,8 @@
       "side": "SELL",
       "upper": 5.6660000117590705,
       "open": 5.666,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WUXIBIOUSDT",
@@ -9687,7 +9713,8 @@
       "side": "SELL",
       "upper": 5.6660000117590705,
       "open": 5.666,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10082,27 +10109,9 @@
     "BARUSDT": 1795991477,
     "AI1USDT": 1795992517
   },
-  "last_trade_report_ts": 1795951526,
+  "last_trade_report_ts": 1795952507,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795745833,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795746701,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795746704,
       "kind": "gap_result",
@@ -13678,6 +13687,24 @@
     },
     {
       "ts": 1795951918,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795952843,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795952854,
       "kind": "gap_result",
       "symbol": "WUXIBIOUSDT",
       "tf": "15m",
