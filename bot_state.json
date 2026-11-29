@@ -6724,16 +6724,6 @@
   ],
   "pending": [
     {
-      "symbol": "MVLLUSDT",
-      "tf": "1h",
-      "candle_ts": 1795752000,
-      "side": "SELL",
-      "upper": 7.66077626364577,
-      "open": 7.74,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "EWZSUSDT",
       "tf": "1h",
       "candle_ts": 1795752000,
@@ -9699,7 +9689,8 @@
       "side": "SELL",
       "upper": 5.666000016595487,
       "open": 5.666,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TAGUSDT",
@@ -9717,6 +9708,15 @@
       "side": "LONG",
       "upper": 59741.47698345288,
       "open": 58693.9,
+      "reported": false
+    },
+    {
+      "symbol": "DNAUSDT",
+      "tf": "15m",
+      "candle_ts": 1795943700,
+      "side": "SELL",
+      "upper": 0.16890558875921968,
+      "open": 0.17,
       "reported": false
     }
   ],
@@ -10113,20 +10113,13 @@
     "HOTUSDT": 1795982735,
     "1000000BABYDOGEUSDT": 1795982736,
     "FIGHT1USDT": 1795986186,
-    "ONSEMIUSDT": 1795986188
+    "ONSEMIUSDT": 1795986188,
+    "ARGUSDT": 1795986971,
+    "PORUSDT": 1795986987
   },
-  "last_trade_report_ts": 1795942601,
+  "last_trade_report_ts": 1795943506,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795737853,
-      "kind": "gap_result",
-      "symbol": "IDOLUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795737855,
       "kind": "gap_result",
@@ -13711,6 +13704,15 @@
     },
     {
       "ts": 1795943014,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795943811,
       "kind": "gap_result",
       "symbol": "WUXIBIOUSDT",
       "tf": "15m",
