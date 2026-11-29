@@ -184,76 +184,9 @@
       "last_leg_candle_ts": 1795983071,
       "dry_run": true,
       "order_id": "PAPER-AVAUSDT-1795982685"
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.008219,
-      "qty": 73001.58170000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.008013525,
-      "tf": "1h",
-      "opened_at": 1795986043,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.008243
-      ],
-      "steps": [
-        {
-          "px": 0.008219,
-          "ts": 1795986043
-        },
-        {
-          "px": 0.008219,
-          "ts": 1795986173
-        }
-      ],
-      "entry_candle_ts": 1795986000,
-      "last_leg_candle_ts": 1795986173,
-      "dry_run": true,
-      "order_id": "PAPER-CLAUDIAUSDT-1795986043"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BILLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004690016604259638,
-      "qty": 127931.3168,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004572766189153147,
-      "tf": "4h",
-      "opened_at": 1795118459,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00467
-      ],
-      "steps": [
-        {
-          "px": 0.004745,
-          "ts": 1795118459
-        },
-        {
-          "px": 0.004663,
-          "ts": 1795119126
-        }
-      ],
-      "entry_candle_ts": 1795118400,
-      "last_leg_candle_ts": 1795119126,
-      "dry_run": true,
-      "order_id": "PAPER-BILLUSDT-1795118459",
-      "closed_at": 1795120556,
-      "close_px": 0.004514,
-      "pnl_usdt": 22.518035961720095,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "NAORISUSDT",
       "side": "SELL",
@@ -6803,19 +6736,45 @@
       "pnl_usdt": 16.112432901084162,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.008219,
+      "qty": 73001.58170000001,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.008013525,
+      "tf": "1h",
+      "opened_at": 1795986043,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.008243
+      ],
+      "steps": [
+        {
+          "px": 0.008219,
+          "ts": 1795986043
+        },
+        {
+          "px": 0.008219,
+          "ts": 1795986173
+        }
+      ],
+      "entry_candle_ts": 1795986000,
+      "last_leg_candle_ts": 1795986173,
+      "dry_run": true,
+      "order_id": "PAPER-CLAUDIAUSDT-1795986043",
+      "closed_at": 1795986323,
+      "close_px": 0.007922,
+      "pnl_usdt": 21.681469765178274,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795778100,
-      "side": "LONG",
-      "upper": 0.07086074749088857,
-      "open": 0.0646,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "KAVAUSDT",
       "tf": "15m",
@@ -9796,6 +9755,15 @@
       "side": "SELL",
       "upper": 0.00799178560977171,
       "open": 0.007868,
+      "reported": false
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "candle_ts": 1795986000,
+      "side": "SELL",
+      "upper": 0.007543940012481371,
+      "open": 0.007646,
       "reported": false
     }
   ],
