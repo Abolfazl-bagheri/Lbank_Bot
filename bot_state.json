@@ -60,17 +60,18 @@
       "symbol": "MYXUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03692565878255439,
-      "qty": 16248.863800000001,
-      "margin": 30.0,
+      "entry": 0.03645511348901277,
+      "qty": 38403.3916,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.03600251731299053,
+      "tp_price": 0.03554373565178745,
       "tf": "1h",
       "opened_at": 1795978855,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.0369
+        0.0369,
+        0.0362
       ],
       "steps": [
         {
@@ -80,10 +81,14 @@
         {
           "px": 0.03679,
           "ts": 1795980859
+        },
+        {
+          "px": 0.03611,
+          "ts": 1795987982
         }
       ],
       "entry_candle_ts": 1795978800,
-      "last_leg_candle_ts": 1795980859,
+      "last_leg_candle_ts": 1795987982,
       "dry_run": true,
       "order_id": "PAPER-MYXUSDT-1795978855"
     },
@@ -6772,16 +6777,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1795780200,
-      "side": "LONG",
-      "upper": 44.53839005243582,
-      "open": 44.07,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1795780200,
@@ -9760,6 +9755,15 @@
       "side": "SELL",
       "upper": 0.008293580759576303,
       "open": 0.008085,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1795987800,
+      "side": "SELL",
+      "upper": 0.008276381895176814,
+      "open": 0.008054,
       "reported": false
     }
   ],
