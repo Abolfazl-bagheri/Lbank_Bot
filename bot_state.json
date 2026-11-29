@@ -155,31 +155,6 @@
       "order_id": "PAPER-AVAAIUSDT-1795982445"
     },
     {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 6.3186,
-      "qty": 31.6526,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 6.160635,
-      "tf": "4h",
-      "opened_at": 1795982474,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 6.3186,
-          "ts": 1795982474
-        }
-      ],
-      "entry_candle_ts": 1795982400,
-      "last_leg_candle_ts": 1795982400,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1795982474"
-    },
-    {
       "symbol": "AVAUSDT",
       "side": "SELL",
       "status": "open",
@@ -212,42 +187,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "HUTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 60.17903833423602,
-      "qty": 9.9702,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 58.674562375880114,
-      "tf": "15m",
-      "opened_at": 1795082522,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        60.52
-      ],
-      "steps": [
-        {
-          "px": 59.84,
-          "ts": 1795082522
-        },
-        {
-          "px": 60.35,
-          "ts": 1795083661
-        }
-      ],
-      "entry_candle_ts": 1795082400,
-      "last_leg_candle_ts": 1795083661,
-      "dry_run": true,
-      "order_id": "PAPER-HUTUSDT-1795082522",
-      "closed_at": 1795115155,
-      "close_px": 57.06,
-      "pnl_usdt": 31.09758900013781,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "NESUSDT",
       "side": "SELL",
@@ -6815,6 +6754,36 @@
       "closed_at": 1795983412,
       "close_px": 0.004552,
       "pnl_usdt": -25.99129039651615,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 6.3186,
+      "qty": 31.6526,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 6.160635,
+      "tf": "4h",
+      "opened_at": 1795982474,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 6.3186,
+          "ts": 1795982474
+        }
+      ],
+      "entry_candle_ts": 1795982400,
+      "last_leg_candle_ts": 1795982400,
+      "dry_run": true,
+      "order_id": "PAPER-EVAAUSDT-1795982474",
+      "closed_at": 1795983694,
+      "close_px": 6.5805,
+      "pnl_usdt": -8.289811034089825,
       "close_reason": "STOP",
       "why": "STOP"
     }
