@@ -184,80 +184,9 @@
       "last_leg_candle_ts": 1795983071,
       "dry_run": true,
       "order_id": "PAPER-AVAUSDT-1795982685"
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.008388258760732044,
-      "qty": 71528.5517,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.008178552291713742,
-      "tf": "15m",
-      "opened_at": 1795985122,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.008424
-      ],
-      "steps": [
-        {
-          "px": 0.008353,
-          "ts": 1795985122
-        },
-        {
-          "px": 0.008406,
-          "ts": 1795985290
-        }
-      ],
-      "entry_candle_ts": 1795985100,
-      "last_leg_candle_ts": 1795985290,
-      "dry_run": true,
-      "order_id": "PAPER-CLAUDIAUSDT-1795985122"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NETUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 311.23322998126605,
-      "qty": 4.498249,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 303.4523992317344,
-      "tf": "1h",
-      "opened_at": 1795047367,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        310.6
-      ],
-      "steps": [
-        {
-          "px": 310.97,
-          "ts": 1795047367
-        },
-        {
-          "px": 314.13,
-          "ts": 1795050141
-        },
-        {
-          "px": 309.87,
-          "ts": 1795051624
-        }
-      ],
-      "entry_candle_ts": 1795047300,
-      "last_leg_candle_ts": 1795051624,
-      "dry_run": true,
-      "order_id": "PAPER-NETUSDT-1795047367",
-      "closed_at": 1795115201,
-      "close_px": 303.27,
-      "pnl_usdt": 35.820474486106626,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BILLUSDT",
       "side": "SELL",
@@ -6807,6 +6736,42 @@
       "pnl_usdt": 18.561648841571873,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.008388258760732044,
+      "qty": 71528.5517,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.008178552291713742,
+      "tf": "15m",
+      "opened_at": 1795985122,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.008424
+      ],
+      "steps": [
+        {
+          "px": 0.008353,
+          "ts": 1795985122
+        },
+        {
+          "px": 0.008406,
+          "ts": 1795985290
+        }
+      ],
+      "entry_candle_ts": 1795985100,
+      "last_leg_candle_ts": 1795985290,
+      "dry_run": true,
+      "order_id": "PAPER-CLAUDIAUSDT-1795985122",
+      "closed_at": 1795985776,
+      "close_px": 0.008163,
+      "pnl_usdt": 16.112432901084162,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10194,7 +10159,7 @@
     "MANCERUSDT": 1796026598,
     "GOATSEUSUSDT": 1796027474
   },
-  "last_trade_report_ts": 1795984520,
+  "last_trade_report_ts": 1795985510,
   "last_known_version": "2.10.0",
   "lessons": [
     {
