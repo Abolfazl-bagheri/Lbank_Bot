@@ -121,24 +121,30 @@
       "symbol": "CASHCATUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0449,
-      "qty": 4454.343,
-      "margin": 10.0,
+      "entry": 0.04490000000000001,
+      "qty": 13363.028999999999,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.043777500000000004,
+      "tp_price": 0.04377750000000001,
       "tf": "15m",
       "opened_at": 1795943848,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.04497
+      ],
       "steps": [
         {
           "px": 0.0449,
           "ts": 1795943848
+        },
+        {
+          "px": 0.0449,
+          "ts": 1795943916
         }
       ],
       "entry_candle_ts": 1795943700,
-      "last_leg_candle_ts": 1795943700,
+      "last_leg_candle_ts": 1795943916,
       "dry_run": true,
       "order_id": "PAPER-CASHCATUSDT-1795943848"
     }
@@ -6749,16 +6755,6 @@
   ],
   "pending": [
     {
-      "symbol": "EWZSUSDT",
-      "tf": "1h",
-      "candle_ts": 1795752000,
-      "side": "SELL",
-      "upper": 11.419595736538604,
-      "open": 11.475,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "MINIMAXUSDT",
       "tf": "1h",
       "candle_ts": 1795752000,
@@ -9742,6 +9738,15 @@
       "side": "SELL",
       "upper": 0.16890558875921968,
       "open": 0.17,
+      "reported": false
+    },
+    {
+      "symbol": "CASHCATUSDT",
+      "tf": "15m",
+      "candle_ts": 1795943700,
+      "side": "SELL",
+      "upper": 0.044058563190219724,
+      "open": 0.04399,
       "reported": false
     }
   ],
