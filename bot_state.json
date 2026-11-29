@@ -158,70 +158,9 @@
       "last_leg_candle_ts": 1795983071,
       "dry_run": true,
       "order_id": "PAPER-AVAUSDT-1795982685"
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.008413,
-      "qty": 23772.7327,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.008202675,
-      "tf": "15m",
-      "opened_at": 1795987913,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.008413,
-          "ts": 1795987913
-        }
-      ],
-      "entry_candle_ts": 1795987800,
-      "last_leg_candle_ts": 1795987800,
-      "dry_run": true,
-      "order_id": "PAPER-CLAUDIAUSDT-1795987913"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RAVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1252330497222174,
-      "qty": 4791.0675,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.12210222347916197,
-      "tf": "4h",
-      "opened_at": 1795118488,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.1256
-      ],
-      "steps": [
-        {
-          "px": 0.1255,
-          "ts": 1795118488
-        },
-        {
-          "px": 0.1251,
-          "ts": 1795119953
-        }
-      ],
-      "entry_candle_ts": 1795118400,
-      "last_leg_candle_ts": 1795119953,
-      "dry_run": true,
-      "order_id": "PAPER-RAVEUSDT-1795118488",
-      "closed_at": 1795126254,
-      "close_px": 0.1301,
-      "pnl_usdt": -23.317887515690575,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "IRYSUSDT",
       "side": "SELL",
@@ -6773,19 +6712,39 @@
       "pnl_usdt": 6.556614740757986,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.008413,
+      "qty": 23772.7327,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.008202675,
+      "tf": "15m",
+      "opened_at": 1795987913,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.008413,
+          "ts": 1795987913
+        }
+      ],
+      "entry_candle_ts": 1795987800,
+      "last_leg_candle_ts": 1795987800,
+      "dry_run": true,
+      "order_id": "PAPER-CLAUDIAUSDT-1795987913",
+      "closed_at": 1795988786,
+      "close_px": 0.008178,
+      "pnl_usdt": 5.586592178770969,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1795780200,
-      "side": "LONG",
-      "upper": 51.119876079456525,
-      "open": 50.38,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9755,7 +9714,8 @@
       "side": "SELL",
       "upper": 0.008293580759576303,
       "open": 0.008085,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9764,6 +9724,16 @@
       "side": "SELL",
       "upper": 0.008276381895176814,
       "open": 0.008054,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CSOPSKHYNIX2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1795988700,
+      "side": "LONG",
+      "upper": 1.8580081676543174,
+      "open": 1.82,
       "reported": false
     }
   ],
@@ -10163,24 +10133,6 @@
   "last_trade_report_ts": 1795988423,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795750307,
-      "kind": "gap_result",
-      "symbol": "COLLECTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795750310,
-      "kind": "gap_result",
-      "symbol": "CASHCATUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795750312,
       "kind": "gap_result",
@@ -13756,6 +13708,24 @@
     },
     {
       "ts": 1795987888,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795988781,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1795988783,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
