@@ -132,23 +132,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 3660.19,
-      "qty": 0.054642,
-      "margin": 10.0,
+      "qty": 0.16392600000000002,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 3568.68525,
       "tf": "5m",
       "opened_at": 1795993543,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        3669.88
+      ],
       "steps": [
         {
           "px": 3660.19,
           "ts": 1795993543
+        },
+        {
+          "px": 3660.19,
+          "ts": 1795993558
         }
       ],
       "entry_candle_ts": 1795993500,
-      "last_leg_candle_ts": 1795993200,
+      "last_leg_candle_ts": 1795993558,
       "dry_run": true,
       "order_id": "PAPER-XAUTUSDT-1795993543"
     }
@@ -6751,26 +6757,6 @@
   "pending": [
     {
       "symbol": "THEUSDT",
-      "tf": "1h",
-      "candle_ts": 1795809600,
-      "side": "SELL",
-      "upper": 0.03169473122336112,
-      "open": 0.034,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "VELVETUSDT",
-      "tf": "4h",
-      "candle_ts": 1795809600,
-      "side": "SELL",
-      "upper": 0.10323649166772465,
-      "open": 0.1049,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "THEUSDT",
       "tf": "4h",
       "candle_ts": 1795809600,
       "side": "SELL",
@@ -9739,6 +9725,24 @@
       "side": "SELL",
       "upper": 54.163219948803544,
       "open": 53.48,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1795993500,
+      "side": "SELL",
+      "upper": 3655.22698574867,
+      "open": 3650.11,
+      "reported": false
+    },
+    {
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "candle_ts": 1795993500,
+      "side": "SELL",
+      "upper": 3667.406763754055,
+      "open": 3662.35,
       "reported": false
     }
   ],
