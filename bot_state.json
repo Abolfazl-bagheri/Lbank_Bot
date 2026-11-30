@@ -57,37 +57,6 @@
       "order_id": "PAPER-EVAAUSDT-1796011253"
     },
     {
-      "symbol": "YBUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06901476469870414,
-      "qty": 8693.7919,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06728939558123653,
-      "tf": "4h",
-      "opened_at": 1796011269,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.069
-      ],
-      "steps": [
-        {
-          "px": 0.06953,
-          "ts": 1796011269
-        },
-        {
-          "px": 0.06876,
-          "ts": 1796011587
-        }
-      ],
-      "entry_candle_ts": 1796011200,
-      "last_leg_candle_ts": 1796011587,
-      "dry_run": true,
-      "order_id": "PAPER-YBUSDT-1796011269"
-    },
-    {
       "symbol": "XNYUSDT",
       "side": "SELL",
       "status": "open",
@@ -214,47 +183,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SILVERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 42.262281231887556,
-      "qty": 33.126400000000004,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 41.20572420109037,
-      "tf": "5m",
-      "opened_at": 1795154174,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        42.29,
-        42.54
-      ],
-      "steps": [
-        {
-          "px": 41.94,
-          "ts": 1795154174
-        },
-        {
-          "px": 42.19,
-          "ts": 1795155047
-        },
-        {
-          "px": 42.38,
-          "ts": 1795186594
-        }
-      ],
-      "entry_candle_ts": 1795154100,
-      "last_leg_candle_ts": 1795186594,
-      "dry_run": true,
-      "order_id": "PAPER-SILVERUSDT-1795154174",
-      "closed_at": 1795196186,
-      "close_px": 41.16,
-      "pnl_usdt": 36.51468116865919,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CLAUDIAUSDT",
       "side": "SELL",
@@ -6784,6 +6712,42 @@
       "closed_at": 1796011535,
       "close_px": 0.9108,
       "pnl_usdt": -8.349536772274984,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "YBUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06901476469870414,
+      "qty": 8693.7919,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.06728939558123653,
+      "tf": "4h",
+      "opened_at": 1796011269,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.069
+      ],
+      "steps": [
+        {
+          "px": 0.06953,
+          "ts": 1796011269
+        },
+        {
+          "px": 0.06876,
+          "ts": 1796011587
+        }
+      ],
+      "entry_candle_ts": 1796011200,
+      "last_leg_candle_ts": 1796011587,
+      "dry_run": true,
+      "order_id": "PAPER-YBUSDT-1796011269",
+      "closed_at": 1796012290,
+      "close_px": 0.07199,
+      "pnl_usdt": -25.866076463070694,
       "close_reason": "STOP",
       "why": "STOP"
     }
