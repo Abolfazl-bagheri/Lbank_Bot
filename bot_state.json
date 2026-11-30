@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "LYNUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01971,
-      "qty": 10147.1334,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.019217249999999998,
-      "tf": "15m",
-      "opened_at": 1796004026,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01971,
-          "ts": 1796004026
-        }
-      ],
-      "entry_candle_ts": 1796004000,
-      "last_leg_candle_ts": 1796004000,
-      "dry_run": true,
-      "order_id": "PAPER-LYNUSDT-1796004026"
-    },
-    {
       "symbol": "SHAZUSDT",
       "side": "SELL",
       "status": "open",
@@ -58,36 +33,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RAREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01312,
-      "qty": 15243.9024,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.012792,
-      "tf": "15m",
-      "opened_at": 1795185919,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01312,
-          "ts": 1795185919
-        }
-      ],
-      "entry_candle_ts": 1795185900,
-      "last_leg_candle_ts": 1795185900,
-      "dry_run": true,
-      "order_id": "PAPER-RAREUSDT-1795185919",
-      "closed_at": 1795186175,
-      "close_px": 0.01277,
-      "pnl_usdt": 5.33536585365853,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "HUMAUSDT",
       "side": "SELL",
@@ -6645,19 +6590,39 @@
       "pnl_usdt": -10.819797928123801,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "LYNUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01971,
+      "qty": 10147.1334,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.019217249999999998,
+      "tf": "15m",
+      "opened_at": 1796004026,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01971,
+          "ts": 1796004026
+        }
+      ],
+      "entry_candle_ts": 1796004000,
+      "last_leg_candle_ts": 1796004000,
+      "dry_run": true,
+      "order_id": "PAPER-LYNUSDT-1796004026",
+      "closed_at": 1796004284,
+      "close_px": 0.02063,
+      "pnl_usdt": -9.335362760020303,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "PORTALUSDT",
-      "tf": "15m",
-      "candle_ts": 1795833000,
-      "side": "SELL",
-      "upper": 0.043087059355427865,
-      "open": 0.0418,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "LAOPUUSDT",
       "tf": "15m",
@@ -9642,6 +9607,15 @@
       "side": "LONG",
       "upper": 0.0059038390422221695,
       "open": 0.00381,
+      "reported": false
+    },
+    {
+      "symbol": "LYNUSDT",
+      "tf": "1h",
+      "candle_ts": 1796004000,
+      "side": "SELL",
+      "upper": 0.019787060846921587,
+      "open": 0.01981,
       "reported": false
     }
   ],
