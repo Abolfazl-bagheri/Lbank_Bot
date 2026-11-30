@@ -26,37 +26,6 @@
       "order_id": "PAPER-HUTUSDT-1796058202"
     },
     {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01719406978054747,
-      "qty": 34895.7523,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01676421803603378,
-      "tf": "1h",
-      "opened_at": 1796061650,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.017405
-      ],
-      "steps": [
-        {
-          "px": 0.016881,
-          "ts": 1796061650
-        },
-        {
-          "px": 0.017355,
-          "ts": 1796061984
-        }
-      ],
-      "entry_candle_ts": 1796061600,
-      "last_leg_candle_ts": 1796061984,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1796061650"
-    },
-    {
       "symbol": "RIVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -80,45 +49,34 @@
       "last_leg_candle_ts": 1796061600,
       "dry_run": true,
       "order_id": "PAPER-RIVERUSDT-1796061662"
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.018378,
+      "qty": 10882.577,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.01791855,
+      "tf": "15m",
+      "opened_at": 1796062543,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.018378,
+          "ts": 1796062543
+        }
+      ],
+      "entry_candle_ts": 1796062500,
+      "last_leg_candle_ts": 1796062500,
+      "dry_run": true,
+      "order_id": "PAPER-BLESSUSDT-1796062543"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03518247167728939,
-      "qty": 17053.946799999998,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.034302909885357155,
-      "tf": "1h",
-      "opened_at": 1795255237,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03519
-      ],
-      "steps": [
-        {
-          "px": 0.03543,
-          "ts": 1795255237
-        },
-        {
-          "px": 0.03506,
-          "ts": 1795255480
-        }
-      ],
-      "entry_candle_ts": 1795255200,
-      "last_leg_candle_ts": 1795255480,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1795255237",
-      "closed_at": 1795256720,
-      "close_px": 0.0342,
-      "pnl_usdt": 16.75501970926479,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CLAUDIAUSDT",
       "side": "SELL",
@@ -6645,19 +6603,45 @@
       "pnl_usdt": 5.374177973861665,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01719406978054747,
+      "qty": 34895.7523,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.01676421803603378,
+      "tf": "1h",
+      "opened_at": 1796061650,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.017405
+      ],
+      "steps": [
+        {
+          "px": 0.016881,
+          "ts": 1796061650
+        },
+        {
+          "px": 0.017355,
+          "ts": 1796061984
+        }
+      ],
+      "entry_candle_ts": 1796061600,
+      "last_leg_candle_ts": 1796061984,
+      "dry_run": true,
+      "order_id": "PAPER-BLESSUSDT-1796061650",
+      "closed_at": 1796062295,
+      "close_px": 0.018051,
+      "pnl_usdt": -29.903224671869843,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795887900,
-      "side": "SELL",
-      "upper": 2.503222063030793,
-      "open": 2.5613,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "VISTUSDT",
       "tf": "15m",
@@ -9631,6 +9615,15 @@
       "side": "SELL",
       "upper": 30.090322677496058,
       "open": 29.78,
+      "reported": false
+    },
+    {
+      "symbol": "REZUSDT",
+      "tf": "15m",
+      "candle_ts": 1796062500,
+      "side": "SELL",
+      "upper": 0.0027130962672666744,
+      "open": 0.00275,
       "reported": false
     }
   ],
