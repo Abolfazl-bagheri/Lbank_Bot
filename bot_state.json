@@ -9524,7 +9524,8 @@
       "side": "SELL",
       "upper": 0.252606637372477,
       "open": 0.2559,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EVAAUSDT",
@@ -9542,7 +9543,8 @@
       "side": "SELL",
       "upper": 0.6565328129940176,
       "open": 0.667,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "NETUSDT",
@@ -9560,7 +9562,8 @@
       "side": "SELL",
       "upper": 8.101864596174883e-05,
       "open": 8.03e-05,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "RIVERUSDT",
@@ -9941,7 +9944,6 @@
     "TSTUSDT": 1795853065,
     "HK0992USDT": 1795867451,
     "PORTALUSDT": 1795881707,
-    "POETUSDT": 1795895192,
     "SKY1USDT": 1795896950,
     "BBXUSDT": 1795917852,
     "SIMOUSDT": 1795917858,
@@ -9998,38 +10000,12 @@
     "MEMECOINUSDT": 1796100460,
     "PIPEDOGUSDT": 1796100464,
     "CZUSDT": 1796100465,
-    "AEHRUSDT": 1796101480
+    "AEHRUSDT": 1796101480,
+    "FLYUSDT": 1796102212
   },
   "last_trade_report_ts": 1796058689,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795809975,
-      "kind": "gap_result",
-      "symbol": "XPINUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795809977,
-      "kind": "gap_result",
-      "symbol": "KAVAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795809980,
-      "kind": "gap_result",
-      "symbol": "KAVAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795809984,
       "kind": "gap_result",
@@ -13602,6 +13578,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796059028,
+      "kind": "gap_result",
+      "symbol": "KNTQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796059031,
+      "kind": "gap_result",
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796059034,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
