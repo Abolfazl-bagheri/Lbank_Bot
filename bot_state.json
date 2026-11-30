@@ -6801,16 +6801,6 @@
   "pending": [
     {
       "symbol": "AKEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795845600,
-      "side": "LONG",
-      "upper": 0.0011680000529847982,
-      "open": 0.0009222,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AKEUSDT",
       "tf": "1h",
       "candle_ts": 1795845600,
       "side": "LONG",
@@ -9709,7 +9699,8 @@
       "side": "SELL",
       "upper": 0.09965563850266314,
       "open": 0.1009,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SAMSUNGEMUSDT",
@@ -9775,7 +9766,8 @@
       "side": "SELL",
       "upper": 0.007889151172698762,
       "open": 0.007821,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EULUSDT",
@@ -9784,6 +9776,15 @@
       "side": "SELL",
       "upper": 0.9708282034313269,
       "open": 1.0055,
+      "reported": false
+    },
+    {
+      "symbol": "BTRUSDT",
+      "tf": "1h",
+      "candle_ts": 1796014800,
+      "side": "SELL",
+      "upper": 0.041159342306436905,
+      "open": 0.04201,
       "reported": false
     }
   ],
@@ -10195,24 +10196,6 @@
   "last_trade_report_ts": 1796014307,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795772836,
-      "kind": "gap_result",
-      "symbol": "CFGUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795774221,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795774224,
       "kind": "gap_result",
@@ -13794,6 +13777,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796014986,
+      "kind": "gap_result",
+      "symbol": "BUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796014988,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
