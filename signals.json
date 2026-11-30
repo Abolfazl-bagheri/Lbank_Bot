@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796057111,
+  "updated_at": 1796057120,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796016392
-    },
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796016410
-    },
     {
       "kind": "GAP",
       "symbol": "INITUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 2.17,
       "ts": 1796057111
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796057116
+    },
+    {
+      "kind": "SELL",
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "gap": 1.92,
+      "ts": 1796057120
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "KNTQUSDT",
+      "side": "SELL",
+      "entry": 0.253,
+      "tp": 0.246675,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.253,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1795997067,
   "realized": 1.6578,
   "closed_n": 19,
-  "open_upnl": 0,
-  "equity": 1001.6578,
+  "open_upnl": -0.24,
+  "equity": 1001.4178,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
