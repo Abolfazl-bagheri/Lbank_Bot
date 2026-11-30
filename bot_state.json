@@ -6769,26 +6769,6 @@
   ],
   "pending": [
     {
-      "symbol": "BIDUUSDT",
-      "tf": "15m",
-      "candle_ts": 1795905900,
-      "side": "SELL",
-      "upper": 63.445102369779036,
-      "open": 63.15,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "NESUSDT",
-      "tf": "15m",
-      "candle_ts": 1795906800,
-      "side": "SELL",
-      "upper": 0.29757842685058894,
-      "open": 0.3025,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SHAZUSDT",
       "tf": "1h",
       "candle_ts": 1795906800,
@@ -9735,7 +9715,8 @@
       "side": "SELL",
       "upper": 202.88528769283224,
       "open": 206.3,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MANTRAUSDT",
@@ -9744,7 +9725,8 @@
       "side": "SELL",
       "upper": 0.002377518291952161,
       "open": 0.002521,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYPHUSDT",
@@ -9753,6 +9735,25 @@
       "side": "SELL",
       "upper": 1.7247857618729332,
       "open": 1.719,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "candle_ts": 1796075100,
+      "side": "SELL",
+      "upper": 1.7252791912817453,
+      "open": 1.719,
+      "reported": false
+    },
+    {
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1796075100,
+      "side": "LONG",
+      "upper": 5.091447244419063,
+      "open": 5.084,
       "reported": false
     }
   ],
@@ -10162,33 +10163,6 @@
   "last_trade_report_ts": 1796074875,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795833189,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795833191,
-      "kind": "gap_result",
-      "symbol": "CFGUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795833979,
-      "kind": "gap_result",
-      "symbol": "PORTALUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795833981,
       "kind": "gap_result",
@@ -13757,6 +13731,33 @@
       "ts": 1796074355,
       "kind": "gap_result",
       "symbol": "VICRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796075233,
+      "kind": "gap_result",
+      "symbol": "BEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796075235,
+      "kind": "gap_result",
+      "symbol": "MANTRAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796075246,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
