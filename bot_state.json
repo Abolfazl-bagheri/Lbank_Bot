@@ -88,35 +88,6 @@
       "order_id": "PAPER-QNTXUSDT-1796069039"
     },
     {
-      "symbol": "SOPHUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0009201685557587814,
-      "qty": 652054.4483,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0008971643418648118,
-      "tf": "1h",
-      "opened_at": 1796070632,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.000903,
-          "ts": 1796070632
-        },
-        {
-          "px": 0.000929,
-          "ts": 1796072464
-        }
-      ],
-      "entry_candle_ts": 1796070600,
-      "last_leg_candle_ts": 1796072400,
-      "dry_run": true,
-      "order_id": "PAPER-SOPHUSDT-1796070632"
-    },
-    {
       "symbol": "BEUSDT",
       "side": "SELL",
       "status": "open",
@@ -150,45 +121,34 @@
       "last_leg_candle_ts": 1796073300,
       "dry_run": true,
       "order_id": "PAPER-BEUSDT-1796072453"
+    },
+    {
+      "symbol": "VICRUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 152.18,
+      "qty": 1.3142,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 148.37550000000002,
+      "tf": "15m",
+      "opened_at": 1796073476,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 152.18,
+          "ts": 1796073476
+        }
+      ],
+      "entry_candle_ts": 1796073300,
+      "last_leg_candle_ts": 1796073300,
+      "dry_run": true,
+      "order_id": "PAPER-VICRUSDT-1796073476"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IDOLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.034278098842657694,
-      "qty": 17503.8879,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.03342114637159125,
-      "tf": "1h",
-      "opened_at": 1795287637,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.034697
-      ],
-      "steps": [
-        {
-          "px": 0.033539,
-          "ts": 1795287637
-        },
-        {
-          "px": 0.03466,
-          "ts": 1795288868
-        }
-      ],
-      "entry_candle_ts": 1795287600,
-      "last_leg_candle_ts": 1795288868,
-      "dry_run": true,
-      "order_id": "PAPER-IDOLUSDT-1795287637",
-      "closed_at": 1795289660,
-      "close_px": 0.036979,
-      "pnl_usdt": -47.27627112121767,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "IDOLUSDT",
       "side": "SELL",
@@ -6737,6 +6697,40 @@
       "pnl_usdt": -91.5178495456024,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SOPHUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0009201685557587814,
+      "qty": 652054.4483,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0008971643418648118,
+      "tf": "1h",
+      "opened_at": 1796070632,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.000903,
+          "ts": 1796070632
+        },
+        {
+          "px": 0.000929,
+          "ts": 1796072464
+        }
+      ],
+      "entry_candle_ts": 1796070600,
+      "last_leg_candle_ts": 1796072400,
+      "dry_run": true,
+      "order_id": "PAPER-SOPHUSDT-1796070632",
+      "closed_at": 1796073449,
+      "close_px": 0.000894,
+      "pnl_usdt": 17.063323189001476,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
