@@ -122,24 +122,28 @@
       "symbol": "SOPHUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.000903,
-      "qty": 221483.9424,
-      "margin": 10.0,
+      "entry": 0.0009201685557587814,
+      "qty": 652054.4483,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.000880425,
-      "tf": "15m",
+      "tp_price": 0.0008971643418648118,
+      "tf": "1h",
       "opened_at": 1796070632,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.000903,
           "ts": 1796070632
+        },
+        {
+          "px": 0.000929,
+          "ts": 1796072464
         }
       ],
       "entry_candle_ts": 1796070600,
-      "last_leg_candle_ts": 1796070600,
+      "last_leg_candle_ts": 1796072400,
       "dry_run": true,
       "order_id": "PAPER-SOPHUSDT-1796070632"
     },
@@ -6751,16 +6755,6 @@
   ],
   "pending": [
     {
-      "symbol": "LAOPUUSDT",
-      "tf": "15m",
-      "candle_ts": 1795895100,
-      "side": "LONG",
-      "upper": 35.38,
-      "open": 35.38,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BIDUUSDT",
       "tf": "15m",
       "candle_ts": 1795895100,
@@ -9739,6 +9733,15 @@
       "side": "SELL",
       "upper": 0.05809861845077047,
       "open": 0.05857,
+      "reported": false
+    },
+    {
+      "symbol": "BEUSDT",
+      "tf": "15m",
+      "candle_ts": 1796072400,
+      "side": "SELL",
+      "upper": 188.52256939159687,
+      "open": 193.3,
       "reported": false
     }
   ],
