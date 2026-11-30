@@ -32,35 +32,6 @@
       "order_id": "PAPER-HUTUSDT-1796058202"
     },
     {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.7127759998821545,
-      "qty": 841.7792,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.6949565998851006,
-      "tf": "1h",
-      "opened_at": 1796061662,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.6728,
-          "ts": 1796061662
-        },
-        {
-          "px": 0.7346,
-          "ts": 1796065245
-        }
-      ],
-      "entry_candle_ts": 1796061600,
-      "last_leg_candle_ts": 1796065200,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1796061662"
-    },
-    {
       "symbol": "REZUSDT",
       "side": "SELL",
       "status": "open",
@@ -98,36 +69,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CLAUDIAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.010184,
-      "qty": 19638.6489,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0099294,
-      "tf": "1h",
-      "opened_at": 1795284041,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.010184,
-          "ts": 1795284041
-        }
-      ],
-      "entry_candle_ts": 1795284000,
-      "last_leg_candle_ts": 1795284000,
-      "dry_run": true,
-      "order_id": "PAPER-CLAUDIAUSDT-1795284041",
-      "closed_at": 1795284285,
-      "close_px": 0.010856,
-      "pnl_usdt": -13.197172034564,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ANSEMUSDT",
       "side": "SELL",
@@ -6658,6 +6599,40 @@
       "closed_at": 1796062847,
       "close_px": 0.017889,
       "pnl_usdt": 5.321580150179561,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.7127759998821545,
+      "qty": 841.7792,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.6949565998851006,
+      "tf": "1h",
+      "opened_at": 1796061662,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.6728,
+          "ts": 1796061662
+        },
+        {
+          "px": 0.7346,
+          "ts": 1796065245
+        }
+      ],
+      "entry_candle_ts": 1796061600,
+      "last_leg_candle_ts": 1796065200,
+      "dry_run": true,
+      "order_id": "PAPER-RIVERUSDT-1796061662",
+      "closed_at": 1796066482,
+      "close_px": 0.6942,
+      "pnl_usdt": 15.636890034366179,
       "close_reason": "TP50",
       "why": "TP50"
     }
