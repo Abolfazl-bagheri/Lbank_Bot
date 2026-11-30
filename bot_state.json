@@ -1,74 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "SHAZUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 19.550000000000004,
-      "qty": 30.6906,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 19.061250000000005,
-      "tf": "1h",
-      "opened_at": 1796004111,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        19.59
-      ],
-      "steps": [
-        {
-          "px": 19.55,
-          "ts": 1796004111
-        },
-        {
-          "px": 19.55,
-          "ts": 1796004196
-        }
-      ],
-      "entry_candle_ts": 1796004000,
-      "last_leg_candle_ts": 1796004196,
-      "dry_run": true,
-      "order_id": "PAPER-SHAZUSDT-1796004111"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "HUMAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.010674000000000001,
-      "qty": 56211.354699999996,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01040715,
-      "tf": "15m",
-      "opened_at": 1795186859,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.0107
-      ],
-      "steps": [
-        {
-          "px": 0.010674,
-          "ts": 1795186859
-        },
-        {
-          "px": 0.010674,
-          "ts": 1795187123
-        }
-      ],
-      "entry_candle_ts": 1795186800,
-      "last_leg_candle_ts": 1795187123,
-      "dry_run": true,
-      "order_id": "PAPER-HUMAUSDT-1795186859",
-      "closed_at": 1795187436,
-      "close_px": 0.010195,
-      "pnl_usdt": 26.925238898257557,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CRCLUSDT",
       "side": "SELL",
@@ -6620,39 +6552,45 @@
       "pnl_usdt": -9.335362760020303,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SHAZUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 19.550000000000004,
+      "qty": 30.6906,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 19.061250000000005,
+      "tf": "1h",
+      "opened_at": 1796004111,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        19.59
+      ],
+      "steps": [
+        {
+          "px": 19.55,
+          "ts": 1796004111
+        },
+        {
+          "px": 19.55,
+          "ts": 1796004196
+        }
+      ],
+      "entry_candle_ts": 1796004000,
+      "last_leg_candle_ts": 1796004196,
+      "dry_run": true,
+      "order_id": "PAPER-SHAZUSDT-1796004111",
+      "closed_at": 1796006796,
+      "close_px": 19.06,
+      "pnl_usdt": 15.038363171355664,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "KWEBUSDT",
-      "tf": "15m",
-      "candle_ts": 1795834800,
-      "side": "SELL",
-      "upper": 22.244585136038772,
-      "open": 22.17,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "KWEBUSDT",
-      "tf": "1h",
-      "candle_ts": 1795834800,
-      "side": "SELL",
-      "upper": 22.21798394236185,
-      "open": 22.17,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "tf": "15m",
-      "candle_ts": 1795835700,
-      "side": "LONG",
-      "upper": 0.053276507812879514,
-      "open": 0.0175,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CFGUSDT",
       "tf": "15m",
@@ -9616,6 +9554,34 @@
       "side": "SELL",
       "upper": 0.0021572093929442017,
       "open": 0.002175,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CASHCATUSDT",
+      "tf": "15m",
+      "candle_ts": 1796006700,
+      "side": "SELL",
+      "upper": 0.05377301816261469,
+      "open": 0.05437,
+      "reported": false
+    },
+    {
+      "symbol": "XNYUSDT",
+      "tf": "15m",
+      "candle_ts": 1796006700,
+      "side": "SELL",
+      "upper": 0.004564991019393629,
+      "open": 0.00451,
+      "reported": false
+    },
+    {
+      "symbol": "TRIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796006700,
+      "side": "SELL",
+      "upper": 0.0021871188301401502,
+      "open": 0.002207,
       "reported": false
     }
   ],
@@ -10026,15 +9992,6 @@
   "last_trade_report_ts": 1796005885,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795766742,
-      "kind": "gap_result",
-      "symbol": "COLLECTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795766746,
       "kind": "gap_result",
@@ -13625,6 +13582,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796006796,
+      "kind": "gap_result",
+      "symbol": "TRIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
