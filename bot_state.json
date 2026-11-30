@@ -57,31 +57,6 @@
       "order_id": "PAPER-EVAAUSDT-1796011253"
     },
     {
-      "symbol": "EULUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.8743,
-      "qty": 228.7544,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.8524425,
-      "tf": "4h",
-      "opened_at": 1796011261,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.8743,
-          "ts": 1796011261
-        }
-      ],
-      "entry_candle_ts": 1796011200,
-      "last_leg_candle_ts": 1796011200,
-      "dry_run": true,
-      "order_id": "PAPER-EULUSDT-1796011261"
-    },
-    {
       "symbol": "YBUSDT",
       "side": "SELL",
       "status": "open",
@@ -208,47 +183,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DJTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 4.2638015395368605,
-      "qty": 328.3455,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 4.157206501048439,
-      "tf": "15m",
-      "opened_at": 1795186901,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        4.315,
-        4.227
-      ],
-      "steps": [
-        {
-          "px": 4.376,
-          "ts": 1795186901
-        },
-        {
-          "px": 4.3,
-          "ts": 1795187217
-        },
-        {
-          "px": 4.219,
-          "ts": 1795188894
-        }
-      ],
-      "entry_candle_ts": 1795186800,
-      "last_leg_candle_ts": 1795188894,
-      "dry_run": true,
-      "order_id": "PAPER-DJTUSDT-1795186901",
-      "closed_at": 1795190826,
-      "close_px": 4.123,
-      "pnl_usdt": 46.23155030170939,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SILVERUSDT",
       "side": "SELL",
@@ -6791,6 +6725,36 @@
       "pnl_usdt": 18.95324309158001,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "EULUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.8743,
+      "qty": 228.7544,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.8524425,
+      "tf": "4h",
+      "opened_at": 1796011261,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.8743,
+          "ts": 1796011261
+        }
+      ],
+      "entry_candle_ts": 1796011200,
+      "last_leg_candle_ts": 1796011200,
+      "dry_run": true,
+      "order_id": "PAPER-EULUSDT-1796011261",
+      "closed_at": 1796011535,
+      "close_px": 0.9108,
+      "pnl_usdt": -8.349536772274984,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10189,7 +10153,7 @@
     "KNTQUSDT": 1796054555,
     "HAJIMIUSDT": 1796054639
   },
-  "last_trade_report_ts": 1796010647,
+  "last_trade_report_ts": 1796011552,
   "last_known_version": "2.10.0",
   "lessons": [
     {
