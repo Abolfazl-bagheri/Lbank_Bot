@@ -156,95 +156,33 @@
       "symbol": "CLAUDIAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.00816,
-      "qty": 24509.8039,
-      "margin": 10.0,
+      "entry": 0.008129944751375077,
+      "qty": 73801.2395,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.007956,
+      "tp_price": 0.0079266961325907,
       "tf": "15m",
       "opened_at": 1796013915,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.00816,
           "ts": 1796013915
+        },
+        {
+          "px": 0.008115,
+          "ts": 1796015804
         }
       ],
       "entry_candle_ts": 1796013900,
-      "last_leg_candle_ts": 1796013900,
+      "last_leg_candle_ts": 1796015700,
       "dry_run": true,
       "order_id": "PAPER-CLAUDIAUSDT-1796013915"
-    },
-    {
-      "symbol": "EULUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 1.0073,
-      "qty": 198.5506,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.9821175000000001,
-      "tf": "1h",
-      "opened_at": 1796014831,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.0073,
-          "ts": 1796014831
-        }
-      ],
-      "entry_candle_ts": 1796014800,
-      "last_leg_candle_ts": 1796014800,
-      "dry_run": true,
-      "order_id": "PAPER-EULUSDT-1796014831"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TEAMUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 139.98873501384875,
-      "qty": 10.0009,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 136.48901663850253,
-      "tf": "15m",
-      "opened_at": 1795186958,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        141.88,
-        139.42
-      ],
-      "steps": [
-        {
-          "px": 140.83,
-          "ts": 1795186958
-        },
-        {
-          "px": 141.58,
-          "ts": 1795187523
-        },
-        {
-          "px": 139.0,
-          "ts": 1795201439
-        }
-      ],
-      "entry_candle_ts": 1795186800,
-      "last_leg_candle_ts": 1795201439,
-      "dry_run": true,
-      "order_id": "PAPER-TEAMUSDT-1795186958",
-      "closed_at": 1795212615,
-      "close_px": 136.36,
-      "pnl_usdt": 36.29027020556804,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ENSOUSDT",
       "side": "SELL",
@@ -6769,6 +6707,36 @@
       "closed_at": 1796015787,
       "close_px": 0.01962,
       "pnl_usdt": 5.453644025780882,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "EULUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 1.0073,
+      "qty": 198.5506,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.9821175000000001,
+      "tf": "1h",
+      "opened_at": 1796014831,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 1.0073,
+          "ts": 1796014831
+        }
+      ],
+      "entry_candle_ts": 1796014800,
+      "last_leg_candle_ts": 1796014800,
+      "dry_run": true,
+      "order_id": "PAPER-EULUSDT-1796014831",
+      "closed_at": 1796015791,
+      "close_px": 0.9634,
+      "pnl_usdt": 8.716370495383709,
       "close_reason": "TP50",
       "why": "TP50"
     }
