@@ -151,24 +151,30 @@
       "symbol": "BEUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 192.8,
-      "qty": 1.0373,
-      "margin": 10.0,
+      "entry": 194.67751492537315,
+      "qty": 3.0820000000000003,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 187.98000000000002,
+      "tp_price": 189.8105770522388,
       "tf": "15m",
       "opened_at": 1796072453,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        196.0
+      ],
       "steps": [
         {
           "px": 192.8,
           "ts": 1796072453
+        },
+        {
+          "px": 195.63,
+          "ts": 1796072759
         }
       ],
       "entry_candle_ts": 1796072400,
-      "last_leg_candle_ts": 1796072400,
+      "last_leg_candle_ts": 1796072759,
       "dry_run": true,
       "order_id": "PAPER-BEUSDT-1796072453"
     }
@@ -10054,7 +10060,6 @@
   "last_daily_report_date": "2026-11-30",
   "kline_blacklist": {
     "EURUSDT": 1793385188,
-    "METEORAUSDT": 1794163747,
     "BIO1USDT": 1794262616,
     "OSCRUSDT": 1794367943,
     "SOYBEANUSDT": 1794376183,
