@@ -51,31 +51,6 @@
       "order_id": "PAPER-RIVERUSDT-1796058061"
     },
     {
-      "symbol": "AGPUUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 7.965,
-      "qty": 25.1099,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 7.765874999999999,
-      "tf": "1h",
-      "opened_at": 1796058131,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 7.965,
-          "ts": 1796058131
-        }
-      ],
-      "entry_candle_ts": 1796058000,
-      "last_leg_candle_ts": 1796058000,
-      "dry_run": true,
-      "order_id": "PAPER-AGPUUSDT-1796058131"
-    },
-    {
       "symbol": "HUTUSDT",
       "side": "SELL",
       "status": "open",
@@ -102,42 +77,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.019902,
-      "qty": 30147.723899999997,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01940445,
-      "tf": "15m",
-      "opened_at": 1795249906,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.019955
-      ],
-      "steps": [
-        {
-          "px": 0.019902,
-          "ts": 1795249906
-        },
-        {
-          "px": 0.019902,
-          "ts": 1795249993
-        }
-      ],
-      "entry_candle_ts": 1795249800,
-      "last_leg_candle_ts": 1795249993,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1795249906",
-      "closed_at": 1795250078,
-      "close_px": 0.019318,
-      "pnl_usdt": 17.60627072656018,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BLESSUSDT",
       "side": "SELL",
@@ -6676,6 +6615,36 @@
       "pnl_usdt": -11.917422583672199,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "AGPUUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 7.965,
+      "qty": 25.1099,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 7.765874999999999,
+      "tf": "1h",
+      "opened_at": 1796058131,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 7.965,
+          "ts": 1796058131
+        }
+      ],
+      "entry_candle_ts": 1796058000,
+      "last_leg_candle_ts": 1796058000,
+      "dry_run": true,
+      "order_id": "PAPER-AGPUUSDT-1796058131",
+      "closed_at": 1796058361,
+      "close_px": 7.756,
+      "pnl_usdt": 5.247959824231002,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
