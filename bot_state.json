@@ -122,81 +122,9 @@
       "last_leg_candle_ts": 1796014098,
       "dry_run": true,
       "order_id": "PAPER-BUSDT-1796011335"
-    },
-    {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.09585394046824905,
-      "qty": 6259.5235999999995,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.09345759195654282,
-      "tf": "15m",
-      "opened_at": 1796017638,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.09538
-      ],
-      "steps": [
-        {
-          "px": 0.09721,
-          "ts": 1796017638
-        },
-        {
-          "px": 0.09519,
-          "ts": 1796019984
-        }
-      ],
-      "entry_candle_ts": 1796017500,
-      "last_leg_candle_ts": 1796019984,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1796017638"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SIRENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.026449586451042912,
-      "qty": 52930.884300000005,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.02578834678976684,
-      "tf": "15m",
-      "opened_at": 1795229153,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.02669,
-        0.0264
-      ],
-      "steps": [
-        {
-          "px": 0.02645,
-          "ts": 1795229153
-        },
-        {
-          "px": 0.02661,
-          "ts": 1795231531
-        },
-        {
-          "px": 0.02637,
-          "ts": 1795231593
-        }
-      ],
-      "entry_candle_ts": 1795229100,
-      "last_leg_candle_ts": 1795231593,
-      "dry_run": true,
-      "order_id": "PAPER-SIRENUSDT-1795229153",
-      "closed_at": 1795241105,
-      "close_px": 0.02558,
-      "pnl_usdt": 46.02797982166846,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ENSOUSDT",
       "side": "SELL",
@@ -6712,6 +6640,42 @@
       "pnl_usdt": 15.013015395998412,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "INITUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.09585394046824905,
+      "qty": 6259.5235999999995,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.09345759195654282,
+      "tf": "15m",
+      "opened_at": 1796017638,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.09538
+      ],
+      "steps": [
+        {
+          "px": 0.09721,
+          "ts": 1796017638
+        },
+        {
+          "px": 0.09519,
+          "ts": 1796019984
+        }
+      ],
+      "entry_candle_ts": 1796017500,
+      "last_leg_candle_ts": 1796019984,
+      "dry_run": true,
+      "order_id": "PAPER-INITUSDT-1796017638",
+      "closed_at": 1796021189,
+      "close_px": 0.0934,
+      "pnl_usdt": 15.360498209639507,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9692,7 +9656,8 @@
       "side": "LONG",
       "upper": 0.000941915712958213,
       "open": 0.0008556,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AKEUSDT",
@@ -9701,7 +9666,8 @@
       "side": "LONG",
       "upper": 0.0009412569800678376,
       "open": 0.0008556,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10109,27 +10075,9 @@
     "KNTQUSDT": 1796054555,
     "HAJIMIUSDT": 1796054639
   },
-  "last_trade_report_ts": 1796019987,
+  "last_trade_report_ts": 1796020902,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795781161,
-      "kind": "gap_result",
-      "symbol": "UNITREEUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795781164,
-      "kind": "gap_result",
-      "symbol": "KSTRUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795781171,
       "kind": "gap_result",
@@ -13707,6 +13655,24 @@
       "ts": 1796018558,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796021185,
+      "kind": "gap_result",
+      "symbol": "AKEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796021187,
+      "kind": "gap_result",
+      "symbol": "AKEUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
