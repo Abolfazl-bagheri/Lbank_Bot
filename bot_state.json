@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "KNTQUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.253,
-      "qty": 790.5138,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.246675,
-      "tf": "15m",
-      "opened_at": 1796057113,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.253,
-          "ts": 1796057113
-        }
-      ],
-      "entry_candle_ts": 1796057100,
-      "last_leg_candle_ts": 1796057100,
-      "dry_run": true,
-      "order_id": "PAPER-KNTQUSDT-1796057113"
-    },
-    {
       "symbol": "RIVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -77,42 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.021577789781418322,
-      "qty": 27806.369700000003,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.021038345036882865,
-      "tf": "1h",
-      "opened_at": 1795251647,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.021748
-      ],
-      "steps": [
-        {
-          "px": 0.021322,
-          "ts": 1795251647
-        },
-        {
-          "px": 0.021708,
-          "ts": 1795251992
-        }
-      ],
-      "entry_candle_ts": 1795251600,
-      "last_leg_candle_ts": 1795251992,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1795251647",
-      "closed_at": 1795252614,
-      "close_px": 0.019652,
-      "pnl_usdt": 53.54922262918829,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SKYAIUSDT",
       "side": "SELL",
@@ -6645,6 +6584,36 @@
       "pnl_usdt": 5.247959824231002,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "KNTQUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.253,
+      "qty": 790.5138,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.246675,
+      "tf": "15m",
+      "opened_at": 1796057113,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.253,
+          "ts": 1796057113
+        }
+      ],
+      "entry_candle_ts": 1796057100,
+      "last_leg_candle_ts": 1796057100,
+      "dry_run": true,
+      "order_id": "PAPER-KNTQUSDT-1796057113",
+      "closed_at": 1796058687,
+      "close_px": 0.2466,
+      "pnl_usdt": 5.059288537549399,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10031,7 +10000,7 @@
     "CZUSDT": 1796100465,
     "AEHRUSDT": 1796101480
   },
-  "last_trade_report_ts": 1796057786,
+  "last_trade_report_ts": 1796058689,
   "last_known_version": "2.10.0",
   "lessons": [
     {
