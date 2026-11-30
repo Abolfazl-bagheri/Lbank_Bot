@@ -29,24 +29,30 @@
       "symbol": "BLESSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.016881,
-      "qty": 11847.6394,
-      "margin": 10.0,
+      "entry": 0.01719406978054747,
+      "qty": 34895.7523,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.016458975,
+      "tp_price": 0.01676421803603378,
       "tf": "1h",
       "opened_at": 1796061650,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.017405
+      ],
       "steps": [
         {
           "px": 0.016881,
           "ts": 1796061650
+        },
+        {
+          "px": 0.017355,
+          "ts": 1796061984
         }
       ],
       "entry_candle_ts": 1796061600,
-      "last_leg_candle_ts": 1796061600,
+      "last_leg_candle_ts": 1796061984,
       "dry_run": true,
       "order_id": "PAPER-BLESSUSDT-1796061650"
     },
@@ -74,64 +80,9 @@
       "last_leg_candle_ts": 1796061600,
       "dry_run": true,
       "order_id": "PAPER-RIVERUSDT-1796061662"
-    },
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 18.0195,
-      "qty": 11.0991,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 17.5690125,
-      "tf": "1h",
-      "opened_at": 1796061678,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 18.0195,
-          "ts": 1796061678
-        }
-      ],
-      "entry_candle_ts": 1796061600,
-      "last_leg_candle_ts": 1796061600,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1796061678"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03603,
-      "qty": 5550.9298,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03512925,
-      "tf": "15m",
-      "opened_at": 1795253436,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03603,
-          "ts": 1795253436
-        }
-      ],
-      "entry_candle_ts": 1795253400,
-      "last_leg_candle_ts": 1795253400,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1795253436",
-      "closed_at": 1795253591,
-      "close_px": 0.03437,
-      "pnl_usdt": 9.214543436025544,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SKYAIUSDT",
       "side": "SELL",
@@ -6662,6 +6613,36 @@
       "closed_at": 1796060458,
       "close_px": 0.6513,
       "pnl_usdt": 5.553067622033158,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 18.0195,
+      "qty": 11.0991,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 17.5690125,
+      "tf": "1h",
+      "opened_at": 1796061678,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 18.0195,
+          "ts": 1796061678
+        }
+      ],
+      "entry_candle_ts": 1796061600,
+      "last_leg_candle_ts": 1796061600,
+      "dry_run": true,
+      "order_id": "PAPER-EVAAUSDT-1796061678",
+      "closed_at": 1796061963,
+      "close_px": 17.5353,
+      "pnl_usdt": 5.374177973861665,
       "close_reason": "TP50",
       "why": "TP50"
     }
