@@ -30,75 +30,9 @@
       "last_leg_candle_ts": 1796063550,
       "dry_run": true,
       "order_id": "PAPER-HUTUSDT-1796058202"
-    },
-    {
-      "symbol": "REZUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002826386417717579,
-      "qty": 495332.1284,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0027557267572746393,
-      "tf": "1h",
-      "opened_at": 1796065258,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.002832,
-        0.002856
-      ],
-      "steps": [
-        {
-          "px": 0.002757,
-          "ts": 1796065258
-        },
-        {
-          "px": 0.002823,
-          "ts": 1796065518
-        },
-        {
-          "px": 0.002846,
-          "ts": 1796065562
-        }
-      ],
-      "entry_candle_ts": 1796065200,
-      "last_leg_candle_ts": 1796065562,
-      "dry_run": true,
-      "order_id": "PAPER-REZUSDT-1796065258"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ANSEMUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03714,
-      "qty": 5385.0296,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0362115,
-      "tf": "15m",
-      "opened_at": 1795285823,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03714,
-          "ts": 1795285823
-        }
-      ],
-      "entry_candle_ts": 1795285800,
-      "last_leg_candle_ts": 1795285800,
-      "dry_run": true,
-      "order_id": "PAPER-ANSEMUSDT-1795285823",
-      "closed_at": 1795286111,
-      "close_px": 0.03921,
-      "pnl_usdt": -11.147011308562211,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ZCATUSDT",
       "side": "SELL",
@@ -6635,6 +6569,47 @@
       "pnl_usdt": 15.636890034366179,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "REZUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002826386417717579,
+      "qty": 495332.1284,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0027557267572746393,
+      "tf": "1h",
+      "opened_at": 1796065258,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.002832,
+        0.002856
+      ],
+      "steps": [
+        {
+          "px": 0.002757,
+          "ts": 1796065258
+        },
+        {
+          "px": 0.002823,
+          "ts": 1796065518
+        },
+        {
+          "px": 0.002846,
+          "ts": 1796065562
+        }
+      ],
+      "entry_candle_ts": 1796065200,
+      "last_leg_candle_ts": 1796065562,
+      "dry_run": true,
+      "order_id": "PAPER-REZUSDT-1796065258",
+      "closed_at": 1796067142,
+      "close_px": 0.002743,
+      "pnl_usdt": 41.30397176861732,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9623,7 +9598,8 @@
       "side": "LONG",
       "upper": 3635.7668358608876,
       "open": 3621.47,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10003,7 +9979,6 @@
     "STONKBROKERUSDT": 1796037387,
     "ARCSOLUSDT": 1796040345,
     "APROUSDT": 1796047380,
-    "SPACE1USDT": 1796064448,
     "DRVUSDT": 1796064486,
     "FIGUSDT": 1796067060,
     "FRONGUSDT": 1796067971,
@@ -10025,20 +10000,12 @@
     "SIMOUSDT": 1796105055,
     "LIGHT1USDT": 1796108553,
     "ARROWUSDT": 1796108640,
-    "RIOTUSDT": 1796109417
+    "RIOTUSDT": 1796109417,
+    "SPACE1USDT": 1796110306
   },
-  "last_trade_report_ts": 1796065910,
+  "last_trade_report_ts": 1796066812,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795817830,
-      "kind": "gap_result",
-      "symbol": "YOFCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795817833,
       "kind": "gap_result",
@@ -13626,6 +13593,15 @@
       "kind": "gap_result",
       "symbol": "OUSTUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796067141,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
