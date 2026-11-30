@@ -4,24 +4,30 @@
       "symbol": "HUTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 56.76,
-      "qty": 3.5236,
-      "margin": 10.0,
+      "entry": 56.392144401210544,
+      "qty": 10.639800000000001,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 55.340999999999994,
+      "tp_price": 54.98234079118028,
       "tf": "1h",
       "opened_at": 1796058202,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        56.31
+      ],
       "steps": [
         {
           "px": 56.76,
           "ts": 1796058202
+        },
+        {
+          "px": 56.21,
+          "ts": 1796063550
         }
       ],
       "entry_candle_ts": 1796058000,
-      "last_leg_candle_ts": 1796058000,
+      "last_leg_candle_ts": 1796063550,
       "dry_run": true,
       "order_id": "PAPER-HUTUSDT-1796058202"
     },
@@ -9589,7 +9595,8 @@
       "side": "SELL",
       "upper": 0.0027130962672666744,
       "open": 0.00275,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLESSUSDT",
@@ -9598,7 +9605,8 @@
       "side": "SELL",
       "upper": 0.017919071616317533,
       "open": 0.018314,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10005,24 +10013,6 @@
   "last_trade_report_ts": 1796062822,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795815135,
-      "kind": "gap_result",
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795816025,
-      "kind": "gap_result",
-      "symbol": "YOFCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795816028,
       "kind": "gap_result",
@@ -13604,6 +13594,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796063536,
+      "kind": "gap_result",
+      "symbol": "REZUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796063547,
+      "kind": "gap_result",
+      "symbol": "BLESSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
