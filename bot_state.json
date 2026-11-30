@@ -151,37 +151,6 @@
       "order_id": "PAPER-BEUSDT-1796074225"
     },
     {
-      "symbol": "MANTRAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002268775929977927,
-      "qty": 264459.78740000003,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0022120565317284785,
-      "tf": "1h",
-      "opened_at": 1796076050,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.002256
-      ],
-      "steps": [
-        {
-          "px": 0.002301,
-          "ts": 1796076050
-        },
-        {
-          "px": 0.002253,
-          "ts": 1796076375
-        }
-      ],
-      "entry_candle_ts": 1796076000,
-      "last_leg_candle_ts": 1796076375,
-      "dry_run": true,
-      "order_id": "PAPER-MANTRAUSDT-1796076050"
-    },
-    {
       "symbol": "ZCSHUSDT",
       "side": "SELL",
       "status": "open",
@@ -233,40 +202,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.09474945871529208,
-      "qty": 6332.49,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.09238072224740979,
-      "tf": "1h",
-      "opened_at": 1795297544,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.09443,
-          "ts": 1795297544
-        },
-        {
-          "px": 0.09491,
-          "ts": 1795298519
-        }
-      ],
-      "entry_candle_ts": 1795297500,
-      "last_leg_candle_ts": 1795298400,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1795297544",
-      "closed_at": 1795300289,
-      "close_px": 0.09224,
-      "pnl_usdt": 15.891122224767289,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "COOKIEUSDT",
       "side": "SELL",
@@ -6814,6 +6749,42 @@
       "closed_at": 1796077292,
       "close_px": 1.838,
       "pnl_usdt": -56.07691828276429,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "MANTRAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002268775929977927,
+      "qty": 264459.78740000003,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0022120565317284785,
+      "tf": "1h",
+      "opened_at": 1796076050,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.002256
+      ],
+      "steps": [
+        {
+          "px": 0.002301,
+          "ts": 1796076050
+        },
+        {
+          "px": 0.002253,
+          "ts": 1796076375
+        }
+      ],
+      "entry_candle_ts": 1796076000,
+      "last_leg_candle_ts": 1796076375,
+      "dry_run": true,
+      "order_id": "PAPER-MANTRAUSDT-1796076050",
+      "closed_at": 1796078068,
+      "close_px": 0.002369,
+      "pnl_usdt": -26.505236245973794,
       "close_reason": "STOP",
       "why": "STOP"
     }
