@@ -6795,46 +6795,6 @@
   ],
   "pending": [
     {
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1795843800,
-      "side": "LONG",
-      "upper": 28.530000085502472,
-      "open": 28.53,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "VLOUSDT",
-      "tf": "15m",
-      "candle_ts": 1795843800,
-      "side": "LONG",
-      "upper": 336.84,
-      "open": 336.84,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ANKRUSDT",
-      "tf": "15m",
-      "candle_ts": 1795843800,
-      "side": "LONG",
-      "upper": 0.0032054767643064186,
-      "open": 0.003182,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1795844700,
-      "side": "LONG",
-      "upper": 28.530000083286872,
-      "open": 28.53,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "VLOUSDT",
       "tf": "15m",
       "candle_ts": 1795844700,
@@ -9531,7 +9491,8 @@
       "side": "SELL",
       "upper": 7.1420867014351845,
       "open": 7.9,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "EULUSDT",
@@ -9710,7 +9671,8 @@
       "side": "SELL",
       "upper": 0.07150501915546233,
       "open": 0.0724,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "APRUSDT",
@@ -9719,7 +9681,8 @@
       "side": "SELL",
       "upper": 0.02943308344571196,
       "open": 0.02986,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "EVAAUSDT",
@@ -9782,6 +9745,42 @@
       "side": "SELL",
       "upper": 1.8948469165613706,
       "open": 1.928,
+      "reported": false
+    },
+    {
+      "symbol": "BUSDT",
+      "tf": "1h",
+      "candle_ts": 1796011200,
+      "side": "SELL",
+      "upper": 0.09965563850266314,
+      "open": 0.1009,
+      "reported": false
+    },
+    {
+      "symbol": "SAMSUNGEMUSDT",
+      "tf": "4h",
+      "candle_ts": 1796011200,
+      "side": "SELL",
+      "upper": 665.9838237321791,
+      "open": 680.0,
+      "reported": false
+    },
+    {
+      "symbol": "RAMUSDT",
+      "tf": "4h",
+      "candle_ts": 1796011200,
+      "side": "SELL",
+      "upper": 4.709709933509637,
+      "open": 4.713,
+      "reported": false
+    },
+    {
+      "symbol": "KIOXIAUSDT",
+      "tf": "4h",
+      "candle_ts": 1796011200,
+      "side": "SELL",
+      "upper": 57.544999999999916,
+      "open": 57.27,
       "reported": false
     }
   ],
@@ -10186,38 +10185,13 @@
     "HOTUSDT": 1796040233,
     "ARCSOLUSDT": 1796040345,
     "MURATAUSDT": 1796040351,
-    "APROUSDT": 1796047380
+    "APROUSDT": 1796047380,
+    "KNTQUSDT": 1796054555,
+    "HAJIMIUSDT": 1796054639
   },
   "last_trade_report_ts": 1796010647,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795767919,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795767930,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795767935,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795770208,
       "kind": "gap_result",
@@ -13787,6 +13761,33 @@
       "kind": "gap_result",
       "symbol": "XNYUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796011506,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796011508,
+      "kind": "gap_result",
+      "symbol": "YBUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796011510,
+      "kind": "gap_result",
+      "symbol": "APRUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
