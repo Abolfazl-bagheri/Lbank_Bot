@@ -29,24 +29,30 @@
       "symbol": "SHAZUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 19.55,
-      "qty": 10.2302,
-      "margin": 10.0,
+      "entry": 19.550000000000004,
+      "qty": 30.6906,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 19.06125,
+      "tp_price": 19.061250000000005,
       "tf": "1h",
       "opened_at": 1796004111,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        19.59
+      ],
       "steps": [
         {
           "px": 19.55,
           "ts": 1796004111
+        },
+        {
+          "px": 19.55,
+          "ts": 1796004196
         }
       ],
       "entry_candle_ts": 1796004000,
-      "last_leg_candle_ts": 1796004000,
+      "last_leg_candle_ts": 1796004196,
       "dry_run": true,
       "order_id": "PAPER-SHAZUSDT-1796004111"
     }
@@ -6643,26 +6649,6 @@
   ],
   "pending": [
     {
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795828500,
-      "side": "LONG",
-      "upper": 0.06440117033318743,
-      "open": 0.059173,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CFGUSDT",
-      "tf": "15m",
-      "candle_ts": 1795828500,
-      "side": "SELL",
-      "upper": 0.05846891434059467,
-      "open": 0.05876,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "PORTALUSDT",
       "tf": "15m",
       "candle_ts": 1795833000,
@@ -9618,7 +9604,8 @@
       "side": "SELL",
       "upper": 0.7657215157451309,
       "open": 0.7841,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BLURUSDT",
@@ -9627,7 +9614,8 @@
       "side": "LONG",
       "upper": 0.005290510625409277,
       "open": 0.00449,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LYNUSDT",
@@ -9636,6 +9624,24 @@
       "side": "SELL",
       "upper": 0.01935747764385743,
       "open": 0.01981,
+      "reported": false
+    },
+    {
+      "symbol": "SHAZUSDT",
+      "tf": "1h",
+      "candle_ts": 1796004000,
+      "side": "SELL",
+      "upper": 19.221272007757314,
+      "open": 19.58,
+      "reported": false
+    },
+    {
+      "symbol": "BLURUSDT",
+      "tf": "1h",
+      "candle_ts": 1796004000,
+      "side": "LONG",
+      "upper": 0.0059038390422221695,
+      "open": 0.00381,
       "reported": false
     }
   ],
@@ -10041,29 +10047,12 @@
     "1000000BABYDOGEUSDT": 1796040228,
     "HOTUSDT": 1796040233,
     "ARCSOLUSDT": 1796040345,
-    "MURATAUSDT": 1796040351
+    "MURATAUSDT": 1796040351,
+    "APROUSDT": 1796047380
   },
   "last_trade_report_ts": 1796003789,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795763879,
-      "kind": "gap_result",
-      "symbol": "UNITREEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795763882,
-      "kind": "gap_result",
-      "symbol": "CXMTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795763887,
       "kind": "gap_result",
@@ -13641,6 +13630,24 @@
       "ts": 1795998701,
       "kind": "gap_result",
       "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796004192,
+      "kind": "gap_result",
+      "symbol": "EULUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796004194,
+      "kind": "gap_result",
+      "symbol": "BLURUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
