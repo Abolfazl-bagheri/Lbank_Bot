@@ -6680,16 +6680,6 @@
   ],
   "pending": [
     {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1795885200,
-      "side": "LONG",
-      "upper": 0.040400740523683656,
-      "open": 0.03669,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PARTIUSDT",
       "tf": "1h",
       "candle_ts": 1795885200,
@@ -9506,7 +9496,8 @@
       "side": "SELL",
       "upper": 1.0868008079015143,
       "open": 1.094,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USELESSUSDT",
@@ -9525,7 +9516,8 @@
       "side": "SELL",
       "upper": 0.007583331031230902,
       "open": 0.008074,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USELESSUSDT",
@@ -9534,7 +9526,8 @@
       "side": "SELL",
       "upper": 0.07779041087316102,
       "open": 0.07825,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GIGADEVUSDT",
@@ -9543,7 +9536,8 @@
       "side": "SELL",
       "upper": 34.50554345108947,
       "open": 35.05,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SWARMSUSDT",
@@ -9572,7 +9566,8 @@
       "side": "SELL",
       "upper": 0.2475062139253247,
       "open": 0.2539,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "RIVERUSDT",
@@ -9581,7 +9576,8 @@
       "side": "SELL",
       "upper": 0.6271251222447299,
       "open": 0.64,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "KNTQUSDT",
@@ -9653,6 +9649,15 @@
       "side": "SELL",
       "upper": 219.02859071125823,
       "open": 219.52,
+      "reported": false
+    },
+    {
+      "symbol": "HUTUSDT",
+      "tf": "1h",
+      "candle_ts": 1796058000,
+      "side": "SELL",
+      "upper": 55.6025270777743,
+      "open": 54.95,
       "reported": false
     }
   ],
@@ -10055,65 +10060,12 @@
     "NEIRO1USDT": 1796100459,
     "MEMECOINUSDT": 1796100460,
     "PIPEDOGUSDT": 1796100464,
-    "CZUSDT": 1796100465
+    "CZUSDT": 1796100465,
+    "AEHRUSDT": 1796101480
   },
   "last_trade_report_ts": 1796057786,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795784632,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795784643,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795807992,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795808859,
-      "kind": "gap_result",
-      "symbol": "THEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795809968,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795809971,
-      "kind": "gap_result",
-      "symbol": "MEITUANUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795809975,
       "kind": "gap_result",
@@ -13656,6 +13608,60 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796058294,
+      "kind": "gap_result",
+      "symbol": "EULUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796058297,
+      "kind": "gap_result",
+      "symbol": "SWARMSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796058300,
+      "kind": "gap_result",
+      "symbol": "USELESSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796058303,
+      "kind": "gap_result",
+      "symbol": "GIGADEVUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796058309,
+      "kind": "gap_result",
+      "symbol": "KNTQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796058311,
+      "kind": "gap_result",
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
