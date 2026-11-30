@@ -151,39 +151,6 @@
       "order_id": "PAPER-BEUSDT-1796074225"
     },
     {
-      "symbol": "CYPHUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 1.767214333041364,
-      "qty": 792.2073,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 1.72303397471533,
-      "tf": "15m",
-      "opened_at": 1796074266,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.755,
-          "ts": 1796074266
-        },
-        {
-          "px": 1.754,
-          "ts": 1796075145
-        },
-        {
-          "px": 1.777,
-          "ts": 1796076073
-        }
-      ],
-      "entry_candle_ts": 1796074200,
-      "last_leg_candle_ts": 1796076000,
-      "dry_run": true,
-      "order_id": "PAPER-CYPHUSDT-1796074266"
-    },
-    {
       "symbol": "MANTRAUSDT",
       "side": "SELL",
       "status": "open",
@@ -241,47 +208,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IDOLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04478963305997805,
-      "qty": 31257.2331,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0436698922334786,
-      "tf": "1h",
-      "opened_at": 1795298426,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.044654,
-        0.045099
-      ],
-      "steps": [
-        {
-          "px": 0.044554,
-          "ts": 1795298426
-        },
-        {
-          "px": 0.044554,
-          "ts": 1795298588
-        },
-        {
-          "px": 0.044968,
-          "ts": 1795299390
-        }
-      ],
-      "entry_candle_ts": 1795298400,
-      "last_leg_candle_ts": 1795299390,
-      "dry_run": true,
-      "order_id": "PAPER-IDOLUSDT-1795298426",
-      "closed_at": 1795299947,
-      "close_px": 0.039723,
-      "pnl_usdt": 158.36893047260762,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "INITUSDT",
       "side": "SELL",
@@ -6827,6 +6753,44 @@
       "pnl_usdt": 8.287088420273761,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CYPHUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 1.767214333041364,
+      "qty": 792.2073,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 1.72303397471533,
+      "tf": "15m",
+      "opened_at": 1796074266,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 1.755,
+          "ts": 1796074266
+        },
+        {
+          "px": 1.754,
+          "ts": 1796075145
+        },
+        {
+          "px": 1.777,
+          "ts": 1796076073
+        }
+      ],
+      "entry_candle_ts": 1796074200,
+      "last_leg_candle_ts": 1796076000,
+      "dry_run": true,
+      "order_id": "PAPER-CYPHUSDT-1796074266",
+      "closed_at": 1796077292,
+      "close_px": 1.838,
+      "pnl_usdt": -56.07691828276429,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
