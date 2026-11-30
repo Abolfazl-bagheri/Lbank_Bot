@@ -96,24 +96,28 @@
       "symbol": "VICRUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 152.18,
-      "qty": 1.3142,
-      "margin": 10.0,
+      "entry": 151.17669925418264,
+      "qty": 3.9688,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 148.37550000000002,
-      "tf": "15m",
+      "tp_price": 147.39728177282808,
+      "tf": "1h",
       "opened_at": 1796073476,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 152.18,
           "ts": 1796073476
+        },
+        {
+          "px": 150.68,
+          "ts": 1796076101
         }
       ],
       "entry_candle_ts": 1796073300,
-      "last_leg_candle_ts": 1796073300,
+      "last_leg_candle_ts": 1796076000,
       "dry_run": true,
       "order_id": "PAPER-VICRUSDT-1796073476"
     },
@@ -6827,16 +6831,6 @@
   ],
   "pending": [
     {
-      "symbol": "BIDUUSDT",
-      "tf": "15m",
-      "candle_ts": 1795906800,
-      "side": "SELL",
-      "upper": 63.42903140367044,
-      "open": 63.15,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "LUNRUSDT",
       "tf": "15m",
       "candle_ts": 1795907700,
@@ -9808,6 +9802,15 @@
       "side": "SELL",
       "upper": 0.7864422660822166,
       "open": 0.788,
+      "reported": false
+    },
+    {
+      "symbol": "BEUSDT",
+      "tf": "1h",
+      "candle_ts": 1796076000,
+      "side": "SELL",
+      "upper": 200.93940066188802,
+      "open": 207.7,
       "reported": false
     }
   ],
