@@ -6593,16 +6593,6 @@
   ],
   "pending": [
     {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795886100,
-      "side": "SELL",
-      "upper": 2.293451931114749,
-      "open": 2.3596,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "VISTUSDT",
       "tf": "15m",
       "candle_ts": 1795886100,
@@ -9563,7 +9553,8 @@
       "side": "SELL",
       "upper": 0.24803390850633247,
       "open": 0.2466,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "2ZUSDT",
@@ -9572,6 +9563,16 @@
       "side": "SELL",
       "upper": 0.017880105140330393,
       "open": 0.01808,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "REZUSDT",
+      "tf": "15m",
+      "candle_ts": 1796060700,
+      "side": "SELL",
+      "upper": 0.0025941274704468346,
+      "open": 0.002567,
       "reported": false
     }
   ],
@@ -9979,24 +9980,6 @@
   "last_trade_report_ts": 1796060509,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795809984,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795811541,
-      "kind": "gap_result",
-      "symbol": "VISTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795811544,
       "kind": "gap_result",
@@ -13578,6 +13561,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796060836,
+      "kind": "gap_result",
+      "symbol": "EDGEXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796060856,
+      "kind": "gap_result",
+      "symbol": "2ZUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
