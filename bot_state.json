@@ -6682,26 +6682,6 @@
   ],
   "pending": [
     {
-      "symbol": "AKEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795912200,
-      "side": "LONG",
-      "upper": 0.0011886755599708103,
-      "open": 0.0010364,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "LUNRUSDT",
-      "tf": "15m",
-      "candle_ts": 1795912200,
-      "side": "SELL",
-      "upper": 10.113904649843256,
-      "open": 10.09,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "LUNRUSDT",
       "tf": "15m",
       "candle_ts": 1795913100,
@@ -9654,7 +9634,8 @@
       "side": "SELL",
       "upper": 106.79375510132058,
       "open": 108.5,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "NILUSDT",
@@ -9663,6 +9644,25 @@
       "side": "SELL",
       "upper": 0.04777553621863635,
       "open": 0.0475,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CBRSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796121900,
+      "side": "SELL",
+      "upper": 111.46330133422477,
+      "open": 113.5,
+      "reported": false
+    },
+    {
+      "symbol": "LUNRUSDT",
+      "tf": "15m",
+      "candle_ts": 1796121900,
+      "side": "SELL",
+      "upper": 11.03,
+      "open": 11.03,
       "reported": false
     }
   ],
@@ -10081,24 +10081,6 @@
   "last_trade_report_ts": 1796121689,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795844780,
-      "kind": "gap_result",
-      "symbol": "ANKRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795845751,
-      "kind": "gap_result",
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795845753,
       "kind": "gap_result",
@@ -13680,6 +13662,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796122079,
+      "kind": "gap_result",
+      "symbol": "CBRSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796122083,
+      "kind": "gap_result",
+      "symbol": "NILUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
