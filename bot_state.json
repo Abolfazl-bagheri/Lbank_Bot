@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 51.93549882217646,
-      "qty": 26.9565,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 50.63711135162205,
-      "tf": "15m",
-      "opened_at": 1796117545,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        51.73,
-        52.37
-      ],
-      "steps": [
-        {
-          "px": 51.6,
-          "ts": 1796117545
-        },
-        {
-          "px": 51.6,
-          "ts": 1796117568
-        },
-        {
-          "px": 52.19,
-          "ts": 1796124023
-        }
-      ],
-      "entry_candle_ts": 1796117400,
-      "last_leg_candle_ts": 1796124023,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1796117545"
-    },
-    {
       "symbol": "BASEDUSDT",
       "side": "SELL",
       "status": "open",
@@ -134,36 +98,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "XVGUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.00177,
-      "qty": 112994.3503,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00172575,
-      "tf": "15m",
-      "opened_at": 1795358725,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00177,
-          "ts": 1795358725
-        }
-      ],
-      "entry_candle_ts": 1795358700,
-      "last_leg_candle_ts": 1795358700,
-      "dry_run": true,
-      "order_id": "PAPER-XVGUSDT-1795358725",
-      "closed_at": 1795358958,
-      "close_px": 0.001633,
-      "pnl_usdt": 15.480225988700585,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BLESSUSDT",
       "side": "SELL",
@@ -6729,19 +6663,50 @@
       "pnl_usdt": 5.354277510345412,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 51.93549882217646,
+      "qty": 26.9565,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 50.63711135162205,
+      "tf": "15m",
+      "opened_at": 1796117545,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        51.73,
+        52.37
+      ],
+      "steps": [
+        {
+          "px": 51.6,
+          "ts": 1796117545
+        },
+        {
+          "px": 51.6,
+          "ts": 1796117568
+        },
+        {
+          "px": 52.19,
+          "ts": 1796124023
+        }
+      ],
+      "entry_candle_ts": 1796117400,
+      "last_leg_candle_ts": 1796124023,
+      "dry_run": true,
+      "order_id": "PAPER-CRCLUSDT-1796117545",
+      "closed_at": 1796135539,
+      "close_px": 50.45,
+      "pnl_usdt": 40.0438697656065,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CSOPSKHYNIX2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1795946400,
-      "side": "LONG",
-      "upper": 1.7239722472499714,
-      "open": 1.72,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XALUSDT",
       "tf": "15m",
@@ -9720,6 +9685,15 @@
       "side": "SELL",
       "upper": 60.83369236216566,
       "open": 60.0,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1796135400,
+      "side": "LONG",
+      "upper": 52.62636441466629,
+      "open": 50.61,
       "reported": false
     }
   ],
