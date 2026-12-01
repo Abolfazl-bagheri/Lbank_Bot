@@ -191,24 +191,30 @@
       "symbol": "VANAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.821,
-      "qty": 243.6054,
-      "margin": 10.0,
+      "entry": 0.8221325515949781,
+      "qty": 729.8094,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.8004749999999999,
+      "tp_price": 0.8015792378051037,
       "tf": "1h",
       "opened_at": 1796130067,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.826
+      ],
       "steps": [
         {
           "px": 0.821,
           "ts": 1796130067
+        },
+        {
+          "px": 0.8227,
+          "ts": 1796131584
         }
       ],
       "entry_candle_ts": 1796130000,
-      "last_leg_candle_ts": 1796130000,
+      "last_leg_candle_ts": 1796131584,
       "dry_run": true,
       "order_id": "PAPER-VANAUSDT-1796130067"
     },
@@ -6828,66 +6834,6 @@
   ],
   "pending": [
     {
-      "symbol": "LUNRUSDT",
-      "tf": "15m",
-      "candle_ts": 1795941900,
-      "side": "SELL",
-      "upper": 10.072415653633463,
-      "open": 10.04,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "candle_ts": 1795941900,
-      "side": "SELL",
-      "upper": 5.666000016595487,
-      "open": 5.666,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1795941900,
-      "side": "SELL",
-      "upper": 2.039399689261059,
-      "open": 2.0464,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "candle_ts": 1795941900,
-      "side": "SELL",
-      "upper": 5.666000016595487,
-      "open": 5.666,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "candle_ts": 1795942800,
-      "side": "SELL",
-      "upper": 5.666000016595487,
-      "open": 5.666,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "TAGUSDT",
-      "tf": "1h",
-      "candle_ts": 1795942800,
-      "side": "SELL",
-      "upper": 0.0005951039082892957,
-      "open": 0.000601,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "1h",
       "candle_ts": 1795942800,
@@ -9813,6 +9759,62 @@
       "open": 0.02057,
       "reported": true,
       "filled": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796131200,
+      "side": "LONG",
+      "upper": 3664.8231427508717,
+      "open": 3656.77,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796131200,
+      "side": "LONG",
+      "upper": 3664.8961400924404,
+      "open": 3656.77,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1796131500,
+      "side": "LONG",
+      "upper": 44.508387657735064,
+      "open": 44.22,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796131500,
+      "side": "LONG",
+      "upper": 3665.70464644034,
+      "open": 3650.83,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796131500,
+      "side": "LONG",
+      "upper": 3665.78869982189,
+      "open": 3650.83,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796131500,
+      "side": "LONG",
+      "upper": 3665.9686809697996,
+      "open": 3650.83,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10233,24 +10235,6 @@
   "last_trade_report_ts": 1796130665,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795879933,
-      "kind": "gap_result",
-      "symbol": "BBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795881966,
-      "kind": "gap_result",
-      "symbol": "KAVAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795881969,
       "kind": "gap_result",
@@ -13832,6 +13816,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796131526,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796131529,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
