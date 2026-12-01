@@ -6616,16 +6616,6 @@
   ],
   "pending": [
     {
-      "symbol": "PARTIUSDT",
-      "tf": "4h",
-      "candle_ts": 1795910400,
-      "side": "SELL",
-      "upper": 0.04153486841929849,
-      "open": 0.04274,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "LUNRUSDT",
       "tf": "15m",
       "candle_ts": 1795910400,
@@ -9586,7 +9576,8 @@
       "side": "SELL",
       "upper": 51.50388590657255,
       "open": 51.58,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9597,6 +9588,15 @@
       "open": 51.8,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "candle_ts": 1796118300,
+      "side": "SELL",
+      "upper": 152.05162456425973,
+      "open": 152.22,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10006,20 +10006,12 @@
     "PIPEDOGUSDT": 1796160057,
     "CZUSDT": 1796160064,
     "OROCHIUSDT": 1796160719,
-    "IRENONUSDT": 1796160726
+    "IRENONUSDT": 1796160726,
+    "RIOTUSDT": 1796161625
   },
   "last_trade_report_ts": 1796117822,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795839377,
-      "kind": "gap_result",
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795840277,
       "kind": "gap_result",
@@ -13610,6 +13602,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796118457,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
