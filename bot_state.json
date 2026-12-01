@@ -9811,7 +9811,8 @@
       "side": "SELL",
       "upper": 0.020446739973971357,
       "open": 0.02057,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10232,15 +10233,6 @@
   "last_trade_report_ts": 1796130665,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795879037,
-      "kind": "gap_result",
-      "symbol": "IDOLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795879933,
       "kind": "gap_result",
@@ -13828,6 +13820,15 @@
       "kind": "gap_result",
       "symbol": "INFQUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796131036,
+      "kind": "gap_result",
+      "symbol": "ZCATUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
