@@ -71,24 +71,28 @@
       "symbol": "HUTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 61.74,
-      "qty": 3.2394,
-      "margin": 10.0,
+      "entry": 61.492840364038855,
+      "qty": 9.757200000000001,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 60.1965,
-      "tf": "15m",
+      "tp_price": 59.955519354937884,
+      "tf": "1h",
       "opened_at": 1796125563,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 61.74,
           "ts": 1796125563
+        },
+        {
+          "px": 61.37,
+          "ts": 1796126543
         }
       ],
       "entry_candle_ts": 1796125500,
-      "last_leg_candle_ts": 1796125500,
+      "last_leg_candle_ts": 1796126400,
       "dry_run": true,
       "order_id": "PAPER-HUTUSDT-1796125563"
     },
@@ -6783,26 +6787,6 @@
   ],
   "pending": [
     {
-      "symbol": "UMCUSDT",
-      "tf": "15m",
-      "candle_ts": 1795918500,
-      "side": "SELL",
-      "upper": 13.260000062861096,
-      "open": 13.26,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PEOPLEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795920300,
-      "side": "SELL",
-      "upper": 0.005036039733057752,
-      "open": 0.005096,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PEOPLEUSDT",
       "tf": "1h",
       "candle_ts": 1795921200,
@@ -9759,6 +9743,24 @@
       "upper": 0.04452653667745074,
       "open": 0.046,
       "reported": false
+    },
+    {
+      "symbol": "CBRSUSDT",
+      "tf": "1h",
+      "candle_ts": 1796126400,
+      "side": "SELL",
+      "upper": 115.79473580808613,
+      "open": 117.8,
+      "reported": false
+    },
+    {
+      "symbol": "VANAUSDT",
+      "tf": "4h",
+      "candle_ts": 1796126400,
+      "side": "SELL",
+      "upper": 0.7680948739305355,
+      "open": 0.783,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10169,7 +10171,8 @@
     "RIOTUSDT": 1796161625,
     "UP2USDT": 1796162636,
     "BEMUSDT": 1796163407,
-    "GALUSDT": 1796163422
+    "GALUSDT": 1796163422,
+    "KNTQUSDT": 1796169740
   },
   "last_trade_report_ts": 1796125828,
   "last_known_version": "2.10.0",
