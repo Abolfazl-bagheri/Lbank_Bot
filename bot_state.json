@@ -150,24 +150,30 @@
       "symbol": "INFQUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 8.205,
-      "qty": 24.3754,
-      "margin": 10.0,
+      "entry": 8.33332193010843,
+      "qty": 72.0001,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 7.999875,
+      "tp_price": 8.124988881855717,
       "tf": "1h",
       "opened_at": 1796126564,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        8.42
+      ],
       "steps": [
         {
           "px": 8.205,
           "ts": 1796126564
+        },
+        {
+          "px": 8.399,
+          "ts": 1796127456
         }
       ],
       "entry_candle_ts": 1796126400,
-      "last_leg_candle_ts": 1796126400,
+      "last_leg_candle_ts": 1796127456,
       "dry_run": true,
       "order_id": "PAPER-INFQUSDT-1796126564"
     },
@@ -6781,26 +6787,6 @@
   ],
   "pending": [
     {
-      "symbol": "ACEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795936500,
-      "side": "SELL",
-      "upper": 0.08357499928413951,
-      "open": 0.0842,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ACEUSDT",
-      "tf": "15m",
-      "candle_ts": 1795936500,
-      "side": "SELL",
-      "upper": 0.08391355954131972,
-      "open": 0.0842,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ICNTUSDT",
       "tf": "1h",
       "candle_ts": 1795939200,
@@ -9654,7 +9640,8 @@
       "side": "LONG",
       "upper": 0.0010963045177847098,
       "open": 0.000935,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "VANAUSDT",
@@ -9663,7 +9650,8 @@
       "side": "SELL",
       "upper": 0.7494692227993509,
       "open": 0.783,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "NVDLUSDT",
@@ -9762,6 +9750,24 @@
       "side": "SELL",
       "upper": 8.004535788932017,
       "open": 8.3,
+      "reported": false
+    },
+    {
+      "symbol": "VANAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796127300,
+      "side": "SELL",
+      "upper": 0.8285667400817788,
+      "open": 0.878,
+      "reported": false
+    },
+    {
+      "symbol": "SMRUSDT",
+      "tf": "15m",
+      "candle_ts": 1796127300,
+      "side": "SELL",
+      "upper": 3.881714627677252,
+      "open": 3.851,
       "reported": false
     }
   ],
@@ -10181,24 +10187,6 @@
   "last_trade_report_ts": 1796126872,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795874715,
-      "kind": "gap_result",
-      "symbol": "TAGUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795874720,
-      "kind": "gap_result",
-      "symbol": "VISTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795874732,
       "kind": "gap_result",
@@ -13780,6 +13768,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796127448,
+      "kind": "gap_result",
+      "symbol": "DCTYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796127451,
+      "kind": "gap_result",
+      "symbol": "VANAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
