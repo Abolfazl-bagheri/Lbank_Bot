@@ -120,6 +120,31 @@
       "last_leg_candle_ts": 1796136300,
       "dry_run": true,
       "order_id": "PAPER-CRMLUSDT-1796136384"
+    },
+    {
+      "symbol": "BOTUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 20.68,
+      "qty": 9.6712,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 20.163,
+      "tf": "15m",
+      "opened_at": 1796136403,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 20.68,
+          "ts": 1796136403
+        }
+      ],
+      "entry_candle_ts": 1796136300,
+      "last_leg_candle_ts": 1796136300,
+      "dry_run": true,
+      "order_id": "PAPER-BOTUSDT-1796136403"
     }
   ],
   "trade_history": [
@@ -6733,16 +6758,6 @@
   ],
   "pending": [
     {
-      "symbol": "XALUSDT",
-      "tf": "15m",
-      "candle_ts": 1795947300,
-      "side": "LONG",
-      "upper": 2813.2100130440526,
-      "open": 2813.21,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "WUXIBIOUSDT",
       "tf": "15m",
       "candle_ts": 1795947300,
@@ -9715,6 +9730,15 @@
       "side": "SELL",
       "upper": 223.29944952970092,
       "open": 227.2,
+      "reported": false
+    },
+    {
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "candle_ts": 1796136300,
+      "side": "SELL",
+      "upper": 3.2120705827003517,
+      "open": 3.226,
       "reported": false
     }
   ],
