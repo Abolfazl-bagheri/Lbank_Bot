@@ -176,64 +176,9 @@
       "last_leg_candle_ts": 1796127456,
       "dry_run": true,
       "order_id": "PAPER-INFQUSDT-1796126564"
-    },
-    {
-      "symbol": "VANAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.883,
-      "qty": 226.5006,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.8609249999999999,
-      "tf": "15m",
-      "opened_at": 1796127320,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.883,
-          "ts": 1796127320
-        }
-      ],
-      "entry_candle_ts": 1796127300,
-      "last_leg_candle_ts": 1796127300,
-      "dry_run": true,
-      "order_id": "PAPER-VANAUSDT-1796127320"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.013823,
-      "qty": 14468.6392,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.013477425,
-      "tf": "15m",
-      "opened_at": 1795321043,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.013823,
-          "ts": 1795321043
-        }
-      ],
-      "entry_candle_ts": 1795320900,
-      "last_leg_candle_ts": 1795320900,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1795321043",
-      "closed_at": 1795321277,
-      "close_px": 0.013376,
-      "pnl_usdt": 6.46748173334297,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AIGENSYNUSDT",
       "side": "SELL",
@@ -6783,19 +6728,39 @@
       "pnl_usdt": 5.3193808589491995,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "VANAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.883,
+      "qty": 226.5006,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.8609249999999999,
+      "tf": "15m",
+      "opened_at": 1796127320,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.883,
+          "ts": 1796127320
+        }
+      ],
+      "entry_candle_ts": 1796127300,
+      "last_leg_candle_ts": 1796127300,
+      "dry_run": true,
+      "order_id": "PAPER-VANAUSDT-1796127320",
+      "closed_at": 1796127586,
+      "close_px": 0.8349,
+      "pnl_usdt": 10.894677236693099,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "ICNTUSDT",
-      "tf": "1h",
-      "candle_ts": 1795939200,
-      "side": "SELL",
-      "upper": 0.30255713345039464,
-      "open": 0.3079,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "FOLKSUSDT",
       "tf": "4h",
@@ -9769,6 +9734,15 @@
       "upper": 3.881714627677252,
       "open": 3.851,
       "reported": false
+    },
+    {
+      "symbol": "DCTYUSDT",
+      "tf": "15m",
+      "candle_ts": 1796127300,
+      "side": "LONG",
+      "upper": 0.0011050782191274536,
+      "open": 0.000913,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10107,7 +10081,6 @@
     "BONERUSDT": 1795342752,
     "QUID1USDT": 1795354270,
     "GSTOCKUSDT": 1795367820,
-    "FWDIUSDT": 1795469602,
     "TSMONUSDT": 1795556797,
     "OGFANUSDT": 1795601837,
     "IBBETFUSDT": 1795616204,
@@ -10182,7 +10155,8 @@
     "GALUSDT": 1796163422,
     "KNTQUSDT": 1796169740,
     "1000000BABYDOGEUSDT": 1796169973,
-    "HOTUSDT": 1796169983
+    "HOTUSDT": 1796169983,
+    "FWDIUSDT": 1796170760
   },
   "last_trade_report_ts": 1796126872,
   "last_known_version": "2.10.0",
