@@ -9598,7 +9598,8 @@
       "side": "LONG",
       "upper": 44.11557946046482,
       "open": 43.67,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -10044,15 +10045,6 @@
   "last_trade_report_ts": 1796217091,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795915932,
-      "kind": "gap_result",
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795916828,
       "kind": "gap_result",
@@ -13637,6 +13629,15 @@
     },
     {
       "ts": 1796217458,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796217646,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
