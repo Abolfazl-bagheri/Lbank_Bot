@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796205621,
+  "updated_at": 1796205633,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "FLNCUSDT",
-      "tf": "1h",
-      "gap": 1.63,
-      "ts": 1796136716
-    },
-    {
-      "kind": "GAP",
-      "symbol": "TEMUSDT",
-      "tf": "1h",
-      "gap": 1.54,
-      "ts": 1796136720
-    },
     {
       "kind": "GAP",
       "symbol": "ENSOUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 1.63,
       "ts": 1796205621
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796205625
+    },
+    {
+      "kind": "SELL",
+      "symbol": "BLESSUSDT",
+      "tf": "1h",
+      "gap": 2.16,
+      "ts": 1796205633
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "STONKUSDT",
+      "side": "SELL",
+      "entry": 0.051484,
+      "tp": 0.0501969,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.051484,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796197097,
   "realized": 91.3193,
   "closed_n": 10,
-  "open_upnl": 0,
-  "equity": 1091.3193,
+  "open_upnl": -0.24,
+  "equity": 1091.0793,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
