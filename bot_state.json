@@ -86,64 +86,9 @@
       "last_leg_candle_ts": 1796216400,
       "dry_run": true,
       "order_id": "PAPER-CLAUDIAUSDT-1796216429"
-    },
-    {
-      "symbol": "ANIMEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002487,
-      "qty": 80418.1745,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.002424825,
-      "tf": "1h",
-      "opened_at": 1796216463,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002487,
-          "ts": 1796216463
-        }
-      ],
-      "entry_candle_ts": 1796216400,
-      "last_leg_candle_ts": 1796216400,
-      "dry_run": true,
-      "order_id": "PAPER-ANIMEUSDT-1796216463"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MUBARAKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02308,
-      "qty": 8665.5113,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.022503,
-      "tf": "1h",
-      "opened_at": 1795424497,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02308,
-          "ts": 1795424497
-        }
-      ],
-      "entry_candle_ts": 1795424400,
-      "last_leg_candle_ts": 1795424400,
-      "dry_run": true,
-      "order_id": "PAPER-MUBARAKUSDT-1795424497",
-      "closed_at": 1795424759,
-      "close_px": 0.0225,
-      "pnl_usdt": 5.0259965337954995,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CYSUSDT",
       "side": "SELL",
@@ -6679,29 +6624,39 @@
       "pnl_usdt": 5.769230769230774,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ANIMEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002487,
+      "qty": 80418.1745,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.002424825,
+      "tf": "1h",
+      "opened_at": 1796216463,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.002487,
+          "ts": 1796216463
+        }
+      ],
+      "entry_candle_ts": 1796216400,
+      "last_leg_candle_ts": 1796216400,
+      "dry_run": true,
+      "order_id": "PAPER-ANIMEUSDT-1796216463",
+      "closed_at": 1796216735,
+      "close_px": 0.002414,
+      "pnl_usdt": 5.8705267390430365,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1795993800,
-      "side": "SELL",
-      "upper": 3671.1795506850913,
-      "open": 3674.05,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1795993800,
-      "side": "SELL",
-      "upper": 3659.0335706002893,
-      "open": 3661.44,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -9619,7 +9574,8 @@
       "side": "SELL",
       "upper": 52.79831307266715,
       "open": 52.39,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "YPFUSDT",
@@ -9648,7 +9604,8 @@
       "side": "SELL",
       "upper": 0.007149834444395839,
       "open": 0.00725,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9657,6 +9614,24 @@
       "side": "SELL",
       "upper": 0.016091739791883854,
       "open": 0.015793,
+      "reported": false
+    },
+    {
+      "symbol": "ANIMEUSDT",
+      "tf": "1h",
+      "candle_ts": 1796216400,
+      "side": "SELL",
+      "upper": 0.002412466154822008,
+      "open": 0.002466,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1796216700,
+      "side": "LONG",
+      "upper": 44.08906151469148,
+      "open": 43.71,
       "reported": false
     }
   ],
@@ -10093,24 +10068,6 @@
   "last_trade_report_ts": 1796216185,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795914217,
-      "kind": "gap_result",
-      "symbol": "LUNRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795914222,
-      "kind": "gap_result",
-      "symbol": "CFGUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795914234,
       "kind": "gap_result",
@@ -13688,6 +13645,24 @@
       "ts": 1796215654,
       "kind": "gap_result",
       "symbol": "YPFUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796216651,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796216653,
+      "kind": "gap_result",
+      "symbol": "HUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
