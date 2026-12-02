@@ -61,64 +61,9 @@
       "last_leg_candle_ts": 1796214600,
       "dry_run": true,
       "order_id": "PAPER-YPFUSDT-1796212933"
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.016375,
-      "qty": 12213.7405,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.015965625,
-      "tf": "15m",
-      "opened_at": 1796216429,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.016375,
-          "ts": 1796216429
-        }
-      ],
-      "entry_candle_ts": 1796216400,
-      "last_leg_candle_ts": 1796216400,
-      "dry_run": true,
-      "order_id": "PAPER-CLAUDIAUSDT-1796216429"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CYSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04777,
-      "qty": 4186.7281,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.04657575,
-      "tf": "1h",
-      "opened_at": 1795424454,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04777,
-          "ts": 1795424454
-        }
-      ],
-      "entry_candle_ts": 1795424400,
-      "last_leg_candle_ts": 1795424400,
-      "dry_run": true,
-      "order_id": "PAPER-CYSUSDT-1795424454",
-      "closed_at": 1795426318,
-      "close_px": 0.04986,
-      "pnl_usdt": -8.750261670504507,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "AIOTUSDT",
       "side": "SELL",
@@ -6654,19 +6599,39 @@
       "pnl_usdt": 5.8705267390430365,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.016375,
+      "qty": 12213.7405,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.015965625,
+      "tf": "15m",
+      "opened_at": 1796216429,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.016375,
+          "ts": 1796216429
+        }
+      ],
+      "entry_candle_ts": 1796216400,
+      "last_leg_candle_ts": 1796216400,
+      "dry_run": true,
+      "order_id": "PAPER-CLAUDIAUSDT-1796216429",
+      "closed_at": 1796217049,
+      "close_px": 0.017129,
+      "pnl_usdt": -9.209160305343483,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1795993800,
-      "side": "SELL",
-      "upper": 44.125755241760764,
-      "open": 44.2,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "GOLDUSDT",
       "tf": "5m",
@@ -9632,6 +9597,16 @@
       "side": "LONG",
       "upper": 44.08906151469148,
       "open": 43.71,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1796217000,
+      "side": "LONG",
+      "upper": 44.102958180844425,
+      "open": 43.72,
       "reported": false
     }
   ],
@@ -9992,7 +9967,6 @@
     "TSTUSDT": 1795853065,
     "HK0992USDT": 1795867451,
     "PORTALUSDT": 1795881707,
-    "ATMUSDT": 1795923116,
     "1000BTTCUSDT": 1795947560,
     "FUTUUSDT": 1795950239,
     "1000LUNCUSDT": 1795952823,
@@ -10068,15 +10042,6 @@
   "last_trade_report_ts": 1796216185,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795914234,
-      "kind": "gap_result",
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795914245,
       "kind": "gap_result",
@@ -13664,6 +13629,15 @@
       "kind": "gap_result",
       "symbol": "HUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796217048,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
