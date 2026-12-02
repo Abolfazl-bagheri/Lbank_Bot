@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 18.58555652524076,
-      "qty": 32.2831,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 18.120917612109743,
-      "tf": "1h",
-      "opened_at": 1796198452,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        18.7493
-      ],
-      "steps": [
-        {
-          "px": 18.403,
-          "ts": 1796198452
-        },
-        {
-          "px": 18.6782,
-          "ts": 1796199051
-        }
-      ],
-      "entry_candle_ts": 1796198400,
-      "last_leg_candle_ts": 1796199051,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1796198452"
-    },
-    {
       "symbol": "CTUSDT",
       "side": "SELL",
       "status": "open",
@@ -143,36 +112,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "UMCUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 13.33,
-      "qty": 15.0038,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 12.99675,
-      "tf": "15m",
-      "opened_at": 1795396544,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 13.33,
-          "ts": 1795396544
-        }
-      ],
-      "entry_candle_ts": 1795396500,
-      "last_leg_candle_ts": 1795396500,
-      "dry_run": true,
-      "order_id": "PAPER-UMCUSDT-1795396544",
-      "closed_at": 1795397156,
-      "close_px": 12.98,
-      "pnl_usdt": 5.2513128282070465,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MINIMAXUSDT",
       "side": "SELL",
@@ -6734,6 +6673,42 @@
       "pnl_usdt": -10.703001579778848,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 18.58555652524076,
+      "qty": 32.2831,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 18.120917612109743,
+      "tf": "1h",
+      "opened_at": 1796198452,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        18.7493
+      ],
+      "steps": [
+        {
+          "px": 18.403,
+          "ts": 1796198452
+        },
+        {
+          "px": 18.6782,
+          "ts": 1796199051
+        }
+      ],
+      "entry_candle_ts": 1796198400,
+      "last_leg_candle_ts": 1796199051,
+      "dry_run": true,
+      "order_id": "PAPER-EVAAUSDT-1796198452",
+      "closed_at": 1796199632,
+      "close_px": 18.0935,
+      "pnl_usdt": 15.88512642833724,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
