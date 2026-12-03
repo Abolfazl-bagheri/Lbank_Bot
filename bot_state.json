@@ -9175,7 +9175,8 @@
       "side": "SELL",
       "upper": 2.4607577287934257,
       "open": 2.497,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FHEUSDT",
@@ -9220,7 +9221,8 @@
       "side": "SELL",
       "upper": 155.46807427973164,
       "open": 156.01,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SNDKUSDT",
@@ -9238,6 +9240,24 @@
       "side": "SELL",
       "upper": 108.25539447995799,
       "open": 109.64,
+      "reported": false
+    },
+    {
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "candle_ts": 1796310900,
+      "side": "SELL",
+      "upper": 156.37769625498453,
+      "open": 156.05,
+      "reported": false
+    },
+    {
+      "symbol": "VKTXUSDT",
+      "tf": "15m",
+      "candle_ts": 1796310900,
+      "side": "SELL",
+      "upper": 35.07639115327859,
+      "open": 35.2,
       "reported": false
     }
   ],
@@ -9672,29 +9692,12 @@
     "LIGHT1USDT": 1796349820,
     "TRUMPSOLUSDT": 1796350625,
     "IRENONUSDT": 1796351532,
-    "ZCATUSDT": 1796352383
+    "ZCATUSDT": 1796352383,
+    "AEHRUSDT": 1796354211
   },
-  "last_trade_report_ts": 1796309837,
+  "last_trade_report_ts": 1796311159,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795946612,
-      "kind": "gap_result",
-      "symbol": "ZCATUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795946614,
-      "kind": "gap_result",
-      "symbol": "XALUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795947431,
       "kind": "gap_result",
@@ -13276,6 +13279,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796311149,
+      "kind": "gap_result",
+      "symbol": "SNXXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796311152,
+      "kind": "gap_result",
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
