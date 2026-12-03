@@ -135,17 +135,18 @@
       "symbol": "CSOPSAMSUNG2LUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 4.932,
-      "qty": 121.65449999999998,
-      "margin": 30.0,
+      "entry": 4.95250727682499,
+      "qty": 282.6851,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 4.8087,
+      "tp_price": 4.828694594904365,
       "tf": "15m",
       "opened_at": 1796314563,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        4.945
+        4.945,
+        4.986
       ],
       "steps": [
         {
@@ -155,10 +156,14 @@
         {
           "px": 4.932,
           "ts": 1796314736
+        },
+        {
+          "px": 4.968,
+          "ts": 1796321105
         }
       ],
       "entry_candle_ts": 1796314500,
-      "last_leg_candle_ts": 1796314736,
+      "last_leg_candle_ts": 1796321105,
       "dry_run": true,
       "order_id": "PAPER-CSOPSAMSUNG2LUSDT-1796314563"
     },
@@ -6772,56 +6777,6 @@
   ],
   "pending": [
     {
-      "symbol": "BLESSUSDT",
-      "tf": "1h",
-      "candle_ts": 1796061600,
-      "side": "SELL",
-      "upper": 0.016357967604710012,
-      "open": 0.016795,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RIVERUSDT",
-      "tf": "1h",
-      "candle_ts": 1796061600,
-      "side": "SELL",
-      "upper": 0.6568287189741927,
-      "open": 0.668,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "EVAAUSDT",
-      "tf": "1h",
-      "candle_ts": 1796061600,
-      "side": "SELL",
-      "upper": 17.541805891591874,
-      "open": 17.5449,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "REZUSDT",
-      "tf": "1h",
-      "candle_ts": 1796061600,
-      "side": "SELL",
-      "upper": 0.0026017928673548953,
-      "open": 0.002633,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "OUSTUSDT",
-      "tf": "1h",
-      "candle_ts": 1796061600,
-      "side": "SELL",
-      "upper": 30.090322677496058,
-      "open": 29.78,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "REZUSDT",
       "tf": "15m",
       "candle_ts": 1796062500,
@@ -9584,7 +9539,8 @@
       "side": "SELL",
       "upper": 39.7265603059809,
       "open": 40.09,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "NBISUSDT",
@@ -9593,7 +9549,8 @@
       "side": "SELL",
       "upper": 114.9149937218773,
       "open": 116.47,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CSCOUSDT",
@@ -9602,7 +9559,8 @@
       "side": "SELL",
       "upper": 109.59629708104062,
       "open": 108.5,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRWVUSDT",
@@ -9611,7 +9569,8 @@
       "side": "SELL",
       "upper": 56.109849903828184,
       "open": 56.73,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LGELECTRONICSUSDT",
@@ -10015,7 +9974,6 @@
     "KNTQUSDT": 1796169740,
     "FWDIUSDT": 1796170760,
     "B3USDT": 1796178846,
-    "KOPNUSDT": 1796179653,
     "ARROWUSDT": 1796240776,
     "ARGUSUSDT": 1796240777,
     "GALUSDT": 1796240817,
@@ -10056,47 +10014,12 @@
     "ZCATUSDT": 1796352383,
     "AEHRUSDT": 1796354211,
     "HOTUSDT": 1796357201,
-    "UP2USDT": 1796357821
+    "UP2USDT": 1796357821,
+    "KOPNUSDT": 1796364201
   },
   "last_trade_report_ts": 1796320618,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795982656,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795982658,
-      "kind": "gap_result",
-      "symbol": "MYXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795982660,
-      "kind": "gap_result",
-      "symbol": "COAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1795982662,
-      "kind": "gap_result",
-      "symbol": "CASHCATUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795983409,
       "kind": "gap_result",
@@ -13660,6 +13583,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796321089,
+      "kind": "gap_result",
+      "symbol": "AMDLUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796321092,
+      "kind": "gap_result",
+      "symbol": "NBISUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796321100,
+      "kind": "gap_result",
+      "symbol": "CSCOUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796321102,
+      "kind": "gap_result",
+      "symbol": "CRWVUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
