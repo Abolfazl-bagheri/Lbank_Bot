@@ -8855,7 +8855,8 @@
       "side": "SELL",
       "upper": 288.9423990708112,
       "open": 286.23,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "OKTAUSDT",
@@ -8864,7 +8865,8 @@
       "side": "SELL",
       "upper": 229.3871571848297,
       "open": 230.0,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INFQUSDT",
@@ -8873,6 +8875,24 @@
       "side": "SELL",
       "upper": 9.92664368499368,
       "open": 9.82,
+      "reported": false
+    },
+    {
+      "symbol": "SNXXUSDT",
+      "tf": "15m",
+      "candle_ts": 1796308200,
+      "side": "SELL",
+      "upper": 2.3141355310160323,
+      "open": 2.289,
+      "reported": false
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "tf": "15m",
+      "candle_ts": 1796308200,
+      "side": "SELL",
+      "upper": 94.61897328314556,
+      "open": 93.89,
       "reported": false
     }
   ],
@@ -9306,29 +9326,12 @@
     "PORUSDT": 1796345223,
     "O1USDT": 1796347880,
     "LIGHT1USDT": 1796349820,
-    "TRUMPSOLUSDT": 1796350625
+    "TRUMPSOLUSDT": 1796350625,
+    "IRENONUSDT": 1796351532
   },
   "last_trade_report_ts": 1796307650,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795942010,
-      "kind": "gap_result",
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795943001,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795943004,
       "kind": "gap_result",
@@ -12907,6 +12910,24 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796308415,
+      "kind": "gap_result",
+      "symbol": "ZSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796308426,
+      "kind": "gap_result",
+      "symbol": "OKTAUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
