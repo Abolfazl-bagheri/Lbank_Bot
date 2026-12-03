@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796306448,
+  "updated_at": 1796306480,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796212271
-    },
-    {
-      "kind": "GAP",
-      "symbol": "ANIMEUSDT",
-      "tf": "1h",
-      "gap": 4.24,
-      "ts": 1796212434
-    },
     {
       "kind": "GAP",
       "symbol": "CTRUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "1h",
       "gap": 2.66,
       "ts": 1796306448
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796306453
+    },
+    {
+      "kind": "SELL",
+      "symbol": "ALLOUSDT",
+      "tf": "1h",
+      "gap": 1.12,
+      "ts": 1796306480
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "CKBUSDT",
+      "side": "SELL",
+      "entry": 0.0010065,
+      "tp": 0.0009813375,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0010065,
+      "pnl": -0.24,
+      "tf": "1h"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796300454,
   "realized": -67.3656,
   "closed_n": 4,
-  "open_upnl": 0,
-  "equity": 932.6344,
+  "open_upnl": -0.24,
+  "equity": 932.3944,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
