@@ -130,16 +130,18 @@
       "symbol": "AKAMUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 103.33064581682912,
-      "qty": 5.8065999999999995,
-      "margin": 30.0,
+      "entry": 103.0095295416084,
+      "qty": 13.591,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 100.74737967140838,
+      "tp_price": 100.43429130306819,
       "tf": "4h",
       "opened_at": 1796311883,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        102.98
+      ],
       "steps": [
         {
           "px": 104.08,
@@ -148,10 +150,14 @@
         {
           "px": 102.96,
           "ts": 1796313858
+        },
+        {
+          "px": 102.77,
+          "ts": 1796314732
         }
       ],
       "entry_candle_ts": 1796311800,
-      "last_leg_candle_ts": 1796313600,
+      "last_leg_candle_ts": 1796314732,
       "dry_run": true,
       "order_id": "PAPER-AKAMUSDT-1796311883"
     },
@@ -9606,6 +9612,25 @@
       "side": "SELL",
       "upper": 46.78231730270243,
       "open": 46.83,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1796314500,
+      "side": "SELL",
+      "upper": 4.833590475206441,
+      "open": 4.775,
+      "reported": false
+    },
+    {
+      "symbol": "LGELECTRONICSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796314500,
+      "side": "SELL",
+      "upper": 123.49261382622963,
+      "open": 123.26,
       "reported": false
     }
   ],
@@ -10040,20 +10065,12 @@
     "IRENONUSDT": 1796351532,
     "ZCATUSDT": 1796352383,
     "AEHRUSDT": 1796354211,
-    "HOTUSDT": 1796357201
+    "HOTUSDT": 1796357201,
+    "UP2USDT": 1796357821
   },
   "last_trade_report_ts": 1796314162,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795952854,
-      "kind": "gap_result",
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795953891,
       "kind": "gap_result",
@@ -13640,6 +13657,15 @@
       "ts": 1796314253,
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796314728,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
       "tf": "5m",
       "gap": 0.0,
       "filled": true,
