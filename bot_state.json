@@ -70,17 +70,18 @@
       "symbol": "SNDKUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 99.58293737863272,
-      "qty": 6.0251,
-      "margin": 30.0,
+      "entry": 100.41035975557278,
+      "qty": 13.9428,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 97.0933639441669,
+      "tp_price": 97.90010076168346,
       "tf": "1h",
       "opened_at": 1796310192,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        100.59
+        100.59,
+        101.43
       ],
       "steps": [
         {
@@ -90,10 +91,14 @@
         {
           "px": 100.31,
           "ts": 1796314261
+        },
+        {
+          "px": 101.04,
+          "ts": 1796315626
         }
       ],
       "entry_candle_ts": 1796310000,
-      "last_leg_candle_ts": 1796314261,
+      "last_leg_candle_ts": 1796315626,
       "dry_run": true,
       "order_id": "PAPER-SNDKUSDT-1796310192"
     },
@@ -9628,7 +9633,8 @@
       "side": "SELL",
       "upper": 4.833590475206441,
       "open": 4.775,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LGELECTRONICSUSDT",
@@ -9637,7 +9643,8 @@
       "side": "SELL",
       "upper": 123.49261382622963,
       "open": 123.26,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10077,24 +10084,6 @@
   "last_trade_report_ts": 1796315161,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795953891,
-      "kind": "gap_result",
-      "symbol": "FOLKSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795953893,
-      "kind": "gap_result",
-      "symbol": "TAGUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795953895,
       "kind": "gap_result",
@@ -13673,6 +13662,24 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796315604,
+      "kind": "gap_result",
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796315624,
+      "kind": "gap_result",
+      "symbol": "LGELECTRONICSUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
