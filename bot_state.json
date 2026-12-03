@@ -37,17 +37,18 @@
       "symbol": "AMDLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 38.033332741702374,
-      "qty": 15.7756,
-      "margin": 30.0,
+      "entry": 38.202292302234824,
+      "qty": 36.647000000000006,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 37.08249942315982,
+      "tp_price": 37.247234994678955,
       "tf": "15m",
       "opened_at": 1796309158,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        38.11
+        38.11,
+        38.46
       ],
       "steps": [
         {
@@ -57,10 +58,14 @@
         {
           "px": 38.03,
           "ts": 1796311597
+        },
+        {
+          "px": 38.33,
+          "ts": 1796312060
         }
       ],
       "entry_candle_ts": 1796309100,
-      "last_leg_candle_ts": 1796311597,
+      "last_leg_candle_ts": 1796312060,
       "dry_run": true,
       "order_id": "PAPER-AMDLUSDT-1796309158"
     },
@@ -9286,7 +9291,8 @@
       "side": "SELL",
       "upper": 156.37769625498453,
       "open": 156.05,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "VKTXUSDT",
@@ -9295,7 +9301,8 @@
       "side": "SELL",
       "upper": 35.07639115327859,
       "open": 35.2,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INFQUSDT",
@@ -9322,6 +9329,33 @@
       "side": "SELL",
       "upper": 33.41358058583367,
       "open": 33.8,
+      "reported": false
+    },
+    {
+      "symbol": "AKAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1796311800,
+      "side": "SELL",
+      "upper": 102.19139857846824,
+      "open": 101.89,
+      "reported": false
+    },
+    {
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "candle_ts": 1796311800,
+      "side": "SELL",
+      "upper": 157.15006296206448,
+      "open": 156.05,
+      "reported": false
+    },
+    {
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1796311800,
+      "side": "SELL",
+      "upper": 5.70025398303895,
+      "open": 5.647,
       "reported": false
     }
   ],
@@ -9762,24 +9796,6 @@
   "last_trade_report_ts": 1796311159,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795947431,
-      "kind": "gap_result",
-      "symbol": "CSOPSKHYNIX2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795947434,
-      "kind": "gap_result",
-      "symbol": "XALUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795948319,
       "kind": "gap_result",
@@ -13357,6 +13373,24 @@
       "ts": 1796311152,
       "kind": "gap_result",
       "symbol": "VICRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796312056,
+      "kind": "gap_result",
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796312059,
+      "kind": "gap_result",
+      "symbol": "VKTXUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
