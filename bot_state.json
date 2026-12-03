@@ -1,67 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "AMDLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 38.202292302234824,
-      "qty": 36.647000000000006,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 37.247234994678955,
-      "tf": "15m",
-      "opened_at": 1796309158,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        38.11,
-        38.46
-      ],
-      "steps": [
-        {
-          "px": 38.04,
-          "ts": 1796309158
-        },
-        {
-          "px": 38.03,
-          "ts": 1796311597
-        },
-        {
-          "px": 38.33,
-          "ts": 1796312060
-        }
-      ],
-      "entry_candle_ts": 1796309100,
-      "last_leg_candle_ts": 1796312060,
-      "dry_run": true,
-      "order_id": "PAPER-AMDLUSDT-1796309158"
-    },
-    {
-      "symbol": "RAMUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 5.692,
-      "qty": 35.137,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 5.5497,
-      "tf": "15m",
-      "opened_at": 1796309188,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 5.692,
-          "ts": 1796309188
-        }
-      ],
-      "entry_candle_ts": 1796309100,
-      "last_leg_candle_ts": 1796309100,
-      "dry_run": true,
-      "order_id": "PAPER-RAMUSDT-1796309188"
-    },
-    {
       "symbol": "OKTAUSDT",
       "side": "SELL",
       "status": "open",
@@ -131,24 +70,30 @@
       "symbol": "SNDKUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 98.16,
-      "qty": 2.0375,
-      "margin": 10.0,
+      "entry": 99.58293737863272,
+      "qty": 6.0251,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 95.70599999999999,
+      "tp_price": 97.0933639441669,
       "tf": "1h",
       "opened_at": 1796310192,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        100.59
+      ],
       "steps": [
         {
           "px": 98.16,
           "ts": 1796310192
+        },
+        {
+          "px": 100.31,
+          "ts": 1796314261
         }
       ],
       "entry_candle_ts": 1796310000,
-      "last_leg_candle_ts": 1796310000,
+      "last_leg_candle_ts": 1796314261,
       "dry_run": true,
       "order_id": "PAPER-SNDKUSDT-1796310192"
     },
@@ -212,88 +157,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SILVERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 43.182412971999284,
-      "qty": 32.4206,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 42.1028526476993,
-      "tf": "15m",
-      "opened_at": 1795480317,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        43.53,
-        43.01
-      ],
-      "steps": [
-        {
-          "px": 43.69,
-          "ts": 1795480317
-        },
-        {
-          "px": 43.4,
-          "ts": 1795485837
-        },
-        {
-          "px": 42.95,
-          "ts": 1795489609
-        }
-      ],
-      "entry_candle_ts": 1795480200,
-      "last_leg_candle_ts": 1795489609,
-      "dry_run": true,
-      "order_id": "PAPER-SILVERUSDT-1795480317",
-      "closed_at": 1795511127,
-      "close_px": 42.06,
-      "pnl_usdt": 36.389308809999136,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
-    {
-      "symbol": "UMCUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 14.893635393617021,
-      "qty": 94.0,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 14.521294508776595,
-      "tf": "15m",
-      "opened_at": 1795482972,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        15.05,
-        14.85
-      ],
-      "steps": [
-        {
-          "px": 15.04,
-          "ts": 1795482972
-        },
-        {
-          "px": 14.99,
-          "ts": 1795486265
-        },
-        {
-          "px": 14.81,
-          "ts": 1795491285
-        }
-      ],
-      "entry_candle_ts": 1795482900,
-      "last_leg_candle_ts": 1795491285,
-      "dry_run": true,
-      "order_id": "PAPER-UMCUSDT-1795482972",
-      "closed_at": 1795511844,
-      "close_px": 14.5,
-      "pnl_usdt": 37.001681355783084,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AIOTUSDT",
       "side": "SELL",
@@ -6753,6 +6616,77 @@
       "closed_at": 1796314257,
       "close_px": 2.594,
       "pnl_usdt": -78.51590264279662,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "AMDLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 38.202292302234824,
+      "qty": 36.647000000000006,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 37.247234994678955,
+      "tf": "15m",
+      "opened_at": 1796309158,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        38.11,
+        38.46
+      ],
+      "steps": [
+        {
+          "px": 38.04,
+          "ts": 1796309158
+        },
+        {
+          "px": 38.03,
+          "ts": 1796311597
+        },
+        {
+          "px": 38.33,
+          "ts": 1796312060
+        }
+      ],
+      "entry_candle_ts": 1796309100,
+      "last_leg_candle_ts": 1796312060,
+      "dry_run": true,
+      "order_id": "PAPER-AMDLUSDT-1796309158",
+      "closed_at": 1796314259,
+      "close_px": 40.22,
+      "pnl_usdt": -73.94296537294427,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "RAMUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 5.692,
+      "qty": 35.137,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 5.5497,
+      "tf": "15m",
+      "opened_at": 1796309188,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 5.692,
+          "ts": 1796309188
+        }
+      ],
+      "entry_candle_ts": 1796309100,
+      "last_leg_candle_ts": 1796309100,
+      "dry_run": true,
+      "order_id": "PAPER-RAMUSDT-1796309188",
+      "closed_at": 1796314259,
+      "close_px": 5.947,
+      "pnl_usdt": -8.9599437807449,
       "close_reason": "STOP",
       "why": "STOP"
     }
