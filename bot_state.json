@@ -6608,26 +6608,6 @@
     {
       "symbol": "CBRSUSDT",
       "tf": "15m",
-      "candle_ts": 1796121900,
-      "side": "SELL",
-      "upper": 111.46330133422477,
-      "open": 113.5,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "LUNRUSDT",
-      "tf": "15m",
-      "candle_ts": 1796121900,
-      "side": "SELL",
-      "upper": 11.03,
-      "open": 11.03,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CBRSUSDT",
-      "tf": "15m",
       "candle_ts": 1796122800,
       "side": "SELL",
       "upper": 114.88613268869521,
@@ -9038,7 +9018,8 @@
       "side": "SELL",
       "upper": 45.52067120597348,
       "open": 45.6,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9467,20 +9448,12 @@
     "ZCATUSDT": 1796419004,
     "AINBSCUSDT": 1796420822,
     "ARGUSUSDT": 1796420831,
-    "FWDIUSDT": 1796423520
+    "FWDIUSDT": 1796423520,
+    "CYBERLEEKUSDT": 1796424392
   },
-  "last_trade_report_ts": 1796380434,
+  "last_trade_report_ts": 1796381334,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795989774,
-      "kind": "gap_result",
-      "symbol": "CSOPSKHYNIX2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795990602,
       "kind": "gap_result",
@@ -13071,6 +13044,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796381330,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
