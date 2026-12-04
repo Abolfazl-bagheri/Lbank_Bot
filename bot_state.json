@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 45.44102521324799,
-      "qty": 30.8092,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 44.304999582916786,
-      "tf": "5m",
-      "opened_at": 1796379907,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        45.18,
-        45.74
-      ],
-      "steps": [
-        {
-          "px": 45.2,
-          "ts": 1796379907
-        },
-        {
-          "px": 45.07,
-          "ts": 1796381877
-        },
-        {
-          "px": 45.69,
-          "ts": 1796387156
-        }
-      ],
-      "entry_candle_ts": 1796379900,
-      "last_leg_candle_ts": 1796387156,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1796379907"
-    },
-    {
       "symbol": "GOLDUSDT",
       "side": "SELL",
       "status": "open",
@@ -172,42 +136,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BIGTIMEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006089000000000001,
-      "qty": 98538.34779999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.005936775000000001,
-      "tf": "4h",
-      "opened_at": 1795593710,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.006106
-      ],
-      "steps": [
-        {
-          "px": 0.006089,
-          "ts": 1795593710
-        },
-        {
-          "px": 0.006089,
-          "ts": 1795594013
-        }
-      ],
-      "entry_candle_ts": 1795593600,
-      "last_leg_candle_ts": 1795594013,
-      "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1795593710",
-      "closed_at": 1795595724,
-      "close_px": 0.006383,
-      "pnl_usdt": -28.970274265068067,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "SSVUSDT",
       "side": "SELL",
@@ -6689,6 +6617,47 @@
       "pnl_usdt": 9.74089865529682,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 45.44102521324799,
+      "qty": 30.8092,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 44.304999582916786,
+      "tf": "5m",
+      "opened_at": 1796379907,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        45.18,
+        45.74
+      ],
+      "steps": [
+        {
+          "px": 45.2,
+          "ts": 1796379907
+        },
+        {
+          "px": 45.07,
+          "ts": 1796381877
+        },
+        {
+          "px": 45.69,
+          "ts": 1796387156
+        }
+      ],
+      "entry_candle_ts": 1796379900,
+      "last_leg_candle_ts": 1796387156,
+      "dry_run": true,
+      "order_id": "PAPER-CRCLUSDT-1796379907",
+      "closed_at": 1796420041,
+      "close_px": 44.24,
+      "pnl_usdt": 37.00258281269968,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -8941,7 +8910,8 @@
       "side": "SELL",
       "upper": 0.000982069982703234,
       "open": 0.000992,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9380,15 +9350,6 @@
   "last_trade_report_ts": 1796419642,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796006796,
-      "kind": "gap_result",
-      "symbol": "TRIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796007766,
       "kind": "gap_result",
@@ -12976,6 +12937,15 @@
       "kind": "gap_result",
       "symbol": "VVVUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796420040,
+      "kind": "gap_result",
+      "symbol": "CKBUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
