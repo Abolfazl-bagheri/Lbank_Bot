@@ -37,37 +37,6 @@
       "order_id": "PAPER-CRCLUSDT-1796379907"
     },
     {
-      "symbol": "FOLKSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 2.5709968908076144,
-      "qty": 233.3725,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 2.506721968537424,
-      "tf": "1h",
-      "opened_at": 1796389295,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        2.577
-      ],
-      "steps": [
-        {
-          "px": 2.575,
-          "ts": 1796389295
-        },
-        {
-          "px": 2.569,
-          "ts": 1796389589
-        }
-      ],
-      "entry_candle_ts": 1796389200,
-      "last_leg_candle_ts": 1796389589,
-      "dry_run": true,
-      "order_id": "PAPER-FOLKSUSDT-1796389295"
-    },
-    {
       "symbol": "GOLDUSDT",
       "side": "SELL",
       "status": "open",
@@ -172,36 +141,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MANTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.002119,
-      "qty": 94384.1435,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0020660249999999995,
-      "tf": "4h",
-      "opened_at": 1795593668,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002119,
-          "ts": 1795593668
-        }
-      ],
-      "entry_candle_ts": 1795593600,
-      "last_leg_candle_ts": 1795593600,
-      "dry_run": true,
-      "order_id": "PAPER-MANTRAUSDT-1795593668",
-      "closed_at": 1795594239,
-      "close_px": 0.002247,
-      "pnl_usdt": -12.08117036337896,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "PROSUSDT",
       "side": "SELL",
@@ -6683,6 +6622,42 @@
       "pnl_usdt": 38.60113422395898,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "FOLKSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 2.5709968908076144,
+      "qty": 233.3725,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 2.506721968537424,
+      "tf": "1h",
+      "opened_at": 1796389295,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        2.577
+      ],
+      "steps": [
+        {
+          "px": 2.575,
+          "ts": 1796389295
+        },
+        {
+          "px": 2.569,
+          "ts": 1796389589
+        }
+      ],
+      "entry_candle_ts": 1796389200,
+      "last_leg_candle_ts": 1796389589,
+      "dry_run": true,
+      "order_id": "PAPER-FOLKSUSDT-1796389295",
+      "closed_at": 1796410588,
+      "close_px": 2.714,
+      "pnl_usdt": -33.37299466296859,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -6714,66 +6689,6 @@
       "reported": false
     },
     {
-      "symbol": "COAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1796136300,
-      "side": "SELL",
-      "upper": 0.21321732565965643,
-      "open": 0.2151,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796136300,
-      "side": "SELL",
-      "upper": 14.96794873110471,
-      "open": 14.9788,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BEUSDT",
-      "tf": "15m",
-      "candle_ts": 1796136300,
-      "side": "SELL",
-      "upper": 223.29944952970092,
-      "open": 227.2,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CRMLUSDT",
-      "tf": "15m",
-      "candle_ts": 1796136300,
-      "side": "SELL",
-      "upper": 3.2120705827003517,
-      "open": 3.226,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "BOTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796136300,
-      "side": "SELL",
-      "upper": 20.286795187198514,
-      "open": 20.64,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1796136300,
-      "side": "LONG",
-      "upper": 52.67018325503594,
-      "open": 50.41,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BOTUSDT",
       "tf": "15m",
       "candle_ts": 1796137200,
@@ -6801,16 +6716,6 @@
       "reported": false
     },
     {
-      "symbol": "BOTUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 20.930569270681747,
-      "open": 21.53,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "STONKUSDT",
       "tf": "15m",
       "candle_ts": 1796137200,
@@ -6820,66 +6725,6 @@
       "reported": false
     },
     {
-      "symbol": "AKEUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 0.0009614851575717906,
-      "open": 0.0009774,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BEUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 222.02764843938775,
-      "open": 226.0,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "COAIUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 0.2219219296705272,
-      "open": 0.2308,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "TEMUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 65.14152154628196,
-      "open": 65.87,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "STONKUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 0.03795122604542687,
-      "open": 0.03858,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "QNTXUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 38.267937173003084,
-      "open": 38.46,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "DJTUSDT",
       "tf": "15m",
       "candle_ts": 1796137200,
@@ -6887,16 +6732,6 @@
       "upper": 4.434906753050248,
       "open": 4.484,
       "reported": false
-    },
-    {
-      "symbol": "HUTUSDT",
-      "tf": "1h",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 62.796955572585425,
-      "open": 63.6,
-      "reported": true,
-      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9346,7 +9181,6 @@
     "APROUSDT": 1796344289,
     "LWLGUSDT": 1796344296,
     "POETUSDT": 1796344340,
-    "PORUSDT": 1796345223,
     "IRENONUSDT": 1796351532,
     "AEHRUSDT": 1796354211,
     "UP2USDT": 1796357821,
