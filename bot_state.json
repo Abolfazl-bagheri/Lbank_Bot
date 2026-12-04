@@ -32,68 +32,9 @@
       "last_leg_candle_ts": 1796375700,
       "dry_run": true,
       "order_id": "PAPER-SSPCUSDT-1796373958"
-    },
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.08823,
-      "qty": 2266.8027,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.08602425,
-      "tf": "15m",
-      "opened_at": 1796379333,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08823,
-          "ts": 1796379333
-        }
-      ],
-      "entry_candle_ts": 1796379300,
-      "last_leg_candle_ts": 1796379300,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1796379333"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BIGTIMEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004488666468666102,
-      "qty": 133669.9895,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004376449806949449,
-      "tf": "1h",
-      "opened_at": 1795567539,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00449,
-          "ts": 1795567539
-        },
-        {
-          "px": 0.004488,
-          "ts": 1795568440
-        }
-      ],
-      "entry_candle_ts": 1795567500,
-      "last_leg_candle_ts": 1795568400,
-      "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1795567539",
-      "closed_at": 1795569076,
-      "close_px": 0.004322,
-      "pnl_usdt": 22.27830512641721,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "IRYSUSDT",
       "side": "SELL",
@@ -6579,6 +6520,36 @@
       "pnl_usdt": -24.674731796393516,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.08823,
+      "qty": 2266.8027,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.08602425,
+      "tf": "15m",
+      "opened_at": 1796379333,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.08823,
+          "ts": 1796379333
+        }
+      ],
+      "entry_candle_ts": 1796379300,
+      "last_leg_candle_ts": 1796379300,
+      "dry_run": true,
+      "order_id": "PAPER-BULLAUSDT-1796379333",
+      "closed_at": 1796379686,
+      "close_px": 0.0833,
+      "pnl_usdt": 11.175337186897892,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -6608,16 +6579,6 @@
       "upper": 0.01898196181582904,
       "open": 0.01967,
       "reported": false
-    },
-    {
-      "symbol": "CBRSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796120100,
-      "side": "SELL",
-      "upper": 104.15947013800474,
-      "open": 105.5,
-      "reported": true,
-      "filled": false
     },
     {
       "symbol": "CBRSUSDT",
@@ -9024,7 +8985,8 @@
       "side": "SELL",
       "upper": 0.08090922358701337,
       "open": 0.084463,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FFUSDT",
@@ -9042,6 +9004,15 @@
       "side": "SELL",
       "upper": 0.07853446357284209,
       "open": 0.084463,
+      "reported": false
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796379300,
+      "side": "SELL",
+      "upper": 0.08655001695333081,
+      "open": 0.088548,
       "reported": false
     }
   ],
@@ -9473,18 +9444,9 @@
     "AINBSCUSDT": 1796420822,
     "ARGUSUSDT": 1796420831
   },
-  "last_trade_report_ts": 1796378199,
+  "last_trade_report_ts": 1796379523,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795989768,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795989770,
       "kind": "gap_result",
@@ -13069,6 +13031,15 @@
     },
     {
       "ts": 1796378748,
+      "kind": "gap_result",
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796379519,
       "kind": "gap_result",
       "symbol": "BULLAUSDT",
       "tf": "15m",
