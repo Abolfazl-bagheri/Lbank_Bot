@@ -158,16 +158,18 @@
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 44.825472047694106,
-      "qty": 13.3853,
-      "margin": 30.0,
+      "entry": 44.91934013539962,
+      "qty": 31.167,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 43.70483524650175,
+      "tp_price": 43.79635663201463,
       "tf": "5m",
       "opened_at": 1796391121,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        45.15
+      ],
       "steps": [
         {
           "px": 44.5,
@@ -176,10 +178,14 @@
         {
           "px": 44.99,
           "ts": 1796391325
+        },
+        {
+          "px": 44.99,
+          "ts": 1796391393
         }
       ],
       "entry_candle_ts": 1796391000,
-      "last_leg_candle_ts": 1796391000,
+      "last_leg_candle_ts": 1796391393,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1796391121"
     },
@@ -6758,56 +6764,6 @@
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
-      "candle_ts": 1796132100,
-      "side": "LONG",
-      "upper": 44.57451928380613,
-      "open": 44.12,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1796132100,
-      "side": "LONG",
-      "upper": 3668.1537243869834,
-      "open": 3646.38,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1796132100,
-      "side": "LONG",
-      "upper": 44.57920735737703,
-      "open": 44.12,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1796132100,
-      "side": "LONG",
-      "upper": 3668.279426915408,
-      "open": 3646.38,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1796132100,
-      "side": "LONG",
-      "upper": 3680.4588831943925,
-      "open": 3657.71,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
       "candle_ts": 1796132400,
       "side": "LONG",
       "upper": 44.66481299398307,
@@ -8987,6 +8943,15 @@
       "side": "SELL",
       "upper": 3673.29173731608,
       "open": 3689.0,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1796391300,
+      "side": "SELL",
+      "upper": 44.65690288438856,
+      "open": 44.98,
       "reported": false
     }
   ],
