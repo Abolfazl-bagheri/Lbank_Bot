@@ -98,24 +98,30 @@
       "symbol": "FOLKSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 2.575,
-      "qty": 77.6699,
-      "margin": 10.0,
+      "entry": 2.5709968908076144,
+      "qty": 233.3725,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 2.510625,
+      "tp_price": 2.506721968537424,
       "tf": "1h",
       "opened_at": 1796389295,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        2.577
+      ],
       "steps": [
         {
           "px": 2.575,
           "ts": 1796389295
+        },
+        {
+          "px": 2.569,
+          "ts": 1796389589
         }
       ],
       "entry_candle_ts": 1796389200,
-      "last_leg_candle_ts": 1796389200,
+      "last_leg_candle_ts": 1796389589,
       "dry_run": true,
       "order_id": "PAPER-FOLKSUSDT-1796389295"
     }
@@ -6667,56 +6673,6 @@
       "reported": false
     },
     {
-      "symbol": "INFQUSDT",
-      "tf": "1h",
-      "candle_ts": 1796130000,
-      "side": "SELL",
-      "upper": 8.18777655579983,
-      "open": 8.25,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "VANAUSDT",
-      "tf": "1h",
-      "candle_ts": 1796130000,
-      "side": "SELL",
-      "upper": 0.7957932378509629,
-      "open": 0.812,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CBRSUSDT",
-      "tf": "1h",
-      "candle_ts": 1796130000,
-      "side": "SELL",
-      "upper": 119.63783216819363,
-      "open": 120.7,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "HUTUSDT",
-      "tf": "1h",
-      "candle_ts": 1796130000,
-      "side": "SELL",
-      "upper": 60.966593527995144,
-      "open": 61.69,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ZCATUSDT",
-      "tf": "15m",
-      "candle_ts": 1796130000,
-      "side": "SELL",
-      "upper": 0.020446739973971357,
-      "open": 0.02057,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1796131200,
@@ -8912,7 +8868,8 @@
       "side": "SELL",
       "upper": 0.022124760357656655,
       "open": 0.02217,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AMDLUSDT",
@@ -8921,7 +8878,8 @@
       "side": "SELL",
       "upper": 36.12319888903423,
       "open": 35.0,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BLESSUSDT",
@@ -8930,6 +8888,24 @@
       "side": "SELL",
       "upper": 0.01387437158075507,
       "open": 0.014058,
+      "reported": false
+    },
+    {
+      "symbol": "FOLKSUSDT",
+      "tf": "1h",
+      "candle_ts": 1796389200,
+      "side": "SELL",
+      "upper": 2.5342941726193327,
+      "open": 2.57,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796389500,
+      "side": "LONG",
+      "upper": 3648.8957943095565,
+      "open": 3628.72,
       "reported": false
     }
   ],
@@ -9367,27 +9343,9 @@
     "1000000BABYDOGEUSDT": 1796429134,
     "HOTUSDT": 1796429135
   },
-  "last_trade_report_ts": 1796388527,
+  "last_trade_report_ts": 1796389524,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795994239,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795994714,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795994716,
       "kind": "gap_result",
@@ -12969,6 +12927,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796389515,
+      "kind": "gap_result",
+      "symbol": "WALUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796389518,
+      "kind": "gap_result",
+      "symbol": "AMDLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
