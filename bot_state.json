@@ -143,24 +143,30 @@
       "symbol": "ZCSHUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 25.93,
-      "qty": 7.7131,
-      "margin": 10.0,
+      "entry": 25.688884588378347,
+      "qty": 23.3564,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 25.28175,
+      "tp_price": 25.04666247366889,
       "tf": "1h",
       "opened_at": 1796418088,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        25.64
+      ],
       "steps": [
         {
           "px": 25.93,
           "ts": 1796418088
+        },
+        {
+          "px": 25.57,
+          "ts": 1796419140
         }
       ],
       "entry_candle_ts": 1796418000,
-      "last_leg_candle_ts": 1796418000,
+      "last_leg_candle_ts": 1796419140,
       "dry_run": true,
       "order_id": "PAPER-ZCSHUSDT-1796418088"
     }
@@ -8926,6 +8932,15 @@
       "side": "SELL",
       "upper": 964.0328534689136,
       "open": 971.29,
+      "reported": false
+    },
+    {
+      "symbol": "CKBUSDT",
+      "tf": "15m",
+      "candle_ts": 1796418900,
+      "side": "SELL",
+      "upper": 0.000982069982703234,
+      "open": 0.000992,
       "reported": false
     }
   ],
