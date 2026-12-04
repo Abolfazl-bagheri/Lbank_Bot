@@ -6632,16 +6632,6 @@
     },
     {
       "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1796117400,
-      "side": "SELL",
-      "upper": 51.50388590657255,
-      "open": 51.58,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1796117700,
       "side": "SELL",
@@ -9043,7 +9033,8 @@
       "side": "SELL",
       "upper": 0.05876149449792694,
       "open": 0.060356,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SSPCUSDT",
@@ -9052,7 +9043,8 @@
       "side": "SELL",
       "upper": 8.413,
       "open": 8.413,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BANUSDT",
@@ -9061,6 +9053,34 @@
       "side": "SELL",
       "upper": 0.05221395082483864,
       "open": 0.05276,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796376600,
+      "side": "SELL",
+      "upper": 0.0645003453950238,
+      "open": 0.067272,
+      "reported": false
+    },
+    {
+      "symbol": "CUSDT",
+      "tf": "15m",
+      "candle_ts": 1796376600,
+      "side": "SELL",
+      "upper": 0.05879571070714661,
+      "open": 0.05955,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1796376600,
+      "side": "SELL",
+      "upper": 8.653437235780368,
+      "open": 8.749,
       "reported": false
     }
   ],
@@ -9497,33 +9517,6 @@
   "last_trade_report_ts": 1796376104,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795986160,
-      "kind": "gap_result",
-      "symbol": "FOGOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795986162,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795986164,
-      "kind": "gap_result",
-      "symbol": "COAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795986166,
       "kind": "gap_result",
@@ -13092,6 +13085,33 @@
       "ts": 1796375938,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796376830,
+      "kind": "gap_result",
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796376836,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796376838,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
