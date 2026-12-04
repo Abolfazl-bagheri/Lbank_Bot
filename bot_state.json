@@ -8877,7 +8877,8 @@
       "side": "SELL",
       "upper": 52200.40957100375,
       "open": 52293.2,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WALUSDT",
@@ -8886,6 +8887,15 @@
       "side": "SELL",
       "upper": 0.022124760357656655,
       "open": 0.02217,
+      "reported": false
+    },
+    {
+      "symbol": "AMDLUSDT",
+      "tf": "15m",
+      "candle_ts": 1796388300,
+      "side": "SELL",
+      "upper": 36.12319888903423,
+      "open": 35.0,
       "reported": false
     }
   ],
@@ -9323,18 +9333,9 @@
     "1000000BABYDOGEUSDT": 1796429134,
     "HOTUSDT": 1796429135
   },
-  "last_trade_report_ts": 1796387220,
+  "last_trade_report_ts": 1796388527,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795994237,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1795994239,
       "kind": "gap_result",
@@ -12922,6 +12923,15 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796388523,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
