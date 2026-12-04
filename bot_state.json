@@ -138,64 +138,9 @@
       "last_leg_candle_ts": 1796391000,
       "dry_run": true,
       "order_id": "PAPER-XAUTUSDT-1796391318"
-    },
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06098,
-      "qty": 3279.7639,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0594555,
-      "tf": "15m",
-      "opened_at": 1796413598,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06098,
-          "ts": 1796413598
-        }
-      ],
-      "entry_candle_ts": 1796413500,
-      "last_leg_candle_ts": 1796413500,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1796413598"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "PROSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.7501,
-      "qty": 266.6311,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.7313474999999999,
-      "tf": "1h",
-      "opened_at": 1795593651,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.7501,
-          "ts": 1795593651
-        }
-      ],
-      "entry_candle_ts": 1795593600,
-      "last_leg_candle_ts": 1795593600,
-      "dry_run": true,
-      "order_id": "PAPER-PROSUSDT-1795593651",
-      "closed_at": 1795594624,
-      "close_px": 0.7272,
-      "pnl_usdt": 6.105852552992943,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BIGTIMEUSDT",
       "side": "SELL",
@@ -6683,6 +6628,36 @@
       "pnl_usdt": -33.37299466296859,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06098,
+      "qty": 3279.7639,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0594555,
+      "tf": "15m",
+      "opened_at": 1796413598,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.06098,
+          "ts": 1796413598
+        }
+      ],
+      "entry_candle_ts": 1796413500,
+      "last_leg_candle_ts": 1796413500,
+      "dry_run": true,
+      "order_id": "PAPER-BULLAUSDT-1796413598",
+      "closed_at": 1796414828,
+      "close_px": 0.05801,
+      "pnl_usdt": 9.74089865529682,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -8510,7 +8485,8 @@
       "side": "SELL",
       "upper": 0.005078263067370176,
       "open": 0.005152,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -8819,7 +8795,8 @@
       "side": "LONG",
       "upper": 53179.06154194968,
       "open": 48979.5,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -8850,6 +8827,53 @@
       "open": 46.42,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796413500,
+      "side": "SELL",
+      "upper": 0.05937074746381918,
+      "open": 0.062682,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "ACTUSDT",
+      "tf": "15m",
+      "candle_ts": 1796413500,
+      "side": "SELL",
+      "upper": 0.007995403836149403,
+      "open": 0.00808,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "ACTUSDT",
+      "tf": "4h",
+      "candle_ts": 1796414400,
+      "side": "SELL",
+      "upper": 0.007997132258488974,
+      "open": 0.00802,
+      "reported": false
+    },
+    {
+      "symbol": "VVVUSDT",
+      "tf": "1h",
+      "candle_ts": 1796414400,
+      "side": "SELL",
+      "upper": 23.16776736936441,
+      "open": 23.397,
+      "reported": false
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "tf": "4h",
+      "candle_ts": 1796414400,
+      "side": "LONG",
+      "upper": 2.649617722205055e-05,
+      "open": 2.144e-05,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -9282,47 +9306,13 @@
     "OFCUSDT": 1796435213,
     "SPACE1USDT": 1796435222,
     "FIGUSDT": 1796436998,
-    "OSCRUSDT": 1796437904
+    "OSCRUSDT": 1796437904,
+    "GALUSDT": 1796456879,
+    "BIANRENSHENGUSDT": 1796457824
   },
-  "last_trade_report_ts": 1796412846,
+  "last_trade_report_ts": 1796413824,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796004192,
-      "kind": "gap_result",
-      "symbol": "EULUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796004194,
-      "kind": "gap_result",
-      "symbol": "BLURUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796004985,
-      "kind": "gap_result",
-      "symbol": "LYNUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796004987,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796005884,
       "kind": "gap_result",
@@ -12883,6 +12873,42 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796414800,
+      "kind": "gap_result",
+      "symbol": "BIGTIMEUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796414811,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796414822,
+      "kind": "gap_result",
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796414826,
+      "kind": "gap_result",
+      "symbol": "ACTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
