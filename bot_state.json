@@ -8993,7 +8993,8 @@
       "side": "SELL",
       "upper": 0.011577888300430864,
       "open": 0.01175,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SSPCUSDT",
@@ -9002,7 +9003,8 @@
       "side": "SELL",
       "upper": 8.413,
       "open": 8.413,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SSPCUSDT",
@@ -9010,6 +9012,24 @@
       "candle_ts": 1796374800,
       "side": "SELL",
       "upper": 8.413,
+      "open": 8.413,
+      "reported": false
+    },
+    {
+      "symbol": "RAREUSDT",
+      "tf": "1h",
+      "candle_ts": 1796374800,
+      "side": "SELL",
+      "upper": 0.011660149762401303,
+      "open": 0.01192,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "1h",
+      "candle_ts": 1796374800,
+      "side": "SELL",
+      "upper": 8.543846507466542,
       "open": 8.413,
       "reported": false
     }
@@ -9440,29 +9460,13 @@
     "MEMECOINUSDT": 1796417285,
     "PIPEDOGUSDT": 1796417286,
     "FIGHT1USDT": 1796417291,
-    "MANCERUSDT": 1796417292
+    "MANCERUSDT": 1796417292,
+    "LIGHT1USDT": 1796418251,
+    "APEXUSDT": 1796418253
   },
-  "last_trade_report_ts": 1796374191,
+  "last_trade_report_ts": 1796375164,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1795983409,
-      "kind": "gap_result",
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1795984284,
-      "kind": "gap_result",
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1795984286,
       "kind": "gap_result",
@@ -13044,6 +13048,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796375157,
+      "kind": "gap_result",
+      "symbol": "RAREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796375159,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
