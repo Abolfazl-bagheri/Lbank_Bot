@@ -121,24 +121,30 @@
       "symbol": "HBARUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0516,
-      "qty": 3875.969,
-      "margin": 10.0,
+      "entry": 0.05160000000000001,
+      "qty": 11627.907,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.05031,
+      "tp_price": 0.05031000000000001,
       "tf": "1h",
       "opened_at": 1796511660,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0518
+      ],
       "steps": [
         {
           "px": 0.0516,
           "ts": 1796511660
+        },
+        {
+          "px": 0.0516,
+          "ts": 1796511899
         }
       ],
       "entry_candle_ts": 1796511600,
-      "last_leg_candle_ts": 1796511600,
+      "last_leg_candle_ts": 1796511899,
       "dry_run": true,
       "order_id": "PAPER-HBARUSDT-1796511660"
     }
@@ -6709,16 +6715,6 @@
   ],
   "pending": [
     {
-      "symbol": "MVLLUSDT",
-      "tf": "15m",
-      "candle_ts": 1796309100,
-      "side": "SELL",
-      "upper": 10.03682339052602,
-      "open": 10.23,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "VICRUSDT",
       "tf": "15m",
       "candle_ts": 1796309100,
@@ -9502,7 +9498,8 @@
       "side": "SELL",
       "upper": 0.0008054127473582206,
       "open": 0.000824,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XALUSDT",
@@ -9601,7 +9598,8 @@
       "side": "SELL",
       "upper": 0.060722393709471356,
       "open": 0.06145,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ARXUSDT",
@@ -9610,7 +9608,8 @@
       "side": "SELL",
       "upper": 0.16328362366962976,
       "open": 0.168,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DCTYUSDT",
@@ -9619,7 +9618,8 @@
       "side": "SELL",
       "upper": 0.0008511030625616039,
       "open": 0.000874,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MERLUSDT",
@@ -9637,7 +9637,8 @@
       "side": "SELL",
       "upper": 0.21606078181904712,
       "open": 0.2179,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CKBUSDT",
@@ -9697,6 +9698,15 @@
       "open": 6.5e-08,
       "reported": true,
       "filled": false
+    },
+    {
+      "symbol": "HBARUSDT",
+      "tf": "1h",
+      "candle_ts": 1796511600,
+      "side": "SELL",
+      "upper": 0.050515263097097404,
+      "open": 0.0517,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10124,56 +10134,12 @@
     "RGTIUSDT": 1796552215,
     "ZCATUSDT": 1796552226,
     "ONSEMIUSDT": 1796552230,
-    "OFCUSDT": 1796554020
+    "OFCUSDT": 1796554020,
+    "LIGHT1USDT": 1796555037
   },
   "last_trade_report_ts": 1796511374,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796132847,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132850,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132853,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132856,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796133833,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796133845,
       "kind": "gap_result",
@@ -13728,6 +13694,51 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796511870,
+      "kind": "gap_result",
+      "symbol": "DCTYUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796511881,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796511884,
+      "kind": "gap_result",
+      "symbol": "ARXUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796511890,
+      "kind": "gap_result",
+      "symbol": "DCTYUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796511892,
+      "kind": "gap_result",
+      "symbol": "NESUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
