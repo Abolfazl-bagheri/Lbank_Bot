@@ -6632,24 +6632,6 @@
   ],
   "pending": [
     {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796138100,
-      "side": "SELL",
-      "upper": 15.751120590164417,
-      "open": 16.0127,
-      "reported": false
-    },
-    {
-      "symbol": "DCTYUSDT",
-      "tf": "15m",
-      "candle_ts": 1796218200,
-      "side": "SELL",
-      "upper": 0.001336933612756514,
-      "open": 0.001383,
-      "reported": false
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1796218500,
@@ -9585,7 +9567,8 @@
       "side": "SELL",
       "upper": 0.05468365497574522,
       "open": 0.05557,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "VLOUSDT",
@@ -9594,7 +9577,8 @@
       "side": "LONG",
       "upper": 359.1600009970015,
       "open": 359.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "YPFUSDT",
@@ -9603,7 +9587,8 @@
       "side": "SELL",
       "upper": 32.88,
       "open": 32.88,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9612,6 +9597,25 @@
       "side": "SELL",
       "upper": 44279.44026770263,
       "open": 44368.5,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "candle_ts": 1796492700,
+      "side": "SELL",
+      "upper": 0.0569409439944717,
+      "open": 0.05801,
+      "reported": false
+    },
+    {
+      "symbol": "XALUSDT",
+      "tf": "15m",
+      "candle_ts": 1796492700,
+      "side": "SELL",
+      "upper": 2806.852059617045,
+      "open": 2806.45,
       "reported": false
     }
   ],
@@ -10045,42 +10049,6 @@
   "last_trade_report_ts": 1796492026,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796126805,
-      "kind": "gap_result",
-      "symbol": "NETUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796126807,
-      "kind": "gap_result",
-      "symbol": "ANTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796126810,
-      "kind": "gap_result",
-      "symbol": "ASTSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796126813,
-      "kind": "gap_result",
-      "symbol": "PANWUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796126817,
       "kind": "gap_result",
@@ -13640,6 +13608,42 @@
       "ts": 1796492024,
       "kind": "gap_result",
       "symbol": "OURAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796492890,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796492893,
+      "kind": "gap_result",
+      "symbol": "VLOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796492895,
+      "kind": "gap_result",
+      "symbol": "YPFUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796492897,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
