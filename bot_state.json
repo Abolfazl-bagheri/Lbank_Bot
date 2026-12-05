@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "ACTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.009102224008208704,
-      "qty": 65917.9558,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.008874668408003486,
-      "tf": "4h",
-      "opened_at": 1796457677,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00909
-      ],
-      "steps": [
-        {
-          "px": 0.009147,
-          "ts": 1796457677
-        },
-        {
-          "px": 0.00908,
-          "ts": 1796458261
-        }
-      ],
-      "entry_candle_ts": 1796457600,
-      "last_leg_candle_ts": 1796458261,
-      "dry_run": true,
-      "order_id": "PAPER-ACTUSDT-1796457677"
-    },
-    {
       "symbol": "CKBUSDT",
       "side": "SELL",
       "status": "open",
@@ -118,36 +87,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MMTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2618,
-      "qty": 763.9419,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.25525499999999995,
-      "tf": "1h",
-      "opened_at": 1795608111,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.2618,
-          "ts": 1795608111
-        }
-      ],
-      "entry_candle_ts": 1795608000,
-      "last_leg_candle_ts": 1795608000,
-      "dry_run": true,
-      "order_id": "PAPER-MMTUSDT-1795608111",
-      "closed_at": 1795611343,
-      "close_px": 0.2523,
-      "pnl_usdt": 7.257448433918987,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BLURUSDT",
       "side": "SELL",
@@ -6650,6 +6589,42 @@
       "pnl_usdt": -7.768786127167634,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ACTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.009102224008208704,
+      "qty": 65917.9558,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.008874668408003486,
+      "tf": "4h",
+      "opened_at": 1796457677,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00909
+      ],
+      "steps": [
+        {
+          "px": 0.009147,
+          "ts": 1796457677
+        },
+        {
+          "px": 0.00908,
+          "ts": 1796458261
+        }
+      ],
+      "entry_candle_ts": 1796457600,
+      "last_leg_candle_ts": 1796458261,
+      "dry_run": true,
+      "order_id": "PAPER-ACTUSDT-1796457677",
+      "closed_at": 1796481689,
+      "close_px": 0.008865,
+      "pnl_usdt": 15.637321691584415,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
