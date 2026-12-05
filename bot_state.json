@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "ZKSYNCUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005882,
-      "qty": 34002.0401,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00573495,
-      "tf": "15m",
-      "opened_at": 1796490037,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005882,
-          "ts": 1796490037
-        }
-      ],
-      "entry_candle_ts": 1796490000,
-      "last_leg_candle_ts": 1796490000,
-      "dry_run": true,
-      "order_id": "PAPER-ZKSYNCUSDT-1796490037"
-    },
-    {
       "symbol": "CKBUSDT",
       "side": "SELL",
       "status": "open",
@@ -77,36 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CFGUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05744,
-      "qty": 3481.8942,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.056004,
-      "tf": "15m",
-      "opened_at": 1795640433,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.05744,
-          "ts": 1795640433
-        }
-      ],
-      "entry_candle_ts": 1795640400,
-      "last_leg_candle_ts": 1795640400,
-      "dry_run": true,
-      "order_id": "PAPER-CFGUSDT-1795640433",
-      "closed_at": 1795641020,
-      "close_px": 0.05579,
-      "pnl_usdt": 5.7451253481894105,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6644,6 +6589,36 @@
       "pnl_usdt": 12.107505391048242,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ZKSYNCUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005882,
+      "qty": 34002.0401,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00573495,
+      "tf": "15m",
+      "opened_at": 1796490037,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.005882,
+          "ts": 1796490037
+        }
+      ],
+      "entry_candle_ts": 1796490000,
+      "last_leg_candle_ts": 1796490000,
+      "dry_run": true,
+      "order_id": "PAPER-ZKSYNCUSDT-1796490037",
+      "closed_at": 1796490352,
+      "close_px": 0.006116,
+      "pnl_usdt": -7.956477388643313,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
