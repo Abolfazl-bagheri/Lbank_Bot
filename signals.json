@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796490036,
+  "updated_at": 1796490048,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796453806
-    },
-    {
-      "kind": "GAP",
-      "symbol": "STRKUSDT",
-      "tf": "1h",
-      "gap": 1.01,
-      "ts": 1796453901
-    },
     {
       "kind": "SELL",
       "symbol": "CKBUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 2.65,
       "ts": 1796490036
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796490040
+    },
+    {
+      "kind": "SELL",
+      "symbol": "CKBUSDT",
+      "tf": "1h",
+      "gap": 8.06,
+      "ts": 1796490048
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "ZKSYNCUSDT",
+      "side": "SELL",
+      "entry": 0.005882,
+      "tp": 0.00573495,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.005882,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796429328,
   "realized": -92.619,
   "closed_n": 14,
-  "open_upnl": 0,
-  "equity": 907.381,
+  "open_upnl": -0.24,
+  "equity": 907.141,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
