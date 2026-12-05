@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "UAIUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.0337,
+      "qty": 5934.7181,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0328575,
+      "tf": "1h",
+      "opened_at": 1796446840,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0337,
+          "ts": 1796446840
+        }
+      ],
+      "entry_candle_ts": 1796446800,
+      "last_leg_candle_ts": 1796446800,
+      "dry_run": true,
+      "order_id": "PAPER-UAIUSDT-1796446840"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "EVAAUSDT",
@@ -6537,15 +6563,6 @@
   ],
   "pending": [
     {
-      "symbol": "KIOXIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796077800,
-      "side": "LONG",
-      "upper": 61.965864835170244,
-      "open": 61.19,
-      "reported": false
-    },
-    {
       "symbol": "ZCATUSDT",
       "tf": "15m",
       "candle_ts": 1796077800,
@@ -9502,6 +9519,15 @@
       "upper": 10.313,
       "open": 10.313,
       "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1796446800,
+      "side": "LONG",
+      "upper": 9.29,
+      "open": 9.29,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -9937,7 +9963,7 @@
     "MONTRAUSDT": 1796486502,
     "HOTUSDT": 1796486711
   },
-  "last_trade_report_ts": 1796445669,
+  "last_trade_report_ts": 1796446613,
   "last_known_version": "2.10.0",
   "lessons": [
     {
