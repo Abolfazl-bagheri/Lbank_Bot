@@ -116,64 +116,9 @@
       "last_leg_candle_ts": 1796510185,
       "dry_run": true,
       "order_id": "PAPER-STRKUSDT-1796509843"
-    },
-    {
-      "symbol": "TTMIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 67.88,
-      "qty": 2.9464,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 66.18299999999999,
-      "tf": "15m",
-      "opened_at": 1796509883,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 67.88,
-          "ts": 1796509883
-        }
-      ],
-      "entry_candle_ts": 1796509800,
-      "last_leg_candle_ts": 1796509800,
-      "dry_run": true,
-      "order_id": "PAPER-TTMIUSDT-1796509883"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006693,
-      "qty": 29881.9662,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.006525675,
-      "tf": "15m",
-      "opened_at": 1795653021,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006693,
-          "ts": 1795653021
-        }
-      ],
-      "entry_candle_ts": 1795653000,
-      "last_leg_candle_ts": 1795653000,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1795653021",
-      "closed_at": 1795653640,
-      "close_px": 0.006515,
-      "pnl_usdt": 5.318989989541318,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AKEUSDT",
       "side": "SELL",
@@ -6705,6 +6650,36 @@
       "pnl_usdt": 5.747126436781624,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "TTMIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 67.88,
+      "qty": 2.9464,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 66.18299999999999,
+      "tf": "15m",
+      "opened_at": 1796509883,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 67.88,
+          "ts": 1796509883
+        }
+      ],
+      "entry_candle_ts": 1796509800,
+      "last_leg_candle_ts": 1796509800,
+      "dry_run": true,
+      "order_id": "PAPER-TTMIUSDT-1796509883",
+      "closed_at": 1796510849,
+      "close_px": 66.08,
+      "pnl_usdt": 5.3034767236299265,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9655,7 +9630,8 @@
       "side": "SELL",
       "upper": 0.010504295408478824,
       "open": 0.010264,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STRKUSDT",
@@ -9664,7 +9640,8 @@
       "side": "SELL",
       "upper": 0.056688469878584155,
       "open": 0.05767,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TTMIUSDT",
@@ -9673,7 +9650,8 @@
       "side": "SELL",
       "upper": 66.1126267588479,
       "open": 65.51,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XVGUSDT",
@@ -9682,7 +9660,8 @@
       "side": "SELL",
       "upper": 0.0013572732945294913,
       "open": 0.001418,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MOGUSDT",
@@ -9691,7 +9670,8 @@
       "side": "SELL",
       "upper": 6.500000067466154e-08,
       "open": 6.5e-08,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10089,7 +10069,6 @@
     "DRVUSDT": 1796429144,
     "BEMUSDT": 1796433399,
     "QUACKAIUSDT": 1796433409,
-    "OFCUSDT": 1796435213,
     "SPACE1USDT": 1796435222,
     "GALUSDT": 1796456879,
     "MASTOCKUSDT": 1796472295,
@@ -10120,56 +10099,12 @@
     "SKY1USDT": 1796552196,
     "RGTIUSDT": 1796552215,
     "ZCATUSDT": 1796552226,
-    "ONSEMIUSDT": 1796552230
+    "ONSEMIUSDT": 1796552230,
+    "OFCUSDT": 1796554020
   },
   "last_trade_report_ts": 1796510095,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796132425,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132428,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132430,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132433,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796132436,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796132847,
       "kind": "gap_result",
@@ -13720,6 +13655,51 @@
       "ts": 1796509063,
       "kind": "gap_result",
       "symbol": "NESUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796510835,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796510838,
+      "kind": "gap_result",
+      "symbol": "STRKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796510841,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796510844,
+      "kind": "gap_result",
+      "symbol": "XVGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796510846,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
