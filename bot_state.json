@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "DCTYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.00084,
-      "qty": 238095.2381,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0008190000000000001,
-      "tf": "1h",
-      "opened_at": 1796497305,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00084,
-          "ts": 1796497305
-        }
-      ],
-      "entry_candle_ts": 1796497200,
-      "last_leg_candle_ts": 1796497200,
-      "dry_run": true,
-      "order_id": "PAPER-DCTYUSDT-1796497305"
-    },
-    {
       "symbol": "ARXUSDT",
       "side": "SELL",
       "status": "open",
@@ -77,47 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03605030236323277,
-      "qty": 38834.6258,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.03514904480415195,
-      "tf": "1h",
-      "opened_at": 1795644027,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.035789,
-        0.0366
-      ],
-      "steps": [
-        {
-          "px": 0.03522,
-          "ts": 1795644027
-        },
-        {
-          "px": 0.03565,
-          "ts": 1795645219
-        },
-        {
-          "px": 0.03647,
-          "ts": 1795648893
-        }
-      ],
-      "entry_candle_ts": 1795644000,
-      "last_leg_candle_ts": 1795648893,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1795644027",
-      "closed_at": 1795650426,
-      "close_px": 0.03514,
-      "pnl_usdt": 35.3512515841101,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AKEUSDT",
       "side": "SELL",
@@ -6651,19 +6585,39 @@
       "pnl_usdt": 56.887898146097584,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "DCTYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.00084,
+      "qty": 238095.2381,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0008190000000000001,
+      "tf": "1h",
+      "opened_at": 1796497305,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00084,
+          "ts": 1796497305
+        }
+      ],
+      "entry_candle_ts": 1796497200,
+      "last_leg_candle_ts": 1796497200,
+      "dry_run": true,
+      "order_id": "PAPER-DCTYUSDT-1796497305",
+      "closed_at": 1796500096,
+      "close_px": 0.00088,
+      "pnl_usdt": -9.523809523809522,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796305500,
-      "side": "SELL",
-      "upper": 0.29040423195296833,
-      "open": 0.29463,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CKBUSDT",
       "tf": "15m",
@@ -9627,7 +9581,8 @@
       "side": "SELL",
       "upper": 2806.450010527725,
       "open": 2806.45,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ARXUSDT",
@@ -9645,6 +9600,15 @@
       "side": "SELL",
       "upper": 2806.450010119694,
       "open": 2806.45,
+      "reported": false
+    },
+    {
+      "symbol": "POLYMARKETUSDT",
+      "tf": "15m",
+      "candle_ts": 1796499900,
+      "side": "SELL",
+      "upper": 22.774876181434667,
+      "open": 22.25,
       "reported": false
     }
   ],
@@ -10077,15 +10041,6 @@
   "last_trade_report_ts": 1796499364,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796131526,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796131529,
       "kind": "gap_result",
@@ -13672,6 +13627,15 @@
       "ts": 1796499176,
       "kind": "gap_result",
       "symbol": "OURAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796500095,
+      "kind": "gap_result",
+      "symbol": "XALUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
