@@ -51,52 +51,33 @@
       "order_id": "PAPER-NESUSDT-1796500848"
     },
     {
-      "symbol": "DCTYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.00088,
-      "qty": 227272.7273,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.000858,
-      "tf": "1h",
-      "opened_at": 1796500883,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00088,
-          "ts": 1796500883
-        }
-      ],
-      "entry_candle_ts": 1796500800,
-      "last_leg_candle_ts": 1796500800,
-      "dry_run": true,
-      "order_id": "PAPER-DCTYUSDT-1796500883"
-    },
-    {
       "symbol": "MERLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.029,
-      "qty": 6896.5517,
-      "margin": 10.0,
+      "entry": 0.029397260274308192,
+      "qty": 20410.065199999997,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.028275,
+      "tp_price": 0.028662328767450486,
       "tf": "4h",
       "opened_at": 1796500894,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.02967
+      ],
       "steps": [
         {
           "px": 0.029,
           "ts": 1796500894
+        },
+        {
+          "px": 0.0296,
+          "ts": 1796509069
         }
       ],
       "entry_candle_ts": 1796500800,
-      "last_leg_candle_ts": 1796500800,
+      "last_leg_candle_ts": 1796509069,
       "dry_run": true,
       "order_id": "PAPER-MERLUSDT-1796500894"
     },
@@ -127,36 +108,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006371,
-      "qty": 31392.2461,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0062117249999999995,
-      "tf": "15m",
-      "opened_at": 1795652121,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006371,
-          "ts": 1795652121
-        }
-      ],
-      "entry_candle_ts": 1795652100,
-      "last_leg_candle_ts": 1795652100,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1795652121",
-      "closed_at": 1795652485,
-      "close_px": 0.006647,
-      "pnl_usdt": -8.66425992779784,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MEUSDT",
       "side": "SELL",
@@ -6688,6 +6639,36 @@
       "pnl_usdt": -34.945986303945496,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "DCTYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.00088,
+      "qty": 227272.7273,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.000858,
+      "tf": "1h",
+      "opened_at": 1796500883,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00088,
+          "ts": 1796500883
+        }
+      ],
+      "entry_candle_ts": 1796500800,
+      "last_leg_candle_ts": 1796500800,
+      "dry_run": true,
+      "order_id": "PAPER-DCTYUSDT-1796500883",
+      "closed_at": 1796509068,
+      "close_px": 0.00077,
+      "pnl_usdt": 25.000000000000018,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
