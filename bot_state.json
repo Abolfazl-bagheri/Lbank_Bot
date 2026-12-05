@@ -9458,7 +9458,8 @@
       "side": "LONG",
       "upper": 9.29,
       "open": 9.29,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AKAMUSDT",
@@ -9467,7 +9468,8 @@
       "side": "SELL",
       "upper": 106.85997848373026,
       "open": 106.57,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PATHUSDT",
@@ -9475,6 +9477,34 @@
       "candle_ts": 1796444100,
       "side": "SELL",
       "upper": 10.32491640786539,
+      "open": 10.313,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "AKAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1796445000,
+      "side": "SELL",
+      "upper": 106.71136094420429,
+      "open": 106.57,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1796445000,
+      "side": "LONG",
+      "upper": 9.29,
+      "open": 9.29,
+      "reported": false
+    },
+    {
+      "symbol": "PATHUSDT",
+      "tf": "15m",
+      "candle_ts": 1796445000,
+      "side": "SELL",
+      "upper": 10.313000101526864,
       "open": 10.313,
       "reported": false
     }
@@ -9915,33 +9945,6 @@
   "last_trade_report_ts": 1796444760,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796061880,
-      "kind": "gap_result",
-      "symbol": "OKTAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796061883,
-      "kind": "gap_result",
-      "symbol": "HUTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796061885,
-      "kind": "gap_result",
-      "symbol": "REZUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796063536,
       "kind": "gap_result",
@@ -13508,6 +13511,33 @@
     },
     {
       "ts": 1796444322,
+      "kind": "gap_result",
+      "symbol": "PATHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796445216,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796445224,
+      "kind": "gap_result",
+      "symbol": "AKAMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796445229,
       "kind": "gap_result",
       "symbol": "PATHUSDT",
       "tf": "15m",
