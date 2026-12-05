@@ -6563,15 +6563,6 @@
   ],
   "pending": [
     {
-      "symbol": "STONKUSDT",
-      "tf": "15m",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 0.03735114582631266,
-      "open": 0.03858,
-      "reported": false
-    },
-    {
       "symbol": "DJTUSDT",
       "tf": "15m",
       "candle_ts": 1796137200,
@@ -9494,7 +9485,8 @@
       "side": "LONG",
       "upper": 9.29,
       "open": 9.29,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "UAIUSDT",
@@ -9530,6 +9522,16 @@
       "side": "SELL",
       "upper": 10.313,
       "open": 10.313,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "EULUSDT",
+      "tf": "15m",
+      "candle_ts": 1796447700,
+      "side": "SELL",
+      "upper": 0.7695410960682976,
+      "open": 0.7783,
       "reported": false
     }
   ],
@@ -9969,24 +9971,6 @@
   "last_trade_report_ts": 1796447515,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796065493,
-      "kind": "gap_result",
-      "symbol": "OUSTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796067141,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796069182,
       "kind": "gap_result",
@@ -13568,6 +13552,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796447912,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796447915,
+      "kind": "gap_result",
+      "symbol": "PATHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
