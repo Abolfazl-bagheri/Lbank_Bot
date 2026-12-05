@@ -1,35 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "ARXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.16725832163802762,
-      "qty": 3587.2655,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.16307686359707693,
-      "tf": "1h",
-      "opened_at": 1796499926,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1656,
-          "ts": 1796499926
-        },
-        {
-          "px": 0.1681,
-          "ts": 1796500868
-        }
-      ],
-      "entry_candle_ts": 1796499900,
-      "last_leg_candle_ts": 1796500800,
-      "dry_run": true,
-      "order_id": "PAPER-ARXUSDT-1796499926"
-    },
-    {
       "symbol": "POLYMARKETUSDT",
       "side": "SELL",
       "status": "open",
@@ -156,42 +127,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AKEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0018359999999999997,
-      "qty": 326797.38560000004,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0017900999999999998,
-      "tf": "15m",
-      "opened_at": 1795652210,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.0018421
-      ],
-      "steps": [
-        {
-          "px": 0.001836,
-          "ts": 1795652210
-        },
-        {
-          "px": 0.001836,
-          "ts": 1795652258
-        }
-      ],
-      "entry_candle_ts": 1795652100,
-      "last_leg_candle_ts": 1795652258,
-      "dry_run": true,
-      "order_id": "PAPER-AKEUSDT-1795652210",
-      "closed_at": 1795652367,
-      "close_px": 0.002005,
-      "pnl_usdt": -55.228758169934686,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MOVEUSDT",
       "side": "SELL",
@@ -6719,6 +6654,40 @@
       "pnl_usdt": -9.523809523809522,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ARXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.16725832163802762,
+      "qty": 3587.2655,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.16307686359707693,
+      "tf": "1h",
+      "opened_at": 1796499926,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1656,
+          "ts": 1796499926
+        },
+        {
+          "px": 0.1681,
+          "ts": 1796500868
+        }
+      ],
+      "entry_candle_ts": 1796499900,
+      "last_leg_candle_ts": 1796500800,
+      "dry_run": true,
+      "order_id": "PAPER-ARXUSDT-1796499926",
+      "closed_at": 1796509064,
+      "close_px": 0.177,
+      "pnl_usdt": -34.945986303945496,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9615,7 +9584,8 @@
       "side": "SELL",
       "upper": 0.1603154467147043,
       "open": 0.1654,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XALUSDT",
@@ -9624,7 +9594,8 @@
       "side": "SELL",
       "upper": 2806.450010119694,
       "open": 2806.45,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POLYMARKETUSDT",
@@ -9633,7 +9604,8 @@
       "side": "SELL",
       "upper": 22.774876181434667,
       "open": 22.25,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ARXUSDT",
@@ -9642,7 +9614,8 @@
       "side": "SELL",
       "upper": 0.16630865897630404,
       "open": 0.168,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "NESUSDT",
@@ -9651,7 +9624,8 @@
       "side": "SELL",
       "upper": 0.21402886527956622,
       "open": 0.2179,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POWERUSDT",
@@ -10061,7 +10035,6 @@
     "FONEUSDT": 1795809877,
     "TSTUSDT": 1795853065,
     "HK0992USDT": 1795867451,
-    "PORTALUSDT": 1795881707,
     "1000BTTCUSDT": 1795947560,
     "FUTUUSDT": 1795950239,
     "1000LUNCUSDT": 1795952823,
@@ -10069,7 +10042,6 @@
     "KIMIUSDT": 1795955516,
     "HK1888USDT": 1795976331,
     "XZNUSDT": 1795982734,
-    "ONSEMIUSDT": 1795986188,
     "BARUSDT": 1795991477,
     "SPORTFUNUSDT": 1796025727,
     "GOATSEUSUSDT": 1796027474,
@@ -10078,7 +10050,6 @@
     "FRONGUSDT": 1796159960,
     "METEORAUSDT": 1796159966,
     "SIMOUSDT": 1796160009,
-    "SKY1USDT": 1796160026,
     "RIOTUSDT": 1796161625,
     "B3USDT": 1796178846,
     "FLYUSDT": 1796240836,
@@ -10097,7 +10068,6 @@
     "XTENUSDT": 1796417221,
     "TRUMPSOLUSDT": 1796417231,
     "LIGHT1USDT": 1796418251,
-    "ZCATUSDT": 1796419004,
     "AINBSCUSDT": 1796420822,
     "ARGUSUSDT": 1796420831,
     "FWDIUSDT": 1796423520,
@@ -10134,56 +10104,16 @@
     "CRWDUSDT": 1796537007,
     "BTCDOMUSDT": 1796540598,
     "ZKSYNCUSDT": 1796544144,
-    "MONTRAUSDT": 1796544197
+    "MONTRAUSDT": 1796544197,
+    "OSCRUSDT": 1796552195,
+    "SKY1USDT": 1796552196,
+    "RGTIUSDT": 1796552215,
+    "ZCATUSDT": 1796552226,
+    "ONSEMIUSDT": 1796552230
   },
   "last_trade_report_ts": 1796500323,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796131529,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796131944,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796131947,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796131967,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796131976,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796132425,
       "kind": "gap_result",
@@ -13738,6 +13668,51 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796509052,
+      "kind": "gap_result",
+      "symbol": "ARXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796509055,
+      "kind": "gap_result",
+      "symbol": "XALUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796509058,
+      "kind": "gap_result",
+      "symbol": "POLYMARKETUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796509060,
+      "kind": "gap_result",
+      "symbol": "ARXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796509063,
+      "kind": "gap_result",
+      "symbol": "NESUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
