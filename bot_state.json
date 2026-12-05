@@ -4,24 +4,30 @@
       "symbol": "CKBUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0010876,
-      "qty": 183891.1364,
-      "margin": 10.0,
+      "entry": 0.0010799733530168004,
+      "qty": 555569.2631,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.00106041,
+      "tp_price": 0.0010529740191913804,
       "tf": "1h",
       "opened_at": 1796454058,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.001078
+      ],
       "steps": [
         {
           "px": 0.0010876,
           "ts": 1796454058
+        },
+        {
+          "px": 0.0010762,
+          "ts": 1796454395
         }
       ],
       "entry_candle_ts": 1796454000,
-      "last_leg_candle_ts": 1796454000,
+      "last_leg_candle_ts": 1796454395,
       "dry_run": true,
       "order_id": "PAPER-CKBUSDT-1796454058"
     }
@@ -6563,15 +6569,6 @@
   ],
   "pending": [
     {
-      "symbol": "DJTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796137200,
-      "side": "SELL",
-      "upper": 4.434906753050248,
-      "open": 4.484,
-      "reported": false
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "5m",
       "candle_ts": 1796137800,
@@ -9537,6 +9534,15 @@
       "open": 0.7783,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CKBUSDT",
+      "tf": "1h",
+      "candle_ts": 1796454000,
+      "side": "SELL",
+      "upper": 0.0010687435829549335,
+      "open": 0.001085,
+      "reported": false
     }
   ],
   "paper_days": [
