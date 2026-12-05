@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "MERLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.026754932065424494,
-      "qty": 52326.8008,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.02608605876378888,
-      "tf": "15m",
-      "opened_at": 1796486545,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.02661,
-        0.02696
-      ],
-      "steps": [
-        {
-          "px": 0.02673,
-          "ts": 1796486545
-        },
-        {
-          "px": 0.02654,
-          "ts": 1796487045
-        },
-        {
-          "px": 0.02687,
-          "ts": 1796487627
-        }
-      ],
-      "entry_candle_ts": 1796486400,
-      "last_leg_candle_ts": 1796487627,
-      "dry_run": true,
-      "order_id": "PAPER-MERLUSDT-1796486545"
-    },
-    {
       "symbol": "CKBUSDT",
       "side": "SELL",
       "status": "open",
@@ -67,36 +31,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NESUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2216,
-      "qty": 902.5271,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.21605999999999997,
-      "tf": "1h",
-      "opened_at": 1795636869,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.2216,
-          "ts": 1795636869
-        }
-      ],
-      "entry_candle_ts": 1795636800,
-      "last_leg_candle_ts": 1795636800,
-      "dry_run": true,
-      "order_id": "PAPER-NESUSDT-1795636869",
-      "closed_at": 1795639715,
-      "close_px": 0.2307,
-      "pnl_usdt": -8.212996389891693,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BLURUSDT",
       "side": "SELL",
@@ -6617,6 +6551,47 @@
       "closed_at": 1796487110,
       "close_px": 0.0015115,
       "pnl_usdt": -14.154151317653724,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "MERLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.026754932065424494,
+      "qty": 52326.8008,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.02608605876378888,
+      "tf": "15m",
+      "opened_at": 1796486545,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.02661,
+        0.02696
+      ],
+      "steps": [
+        {
+          "px": 0.02673,
+          "ts": 1796486545
+        },
+        {
+          "px": 0.02654,
+          "ts": 1796487045
+        },
+        {
+          "px": 0.02687,
+          "ts": 1796487627
+        }
+      ],
+      "entry_candle_ts": 1796486400,
+      "last_leg_candle_ts": 1796487627,
+      "dry_run": true,
+      "order_id": "PAPER-MERLUSDT-1796486545",
+      "closed_at": 1796488524,
+      "close_px": 0.02789,
+      "pnl_usdt": -59.39447368133311,
       "close_reason": "STOP",
       "why": "STOP"
     }
