@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "CARVUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01988678653622334,
-      "qty": 70398.5029,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.019389616872817757,
-      "tf": "15m",
-      "opened_at": 1796548569,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01985,
-        0.02003
-      ],
-      "steps": [
-        {
-          "px": 0.01979,
-          "ts": 1796548569
-        },
-        {
-          "px": 0.01979,
-          "ts": 1796548627
-        },
-        {
-          "px": 0.01996,
-          "ts": 1796553612
-        }
-      ],
-      "entry_candle_ts": 1796548500,
-      "last_leg_candle_ts": 1796553612,
-      "dry_run": true,
-      "order_id": "PAPER-CARVUSDT-1796548569"
-    },
-    {
       "symbol": "RAYUSDT",
       "side": "SELL",
       "status": "open",
@@ -124,36 +88,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "LABUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03864,
-      "qty": 5175.9834,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.037674,
-      "tf": "1h",
-      "opened_at": 1795878054,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03864,
-          "ts": 1795878054
-        }
-      ],
-      "entry_candle_ts": 1795878000,
-      "last_leg_candle_ts": 1795878000,
-      "dry_run": true,
-      "order_id": "PAPER-LABUSDT-1795878054",
-      "closed_at": 1795879037,
-      "close_px": 0.04098,
-      "pnl_usdt": -12.111801242236034,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "PARTIUSDT",
       "side": "SELL",
@@ -6684,6 +6618,47 @@
       "pnl_usdt": 6.17577197149641,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CARVUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01988678653622334,
+      "qty": 70398.5029,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.019389616872817757,
+      "tf": "15m",
+      "opened_at": 1796548569,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.01985,
+        0.02003
+      ],
+      "steps": [
+        {
+          "px": 0.01979,
+          "ts": 1796548569
+        },
+        {
+          "px": 0.01979,
+          "ts": 1796548627
+        },
+        {
+          "px": 0.01996,
+          "ts": 1796553612
+        }
+      ],
+      "entry_candle_ts": 1796548500,
+      "last_leg_candle_ts": 1796553612,
+      "dry_run": true,
+      "order_id": "PAPER-CARVUSDT-1796548569",
+      "closed_at": 1796588805,
+      "close_px": 0.02066,
+      "pnl_usdt": -54.43307028591965,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9679,7 +9654,8 @@
       "side": "SELL",
       "upper": 0.0557179065431527,
       "open": 0.05639,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10118,15 +10094,6 @@
   "last_trade_report_ts": 1796588439,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796311152,
-      "kind": "gap_result",
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796312056,
       "kind": "gap_result",
@@ -13711,6 +13678,15 @@
     },
     {
       "ts": 1796588199,
+      "kind": "gap_result",
+      "symbol": "ERAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796589090,
       "kind": "gap_result",
       "symbol": "ERAUSDT",
       "tf": "15m",
