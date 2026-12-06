@@ -6774,16 +6774,6 @@
   ],
   "pending": [
     {
-      "symbol": "SSVUSDT",
-      "tf": "1h",
-      "candle_ts": 1796392800,
-      "side": "SELL",
-      "upper": 2.21879850010213,
-      "open": 2.242,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BUSDT",
       "tf": "1h",
       "candle_ts": 1796392800,
@@ -9720,7 +9710,8 @@
       "side": "SELL",
       "upper": 0.05366969741531079,
       "open": 0.05469,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9765,6 +9756,15 @@
       "side": "SELL",
       "upper": 0.16043020600567431,
       "open": 0.18559,
+      "reported": false
+    },
+    {
+      "symbol": "ERAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796588100,
+      "side": "SELL",
+      "upper": 0.0557179065431527,
+      "open": 0.05639,
       "reported": false
     }
   ],
@@ -10204,15 +10204,6 @@
   "last_trade_report_ts": 1796587533,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796311149,
-      "kind": "gap_result",
-      "symbol": "SNXXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796311152,
       "kind": "gap_result",
@@ -13799,6 +13790,15 @@
       "ts": 1796587523,
       "kind": "gap_result",
       "symbol": "XDPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796588199,
+      "kind": "gap_result",
+      "symbol": "ERAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
