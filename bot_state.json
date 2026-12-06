@@ -6724,16 +6724,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1796389800,
-      "side": "LONG",
-      "upper": 3650.8460784365056,
-      "open": 3623.24,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "15m",
       "candle_ts": 1796391000,
@@ -9707,7 +9697,8 @@
       "side": "SELL",
       "upper": 0.03124615476179003,
       "open": 0.03194,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9716,6 +9707,15 @@
       "side": "SELL",
       "upper": 0.010527635212236194,
       "open": 0.010874,
+      "reported": false
+    },
+    {
+      "symbol": "ERAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796582700,
+      "side": "SELL",
+      "upper": 0.04643227040464735,
+      "open": 0.0467,
       "reported": false
     }
   ],
@@ -10136,20 +10136,20 @@
     "METEORAUSDT": 1796597336,
     "LIGHT1USDT": 1796599018,
     "MONTRAUSDT": 1796601736,
-    "ZKSYNCUSDT": 1796601759
+    "ZKSYNCUSDT": 1796601759,
+    "1000WOJAKUSDT": 1796626014,
+    "AI1USDT": 1796626020,
+    "APEXUSDT": 1796626026,
+    "NEIRO1USDT": 1796626032,
+    "1000SATSUSDT": 1796626033,
+    "PIPEDOGUSDT": 1796626034,
+    "MEMECOINUSDT": 1796626035,
+    "CZUSDT": 1796626036,
+    "MANCERUSDT": 1796626037
   },
   "last_trade_report_ts": 1796582164,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796309358,
-      "kind": "gap_result",
-      "symbol": "SNXXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796309360,
       "kind": "gap_result",
@@ -13740,6 +13740,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796582848,
+      "kind": "gap_result",
+      "symbol": "CATIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
