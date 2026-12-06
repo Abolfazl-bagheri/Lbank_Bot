@@ -6651,16 +6651,6 @@
   ],
   "pending": [
     {
-      "symbol": "FHEUSDT",
-      "tf": "4h",
-      "candle_ts": 1796313600,
-      "side": "SELL",
-      "upper": 0.020537361998899457,
-      "open": 0.02176,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PANWUSDT",
       "tf": "4h",
       "candle_ts": 1796313600,
@@ -9575,7 +9565,8 @@
       "side": "SELL",
       "upper": 0.027182079189318697,
       "open": 0.0277,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9584,7 +9575,8 @@
       "side": "SELL",
       "upper": 0.0076005013409027105,
       "open": 0.007863,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9612,7 +9604,8 @@
       "side": "LONG",
       "upper": 0.02541671241643522,
       "open": 0.023742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BUSDT",
@@ -9621,7 +9614,8 @@
       "side": "SELL",
       "upper": 0.08958024008396684,
       "open": 0.0915,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "IDOLUSDT",
@@ -9630,7 +9624,8 @@
       "side": "LONG",
       "upper": 0.025454247065429703,
       "open": 0.023742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "JELLYJELLYUSDT",
@@ -9639,6 +9634,15 @@
       "side": "SELL",
       "upper": 0.038090855096310265,
       "open": 0.03849,
+      "reported": false
+    },
+    {
+      "symbol": "BUSDT",
+      "tf": "1h",
+      "candle_ts": 1796540400,
+      "side": "SELL",
+      "upper": 0.08745691145132549,
+      "open": 0.0923,
       "reported": false
     }
   ],
@@ -10077,51 +10081,6 @@
   "last_trade_report_ts": 1796540134,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796205844,
-      "kind": "gap_result",
-      "symbol": "STONKUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796206688,
-      "kind": "gap_result",
-      "symbol": "STONKUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796207578,
-      "kind": "gap_result",
-      "symbol": "CASHCATUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796208047,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796208049,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796208051,
       "kind": "gap_result",
@@ -13676,6 +13635,51 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796540618,
+      "kind": "gap_result",
+      "symbol": "NAORISUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796540620,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796540623,
+      "kind": "gap_result",
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796540626,
+      "kind": "gap_result",
+      "symbol": "BUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796540628,
+      "kind": "gap_result",
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
