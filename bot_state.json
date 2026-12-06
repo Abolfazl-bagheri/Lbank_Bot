@@ -26,39 +26,6 @@
       "order_id": "PAPER-NAORISUSDT-1796529693"
     },
     {
-      "symbol": "BUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.09195919819829336,
-      "qty": 15224.143199999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.08966021824333602,
-      "tf": "1h",
-      "opened_at": 1796538671,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0901,
-          "ts": 1796538671
-        },
-        {
-          "px": 0.09213,
-          "ts": 1796539556
-        },
-        {
-          "px": 0.09235,
-          "ts": 1796540500
-        }
-      ],
-      "entry_candle_ts": 1796538600,
-      "last_leg_candle_ts": 1796540400,
-      "dry_run": true,
-      "order_id": "PAPER-BUSDT-1796538671"
-    },
-    {
       "symbol": "ARIAUSDT",
       "side": "SELL",
       "status": "open",
@@ -91,40 +58,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.042186224675169935,
-      "qty": 14222.6522,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.041131569058290685,
-      "tf": "4h",
-      "opened_at": 1795678220,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04238,
-          "ts": 1795678220
-        },
-        {
-          "px": 0.04209,
-          "ts": 1795680069
-        }
-      ],
-      "entry_candle_ts": 1795678200,
-      "last_leg_candle_ts": 1795680000,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1795678220",
-      "closed_at": 1795704989,
-      "close_px": 0.04891,
-      "pnl_usdt": -95.62991772697161,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "STBLUSDT",
       "side": "SELL",
@@ -6653,6 +6586,44 @@
       "pnl_usdt": -9.638232545721536,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.09195919819829336,
+      "qty": 15224.143199999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.08966021824333602,
+      "tf": "1h",
+      "opened_at": 1796538671,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0901,
+          "ts": 1796538671
+        },
+        {
+          "px": 0.09213,
+          "ts": 1796539556
+        },
+        {
+          "px": 0.09235,
+          "ts": 1796540500
+        }
+      ],
+      "entry_candle_ts": 1796538600,
+      "last_leg_candle_ts": 1796540400,
+      "dry_run": true,
+      "order_id": "PAPER-BUSDT-1796538671",
+      "closed_at": 1796542810,
+      "close_px": 0.08963,
+      "pnl_usdt": 35.46004686316653,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
