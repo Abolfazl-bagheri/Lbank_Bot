@@ -6603,16 +6603,6 @@
   ],
   "pending": [
     {
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "candle_ts": 1796310000,
-      "side": "SELL",
-      "upper": 155.46807427973164,
-      "open": 156.01,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "SNDKUSDT",
       "tf": "1h",
       "candle_ts": 1796310000,
@@ -9585,7 +9575,8 @@
       "side": "SELL",
       "upper": 0.0034411809967256485,
       "open": 0.003476,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POWERUSDT",
@@ -9594,6 +9585,16 @@
       "side": "SELL",
       "upper": 0.07035704896831818,
       "open": 0.06995,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FHEUSDT",
+      "tf": "15m",
+      "candle_ts": 1796520600,
+      "side": "SELL",
+      "upper": 0.01942405718234027,
+      "open": 0.01966,
       "reported": false
     }
   ],
@@ -10032,24 +10033,6 @@
   "last_trade_report_ts": 1796520368,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796137559,
-      "kind": "gap_result",
-      "symbol": "CRMLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796137570,
-      "kind": "gap_result",
-      "symbol": "BOTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796137573,
       "kind": "gap_result",
@@ -13631,6 +13614,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796520724,
+      "kind": "gap_result",
+      "symbol": "XNYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796520730,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
