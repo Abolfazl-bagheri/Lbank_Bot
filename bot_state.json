@@ -37,42 +37,6 @@
       "order_id": "PAPER-CARVUSDT-1796548569"
     },
     {
-      "symbol": "XNYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.003609241099977139,
-      "qty": 387893.1778,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0035190100724777104,
-      "tf": "15m",
-      "opened_at": 1796551363,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.003611,
-        0.003634
-      ],
-      "steps": [
-        {
-          "px": 0.003589,
-          "ts": 1796551363
-        },
-        {
-          "px": 0.003598,
-          "ts": 1796553343
-        },
-        {
-          "px": 0.00362,
-          "ts": 1796559545
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796559545,
-      "dry_run": true,
-      "order_id": "PAPER-XNYUSDT-1796551363"
-    },
-    {
       "symbol": "RAYUSDT",
       "side": "SELL",
       "status": "open",
@@ -132,39 +96,34 @@
       "last_leg_candle_ts": 1796582449,
       "dry_run": true,
       "order_id": "PAPER-CATIUSDT-1796559368"
-    }
-  ],
-  "trade_history": [
+    },
     {
-      "symbol": "PORTALUSDT",
+      "symbol": "AVAAIUSDT",
       "side": "SELL",
-      "status": "closed",
-      "entry": 0.04387,
-      "qty": 4558.9241,
+      "status": "open",
+      "entry": 0.011348,
+      "qty": 17624.251,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.04277325,
+      "tp_price": 0.011064300000000001,
       "tf": "15m",
-      "opened_at": 1795833104,
+      "opened_at": 1796582730,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.04387,
-          "ts": 1795833104
+          "px": 0.011348,
+          "ts": 1796582730
         }
       ],
-      "entry_candle_ts": 1795833000,
-      "last_leg_candle_ts": 1795833000,
+      "entry_candle_ts": 1796582700,
+      "last_leg_candle_ts": 1796582700,
       "dry_run": true,
-      "order_id": "PAPER-PORTALUSDT-1795833104",
-      "closed_at": 1795833271,
-      "close_px": 0.03841,
-      "pnl_usdt": 24.891725552769543,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
+      "order_id": "PAPER-AVAAIUSDT-1796582730"
+    }
+  ],
+  "trade_history": [
     {
       "symbol": "CFGUSDT",
       "side": "SELL",
@@ -6693,6 +6652,47 @@
       "closed_at": 1796582163,
       "close_px": 0.010505,
       "pnl_usdt": -57.85468826705938,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "XNYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.003609241099977139,
+      "qty": 387893.1778,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0035190100724777104,
+      "tf": "15m",
+      "opened_at": 1796551363,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.003611,
+        0.003634
+      ],
+      "steps": [
+        {
+          "px": 0.003589,
+          "ts": 1796551363
+        },
+        {
+          "px": 0.003598,
+          "ts": 1796553343
+        },
+        {
+          "px": 0.00362,
+          "ts": 1796559545
+        }
+      ],
+      "entry_candle_ts": 1796551200,
+      "last_leg_candle_ts": 1796559545,
+      "dry_run": true,
+      "order_id": "PAPER-XNYUSDT-1796551363",
+      "closed_at": 1796582504,
+      "close_px": 0.003751,
+      "pnl_usdt": -54.98731022243498,
       "close_reason": "STOP",
       "why": "STOP"
     }
