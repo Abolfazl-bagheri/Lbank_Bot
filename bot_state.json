@@ -49,64 +49,9 @@
       "last_leg_candle_ts": 1796544000,
       "dry_run": true,
       "order_id": "PAPER-AVAAIUSDT-1796544069"
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.011467,
-      "qty": 17441.3534,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.011180325,
-      "tf": "15m",
-      "opened_at": 1796546743,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.011467,
-          "ts": 1796546743
-        }
-      ],
-      "entry_candle_ts": 1796546700,
-      "last_leg_candle_ts": 1796546700,
-      "dry_run": true,
-      "order_id": "PAPER-CLAUDIAUSDT-1796546743"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KNTQUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1736,
-      "qty": 1152.0737,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.16926,
-      "tf": "15m",
-      "opened_at": 1795712422,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1736,
-          "ts": 1795712422
-        }
-      ],
-      "entry_candle_ts": 1795712400,
-      "last_leg_candle_ts": 1795712400,
-      "dry_run": true,
-      "order_id": "PAPER-KNTQUSDT-1795712422",
-      "closed_at": 1795714582,
-      "close_px": 0.1681,
-      "pnl_usdt": 6.336405529953923,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AIOTUSDT",
       "side": "SELL",
@@ -6643,29 +6588,39 @@
       "pnl_usdt": -9.568983295524857,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.011467,
+      "qty": 17441.3534,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.011180325,
+      "tf": "15m",
+      "opened_at": 1796546743,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.011467,
+          "ts": 1796546743
+        }
+      ],
+      "entry_candle_ts": 1796546700,
+      "last_leg_candle_ts": 1796546700,
+      "dry_run": true,
+      "order_id": "PAPER-CLAUDIAUSDT-1796546743",
+      "closed_at": 1796546949,
+      "close_px": 0.011018,
+      "pnl_usdt": 7.8311676986134096,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1796314500,
-      "side": "SELL",
-      "upper": 4.833590475206441,
-      "open": 4.775,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796314500,
-      "side": "SELL",
-      "upper": 123.49261382622963,
-      "open": 123.26,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9638,6 +9593,24 @@
       "upper": 0.01109431704568239,
       "open": 0.010989,
       "reported": false
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796546700,
+      "side": "SELL",
+      "upper": 0.014918633032166879,
+      "open": 0.015148,
+      "reported": false
+    },
+    {
+      "symbol": "MONTRAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796546700,
+      "side": "SELL",
+      "upper": 0.024341565967731606,
+      "open": 0.02412,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10021,7 +9994,6 @@
     "AEHRUSDT": 1796354211,
     "UP2USDT": 1796357821,
     "XTENUSDT": 1796417221,
-    "AINBSCUSDT": 1796420822,
     "FWDIUSDT": 1796423520,
     "CYBERLEEKUSDT": 1796424392,
     "ANSEMUSDT": 1796429049,
@@ -10069,7 +10041,8 @@
     "KNTQUSDT": 1796573090,
     "APEXUSDT": 1796581865,
     "AI1USDT": 1796581909,
-    "HAJIMIUSDT": 1796587456
+    "HAJIMIUSDT": 1796587456,
+    "AINBSCUSDT": 1796590133
   },
   "last_trade_report_ts": 1796546184,
   "last_known_version": "2.10.0",
