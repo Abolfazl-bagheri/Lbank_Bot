@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "NAORISUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02768,
-      "qty": 7225.4335,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.026987999999999998,
-      "tf": "1h",
-      "opened_at": 1796529693,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02768,
-          "ts": 1796529693
-        }
-      ],
-      "entry_candle_ts": 1796529600,
-      "last_leg_candle_ts": 1796529600,
-      "dry_run": true,
-      "order_id": "PAPER-NAORISUSDT-1796529693"
-    },
-    {
       "symbol": "PROMUSDT",
       "side": "SELL",
       "status": "open",
@@ -102,42 +77,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STBLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02137,
-      "qty": 28076.7431,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.02083575,
-      "tf": "1h",
-      "opened_at": 1795708913,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.02142
-      ],
-      "steps": [
-        {
-          "px": 0.02137,
-          "ts": 1795708913
-        },
-        {
-          "px": 0.02137,
-          "ts": 1795709152
-        }
-      ],
-      "entry_candle_ts": 1795708800,
-      "last_leg_candle_ts": 1795709152,
-      "dry_run": true,
-      "order_id": "PAPER-STBLUSDT-1795708913",
-      "closed_at": 1795709500,
-      "close_px": 0.02082,
-      "pnl_usdt": 15.442208703790318,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6674,19 +6613,39 @@
       "pnl_usdt": 6.5164644714038245,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "NAORISUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02768,
+      "qty": 7225.4335,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.026987999999999998,
+      "tf": "1h",
+      "opened_at": 1796529693,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02768,
+          "ts": 1796529693
+        }
+      ],
+      "entry_candle_ts": 1796529600,
+      "last_leg_candle_ts": 1796529600,
+      "dry_run": true,
+      "order_id": "PAPER-NAORISUSDT-1796529693",
+      "closed_at": 1796545030,
+      "close_px": 0.02695,
+      "pnl_usdt": 5.274566473988425,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "4h",
-      "candle_ts": 1796313600,
-      "side": "SELL",
-      "upper": 4.8249108753175,
-      "open": 4.775,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9670,6 +9629,15 @@
       "side": "SELL",
       "upper": 0.07733723519244184,
       "open": 0.07821,
+      "reported": false
+    },
+    {
+      "symbol": "BSVUSDT",
+      "tf": "15m",
+      "candle_ts": 1796544900,
+      "side": "SELL",
+      "upper": 12.590151958236087,
+      "open": 12.75,
       "reported": false
     }
   ],
