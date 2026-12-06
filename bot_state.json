@@ -125,24 +125,28 @@
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 46.71,
-      "qty": 4.2817,
-      "margin": 10.0,
+      "entry": 46.80989350746618,
+      "qty": 12.817799999999998,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 45.54225,
-      "tf": "5m",
+      "tp_price": 45.639646169779525,
+      "tf": "15m",
       "opened_at": 1796598606,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 46.71,
           "ts": 1796598606
+        },
+        {
+          "px": 46.86,
+          "ts": 1796599011
         }
       ],
       "entry_candle_ts": 1796598600,
-      "last_leg_candle_ts": 1796598000,
+      "last_leg_candle_ts": 1796598900,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1796598606"
     }
@@ -6723,36 +6727,6 @@
   ],
   "pending": [
     {
-      "symbol": "FLOKIUSDT",
-      "tf": "15m",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 1.5162346704385668e-05,
-      "open": 1.342e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ANKRUSDT",
-      "tf": "15m",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 0.0028731552947411703,
-      "open": 0.002494,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RATSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 1.036276546949085e-05,
-      "open": 8.49e-06,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "HMSTRUSDT",
       "tf": "15m",
       "candle_ts": 1796425200,
@@ -9714,6 +9688,33 @@
       "side": "SELL",
       "upper": 46.63902475842493,
       "open": 46.69,
+      "reported": false
+    },
+    {
+      "symbol": "JCTUSDT",
+      "tf": "15m",
+      "candle_ts": 1796598900,
+      "side": "SELL",
+      "upper": 0.000874927675556742,
+      "open": 0.000891,
+      "reported": false
+    },
+    {
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "candle_ts": 1796598900,
+      "side": "LONG",
+      "upper": 7.08672780665185e-08,
+      "open": 6.97e-08,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1796598900,
+      "side": "SELL",
+      "upper": 3780.4060094486813,
+      "open": 3784.44,
       "reported": false
     }
   ],
