@@ -6603,16 +6603,6 @@
   ],
   "pending": [
     {
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "candle_ts": 1796310900,
-      "side": "SELL",
-      "upper": 156.37769625498453,
-      "open": 156.05,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "VKTXUSDT",
       "tf": "15m",
       "candle_ts": 1796310900,
@@ -9546,7 +9536,8 @@
       "side": "SELL",
       "upper": 0.005940963781461269,
       "open": 0.006039,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XNYUSDT",
@@ -9595,6 +9586,16 @@
       "side": "SELL",
       "upper": 0.0730650958915719,
       "open": 0.0744,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "MUSDT",
+      "tf": "1h",
+      "candle_ts": 1796522400,
+      "side": "SELL",
+      "upper": 0.5063833153227738,
+      "open": 0.5096,
       "reported": false
     }
   ],
@@ -10030,27 +10031,9 @@
     "HOTUSDT": 1796558763,
     "1000000BABYDOGEUSDT": 1796558773
   },
-  "last_trade_report_ts": 1796521279,
+  "last_trade_report_ts": 1796522623,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796198772,
-      "kind": "gap_result",
-      "symbol": "MYXUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796198775,
-      "kind": "gap_result",
-      "symbol": "VANAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796198777,
       "kind": "gap_result",
@@ -13628,6 +13611,24 @@
       "ts": 1796521662,
       "kind": "gap_result",
       "symbol": "FHEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796522618,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796522621,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
