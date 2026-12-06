@@ -6718,16 +6718,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1796391300,
-      "side": "SELL",
-      "upper": 44.65690288438856,
-      "open": 44.98,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1796391600,
@@ -9684,7 +9674,8 @@
       "side": "SELL",
       "upper": 0.011144092182594566,
       "open": 0.01162,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ERAUSDT",
@@ -9693,7 +9684,8 @@
       "side": "SELL",
       "upper": 0.04903190787746602,
       "open": 0.05055,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9711,6 +9703,15 @@
       "side": "SELL",
       "upper": 0.04939113350975462,
       "open": 0.05055,
+      "reported": false
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1796584500,
+      "side": "SELL",
+      "upper": 0.011703232846007883,
+      "open": 0.011875,
       "reported": false
     }
   ],
@@ -10144,24 +10145,6 @@
   "last_trade_report_ts": 1796584237,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796310453,
-      "kind": "gap_result",
-      "symbol": "MVLLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796310456,
-      "kind": "gap_result",
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796310459,
       "kind": "gap_result",
@@ -13737,6 +13720,24 @@
     },
     {
       "ts": 1796583842,
+      "kind": "gap_result",
+      "symbol": "ERAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796584610,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796584615,
       "kind": "gap_result",
       "symbol": "ERAUSDT",
       "tf": "15m",
