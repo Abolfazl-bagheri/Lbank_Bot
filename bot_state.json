@@ -87,41 +87,6 @@
       "order_id": "PAPER-ICNTUSDT-1796587274"
     },
     {
-      "symbol": "JCTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.000881843193898458,
-      "qty": 1587583.8354,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0008597971140509965,
-      "tf": "15m",
-      "opened_at": 1796598035,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.000882
-      ],
-      "steps": [
-        {
-          "px": 0.000856,
-          "ts": 1796598035
-        },
-        {
-          "px": 0.000879,
-          "ts": 1796598673
-        },
-        {
-          "px": 0.00089,
-          "ts": 1796598921
-        }
-      ],
-      "entry_candle_ts": 1796598000,
-      "last_leg_candle_ts": 1796598900,
-      "dry_run": true,
-      "order_id": "PAPER-JCTUSDT-1796598035"
-    },
-    {
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -152,47 +117,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ZCATUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.018157657863621002,
-      "qty": 77102.45509999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.017703716417030477,
-      "tf": "15m",
-      "opened_at": 1795894357,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01807,
-        0.01832
-      ],
-      "steps": [
-        {
-          "px": 0.01801,
-          "ts": 1795894357
-        },
-        {
-          "px": 0.01801,
-          "ts": 1795894472
-        },
-        {
-          "px": 0.01827,
-          "ts": 1795894526
-        }
-      ],
-      "entry_candle_ts": 1795894200,
-      "last_leg_candle_ts": 1795894526,
-      "dry_run": true,
-      "order_id": "PAPER-ZCATUSDT-1795894357",
-      "closed_at": 1795895436,
-      "close_px": 0.01715,
-      "pnl_usdt": 77.69289517762058,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EVAAUSDT",
       "side": "SELL",
@@ -6723,19 +6647,49 @@
       "pnl_usdt": -12.52865728979488,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "JCTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.000881843193898458,
+      "qty": 1587583.8354,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0008597971140509965,
+      "tf": "15m",
+      "opened_at": 1796598035,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.000882
+      ],
+      "steps": [
+        {
+          "px": 0.000856,
+          "ts": 1796598035
+        },
+        {
+          "px": 0.000879,
+          "ts": 1796598673
+        },
+        {
+          "px": 0.00089,
+          "ts": 1796598921
+        }
+      ],
+      "entry_candle_ts": 1796598000,
+      "last_leg_candle_ts": 1796598900,
+      "dry_run": true,
+      "order_id": "PAPER-JCTUSDT-1796598035",
+      "closed_at": 1796599129,
+      "close_px": 0.000939,
+      "pnl_usdt": -90.7412214505028,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "HMSTRUSDT",
-      "tf": "15m",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 0.00010609564785314025,
-      "open": 8.76e-05,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "PEPEUSDT",
       "tf": "1h",
@@ -9600,7 +9554,8 @@
       "side": "SELL",
       "upper": 0.0008409168861626963,
       "open": 0.000856,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MOGUSDT",
@@ -9609,7 +9564,8 @@
       "side": "LONG",
       "upper": 7.08720023654609e-08,
       "open": 6.97e-08,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9688,7 +9644,8 @@
       "side": "SELL",
       "upper": 46.63902475842493,
       "open": 46.69,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "JCTUSDT",
@@ -9715,6 +9672,15 @@
       "side": "SELL",
       "upper": 3780.4060094486813,
       "open": 3784.44,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1796598900,
+      "side": "SELL",
+      "upper": 46.75571394439694,
+      "open": 46.83,
       "reported": false
     }
   ],
@@ -10153,33 +10119,6 @@
   "last_trade_report_ts": 1796598231,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796315604,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796315624,
-      "kind": "gap_result",
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796316073,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796316498,
       "kind": "gap_result",
@@ -13748,6 +13687,33 @@
       "ts": 1796598649,
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796599030,
+      "kind": "gap_result",
+      "symbol": "JCTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796599033,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796599035,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
       "tf": "5m",
       "gap": 0.0,
       "filled": true,
