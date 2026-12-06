@@ -62,37 +62,6 @@
       "order_id": "PAPER-CARVUSDT-1796548569"
     },
     {
-      "symbol": "BSVUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 13.593134964057464,
-      "qty": 44.1399,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 13.253306589956027,
-      "tf": "1h",
-      "opened_at": 1796551303,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        13.68
-      ],
-      "steps": [
-        {
-          "px": 13.52,
-          "ts": 1796551303
-        },
-        {
-          "px": 13.63,
-          "ts": 1796551562
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796551562,
-      "dry_run": true,
-      "order_id": "PAPER-BSVUSDT-1796551303"
-    },
-    {
       "symbol": "XNYUSDT",
       "side": "SELL",
       "status": "open",
@@ -197,39 +166,34 @@
       "last_leg_candle_ts": 1796558400,
       "dry_run": true,
       "order_id": "PAPER-RAYUSDT-1796558505"
-    }
-  ],
-  "trade_history": [
+    },
     {
-      "symbol": "BIGTIMEUSDT",
+      "symbol": "CATIUSDT",
       "side": "SELL",
-      "status": "closed",
-      "entry": 0.007064,
-      "qty": 28312.5708,
+      "status": "open",
+      "entry": 0.03184,
+      "qty": 6281.407,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.0068874,
-      "tf": "1h",
-      "opened_at": 1795748453,
+      "tp_price": 0.031044,
+      "tf": "15m",
+      "opened_at": 1796559368,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.007064,
-          "ts": 1795748453
+          "px": 0.03184,
+          "ts": 1796559368
         }
       ],
-      "entry_candle_ts": 1795748400,
-      "last_leg_candle_ts": 1795748400,
+      "entry_candle_ts": 1796559300,
+      "last_leg_candle_ts": 1796559300,
       "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1795748453",
-      "closed_at": 1795748746,
-      "close_px": 0.006844,
-      "pnl_usdt": 6.228765571913922,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
+      "order_id": "PAPER-CATIUSDT-1796559368"
+    }
+  ],
+  "trade_history": [
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6762,6 +6726,42 @@
       "closed_at": 1796558781,
       "close_px": 0.053503,
       "pnl_usdt": 35.70375592895899,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BSVUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 13.593134964057464,
+      "qty": 44.1399,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 13.253306589956027,
+      "tf": "1h",
+      "opened_at": 1796551303,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        13.68
+      ],
+      "steps": [
+        {
+          "px": 13.52,
+          "ts": 1796551303
+        },
+        {
+          "px": 13.63,
+          "ts": 1796551562
+        }
+      ],
+      "entry_candle_ts": 1796551200,
+      "last_leg_candle_ts": 1796551562,
+      "dry_run": true,
+      "order_id": "PAPER-BSVUSDT-1796551303",
+      "closed_at": 1796559105,
+      "close_px": 13.25,
+      "pnl_usdt": 15.145952642923241,
       "close_reason": "TP50",
       "why": "TP50"
     }
