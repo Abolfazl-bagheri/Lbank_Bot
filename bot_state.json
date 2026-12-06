@@ -104,24 +104,30 @@
       "symbol": "CARVUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.01979,
-      "qty": 10106.1142,
-      "margin": 10.0,
+      "entry": 0.019789999999999995,
+      "qty": 30318.3426,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.019295249999999996,
       "tf": "15m",
       "opened_at": 1796548569,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01985
+      ],
       "steps": [
         {
           "px": 0.01979,
           "ts": 1796548569
+        },
+        {
+          "px": 0.01979,
+          "ts": 1796548627
         }
       ],
       "entry_candle_ts": 1796548500,
-      "last_leg_candle_ts": 1796548500,
+      "last_leg_candle_ts": 1796548627,
       "dry_run": true,
       "order_id": "PAPER-CARVUSDT-1796548569"
     }
@@ -6697,16 +6703,6 @@
   ],
   "pending": [
     {
-      "symbol": "AMDLUSDT",
-      "tf": "1h",
-      "candle_ts": 1796317200,
-      "side": "SELL",
-      "upper": 39.7265603059809,
-      "open": 40.09,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "NBISUSDT",
       "tf": "1h",
       "candle_ts": 1796317200,
@@ -9687,6 +9683,15 @@
       "side": "SELL",
       "upper": 12.674151733930888,
       "open": 12.91,
+      "reported": false
+    },
+    {
+      "symbol": "CARVUSDT",
+      "tf": "15m",
+      "candle_ts": 1796548500,
+      "side": "SELL",
+      "upper": 0.019457659451110908,
+      "open": 0.01961,
       "reported": false
     }
   ],
