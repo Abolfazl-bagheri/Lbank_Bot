@@ -9712,7 +9712,8 @@
       "side": "SELL",
       "upper": 1.1858942332072686,
       "open": 1.194,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ARBUSDT",
@@ -9721,7 +9722,8 @@
       "side": "SELL",
       "upper": 0.113420543732049,
       "open": 0.11319,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RAYUSDT",
@@ -9730,7 +9732,8 @@
       "side": "SELL",
       "upper": 1.188038269241382,
       "open": 1.2016,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10162,36 +10165,9 @@
     "METEORAUSDT": 1796597336,
     "LIGHT1USDT": 1796599018
   },
-  "last_trade_report_ts": 1796556381,
+  "last_trade_report_ts": 1796557708,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796306711,
-      "kind": "gap_result",
-      "symbol": "CKBUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796306714,
-      "kind": "gap_result",
-      "symbol": "ALGOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796306717,
-      "kind": "gap_result",
-      "symbol": "CSCOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796306722,
       "kind": "gap_result",
@@ -13758,6 +13734,33 @@
     },
     {
       "ts": 1796556729,
+      "kind": "gap_result",
+      "symbol": "RAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796557688,
+      "kind": "gap_result",
+      "symbol": "RAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796557699,
+      "kind": "gap_result",
+      "symbol": "ARBUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796557702,
       "kind": "gap_result",
       "symbol": "RAYUSDT",
       "tf": "15m",
