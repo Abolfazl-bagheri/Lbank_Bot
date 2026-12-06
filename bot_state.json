@@ -6647,16 +6647,6 @@
   ],
   "pending": [
     {
-      "symbol": "NAORISUSDT",
-      "tf": "4h",
-      "candle_ts": 1796313600,
-      "side": "SELL",
-      "upper": 0.032685668186909614,
-      "open": 0.03351,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CYPHUSDT",
       "tf": "4h",
       "candle_ts": 1796313600,
@@ -9628,7 +9618,8 @@
       "side": "SELL",
       "upper": 0.0857589390609888,
       "open": 0.0895,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "IDOLUSDT",
@@ -9637,6 +9628,15 @@
       "side": "LONG",
       "upper": 0.02541671241643522,
       "open": 0.023742,
+      "reported": false
+    },
+    {
+      "symbol": "BUSDT",
+      "tf": "15m",
+      "candle_ts": 1796539500,
+      "side": "SELL",
+      "upper": 0.08958024008396684,
+      "open": 0.0915,
       "reported": false
     }
   ],
@@ -10075,15 +10075,6 @@
   "last_trade_report_ts": 1796538983,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796203978,
-      "kind": "gap_result",
-      "symbol": "BLESSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796205844,
       "kind": "gap_result",
@@ -13674,6 +13665,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796539625,
+      "kind": "gap_result",
+      "symbol": "BUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
