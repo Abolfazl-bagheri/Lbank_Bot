@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "PROMUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 4.430920890319912,
-      "qty": 135.412,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 4.320147868061914,
-      "tf": "4h",
-      "opened_at": 1796544049,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        4.41
-      ],
-      "steps": [
-        {
-          "px": 4.492,
-          "ts": 1796544049
-        },
-        {
-          "px": 4.401,
-          "ts": 1796549710
-        }
-      ],
-      "entry_candle_ts": 1796544000,
-      "last_leg_candle_ts": 1796549710,
-      "dry_run": true,
-      "order_id": "PAPER-PROMUSDT-1796544049"
-    },
-    {
       "symbol": "AVAAIUSDT",
       "side": "SELL",
       "status": "open",
@@ -217,36 +186,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "GRVTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1352,
-      "qty": 1479.2899,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.13182,
-      "tf": "15m",
-      "opened_at": 1795740319,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1352,
-          "ts": 1795740319
-        }
-      ],
-      "entry_candle_ts": 1795740300,
-      "last_leg_candle_ts": 1795740300,
-      "dry_run": true,
-      "order_id": "PAPER-GRVTUSDT-1795740319",
-      "closed_at": 1795743312,
-      "close_px": 0.1312,
-      "pnl_usdt": 5.917159763313574,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BIGTIMEUSDT",
       "side": "SELL",
@@ -6761,6 +6700,42 @@
       "closed_at": 1796553313,
       "close_px": 0.02388,
       "pnl_usdt": 9.872611464968164,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 4.430920890319912,
+      "qty": 135.412,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 4.320147868061914,
+      "tf": "4h",
+      "opened_at": 1796544049,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        4.41
+      ],
+      "steps": [
+        {
+          "px": 4.492,
+          "ts": 1796544049
+        },
+        {
+          "px": 4.401,
+          "ts": 1796549710
+        }
+      ],
+      "entry_candle_ts": 1796544000,
+      "last_leg_candle_ts": 1796549710,
+      "dry_run": true,
+      "order_id": "PAPER-PROMUSDT-1796544049",
+      "closed_at": 1796553692,
+      "close_px": 4.312,
+      "pnl_usdt": 16.103319368176678,
       "close_reason": "TP50",
       "why": "TP50"
     }
