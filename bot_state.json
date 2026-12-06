@@ -6781,16 +6781,6 @@
   ],
   "pending": [
     {
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "candle_ts": 1796375700,
-      "side": "SELL",
-      "upper": 8.413,
-      "open": 8.413,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "BANUSDT",
       "tf": "15m",
       "candle_ts": 1796375700,
@@ -9759,7 +9749,8 @@
       "side": "SELL",
       "upper": 0.024601941909674505,
       "open": 0.02459,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9768,6 +9759,16 @@
       "side": "SELL",
       "upper": 44686.20940277803,
       "open": 44751.1,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "STONKUSDT",
+      "tf": "15m",
+      "candle_ts": 1796553000,
+      "side": "SELL",
+      "upper": 0.053134771141285946,
+      "open": 0.05429,
       "reported": false
     }
   ],
@@ -10205,24 +10206,6 @@
   "last_trade_report_ts": 1796552414,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796217048,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796217452,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796217455,
       "kind": "gap_result",
@@ -13800,6 +13783,24 @@
       "ts": 1796552250,
       "kind": "gap_result",
       "symbol": "XNYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796553128,
+      "kind": "gap_result",
+      "symbol": "MONTRAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796553131,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
