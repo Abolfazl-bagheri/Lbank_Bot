@@ -120,74 +120,9 @@
       "last_leg_candle_ts": 1796599133,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1796598606"
-    },
-    {
-      "symbol": "JCTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.000994,
-      "qty": 201207.2435,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0009691500000000001,
-      "tf": "15m",
-      "opened_at": 1796599823,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.000994,
-          "ts": 1796599823
-        }
-      ],
-      "entry_candle_ts": 1796599800,
-      "last_leg_candle_ts": 1796599800,
-      "dry_run": true,
-      "order_id": "PAPER-JCTUSDT-1796599823"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 2.5394072683634508,
-      "qty": 551.3098,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 2.4759220866543643,
-      "tf": "15m",
-      "opened_at": 1795887047,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        2.519
-      ],
-      "steps": [
-        {
-          "px": 2.4917,
-          "ts": 1795887047
-        },
-        {
-          "px": 2.5091,
-          "ts": 1795887340
-        },
-        {
-          "px": 2.5672,
-          "ts": 1795887938
-        }
-      ],
-      "entry_candle_ts": 1795887000,
-      "last_leg_candle_ts": 1795887900,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1795887047",
-      "closed_at": 1795903552,
-      "close_px": 2.6769,
-      "pnl_usdt": -75.80108424877469,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "GRVTUSDT",
       "side": "SELL",
@@ -6718,6 +6653,36 @@
       "pnl_usdt": -90.7412214505028,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "JCTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.000994,
+      "qty": 201207.2435,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0009691500000000001,
+      "tf": "15m",
+      "opened_at": 1796599823,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.000994,
+          "ts": 1796599823
+        }
+      ],
+      "entry_candle_ts": 1796599800,
+      "last_leg_candle_ts": 1796599800,
+      "dry_run": true,
+      "order_id": "PAPER-JCTUSDT-1796599823",
+      "closed_at": 1796600033,
+      "close_px": 0.000957,
+      "pnl_usdt": 7.444668008048318,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10146,7 +10111,8 @@
     "OROCHIUSDT": 1796636066,
     "CYBERLEEKUSDT": 1796636961,
     "SPACE1USDT": 1796638590,
-    "LIGHT1USDT": 1796643104
+    "LIGHT1USDT": 1796643104,
+    "METEORAUSDT": 1796643223
   },
   "last_trade_report_ts": 1796599136,
   "last_known_version": "2.10.0",
