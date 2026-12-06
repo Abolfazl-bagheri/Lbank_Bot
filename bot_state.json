@@ -6722,36 +6722,6 @@
   ],
   "pending": [
     {
-      "symbol": "MOGUSDT",
-      "tf": "1h",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 7.733675474492092e-08,
-      "open": 6.58e-08,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BONKUSDT",
-      "tf": "1h",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 2.1245974551871847e-06,
-      "open": 1.73e-06,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CHEEMSUSDT",
-      "tf": "1h",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 3.553015097295032e-07,
-      "open": 2.856e-07,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SHIBUSDT",
       "tf": "1h",
       "candle_ts": 1796425200,
@@ -9675,7 +9645,8 @@
       "side": "SELL",
       "upper": 0.000874927675556742,
       "open": 0.000891,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MOGUSDT",
@@ -9684,7 +9655,8 @@
       "side": "LONG",
       "upper": 7.08672780665185e-08,
       "open": 6.97e-08,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9693,7 +9665,8 @@
       "side": "SELL",
       "upper": 3780.4060094486813,
       "open": 3784.44,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9702,7 +9675,8 @@
       "side": "SELL",
       "upper": 46.75571394439694,
       "open": 46.83,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9713,6 +9687,33 @@
       "open": 46.99,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "JCTUSDT",
+      "tf": "15m",
+      "candle_ts": 1796599800,
+      "side": "SELL",
+      "upper": 0.0009504979201884021,
+      "open": 0.001005,
+      "reported": false
+    },
+    {
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "candle_ts": 1796599800,
+      "side": "LONG",
+      "upper": 7.085672424234178e-08,
+      "open": 6.97e-08,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1796599800,
+      "side": "SELL",
+      "upper": 46.83025689071606,
+      "open": 46.91,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10144,47 +10145,12 @@
     "STONKBROKERUSDT": 1796635083,
     "OROCHIUSDT": 1796636066,
     "CYBERLEEKUSDT": 1796636961,
-    "SPACE1USDT": 1796638590
+    "SPACE1USDT": 1796638590,
+    "LIGHT1USDT": 1796643104
   },
   "last_trade_report_ts": 1796599136,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796316501,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796317522,
-      "kind": "gap_result",
-      "symbol": "SNXXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796317533,
-      "kind": "gap_result",
-      "symbol": "ALLOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796317536,
-      "kind": "gap_result",
-      "symbol": "CYPHUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796317539,
       "kind": "gap_result",
@@ -13745,6 +13711,42 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796599916,
+      "kind": "gap_result",
+      "symbol": "JCTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796599919,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796599924,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796599927,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
