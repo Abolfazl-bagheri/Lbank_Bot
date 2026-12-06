@@ -6747,16 +6747,6 @@
       "tf": "5m",
       "candle_ts": 1796387100,
       "side": "SELL",
-      "upper": 45.63824437808813,
-      "open": 45.7,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1796387100,
-      "side": "SELL",
       "upper": 45.63041914863664,
       "open": 45.7,
       "reported": true,
@@ -9712,7 +9702,8 @@
       "side": "SELL",
       "upper": 0.007725225117151295,
       "open": 0.00803,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ESPORTSUSDT",
@@ -9721,7 +9712,8 @@
       "side": "SELL",
       "upper": 0.0077773486316469395,
       "open": 0.0079,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RAYUSDT",
@@ -9730,6 +9722,16 @@
       "side": "SELL",
       "upper": 1.1686512560913425,
       "open": 1.1839,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "RAYUSDT",
+      "tf": "15m",
+      "candle_ts": 1796556600,
+      "side": "SELL",
+      "upper": 1.1858942332072686,
+      "open": 1.194,
       "reported": false
     }
   ],
@@ -10165,33 +10167,6 @@
   "last_trade_report_ts": 1796556381,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796305720,
-      "kind": "gap_result",
-      "symbol": "RIVERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796306706,
-      "kind": "gap_result",
-      "symbol": "FHEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796306709,
-      "kind": "gap_result",
-      "symbol": "STRKUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796306711,
       "kind": "gap_result",
@@ -13764,6 +13739,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796556724,
+      "kind": "gap_result",
+      "symbol": "AZTECUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796556726,
+      "kind": "gap_result",
+      "symbol": "ESPORTSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796556729,
+      "kind": "gap_result",
+      "symbol": "RAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
