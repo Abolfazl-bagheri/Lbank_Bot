@@ -88,31 +88,6 @@
       "order_id": "PAPER-CARVUSDT-1796548569"
     },
     {
-      "symbol": "MONTRAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02473,
-      "qty": 8087.3433,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.024111749999999998,
-      "tf": "15m",
-      "opened_at": 1796551241,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02473,
-          "ts": 1796551241
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796551200,
-      "dry_run": true,
-      "order_id": "PAPER-MONTRAUSDT-1796551241"
-    },
-    {
       "symbol": "AKEUSDT",
       "side": "SELL",
       "status": "open",
@@ -226,42 +201,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NESUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2906944099029507,
-      "qty": 2064.0232,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.2834270496553769,
-      "tf": "15m",
-      "opened_at": 1795721565,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.2925
-      ],
-      "steps": [
-        {
-          "px": 0.2889,
-          "ts": 1795721565
-        },
-        {
-          "px": 0.2916,
-          "ts": 1795721777
-        }
-      ],
-      "entry_candle_ts": 1795721400,
-      "last_leg_candle_ts": 1795721777,
-      "dry_run": true,
-      "order_id": "PAPER-NESUSDT-1795721565",
-      "closed_at": 1795723536,
-      "close_px": 0.2819,
-      "pnl_usdt": 18.151865883943405,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "IDOLUSDT",
       "side": "SELL",
@@ -6786,6 +6725,36 @@
       "pnl_usdt": -7.822085889570576,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "MONTRAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02473,
+      "qty": 8087.3433,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.024111749999999998,
+      "tf": "15m",
+      "opened_at": 1796551241,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02473,
+          "ts": 1796551241
+        }
+      ],
+      "entry_candle_ts": 1796551200,
+      "last_leg_candle_ts": 1796551200,
+      "dry_run": true,
+      "order_id": "PAPER-MONTRAUSDT-1796551241",
+      "closed_at": 1796551812,
+      "close_px": 0.0239,
+      "pnl_usdt": 6.712494945410411,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
