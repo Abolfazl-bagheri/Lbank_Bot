@@ -6713,26 +6713,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "15m",
-      "candle_ts": 1796393700,
-      "side": "SELL",
-      "upper": 3725.64142171134,
-      "open": 3732.75,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796393700,
-      "side": "SELL",
-      "upper": 3705.0294597961806,
-      "open": 3712.46,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "1h",
       "candle_ts": 1796410800,
@@ -9696,7 +9676,8 @@
       "side": "SELL",
       "upper": 0.013766689857731865,
       "open": 0.014733,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "JASMYUSDT",
@@ -9704,6 +9685,24 @@
       "candle_ts": 1796594400,
       "side": "SELL",
       "upper": 0.0030674386357679865,
+      "open": 0.003069,
+      "reported": false
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "candle_ts": 1796594400,
+      "side": "SELL",
+      "upper": 0.015385373386361475,
+      "open": 0.016135,
+      "reported": false
+    },
+    {
+      "symbol": "JASMYUSDT",
+      "tf": "1h",
+      "candle_ts": 1796594400,
+      "side": "SELL",
+      "upper": 0.0030808832871217456,
       "open": 0.003069,
       "reported": false
     }
@@ -10146,15 +10145,6 @@
   "last_trade_report_ts": 1796594171,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796312970,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796312972,
       "kind": "gap_result",
@@ -13745,6 +13735,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796594598,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
