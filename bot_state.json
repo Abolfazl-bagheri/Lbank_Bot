@@ -6752,26 +6752,6 @@
   "pending": [
     {
       "symbol": "SSPCUSDT",
-      "tf": "1h",
-      "candle_ts": 1796374800,
-      "side": "SELL",
-      "upper": 8.543846507466542,
-      "open": 8.413,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796375700,
-      "side": "SELL",
-      "upper": 0.05876149449792694,
-      "open": 0.060356,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "SSPCUSDT",
       "tf": "15m",
       "candle_ts": 1796375700,
       "side": "SELL",
@@ -9664,7 +9644,8 @@
       "side": "SELL",
       "upper": 0.02428669121263249,
       "open": 0.02369,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AKEUSDT",
@@ -9673,7 +9654,8 @@
       "side": "SELL",
       "upper": 0.0005247701973915936,
       "open": 0.0005358,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XDPUSDT",
@@ -9709,7 +9691,8 @@
       "side": "SELL",
       "upper": 0.0886304129674032,
       "open": 0.0887,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XNYUSDT",
@@ -9718,7 +9701,8 @@
       "side": "SELL",
       "upper": 0.003523000019338374,
       "open": 0.003523,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CARVUSDT",
@@ -9736,6 +9720,24 @@
       "side": "SELL",
       "upper": 0.007440991415023037,
       "open": 0.00755,
+      "reported": false
+    },
+    {
+      "symbol": "MONTRAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796552100,
+      "side": "SELL",
+      "upper": 0.024601941909674505,
+      "open": 0.02459,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1796552100,
+      "side": "SELL",
+      "upper": 44686.20940277803,
+      "open": 44751.1,
       "reported": false
     }
   ],
@@ -10173,42 +10175,6 @@
   "last_trade_report_ts": 1796551487,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796214769,
-      "kind": "gap_result",
-      "symbol": "YPFUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796215654,
-      "kind": "gap_result",
-      "symbol": "YPFUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796216651,
-      "kind": "gap_result",
-      "symbol": "VISTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796216653,
-      "kind": "gap_result",
-      "symbol": "HUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796217048,
       "kind": "gap_result",
@@ -13769,6 +13735,42 @@
       "kind": "gap_result",
       "symbol": "BSVUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796552224,
+      "kind": "gap_result",
+      "symbol": "MONTRAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796552236,
+      "kind": "gap_result",
+      "symbol": "AKEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796552239,
+      "kind": "gap_result",
+      "symbol": "ELSAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796552250,
+      "kind": "gap_result",
+      "symbol": "XNYUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
