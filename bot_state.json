@@ -167,23 +167,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.09,
-      "qty": 2222.2222,
-      "margin": 10.0,
+      "qty": 6666.6666000000005,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.08775,
       "tf": "15m",
       "opened_at": 1796551343,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.09023
+      ],
       "steps": [
         {
           "px": 0.09,
           "ts": 1796551343
+        },
+        {
+          "px": 0.09,
+          "ts": 1796551483
         }
       ],
       "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796551200,
+      "last_leg_candle_ts": 1796551483,
       "dry_run": true,
       "order_id": "PAPER-ELSAUSDT-1796551343"
     },
@@ -6779,36 +6785,6 @@
   "pending": [
     {
       "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "candle_ts": 1796373900,
-      "side": "SELL",
-      "upper": 8.413,
-      "open": 8.413,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "candle_ts": 1796374800,
-      "side": "SELL",
-      "upper": 8.413,
-      "open": 8.413,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RAREUSDT",
-      "tf": "1h",
-      "candle_ts": 1796374800,
-      "side": "SELL",
-      "upper": 0.011660149762401303,
-      "open": 0.01192,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SSPCUSDT",
       "tf": "1h",
       "candle_ts": 1796374800,
       "side": "SELL",
@@ -9681,7 +9657,8 @@
       "side": "SELL",
       "upper": 0.014452402007474453,
       "open": 0.014629,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XDPUSDT",
@@ -9690,7 +9667,8 @@
       "side": "SELL",
       "upper": 0.012219223285238511,
       "open": 0.012374,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BSVUSDT",
@@ -9699,7 +9677,8 @@
       "side": "SELL",
       "upper": 12.674151733930888,
       "open": 12.91,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CARVUSDT",
@@ -9763,6 +9742,33 @@
       "side": "SELL",
       "upper": 0.0886304129674032,
       "open": 0.0887,
+      "reported": false
+    },
+    {
+      "symbol": "XNYUSDT",
+      "tf": "15m",
+      "candle_ts": 1796551200,
+      "side": "SELL",
+      "upper": 0.003523000019338374,
+      "open": 0.003523,
+      "reported": false
+    },
+    {
+      "symbol": "CARVUSDT",
+      "tf": "1h",
+      "candle_ts": 1796551200,
+      "side": "SELL",
+      "upper": 0.019830415665815608,
+      "open": 0.01987,
+      "reported": false
+    },
+    {
+      "symbol": "WOOUSDT",
+      "tf": "1h",
+      "candle_ts": 1796551200,
+      "side": "SELL",
+      "upper": 0.007440991415023037,
+      "open": 0.00755,
       "reported": false
     }
   ],
@@ -10200,33 +10206,6 @@
   "last_trade_report_ts": 1796550053,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796213199,
-      "kind": "gap_result",
-      "symbol": "YPFUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796213891,
-      "kind": "gap_result",
-      "symbol": "YPFUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796213893,
-      "kind": "gap_result",
-      "symbol": "VISTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796214769,
       "kind": "gap_result",
@@ -13796,6 +13775,33 @@
       "kind": "gap_result",
       "symbol": "CARVUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796551467,
+      "kind": "gap_result",
+      "symbol": "BLESSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796551472,
+      "kind": "gap_result",
+      "symbol": "XDPUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796551477,
+      "kind": "gap_result",
+      "symbol": "BSVUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
