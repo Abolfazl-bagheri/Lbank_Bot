@@ -9566,7 +9566,8 @@
       "side": "SELL",
       "upper": 0.03057222848556498,
       "open": 0.0309,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9937,7 +9938,6 @@
     "METEORAUSDT": 1796159966,
     "SIMOUSDT": 1796160009,
     "RIOTUSDT": 1796161625,
-    "B3USDT": 1796178846,
     "FLYUSDT": 1796240836,
     "ACEUSDT": 1796241796,
     "OROCHIUSDT": 1796243492,
@@ -10005,15 +10005,6 @@
   "last_trade_report_ts": 1796517612,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796136501,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796137540,
       "kind": "gap_result",
@@ -13604,6 +13595,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796518037,
+      "kind": "gap_result",
+      "symbol": "ZETAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
