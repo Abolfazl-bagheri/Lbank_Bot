@@ -9628,7 +9628,8 @@
       "side": "SELL",
       "upper": 12.590151958236087,
       "open": 12.75,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLESSUSDT",
@@ -9637,7 +9638,8 @@
       "side": "SELL",
       "upper": 0.014309316289196055,
       "open": 0.014381,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10074,24 +10076,6 @@
   "last_trade_report_ts": 1796545284,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796212123,
-      "kind": "gap_result",
-      "symbol": "YPFUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796213182,
-      "kind": "gap_result",
-      "symbol": "DCTYUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796213184,
       "kind": "gap_result",
@@ -13673,6 +13657,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796545921,
+      "kind": "gap_result",
+      "symbol": "BSVUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796545923,
+      "kind": "gap_result",
+      "symbol": "BLESSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
