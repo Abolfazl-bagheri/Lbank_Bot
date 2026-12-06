@@ -9692,7 +9692,8 @@
       "side": "SELL",
       "upper": 0.019457659451110908,
       "open": 0.01961,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10123,20 +10124,12 @@
     "APEXUSDT": 1796581865,
     "AI1USDT": 1796581909,
     "HAJIMIUSDT": 1796587456,
-    "AINBSCUSDT": 1796590133
+    "AINBSCUSDT": 1796590133,
+    "CYBERLEEKUSDT": 1796592827
   },
   "last_trade_report_ts": 1796549143,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796213196,
-      "kind": "gap_result",
-      "symbol": "BLESSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796213199,
       "kind": "gap_result",
@@ -13727,6 +13720,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796549526,
+      "kind": "gap_result",
+      "symbol": "CARVUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
