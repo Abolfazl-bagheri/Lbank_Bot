@@ -93,42 +93,6 @@
       "order_id": "PAPER-BSVUSDT-1796551303"
     },
     {
-      "symbol": "ELSAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.08887527036476373,
-      "qty": 15752.4133,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.08665338860564463,
-      "tf": "15m",
-      "opened_at": 1796551343,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.09023,
-        0.08838
-      ],
-      "steps": [
-        {
-          "px": 0.09,
-          "ts": 1796551343
-        },
-        {
-          "px": 0.09,
-          "ts": 1796551483
-        },
-        {
-          "px": 0.08805,
-          "ts": 1796552370
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796552370,
-      "dry_run": true,
-      "order_id": "PAPER-ELSAUSDT-1796551343"
-    },
-    {
       "symbol": "XNYUSDT",
       "side": "SELL",
       "status": "open",
@@ -217,36 +181,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08369,
-      "qty": 2389.7718,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.08159775,
-      "tf": "15m",
-      "opened_at": 1795747515,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08369,
-          "ts": 1795747515
-        }
-      ],
-      "entry_candle_ts": 1795747500,
-      "last_leg_candle_ts": 1795747500,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1795747515",
-      "closed_at": 1795747713,
-      "close_px": 0.08138,
-      "pnl_usdt": 5.520372804397197,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "IDOLUSDT",
       "side": "SELL",
@@ -6759,6 +6693,47 @@
       "pnl_usdt": 16.791979949874676,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.08887527036476373,
+      "qty": 15752.4133,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.08665338860564463,
+      "tf": "15m",
+      "opened_at": 1796551343,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.09023,
+        0.08838
+      ],
+      "steps": [
+        {
+          "px": 0.09,
+          "ts": 1796551343
+        },
+        {
+          "px": 0.09,
+          "ts": 1796551483
+        },
+        {
+          "px": 0.08805,
+          "ts": 1796552370
+        }
+      ],
+      "entry_candle_ts": 1796551200,
+      "last_leg_candle_ts": 1796552370,
+      "dry_run": true,
+      "order_id": "PAPER-ELSAUSDT-1796551343",
+      "closed_at": 1796556312,
+      "close_px": 0.09237,
+      "pnl_usdt": -55.05042594245145,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
