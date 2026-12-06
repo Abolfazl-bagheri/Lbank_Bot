@@ -6688,16 +6688,6 @@
   ],
   "pending": [
     {
-      "symbol": "BUSDT",
-      "tf": "1h",
-      "candle_ts": 1796392800,
-      "side": "SELL",
-      "upper": 0.0952220546352819,
-      "open": 0.0965,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "15m",
       "candle_ts": 1796393700,
@@ -9634,7 +9624,8 @@
       "side": "SELL",
       "upper": 0.012406577848084436,
       "open": 0.01285,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9652,7 +9643,8 @@
       "side": "SELL",
       "upper": 0.0524336364871733,
       "open": 0.05469,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ICNTUSDT",
@@ -9681,6 +9673,15 @@
       "open": 0.05639,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "candle_ts": 1796590800,
+      "side": "SELL",
+      "upper": 0.013766689857731865,
+      "open": 0.014733,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10114,29 +10115,12 @@
     "LONGXIAUSDT": 1796630675,
     "1000000BABYDOGEUSDT": 1796630695,
     "HOTUSDT": 1796630703,
-    "ARROWUSDT": 1796633265
+    "ARROWUSDT": 1796633265,
+    "AINBSCUSDT": 1796634177
   },
   "last_trade_report_ts": 1796590297,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796312056,
-      "kind": "gap_result",
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796312059,
-      "kind": "gap_result",
-      "symbol": "VKTXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796312970,
       "kind": "gap_result",
@@ -13718,6 +13702,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796590988,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796590994,
+      "kind": "gap_result",
+      "symbol": "ERAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
