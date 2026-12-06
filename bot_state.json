@@ -98,52 +98,33 @@
       "order_id": "PAPER-CATIUSDT-1796559368"
     },
     {
-      "symbol": "XDPUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01357,
-      "qty": 14738.3935,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01323075,
-      "tf": "15m",
-      "opened_at": 1796586319,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01357,
-          "ts": 1796586319
-        }
-      ],
-      "entry_candle_ts": 1796586300,
-      "last_leg_candle_ts": 1796586300,
-      "dry_run": true,
-      "order_id": "PAPER-XDPUSDT-1796586319"
-    },
-    {
       "symbol": "ERAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.05501,
-      "qty": 3635.7026,
-      "margin": 10.0,
+      "entry": 0.055540760416236894,
+      "qty": 10802.8769,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.05363475,
+      "tp_price": 0.05415224140583097,
       "tf": "15m",
       "opened_at": 1796587213,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.05603
+      ],
       "steps": [
         {
           "px": 0.05501,
           "ts": 1796587213
+        },
+        {
+          "px": 0.05581,
+          "ts": 1796587545
         }
       ],
       "entry_candle_ts": 1796587200,
-      "last_leg_candle_ts": 1796587200,
+      "last_leg_candle_ts": 1796587545,
       "dry_run": true,
       "order_id": "PAPER-ERAUSDT-1796587213"
     },
@@ -224,36 +205,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KAVAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02914,
-      "qty": 6863.418,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0284115,
-      "tf": "4h",
-      "opened_at": 1795853060,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02914,
-          "ts": 1795853060
-        }
-      ],
-      "entry_candle_ts": 1795852800,
-      "last_leg_candle_ts": 1795852800,
-      "dry_run": true,
-      "order_id": "PAPER-KAVAUSDT-1795853060",
-      "closed_at": 1795853407,
-      "close_px": 0.02826,
-      "pnl_usdt": 6.039807824296492,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "TAGUSDT",
       "side": "SELL",
@@ -6789,19 +6740,39 @@
       "pnl_usdt": 9.272445820433418,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "XDPUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01357,
+      "qty": 14738.3935,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.01323075,
+      "tf": "15m",
+      "opened_at": 1796586319,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01357,
+          "ts": 1796586319
+        }
+      ],
+      "entry_candle_ts": 1796586300,
+      "last_leg_candle_ts": 1796586300,
+      "dry_run": true,
+      "order_id": "PAPER-XDPUSDT-1796586319",
+      "closed_at": 1796587545,
+      "close_px": 0.01314,
+      "pnl_usdt": 6.337509211495944,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "BUSDT",
-      "tf": "15m",
-      "candle_ts": 1796392800,
-      "side": "SELL",
-      "upper": 0.09543731193093773,
-      "open": 0.0965,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "SSVUSDT",
       "tf": "1h",
@@ -9679,7 +9650,8 @@
       "side": "SELL",
       "upper": 0.011509268386912996,
       "open": 0.01162,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ERAUSDT",
@@ -9688,7 +9660,8 @@
       "side": "SELL",
       "upper": 0.04939113350975462,
       "open": 0.05055,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVAAIUSDT",
@@ -9737,7 +9710,8 @@
       "side": "SELL",
       "upper": 0.01336636204117039,
       "open": 0.013635,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ERAUSDT",
@@ -9782,6 +9756,15 @@
       "side": "SELL",
       "upper": 0.25759270540622936,
       "open": 0.2618,
+      "reported": false
+    },
+    {
+      "symbol": "POWERUSDT",
+      "tf": "4h",
+      "candle_ts": 1796587200,
+      "side": "SELL",
+      "upper": 0.16043020600567431,
+      "open": 0.18559,
       "reported": false
     }
   ],
@@ -10209,38 +10192,18 @@
     "PIPEDOGUSDT": 1796626034,
     "MEMECOINUSDT": 1796626035,
     "CZUSDT": 1796626036,
-    "MANCERUSDT": 1796626037
+    "MANCERUSDT": 1796626037,
+    "XVGUSDT": 1796630608,
+    "WOTAMALAILEUSDT": 1796630626,
+    "NIULAIUSDT": 1796630656,
+    "CHRUSDT": 1796630669,
+    "LONGXIAUSDT": 1796630675,
+    "1000000BABYDOGEUSDT": 1796630695,
+    "HOTUSDT": 1796630703
   },
-  "last_trade_report_ts": 1796586415,
+  "last_trade_report_ts": 1796587533,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796310470,
-      "kind": "gap_result",
-      "symbol": "CYPHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796310472,
-      "kind": "gap_result",
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796310475,
-      "kind": "gap_result",
-      "symbol": "ZECUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796311149,
       "kind": "gap_result",
@@ -13809,6 +13772,33 @@
       "ts": 1796586411,
       "kind": "gap_result",
       "symbol": "SWARMSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796587518,
+      "kind": "gap_result",
+      "symbol": "AVAAIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796587520,
+      "kind": "gap_result",
+      "symbol": "ERAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796587523,
+      "kind": "gap_result",
+      "symbol": "XDPUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
