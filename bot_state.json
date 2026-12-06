@@ -6651,26 +6651,6 @@
   ],
   "pending": [
     {
-      "symbol": "SHIBUSDT",
-      "tf": "1h",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 3.631812073189578e-06,
-      "open": 2.967e-06,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FLOKIUSDT",
-      "tf": "1h",
-      "candle_ts": 1796425200,
-      "side": "LONG",
-      "upper": 1.5877107965960947e-05,
-      "open": 1.342e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "RATSUSDT",
       "tf": "1h",
       "candle_ts": 1796425200,
@@ -9624,7 +9604,8 @@
       "side": "SELL",
       "upper": 0.0009504979201884021,
       "open": 0.001005,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MOGUSDT",
@@ -9633,7 +9614,8 @@
       "side": "LONG",
       "upper": 7.085672424234178e-08,
       "open": 6.97e-08,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9642,6 +9624,25 @@
       "side": "SELL",
       "upper": 46.83025689071606,
       "open": 46.91,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "AVAAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1796600700,
+      "side": "LONG",
+      "upper": 0.019105495827774238,
+      "open": 0.008869,
+      "reported": false
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796600700,
+      "side": "LONG",
+      "upper": 0.00873604309646618,
+      "open": 0.006659,
       "reported": false
     }
   ],
@@ -10081,33 +10082,6 @@
   "last_trade_report_ts": 1796600037,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796317539,
-      "kind": "gap_result",
-      "symbol": "FHEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796319185,
-      "kind": "gap_result",
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796321089,
-      "kind": "gap_result",
-      "symbol": "AMDLUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796321092,
       "kind": "gap_result",
@@ -13674,6 +13648,33 @@
     },
     {
       "ts": 1796599927,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796600841,
+      "kind": "gap_result",
+      "symbol": "JCTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796600843,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796600847,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "15m",
