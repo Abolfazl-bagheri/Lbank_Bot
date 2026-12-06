@@ -54,24 +54,28 @@
       "symbol": "BUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0901,
-      "qty": 2219.7558,
-      "margin": 10.0,
+      "entry": 0.09144324533404363,
+      "qty": 6561.4469,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0878475,
+      "tp_price": 0.08915716420069254,
       "tf": "15m",
       "opened_at": 1796538671,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.0901,
           "ts": 1796538671
+        },
+        {
+          "px": 0.09213,
+          "ts": 1796539556
         }
       ],
       "entry_candle_ts": 1796538600,
-      "last_leg_candle_ts": 1796538600,
+      "last_leg_candle_ts": 1796539500,
       "dry_run": true,
       "order_id": "PAPER-BUSDT-1796538671"
     }
@@ -6643,16 +6647,6 @@
   ],
   "pending": [
     {
-      "symbol": "ALGOUSDT",
-      "tf": "4h",
-      "candle_ts": 1796313600,
-      "side": "SELL",
-      "upper": 0.10198936048186932,
-      "open": 0.10595,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "NAORISUSDT",
       "tf": "4h",
       "candle_ts": 1796313600,
@@ -9634,6 +9628,15 @@
       "side": "SELL",
       "upper": 0.0857589390609888,
       "open": 0.0895,
+      "reported": false
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "candle_ts": 1796539500,
+      "side": "LONG",
+      "upper": 0.02541671241643522,
+      "open": 0.023742,
       "reported": false
     }
   ],
