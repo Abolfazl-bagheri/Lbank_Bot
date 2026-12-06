@@ -98,37 +98,6 @@
       "order_id": "PAPER-CATIUSDT-1796559368"
     },
     {
-      "symbol": "ERAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.055540760416236894,
-      "qty": 10802.8769,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.05415224140583097,
-      "tf": "15m",
-      "opened_at": 1796587213,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.05603
-      ],
-      "steps": [
-        {
-          "px": 0.05501,
-          "ts": 1796587213
-        },
-        {
-          "px": 0.05581,
-          "ts": 1796587545
-        }
-      ],
-      "entry_candle_ts": 1796587200,
-      "last_leg_candle_ts": 1796587545,
-      "dry_run": true,
-      "order_id": "PAPER-ERAUSDT-1796587213"
-    },
-    {
       "symbol": "ICNTUSDT",
       "side": "SELL",
       "status": "open",
@@ -180,36 +149,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TAGUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0006788,
-      "qty": 294637.5958,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00066183,
-      "tf": "15m",
-      "opened_at": 1795854606,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0006788,
-          "ts": 1795854606
-        }
-      ],
-      "entry_candle_ts": 1795854600,
-      "last_leg_candle_ts": 1795854600,
-      "dry_run": true,
-      "order_id": "PAPER-TAGUSDT-1795854606",
-      "closed_at": 1795874744,
-      "close_px": 0.0005464,
-      "pnl_usdt": 39.01001767825573,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "LABUSDT",
       "side": "SELL",
@@ -6745,6 +6684,42 @@
       "pnl_usdt": -8.050979173142697,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ERAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.055540760416236894,
+      "qty": 10802.8769,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.05415224140583097,
+      "tf": "15m",
+      "opened_at": 1796587213,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.05603
+      ],
+      "steps": [
+        {
+          "px": 0.05501,
+          "ts": 1796587213
+        },
+        {
+          "px": 0.05581,
+          "ts": 1796587545
+        }
+      ],
+      "entry_candle_ts": 1796587200,
+      "last_leg_candle_ts": 1796587545,
+      "dry_run": true,
+      "order_id": "PAPER-ERAUSDT-1796587213",
+      "closed_at": 1796588709,
+      "close_px": 0.05362,
+      "pnl_usdt": 20.749738410229334,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
