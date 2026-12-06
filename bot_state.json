@@ -214,74 +214,9 @@
       "last_leg_candle_ts": 1796553900,
       "dry_run": true,
       "order_id": "PAPER-DCTYUSDT-1796554056"
-    },
-    {
-      "symbol": "AZTECUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.00798,
-      "qty": 25062.6566,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.007780499999999999,
-      "tf": "15m",
-      "opened_at": 1796555724,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00798,
-          "ts": 1796555724
-        }
-      ],
-      "entry_candle_ts": 1796555700,
-      "last_leg_candle_ts": 1796555700,
-      "dry_run": true,
-      "order_id": "PAPER-AZTECUSDT-1796555724"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SILVERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 42.079743192836816,
-      "qty": 33.2701,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 41.02774961301589,
-      "tf": "15m",
-      "opened_at": 1795741843,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        42.05
-      ],
-      "steps": [
-        {
-          "px": 41.96,
-          "ts": 1795741843
-        },
-        {
-          "px": 41.96,
-          "ts": 1795741907
-        },
-        {
-          "px": 42.17,
-          "ts": 1795744070
-        }
-      ],
-      "entry_candle_ts": 1795741800,
-      "last_leg_candle_ts": 1795743900,
-      "dry_run": true,
-      "order_id": "PAPER-SILVERUSDT-1795741843",
-      "closed_at": 1795746913,
-      "close_px": 43.74,
-      "pnl_usdt": -55.237017948915,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6794,6 +6729,36 @@
       "pnl_usdt": -10.95744680851064,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "AZTECUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.00798,
+      "qty": 25062.6566,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.007780499999999999,
+      "tf": "15m",
+      "opened_at": 1796555724,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00798,
+          "ts": 1796555724
+        }
+      ],
+      "entry_candle_ts": 1796555700,
+      "last_leg_candle_ts": 1796555700,
+      "dry_run": true,
+      "order_id": "PAPER-AZTECUSDT-1796555724",
+      "closed_at": 1796556010,
+      "close_px": 0.00731,
+      "pnl_usdt": 16.791979949874676,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
