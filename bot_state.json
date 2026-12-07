@@ -124,31 +124,6 @@
       "order_id": "PAPER-ELSAUSDT-1796616101"
     },
     {
-      "symbol": "LYNUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01724,
-      "qty": 11600.9281,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.016808999999999998,
-      "tf": "1h",
-      "opened_at": 1796619637,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01724,
-          "ts": 1796619637
-        }
-      ],
-      "entry_candle_ts": 1796619600,
-      "last_leg_candle_ts": 1796619600,
-      "dry_run": true,
-      "order_id": "PAPER-LYNUSDT-1796619637"
-    },
-    {
       "symbol": "CNPYUSDT",
       "side": "SELL",
       "status": "open",
@@ -225,42 +200,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CASHCATUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04490000000000001,
-      "qty": 13363.028999999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.04377750000000001,
-      "tf": "15m",
-      "opened_at": 1795943848,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.04497
-      ],
-      "steps": [
-        {
-          "px": 0.0449,
-          "ts": 1795943848
-        },
-        {
-          "px": 0.0449,
-          "ts": 1795943916
-        }
-      ],
-      "entry_candle_ts": 1795943700,
-      "last_leg_candle_ts": 1795943916,
-      "dry_run": true,
-      "order_id": "PAPER-CASHCATUSDT-1795943848",
-      "closed_at": 1795944828,
-      "close_px": 0.0437,
-      "pnl_usdt": 16.035634743875363,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "THEUSDT",
       "side": "SELL",
@@ -6786,6 +6725,36 @@
       "pnl_usdt": -24.008372922310294,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "LYNUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01724,
+      "qty": 11600.9281,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.016808999999999998,
+      "tf": "1h",
+      "opened_at": 1796619637,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01724,
+          "ts": 1796619637
+        }
+      ],
+      "entry_candle_ts": 1796619600,
+      "last_leg_candle_ts": 1796619600,
+      "dry_run": true,
+      "order_id": "PAPER-LYNUSDT-1796619637",
+      "closed_at": 1796619922,
+      "close_px": 0.01674,
+      "pnl_usdt": 5.800464037122936,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
