@@ -97,37 +97,6 @@
       "order_id": "PAPER-BLUAIUSDT-1796670178"
     },
     {
-      "symbol": "BBUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.004917997204976781,
-      "qty": 122000.88269999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004795047274852361,
-      "tf": "1h",
-      "opened_at": 1796677257,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00496
-      ],
-      "steps": [
-        {
-          "px": 0.004861,
-          "ts": 1796677257
-        },
-        {
-          "px": 0.004947,
-          "ts": 1796678472
-        }
-      ],
-      "entry_candle_ts": 1796677200,
-      "last_leg_candle_ts": 1796678472,
-      "dry_run": true,
-      "order_id": "PAPER-BBUSDT-1796677257"
-    },
-    {
       "symbol": "ZESTUSDT",
       "side": "SELL",
       "status": "open",
@@ -154,40 +123,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BTRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04209324420554221,
-      "qty": 14254.068800000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.041040913100403656,
-      "tf": "1h",
-      "opened_at": 1796012115,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04218,
-          "ts": 1796012115
-        },
-        {
-          "px": 0.04205,
-          "ts": 1796014853
-        }
-      ],
-      "entry_candle_ts": 1796012100,
-      "last_leg_candle_ts": 1796014800,
-      "dry_run": true,
-      "order_id": "PAPER-BTRUSDT-1796012115",
-      "closed_at": 1796019481,
-      "close_px": 0.04104,
-      "pnl_usdt": 15.013015395998412,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "INITUSDT",
       "side": "SELL",
@@ -6689,6 +6624,42 @@
       "pnl_usdt": 5.118829981718452,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BBUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.004917997204976781,
+      "qty": 122000.88269999999,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.004795047274852361,
+      "tf": "1h",
+      "opened_at": 1796677257,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00496
+      ],
+      "steps": [
+        {
+          "px": 0.004861,
+          "ts": 1796677257
+        },
+        {
+          "px": 0.004947,
+          "ts": 1796678472
+        }
+      ],
+      "entry_candle_ts": 1796677200,
+      "last_leg_candle_ts": 1796678472,
+      "dry_run": true,
+      "order_id": "PAPER-BBUSDT-1796677257",
+      "closed_at": 1796679158,
+      "close_px": 0.004681,
+      "pnl_usdt": 28.913868198658243,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9679,7 +9650,8 @@
       "side": "SELL",
       "upper": 0.016482407037251266,
       "open": 0.01666,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10117,15 +10089,6 @@
   "last_trade_report_ts": 1796678825,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796427216,
-      "kind": "gap_result",
-      "symbol": "ACTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796427219,
       "kind": "gap_result",
@@ -13713,6 +13676,15 @@
       "kind": "gap_result",
       "symbol": "BBUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796679156,
+      "kind": "gap_result",
+      "symbol": "LYNUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
