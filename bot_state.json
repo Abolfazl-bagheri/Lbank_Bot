@@ -107,17 +107,18 @@
       "symbol": "ELSAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.10043592092683339,
-      "qty": 5973.9583,
-      "margin": 30.0,
+      "entry": 0.10097323013621627,
+      "qty": 13865.061099999999,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.09792502290366255,
+      "tp_price": 0.09844889938281086,
       "tf": "1h",
       "opened_at": 1796616101,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.10096
+        0.10096,
+        0.10176
       ],
       "steps": [
         {
@@ -127,10 +128,14 @@
         {
           "px": 0.10063,
           "ts": 1796617289
+        },
+        {
+          "px": 0.10138,
+          "ts": 1796621169
         }
       ],
       "entry_candle_ts": 1796616000,
-      "last_leg_candle_ts": 1796617289,
+      "last_leg_candle_ts": 1796621169,
       "dry_run": true,
       "order_id": "PAPER-ELSAUSDT-1796616101"
     },
@@ -9715,7 +9720,8 @@
       "side": "LONG",
       "upper": 3744.3363520330204,
       "open": 3738.99,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9724,7 +9730,8 @@
       "side": "LONG",
       "upper": 3744.402497585382,
       "open": 3738.19,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9733,7 +9740,8 @@
       "side": "LONG",
       "upper": 3744.3965715003324,
       "open": 3738.19,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10172,33 +10180,6 @@
   "last_trade_report_ts": 1796620251,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796386083,
-      "kind": "gap_result",
-      "symbol": "SNDKUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796386086,
-      "kind": "gap_result",
-      "symbol": "SOMIUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796386088,
-      "kind": "gap_result",
-      "symbol": "CNPYUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796386091,
       "kind": "gap_result",
@@ -13765,6 +13746,33 @@
     },
     {
       "ts": 1796620820,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796621124,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796621134,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796621137,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
