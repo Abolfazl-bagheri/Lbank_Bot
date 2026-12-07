@@ -68,42 +68,6 @@
       "order_id": "PAPER-TOWNSUSDT-1796609780"
     },
     {
-      "symbol": "CKBUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0016105167652922,
-      "qty": 869286.2006999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.001570253846159895,
-      "tf": "15m",
-      "opened_at": 1796609802,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.001635,
-        0.001604
-      ],
-      "steps": [
-        {
-          "px": 0.0016038,
-          "ts": 1796609802
-        },
-        {
-          "px": 0.0016319,
-          "ts": 1796610019
-        },
-        {
-          "px": 0.0016017,
-          "ts": 1796610317
-        }
-      ],
-      "entry_candle_ts": 1796609700,
-      "last_leg_candle_ts": 1796610317,
-      "dry_run": true,
-      "order_id": "PAPER-CKBUSDT-1796609802"
-    },
-    {
       "symbol": "ZETAUSDT",
       "side": "SELL",
       "status": "open",
@@ -133,105 +97,9 @@
       "last_leg_candle_ts": 1796611293,
       "dry_run": true,
       "order_id": "PAPER-ZETAUSDT-1796609861"
-    },
-    {
-      "symbol": "LYNUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01521,
-      "qty": 13149.2439,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01482975,
-      "tf": "15m",
-      "opened_at": 1796613360,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01521,
-          "ts": 1796613360
-        }
-      ],
-      "entry_candle_ts": 1796613300,
-      "last_leg_candle_ts": 1796613300,
-      "dry_run": true,
-      "order_id": "PAPER-LYNUSDT-1796613360"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2944125953954628,
-      "qty": 4755.231400000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.2870522805105762,
-      "tf": "15m",
-      "opened_at": 1795932945,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.2915,
-        0.298
-      ],
-      "steps": [
-        {
-          "px": 0.2919,
-          "ts": 1795932945
-        },
-        {
-          "px": 0.2906,
-          "ts": 1795933211
-        },
-        {
-          "px": 0.297,
-          "ts": 1795934111
-        }
-      ],
-      "entry_candle_ts": 1795932900,
-      "last_leg_candle_ts": 1795934111,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1795932945",
-      "closed_at": 1795936841,
-      "close_px": 0.3069,
-      "pnl_usdt": -59.380497708901856,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
-    {
-      "symbol": "ACEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08554,
-      "qty": 2338.0874,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0834015,
-      "tf": "15m",
-      "opened_at": 1795936633,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08554,
-          "ts": 1795936633
-        }
-      ],
-      "entry_candle_ts": 1795936500,
-      "last_leg_candle_ts": 1795936500,
-      "dry_run": true,
-      "order_id": "PAPER-ACEUSDT-1795936633",
-      "closed_at": 1795937712,
-      "close_px": 0.0834,
-      "pnl_usdt": 5.003507131166712,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AKEUSDT",
       "side": "SELL",
@@ -6712,6 +6580,77 @@
       "pnl_usdt": 18.600504809481915,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CKBUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0016105167652922,
+      "qty": 869286.2006999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.001570253846159895,
+      "tf": "15m",
+      "opened_at": 1796609802,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.001635,
+        0.001604
+      ],
+      "steps": [
+        {
+          "px": 0.0016038,
+          "ts": 1796609802
+        },
+        {
+          "px": 0.0016319,
+          "ts": 1796610019
+        },
+        {
+          "px": 0.0016017,
+          "ts": 1796610317
+        }
+      ],
+      "entry_candle_ts": 1796609700,
+      "last_leg_candle_ts": 1796610317,
+      "dry_run": true,
+      "order_id": "PAPER-CKBUSDT-1796609802",
+      "closed_at": 1796613925,
+      "close_px": 0.0015616,
+      "pnl_usdt": 42.522669049430796,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "LYNUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01521,
+      "qty": 13149.2439,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.01482975,
+      "tf": "15m",
+      "opened_at": 1796613360,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01521,
+          "ts": 1796613360
+        }
+      ],
+      "entry_candle_ts": 1796613300,
+      "last_leg_candle_ts": 1796613300,
+      "dry_run": true,
+      "order_id": "PAPER-LYNUSDT-1796613360",
+      "closed_at": 1796613925,
+      "close_px": 0.01599,
+      "pnl_usdt": -10.256410256410273,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
