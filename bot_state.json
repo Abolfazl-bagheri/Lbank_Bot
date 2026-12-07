@@ -134,123 +134,32 @@
       "order_id": "PAPER-SILVERUSDT-1796623808"
     },
     {
-      "symbol": "SAPIENUSDT",
+      "symbol": "ASRUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03331,
-      "qty": 6004.2029,
+      "entry": 0.5775,
+      "qty": 346.3203,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.03247725,
-      "tf": "15m",
-      "opened_at": 1796628623,
+      "tp_price": 0.5630625,
+      "tf": "1h",
+      "opened_at": 1796662945,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.03331,
-          "ts": 1796628623
+          "px": 0.5775,
+          "ts": 1796662945
         }
       ],
-      "entry_candle_ts": 1796628600,
-      "last_leg_candle_ts": 1796628600,
+      "entry_candle_ts": 1796662800,
+      "last_leg_candle_ts": 1796662800,
       "dry_run": true,
-      "order_id": "PAPER-SAPIENUSDT-1796628623"
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03016608734204433,
-      "qty": 19889.8848,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.029411935158493222,
-      "tf": "15m",
-      "opened_at": 1796628761,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03033
-      ],
-      "steps": [
-        {
-          "px": 0.02998,
-          "ts": 1796628761
-        },
-        {
-          "px": 0.03026,
-          "ts": 1796628918
-        }
-      ],
-      "entry_candle_ts": 1796628600,
-      "last_leg_candle_ts": 1796628918,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1796628761"
+      "order_id": "PAPER-ASRUSDT-1796662945"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 6.3186,
-      "qty": 31.6526,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 6.160635,
-      "tf": "4h",
-      "opened_at": 1795982474,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 6.3186,
-          "ts": 1795982474
-        }
-      ],
-      "entry_candle_ts": 1795982400,
-      "last_leg_candle_ts": 1795982400,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1795982474",
-      "closed_at": 1795983694,
-      "close_px": 6.5805,
-      "pnl_usdt": -8.289811034089825,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 8.2094,
-      "qty": 24.3623,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 8.004165,
-      "tf": "15m",
-      "opened_at": 1795985110,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 8.2094,
-          "ts": 1795985110
-        }
-      ],
-      "entry_candle_ts": 1795985100,
-      "last_leg_candle_ts": 1795985100,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1795985110",
-      "closed_at": 1795985287,
-      "close_px": 7.4475,
-      "pnl_usdt": 18.561648841571873,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CLAUDIAUSDT",
       "side": "SELL",
@@ -6755,19 +6664,75 @@
       "pnl_usdt": -202.6624064783438,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SAPIENUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03331,
+      "qty": 6004.2029,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03247725,
+      "tf": "15m",
+      "opened_at": 1796628623,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03331,
+          "ts": 1796628623
+        }
+      ],
+      "entry_candle_ts": 1796628600,
+      "last_leg_candle_ts": 1796628600,
+      "dry_run": true,
+      "order_id": "PAPER-SAPIENUSDT-1796628623",
+      "closed_at": 1796662090,
+      "close_px": 0.02885,
+      "pnl_usdt": 26.7787451215851,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03016608734204433,
+      "qty": 19889.8848,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.029411935158493222,
+      "tf": "15m",
+      "opened_at": 1796628761,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03033
+      ],
+      "steps": [
+        {
+          "px": 0.02998,
+          "ts": 1796628761
+        },
+        {
+          "px": 0.03026,
+          "ts": 1796628918
+        }
+      ],
+      "entry_candle_ts": 1796628600,
+      "last_leg_candle_ts": 1796628918,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1796628761",
+      "closed_at": 1796662090,
+      "close_px": 0.03786,
+      "pnl_usdt": -153.0310358923914,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "CKBUSDT",
-      "tf": "15m",
-      "candle_ts": 1796480100,
-      "side": "SELL",
-      "upper": 0.0011498629999959211,
-      "open": 0.001168,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "LMTUSDT",
       "tf": "15m",
@@ -9746,6 +9711,15 @@
       "upper": 0.029953474183877303,
       "open": 0.03056,
       "reported": false
+    },
+    {
+      "symbol": "UVXYUSDT",
+      "tf": "1h",
+      "candle_ts": 1796662800,
+      "side": "SELL",
+      "upper": 21.108480594561936,
+      "open": 21.28,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10104,7 +10078,6 @@
     "KIMIUSDT": 1795955516,
     "HK1888USDT": 1795976331,
     "XZNUSDT": 1795982734,
-    "BARUSDT": 1795991477,
     "SPORTFUNUSDT": 1796025727,
     "GOATSEUSUSDT": 1796027474,
     "FRONGUSDT": 1796159960,
@@ -10173,9 +10146,10 @@
     "ATMUSDT": 1796705207,
     "FIGHT1USDT": 1796705208,
     "STONKBROKERUSDT": 1796705213,
-    "SAFE1USDT": 1796705245
+    "SAFE1USDT": 1796705245,
+    "METEORAUSDT": 1796705414
   },
-  "last_trade_report_ts": 1796628375,
+  "last_trade_report_ts": 1796662092,
   "last_known_version": "2.10.0",
   "lessons": [
     {
