@@ -6790,16 +6790,6 @@
   ],
   "pending": [
     {
-      "symbol": "MDTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796442300,
-      "side": "SELL",
-      "upper": 93.23000045590469,
-      "open": 93.23,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SSPCUSDT",
       "tf": "15m",
       "candle_ts": 1796443200,
@@ -9705,7 +9695,8 @@
       "side": "SELL",
       "upper": 0.09803934071542866,
       "open": 0.09965,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LYNUSDT",
@@ -9714,7 +9705,8 @@
       "side": "SELL",
       "upper": 0.015128633006431236,
       "open": 0.01571,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ELSAUSDT",
@@ -9732,7 +9724,8 @@
       "side": "SELL",
       "upper": 0.06541570359383453,
       "open": 0.0655,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ICNTUSDT",
@@ -9777,6 +9770,15 @@
       "side": "SELL",
       "upper": 0.001675906832305333,
       "open": 0.001699,
+      "reported": false
+    },
+    {
+      "symbol": "ANSEMUSDT",
+      "tf": "1h",
+      "candle_ts": 1796619600,
+      "side": "SELL",
+      "upper": 0.017920565609397508,
+      "open": 0.01801,
       "reported": false
     }
   ],
@@ -10210,38 +10212,12 @@
     "ARCSOLUSDT": 1796645032,
     "MONTRAUSDT": 1796645165,
     "XTENUSDT": 1796654799,
-    "ARGUSUSDT": 1796658404
+    "ARGUSUSDT": 1796658404,
+    "QUACKAIUSDT": 1796663009
   },
   "last_trade_report_ts": 1796619332,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796386067,
-      "kind": "gap_result",
-      "symbol": "CKBUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796386069,
-      "kind": "gap_result",
-      "symbol": "FHEUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796386072,
-      "kind": "gap_result",
-      "symbol": "PANWUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796386075,
       "kind": "gap_result",
@@ -13810,6 +13786,33 @@
       "ts": 1796616322,
       "kind": "gap_result",
       "symbol": "LYNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796619822,
+      "kind": "gap_result",
+      "symbol": "ELSAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796619826,
+      "kind": "gap_result",
+      "symbol": "LYNUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796619829,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
