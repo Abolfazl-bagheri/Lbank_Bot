@@ -6674,16 +6674,6 @@
   ],
   "pending": [
     {
-      "symbol": "ONEUSDT",
-      "tf": "15m",
-      "candle_ts": 1796426100,
-      "side": "LONG",
-      "upper": 0.0009217605364328682,
-      "open": 0.000744,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "JCTUSDT",
       "tf": "15m",
       "candle_ts": 1796426100,
@@ -9626,7 +9616,8 @@
       "side": "SELL",
       "upper": 0.03505976955242888,
       "open": 0.03556,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TOWNSUSDT",
@@ -9635,7 +9626,8 @@
       "side": "SELL",
       "upper": 0.0006517527653229678,
       "open": 0.000662,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CKBUSDT",
@@ -9644,7 +9636,8 @@
       "side": "SELL",
       "upper": 0.001588513145809443,
       "open": 0.001617,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9653,7 +9646,8 @@
       "side": "SELL",
       "upper": 46950.11705365124,
       "open": 46981.3,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZETAUSDT",
@@ -9662,6 +9656,16 @@
       "side": "SELL",
       "upper": 0.035053277641503525,
       "open": 0.03556,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796610600,
+      "side": "SELL",
+      "upper": 0.035612955223381884,
+      "open": 0.03588,
       "reported": false
     }
   ],
@@ -10101,51 +10105,6 @@
   "last_trade_report_ts": 1796609957,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796378745,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796378748,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796379519,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796380428,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796380431,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796381330,
       "kind": "gap_result",
@@ -13700,6 +13659,51 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796610726,
+      "kind": "gap_result",
+      "symbol": "ZETAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796610729,
+      "kind": "gap_result",
+      "symbol": "TOWNSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796610731,
+      "kind": "gap_result",
+      "symbol": "CKBUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796610734,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796610737,
+      "kind": "gap_result",
+      "symbol": "ZETAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
