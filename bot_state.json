@@ -6664,16 +6664,6 @@
   ],
   "pending": [
     {
-      "symbol": "POWERUSDT",
-      "tf": "15m",
-      "candle_ts": 1796490000,
-      "side": "SELL",
-      "upper": 0.051924336888427215,
-      "open": 0.05232,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "YPFUSDT",
       "tf": "15m",
       "candle_ts": 1796490000,
@@ -9613,7 +9603,8 @@
       "side": "SELL",
       "upper": 0.004771940932110048,
       "open": 0.00486,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FRHCUSDT",
@@ -9622,7 +9613,8 @@
       "side": "SELL",
       "upper": 140.74252949082117,
       "open": 141.07,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZESTUSDT",
@@ -9631,7 +9623,8 @@
       "side": "SELL",
       "upper": 0.09760599665796015,
       "open": 0.09765,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LYNUSDT",
@@ -9650,6 +9643,16 @@
       "side": "SELL",
       "upper": 0.004889824561262721,
       "open": 0.00495,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "KAITOUSDT",
+      "tf": "1h",
+      "candle_ts": 1796680800,
+      "side": "SELL",
+      "upper": 0.12406180388309933,
+      "open": 0.1251,
       "reported": false
     }
   ],
@@ -10045,7 +10048,6 @@
     "CANTONUSDT": 1796558779,
     "DRVUSDT": 1796571125,
     "KNTQUSDT": 1796573090,
-    "ZKSYNCUSDT": 1796601759,
     "AI1USDT": 1796626020,
     "APEXUSDT": 1796626026,
     "XVGUSDT": 1796630608,
@@ -10085,45 +10087,9 @@
     "HOTUSDT": 1796717197,
     "1000000BABYDOGEUSDT": 1796717203
   },
-  "last_trade_report_ts": 1796680047,
+  "last_trade_report_ts": 1796681088,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796427219,
-      "kind": "gap_result",
-      "symbol": "FFUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796427222,
-      "kind": "gap_result",
-      "symbol": "POLYMARKETUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796427224,
-      "kind": "gap_result",
-      "symbol": "PEPEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796427228,
-      "kind": "gap_result",
-      "symbol": "CHEEMSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796427230,
       "kind": "gap_result",
@@ -13683,6 +13649,42 @@
       "ts": 1796679156,
       "kind": "gap_result",
       "symbol": "LYNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796681061,
+      "kind": "gap_result",
+      "symbol": "BBUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796681067,
+      "kind": "gap_result",
+      "symbol": "FRHCUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796681070,
+      "kind": "gap_result",
+      "symbol": "ZESTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796681081,
+      "kind": "gap_result",
+      "symbol": "HUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
