@@ -6690,16 +6690,6 @@
   ],
   "pending": [
     {
-      "symbol": "JCTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796427000,
-      "side": "LONG",
-      "upper": 0.0017809658482090254,
-      "open": 0.000919,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ALGOUSDT",
       "tf": "15m",
       "candle_ts": 1796427900,
@@ -9674,7 +9664,8 @@
       "side": "SELL",
       "upper": 0.015322940633278109,
       "open": 0.01545,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LYNUSDT",
@@ -9683,6 +9674,16 @@
       "side": "SELL",
       "upper": 0.015377466803072162,
       "open": 0.01545,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "LYNUSDT",
+      "tf": "15m",
+      "candle_ts": 1796615100,
+      "side": "SELL",
+      "upper": 0.016064181000848936,
+      "open": 0.01639,
       "reported": false
     }
   ],
@@ -10118,29 +10119,12 @@
     "ACEUSDT": 1796645024,
     "ARCSOLUSDT": 1796645032,
     "MONTRAUSDT": 1796645165,
-    "XTENUSDT": 1796654799
+    "XTENUSDT": 1796654799,
+    "ARGUSUSDT": 1796658404
   },
-  "last_trade_report_ts": 1796614015,
+  "last_trade_report_ts": 1796615235,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796386053,
-      "kind": "gap_result",
-      "symbol": "IONQUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796386056,
-      "kind": "gap_result",
-      "symbol": "ALLOUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796386059,
       "kind": "gap_result",
@@ -13718,6 +13702,24 @@
       "ts": 1796614309,
       "kind": "gap_result",
       "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796615228,
+      "kind": "gap_result",
+      "symbol": "LYNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796615231,
+      "kind": "gap_result",
+      "symbol": "LYNUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
