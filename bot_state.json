@@ -143,24 +143,30 @@
       "symbol": "CNPYUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0662,
-      "qty": 3021.148,
-      "margin": 10.0,
+      "entry": 0.06532762290570254,
+      "qty": 9184.476200000001,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.06454499999999999,
+      "tp_price": 0.06369443233305998,
       "tf": "1h",
       "opened_at": 1796619667,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.065
+      ],
       "steps": [
         {
           "px": 0.0662,
           "ts": 1796619667
+        },
+        {
+          "px": 0.0649,
+          "ts": 1796622106
         }
       ],
       "entry_candle_ts": 1796619600,
-      "last_leg_candle_ts": 1796619600,
+      "last_leg_candle_ts": 1796622106,
       "dry_run": true,
       "order_id": "PAPER-CNPYUSDT-1796619667"
     },
@@ -6750,36 +6756,6 @@
   ],
   "pending": [
     {
-      "symbol": "JCTUSDT",
-      "tf": "4h",
-      "candle_ts": 1796443200,
-      "side": "LONG",
-      "upper": 0.0018754115210831354,
-      "open": 0.000817,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GALAUSDT",
-      "tf": "4h",
-      "candle_ts": 1796443200,
-      "side": "LONG",
-      "upper": 0.0014795742644690974,
-      "open": 0.001103,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SOPHUSDT",
-      "tf": "4h",
-      "candle_ts": 1796443200,
-      "side": "LONG",
-      "upper": 0.0009576438350912683,
-      "open": 0.000585,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "IOSTUSDT",
       "tf": "4h",
       "candle_ts": 1796443200,
@@ -9742,6 +9718,34 @@
       "open": 3737.61,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796621700,
+      "side": "LONG",
+      "upper": 3744.599649868412,
+      "open": 3737.93,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796622000,
+      "side": "LONG",
+      "upper": 3745.4426893351965,
+      "open": 3733.77,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1796622000,
+      "side": "LONG",
+      "upper": 3745.8013474134873,
+      "open": 3733.77,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10177,18 +10181,9 @@
     "ARGUSUSDT": 1796658404,
     "QUACKAIUSDT": 1796663009
   },
-  "last_trade_report_ts": 1796621172,
+  "last_trade_report_ts": 1796622083,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796386093,
-      "kind": "gap_result",
-      "symbol": "IBMUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796386096,
       "kind": "gap_result",
@@ -13773,6 +13768,15 @@
     },
     {
       "ts": 1796621721,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796622032,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
