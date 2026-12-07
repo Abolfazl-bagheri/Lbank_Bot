@@ -68,37 +68,6 @@
       "order_id": "PAPER-TOWNSUSDT-1796609780"
     },
     {
-      "symbol": "ZETAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0358264423525345,
-      "qty": 16747.4067,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.03493078129372114,
-      "tf": "15m",
-      "opened_at": 1796609861,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03603
-      ],
-      "steps": [
-        {
-          "px": 0.0357,
-          "ts": 1796609861
-        },
-        {
-          "px": 0.03589,
-          "ts": 1796611293
-        }
-      ],
-      "entry_candle_ts": 1796609700,
-      "last_leg_candle_ts": 1796611293,
-      "dry_run": true,
-      "order_id": "PAPER-ZETAUSDT-1796609861"
-    },
-    {
       "symbol": "ESPUSDT",
       "side": "SELL",
       "status": "open",
@@ -156,36 +125,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 2.0807,
-      "qty": 96.1215,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 2.0286825,
-      "tf": "15m",
-      "opened_at": 1795942038,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 2.0807,
-          "ts": 1795942038
-        }
-      ],
-      "entry_candle_ts": 1795941900,
-      "last_leg_candle_ts": 1795941900,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1795942038",
-      "closed_at": 1795944827,
-      "close_px": 1.9268,
-      "pnl_usdt": 14.793098476474276,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CASHCATUSDT",
       "side": "SELL",
@@ -6711,6 +6650,42 @@
       "pnl_usdt": 41.214797247426034,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0358264423525345,
+      "qty": 16747.4067,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.03493078129372114,
+      "tf": "15m",
+      "opened_at": 1796609861,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03603
+      ],
+      "steps": [
+        {
+          "px": 0.0357,
+          "ts": 1796609861
+        },
+        {
+          "px": 0.03589,
+          "ts": 1796611293
+        }
+      ],
+      "entry_candle_ts": 1796609700,
+      "last_leg_candle_ts": 1796611293,
+      "dry_run": true,
+      "order_id": "PAPER-ZETAUSDT-1796609861",
+      "closed_at": 1796618186,
+      "close_px": 0.03726,
+      "pnl_usdt": -24.008372922310294,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
