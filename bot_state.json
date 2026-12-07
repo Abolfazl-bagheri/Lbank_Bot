@@ -95,64 +95,9 @@
       "last_leg_candle_ts": 1796670000,
       "dry_run": true,
       "order_id": "PAPER-BLUAIUSDT-1796670178"
-    },
-    {
-      "symbol": "BBUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005217,
-      "qty": 38336.2085,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.005086575,
-      "tf": "15m",
-      "opened_at": 1796672779,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005217,
-          "ts": 1796672779
-        }
-      ],
-      "entry_candle_ts": 1796672700,
-      "last_leg_candle_ts": 1796672700,
-      "dry_run": true,
-      "order_id": "PAPER-BBUSDT-1796672779"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 11.2093,
-      "qty": 17.8423,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 10.9290675,
-      "tf": "4h",
-      "opened_at": 1796011253,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 11.2093,
-          "ts": 1796011253
-        }
-      ],
-      "entry_candle_ts": 1796011200,
-      "last_leg_candle_ts": 1796011200,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1796011253",
-      "closed_at": 1796013312,
-      "close_px": 11.6613,
-      "pnl_usdt": -8.064731963637335,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "LYNUSDT",
       "side": "SELL",
@@ -6660,6 +6605,36 @@
       "closed_at": 1796670406,
       "close_px": 0.023433,
       "pnl_usdt": 5.292895720814309,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BBUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005217,
+      "qty": 38336.2085,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.005086575,
+      "tf": "15m",
+      "opened_at": 1796672779,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.005217,
+          "ts": 1796672779
+        }
+      ],
+      "entry_candle_ts": 1796672700,
+      "last_leg_candle_ts": 1796672700,
+      "dry_run": true,
+      "order_id": "PAPER-BBUSDT-1796672779",
+      "closed_at": 1796673072,
+      "close_px": 0.005025,
+      "pnl_usdt": 7.360552041403118,
       "close_reason": "TP50",
       "why": "TP50"
     }
