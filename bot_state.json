@@ -1,78 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "SILVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 47.196643540368754,
-      "qty": 12.7128,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 46.01672745185954,
-      "tf": "15m",
-      "opened_at": 1796602680,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        47.36
-      ],
-      "steps": [
-        {
-          "px": 47.15,
-          "ts": 1796602680
-        },
-        {
-          "px": 47.22,
-          "ts": 1796602815
-        }
-      ],
-      "entry_candle_ts": 1796602500,
-      "last_leg_candle_ts": 1796602815,
-      "dry_run": true,
-      "order_id": "PAPER-SILVERUSDT-1796602680"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "NESUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.3040570884088966,
-      "qty": 4604.3986,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.29645566119867417,
-      "tf": "15m",
-      "opened_at": 1795905931,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.3081
-      ],
-      "steps": [
-        {
-          "px": 0.2952,
-          "ts": 1795905931
-        },
-        {
-          "px": 0.3026,
-          "ts": 1795906848
-        },
-        {
-          "px": 0.3071,
-          "ts": 1795908311
-        }
-      ],
-      "entry_candle_ts": 1795905900,
-      "last_leg_candle_ts": 1795908311,
-      "dry_run": true,
-      "order_id": "PAPER-NESUSDT-1795905931",
-      "closed_at": 1795908861,
-      "close_px": 0.3182,
-      "pnl_usdt": -65.11960083271447,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CFGUSDT",
       "side": "SELL",
@@ -6582,6 +6510,42 @@
       "pnl_usdt": -8.01220908050363,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 47.196643540368754,
+      "qty": 12.7128,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 46.01672745185954,
+      "tf": "15m",
+      "opened_at": 1796602680,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        47.36
+      ],
+      "steps": [
+        {
+          "px": 47.15,
+          "ts": 1796602680
+        },
+        {
+          "px": 47.22,
+          "ts": 1796602815
+        }
+      ],
+      "entry_candle_ts": 1796602500,
+      "last_leg_candle_ts": 1796602815,
+      "dry_run": true,
+      "order_id": "PAPER-SILVERUSDT-1796602680",
+      "closed_at": 1796608094,
+      "close_px": 45.96,
+      "pnl_usdt": 15.721162959111876,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
