@@ -132,75 +132,9 @@
       "last_leg_candle_ts": 1796667104,
       "dry_run": true,
       "order_id": "PAPER-ONEUSDT-1796666488"
-    },
-    {
-      "symbol": "UVXYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 22.15,
-      "qty": 9.0293,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 21.596249999999998,
-      "tf": "1h",
-      "opened_at": 1796666517,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 22.15,
-          "ts": 1796666517
-        }
-      ],
-      "entry_candle_ts": 1796666400,
-      "last_leg_candle_ts": 1796666400,
-      "dry_run": true,
-      "order_id": "PAPER-UVXYUSDT-1796666517"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1735268622249136,
-      "qty": 8067.9151,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.16918869066929074,
-      "tf": "1h",
-      "opened_at": 1795978889,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.1733,
-        0.1746
-      ],
-      "steps": [
-        {
-          "px": 0.1729,
-          "ts": 1795978889
-        },
-        {
-          "px": 0.1729,
-          "ts": 1795978984
-        },
-        {
-          "px": 0.174,
-          "ts": 1795982192
-        }
-      ],
-      "entry_candle_ts": 1795978800,
-      "last_leg_candle_ts": 1795982192,
-      "dry_run": true,
-      "order_id": "PAPER-COAIUSDT-1795978889",
-      "closed_at": 1795993825,
-      "close_px": 0.1685,
-      "pnl_usdt": 40.556297881750154,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EULUSDT",
       "side": "SELL",
@@ -6711,6 +6645,36 @@
       "pnl_usdt": 5.595776772247358,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "UVXYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 22.15,
+      "qty": 9.0293,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 21.596249999999998,
+      "tf": "1h",
+      "opened_at": 1796666517,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 22.15,
+          "ts": 1796666517
+        }
+      ],
+      "entry_candle_ts": 1796666400,
+      "last_leg_candle_ts": 1796666400,
+      "dry_run": true,
+      "order_id": "PAPER-UVXYUSDT-1796666517",
+      "closed_at": 1796667629,
+      "close_px": 21.53,
+      "pnl_usdt": 5.598194130925485,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10107,7 +10071,6 @@
     "LONGXIAUSDT": 1796630675,
     "ARROWUSDT": 1796633265,
     "AINBSCUSDT": 1796634177,
-    "OROCHIUSDT": 1796636066,
     "CYBERLEEKUSDT": 1796636961,
     "SPACE1USDT": 1796638590,
     "LIGHT1USDT": 1796643104,
@@ -10128,7 +10091,8 @@
     "SAFE1USDT": 1796705245,
     "METEORAUSDT": 1796705414,
     "BARUSDT": 1796706257,
-    "QUACKAIUSDT": 1796707044
+    "QUACKAIUSDT": 1796707044,
+    "OROCHIUSDT": 1796710802
   },
   "last_trade_report_ts": 1796666759,
   "last_known_version": "2.10.0",
