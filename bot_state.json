@@ -171,31 +171,6 @@
       "order_id": "PAPER-CNPYUSDT-1796619667"
     },
     {
-      "symbol": "CKBUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.00193,
-      "qty": 103626.943,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00188175,
-      "tf": "15m",
-      "opened_at": 1796623238,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00193,
-          "ts": 1796623238
-        }
-      ],
-      "entry_candle_ts": 1796623200,
-      "last_leg_candle_ts": 1796623200,
-      "dry_run": true,
-      "order_id": "PAPER-CKBUSDT-1796623238"
-    },
-    {
       "symbol": "B2USDT",
       "side": "SELL",
       "status": "open",
@@ -263,47 +238,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SKUUUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 9.836893799452366,
-      "qty": 142.3213,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 9.590971454466056,
-      "tf": "15m",
-      "opened_at": 1795918565,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        9.801,
-        9.908
-      ],
-      "steps": [
-        {
-          "px": 9.763,
-          "ts": 1795918565
-        },
-        {
-          "px": 9.767,
-          "ts": 1795918729
-        },
-        {
-          "px": 9.891,
-          "ts": 1795940478
-        }
-      ],
-      "entry_candle_ts": 1795918500,
-      "last_leg_candle_ts": 1795940478,
-      "dry_run": true,
-      "order_id": "PAPER-SKUUUSDT-1795918565",
-      "closed_at": 1795977307,
-      "close_px": 10.526,
-      "pnl_usdt": -98.07452438089726,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "TAGUSDT",
       "side": "SELL",
@@ -6816,6 +6750,36 @@
       "pnl_usdt": 20.102475588363372,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CKBUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.00193,
+      "qty": 103626.943,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00188175,
+      "tf": "15m",
+      "opened_at": 1796623238,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00193,
+          "ts": 1796623238
+        }
+      ],
+      "entry_candle_ts": 1796623200,
+      "last_leg_candle_ts": 1796623200,
+      "dry_run": true,
+      "order_id": "PAPER-CKBUSDT-1796623238",
+      "closed_at": 1796625130,
+      "close_px": 0.0018239,
+      "pnl_usdt": 10.994818652849744,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9801,7 +9765,8 @@
       "side": "SELL",
       "upper": 0.020931283392427006,
       "open": 0.0216,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "B2USDT",
@@ -9810,7 +9775,8 @@
       "side": "SELL",
       "upper": 0.3736312188429114,
       "open": 0.3791,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10249,24 +10215,6 @@
   "last_trade_report_ts": 1796624435,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796391682,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796392127,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796392130,
       "kind": "gap_result",
@@ -13848,6 +13796,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796625123,
+      "kind": "gap_result",
+      "symbol": "THEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796625128,
+      "kind": "gap_result",
+      "symbol": "B2USDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
