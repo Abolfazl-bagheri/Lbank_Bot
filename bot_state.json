@@ -147,6 +147,31 @@
       "last_leg_candle_ts": 1796619600,
       "dry_run": true,
       "order_id": "PAPER-LYNUSDT-1796619637"
+    },
+    {
+      "symbol": "CNPYUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.0662,
+      "qty": 3021.148,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.06454499999999999,
+      "tf": "1h",
+      "opened_at": 1796619667,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0662,
+          "ts": 1796619667
+        }
+      ],
+      "entry_candle_ts": 1796619600,
+      "last_leg_candle_ts": 1796619600,
+      "dry_run": true,
+      "order_id": "PAPER-CNPYUSDT-1796619667"
     }
   ],
   "trade_history": [
@@ -6715,16 +6740,6 @@
   ],
   "pending": [
     {
-      "symbol": "DOGSUSDT",
-      "tf": "4h",
-      "candle_ts": 1796428800,
-      "side": "LONG",
-      "upper": 2.7738307855479544e-05,
-      "open": 1.879e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "RATSUSDT",
       "tf": "4h",
       "candle_ts": 1796428800,
@@ -9706,6 +9721,15 @@
       "side": "LONG",
       "upper": 0.2952940582170582,
       "open": 0.2523,
+      "reported": false
+    },
+    {
+      "symbol": "LYNUSDT",
+      "tf": "1h",
+      "candle_ts": 1796619600,
+      "side": "SELL",
+      "upper": 0.016458342233357102,
+      "open": 0.01725,
       "reported": false
     }
   ],
