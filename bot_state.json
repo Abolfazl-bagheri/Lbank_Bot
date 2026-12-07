@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 44.620831763637234,
-      "qty": 31.375500000000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 43.5053109695463,
-      "tf": "5m",
-      "opened_at": 1796609480,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        44.86,
-        44.57
-      ],
-      "steps": [
-        {
-          "px": 44.81,
-          "ts": 1796609480
-        },
-        {
-          "px": 44.81,
-          "ts": 1796609496
-        },
-        {
-          "px": 44.48,
-          "ts": 1796613918
-        }
-      ],
-      "entry_candle_ts": 1796609400,
-      "last_leg_candle_ts": 1796613918,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1796609480"
-    },
-    {
       "symbol": "TOWNSUSDT",
       "side": "SELL",
       "status": "open",
@@ -135,36 +99,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EULUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.7464,
-      "qty": 267.9528,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.7277399999999999,
-      "tf": "15m",
-      "opened_at": 1795997713,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.7464,
-          "ts": 1795997713
-        }
-      ],
-      "entry_candle_ts": 1795997700,
-      "last_leg_candle_ts": 1795997700,
-      "dry_run": true,
-      "order_id": "PAPER-EULUSDT-1795997713",
-      "closed_at": 1795998012,
-      "close_px": 0.7853,
-      "pnl_usdt": -10.423365487674182,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "EULUSDT",
       "side": "SELL",
@@ -6675,6 +6609,47 @@
       "pnl_usdt": 5.598194130925485,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 44.620831763637234,
+      "qty": 31.375500000000002,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 43.5053109695463,
+      "tf": "5m",
+      "opened_at": 1796609480,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        44.86,
+        44.57
+      ],
+      "steps": [
+        {
+          "px": 44.81,
+          "ts": 1796609480
+        },
+        {
+          "px": 44.81,
+          "ts": 1796609496
+        },
+        {
+          "px": 44.48,
+          "ts": 1796613918
+        }
+      ],
+      "entry_candle_ts": 1796609400,
+      "last_leg_candle_ts": 1796613918,
+      "dry_run": true,
+      "order_id": "PAPER-CRCLUSDT-1796609480",
+      "closed_at": 1796667918,
+      "close_px": 46.45,
+      "pnl_usdt": -57.39103081881079,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
