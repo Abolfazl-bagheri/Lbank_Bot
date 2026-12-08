@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796770850,
+  "updated_at": 1796770952,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "SCRUSDT",
-      "tf": "1h",
-      "gap": 1.2,
-      "ts": 1796727101
-    },
-    {
-      "kind": "GAP",
-      "symbol": "KASUSDT",
-      "tf": "1h",
-      "gap": 1.23,
-      "ts": 1796727106
-    },
     {
       "kind": "POS",
       "symbol": "—",
@@ -1402,6 +1388,20 @@
       "tf": "1h",
       "gap": 1.83,
       "ts": 1796770850
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796770857
+    },
+    {
+      "kind": "SELL",
+      "symbol": "COREUSDT",
+      "tf": "1h",
+      "gap": 1.0,
+      "ts": 1796770952
     }
   ],
   "trades": [
@@ -1443,14 +1443,27 @@
       "px": 441.76,
       "pnl": 1.8566,
       "tf": "1h"
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "side": "SELL",
+      "entry": 0.01476,
+      "tp": 0.014391000000000001,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.01476,
+      "pnl": -0.24,
+      "tf": "1h"
     }
   ],
   "start": 1000.0,
   "session_start": 1796712093,
   "realized": 83.8527,
   "closed_n": 26,
-  "open_upnl": 13.437,
-  "equity": 1097.2897,
+  "open_upnl": 13.197,
+  "equity": 1097.0497,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
