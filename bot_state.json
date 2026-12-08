@@ -32,87 +32,38 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.674,
-      "qty": 296.7359,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.65715,
-      "tf": "4h",
-      "opened_at": 1796731303,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.674,
-          "ts": 1796731303
-        }
-      ],
-      "entry_candle_ts": 1796731200,
-      "last_leg_candle_ts": 1796731200,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1796731303"
-    },
-    {
       "symbol": "RESOLVUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.01057,
-      "qty": 18921.4759,
-      "margin": 10.0,
+      "entry": 0.010435820374509904,
+      "qty": 57494.2821,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.010305749999999999,
+      "tp_price": 0.010174924865147157,
       "tf": "15m",
       "opened_at": 1796733085,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01039
+      ],
       "steps": [
         {
           "px": 0.01057,
           "ts": 1796733085
+        },
+        {
+          "px": 0.01037,
+          "ts": 1796766626
         }
       ],
       "entry_candle_ts": 1796733000,
-      "last_leg_candle_ts": 1796733000,
+      "last_leg_candle_ts": 1796766626,
       "dry_run": true,
       "order_id": "PAPER-RESOLVUSDT-1796733085"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ZCATUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01949,
-      "qty": 10261.6727,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01900275,
-      "tf": "15m",
-      "opened_at": 1796077871,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01949,
-          "ts": 1796077871
-        }
-      ],
-      "entry_candle_ts": 1796077800,
-      "last_leg_candle_ts": 1796077800,
-      "dry_run": true,
-      "order_id": "PAPER-ZCATUSDT-1796077871",
-      "closed_at": 1796078116,
-      "close_px": 0.02026,
-      "pnl_usdt": -7.901487942534631,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CBRSUSDT",
       "side": "SELL",
@@ -6599,6 +6550,36 @@
       "pnl_usdt": -76.08887537479971,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.674,
+      "qty": 296.7359,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.65715,
+      "tf": "4h",
+      "opened_at": 1796731303,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.674,
+          "ts": 1796731303
+        }
+      ],
+      "entry_candle_ts": 1796731200,
+      "last_leg_candle_ts": 1796731200,
+      "dry_run": true,
+      "order_id": "PAPER-RIVERUSDT-1796731303",
+      "closed_at": 1796766625,
+      "close_px": 0.637,
+      "pnl_usdt": 10.979228486646893,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
