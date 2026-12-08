@@ -51,31 +51,6 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "FHEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02349,
-      "qty": 8514.2614,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.02290275,
-      "tf": "15m",
-      "opened_at": 1796714133,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02349,
-          "ts": 1796714133
-        }
-      ],
-      "entry_candle_ts": 1796714100,
-      "last_leg_candle_ts": 1796714100,
-      "dry_run": true,
-      "order_id": "PAPER-FHEUSDT-1796714133"
-    },
-    {
       "symbol": "DRIFTUSDT",
       "side": "SELL",
       "status": "open",
@@ -102,42 +77,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "APRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03030784931984918,
-      "qty": 19796.8517,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.02955015308685295,
-      "tf": "1h",
-      "opened_at": 1796007679,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03055
-      ],
-      "steps": [
-        {
-          "px": 0.02995,
-          "ts": 1796007679
-        },
-        {
-          "px": 0.03049,
-          "ts": 1796009764
-        }
-      ],
-      "entry_candle_ts": 1796007600,
-      "last_leg_candle_ts": 1796009764,
-      "dry_run": true,
-      "order_id": "PAPER-APRUSDT-1796007679",
-      "closed_at": 1796056816,
-      "close_px": 0.02916,
-      "pnl_usdt": 22.72380282221015,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "XNYUSDT",
       "side": "SELL",
@@ -6622,19 +6561,39 @@
       "pnl_usdt": 12.075471698113219,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "FHEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02349,
+      "qty": 8514.2614,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.02290275,
+      "tf": "15m",
+      "opened_at": 1796714133,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02349,
+          "ts": 1796714133
+        }
+      ],
+      "entry_candle_ts": 1796714100,
+      "last_leg_candle_ts": 1796714100,
+      "dry_run": true,
+      "order_id": "PAPER-FHEUSDT-1796714133",
+      "closed_at": 1796714351,
+      "close_px": 0.02266,
+      "pnl_usdt": 7.06683695189443,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796493600,
-      "side": "SELL",
-      "upper": 0.009735752163389786,
-      "open": 0.009704,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "ALGOUSDT",
       "tf": "1h",
@@ -9605,6 +9564,15 @@
       "side": "SELL",
       "upper": 0.022936322474024662,
       "open": 0.0234,
+      "reported": false
+    },
+    {
+      "symbol": "DRIFTUSDT",
+      "tf": "15m",
+      "candle_ts": 1796714100,
+      "side": "SELL",
+      "upper": 0.007859857006770292,
+      "open": 0.0078,
       "reported": false
     }
   ],
