@@ -105,6 +105,31 @@
       "last_leg_candle_ts": 1796733000,
       "dry_run": true,
       "order_id": "PAPER-INXUSDT-1796733053"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.01057,
+      "qty": 18921.4759,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.010305749999999999,
+      "tf": "15m",
+      "opened_at": 1796733085,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01057,
+          "ts": 1796733085
+        }
+      ],
+      "entry_candle_ts": 1796733000,
+      "last_leg_candle_ts": 1796733000,
+      "dry_run": true,
+      "order_id": "PAPER-RESOLVUSDT-1796733085"
     }
   ],
   "trade_history": [
@@ -6636,26 +6661,6 @@
   ],
   "pending": [
     {
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "candle_ts": 1796529600,
-      "side": "SELL",
-      "upper": 0.0076005013409027105,
-      "open": 0.007863,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AVAAIUSDT",
-      "tf": "4h",
-      "candle_ts": 1796529600,
-      "side": "SELL",
-      "upper": 0.0076354288506203126,
-      "open": 0.007863,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BUSDT",
       "tf": "15m",
       "candle_ts": 1796538600,
@@ -9622,6 +9627,24 @@
       "upper": 0.15033105003221248,
       "open": 0.14993,
       "reported": false
+    },
+    {
+      "symbol": "INXUSDT",
+      "tf": "15m",
+      "candle_ts": 1796733000,
+      "side": "SELL",
+      "upper": 0.0034756886852070684,
+      "open": 0.003554,
+      "reported": false
+    },
+    {
+      "symbol": "GUAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796733000,
+      "side": "SELL",
+      "upper": 0.03433999182563259,
+      "open": 0.03491,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10052,7 +10075,8 @@
     "AINBSCUSDT": 1796770004,
     "ANSEMUSDT": 1796774549,
     "PORTALUSDT": 1796774550,
-    "1000000BABYDOGEUSDT": 1796774741
+    "1000000BABYDOGEUSDT": 1796774741,
+    "SPACE1USDT": 1796776275
   },
   "last_trade_report_ts": 1796732730,
   "last_known_version": "2.10.0",
