@@ -61,75 +61,9 @@
       "last_leg_candle_ts": 1796722551,
       "dry_run": true,
       "order_id": "PAPER-STONKUSDT-1796722374"
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01225,
-      "qty": 16326.5306,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01194375,
-      "tf": "15m",
-      "opened_at": 1796724037,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01225,
-          "ts": 1796724037
-        }
-      ],
-      "entry_candle_ts": 1796724000,
-      "last_leg_candle_ts": 1796724000,
-      "dry_run": true,
-      "order_id": "PAPER-PORTALUSDT-1796724037"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "REZUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.002826386417717579,
-      "qty": 495332.1284,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0027557267572746393,
-      "tf": "1h",
-      "opened_at": 1796065258,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.002832,
-        0.002856
-      ],
-      "steps": [
-        {
-          "px": 0.002757,
-          "ts": 1796065258
-        },
-        {
-          "px": 0.002823,
-          "ts": 1796065518
-        },
-        {
-          "px": 0.002846,
-          "ts": 1796065562
-        }
-      ],
-      "entry_candle_ts": 1796065200,
-      "last_leg_candle_ts": 1796065562,
-      "dry_run": true,
-      "order_id": "PAPER-REZUSDT-1796065258",
-      "closed_at": 1796067142,
-      "close_px": 0.002743,
-      "pnl_usdt": 41.30397176861732,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "REZUSDT",
       "side": "SELL",
@@ -6632,6 +6566,36 @@
       "pnl_usdt": 36.62914977450493,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01225,
+      "qty": 16326.5306,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.01194375,
+      "tf": "15m",
+      "opened_at": 1796724037,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01225,
+          "ts": 1796724037
+        }
+      ],
+      "entry_candle_ts": 1796724000,
+      "last_leg_candle_ts": 1796724000,
+      "dry_run": true,
+      "order_id": "PAPER-PORTALUSDT-1796724037",
+      "closed_at": 1796724315,
+      "close_px": 0.01335,
+      "pnl_usdt": -17.959183673469393,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
