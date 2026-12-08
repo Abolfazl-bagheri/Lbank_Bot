@@ -32,37 +32,6 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "STONKUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.05674263771631464,
-      "qty": 10574.0591,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.05532407177340677,
-      "tf": "15m",
-      "opened_at": 1796722374,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.05683
-      ],
-      "steps": [
-        {
-          "px": 0.0568,
-          "ts": 1796722374
-        },
-        {
-          "px": 0.056714,
-          "ts": 1796722551
-        }
-      ],
-      "entry_candle_ts": 1796722200,
-      "last_leg_candle_ts": 1796722551,
-      "dry_run": true,
-      "order_id": "PAPER-STONKUSDT-1796722374"
-    },
-    {
       "symbol": "INITUSDT",
       "side": "SELL",
       "status": "open",
@@ -89,47 +58,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.6547021883093757,
-      "qty": 2138.3768,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.6383346336016412,
-      "tf": "4h",
-      "opened_at": 1796068897,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.65,
-        0.66
-      ],
-      "steps": [
-        {
-          "px": 0.6547,
-          "ts": 1796068897
-        },
-        {
-          "px": 0.6484,
-          "ts": 1796071217
-        },
-        {
-          "px": 0.6579,
-          "ts": 1796073042
-        }
-      ],
-      "entry_candle_ts": 1796068800,
-      "last_leg_candle_ts": 1796073042,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1796068897",
-      "closed_at": 1796073445,
-      "close_px": 0.6975,
-      "pnl_usdt": -91.5178495456024,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "SOPHUSDT",
       "side": "SELL",
@@ -6621,19 +6549,45 @@
       "pnl_usdt": 5.363984674329522,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "STONKUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.05674263771631464,
+      "qty": 10574.0591,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.05532407177340677,
+      "tf": "15m",
+      "opened_at": 1796722374,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.05683
+      ],
+      "steps": [
+        {
+          "px": 0.0568,
+          "ts": 1796722374
+        },
+        {
+          "px": 0.056714,
+          "ts": 1796722551
+        }
+      ],
+      "entry_candle_ts": 1796722200,
+      "last_leg_candle_ts": 1796722551,
+      "dry_run": true,
+      "order_id": "PAPER-STONKUSDT-1796722374",
+      "closed_at": 1796728638,
+      "close_px": 0.05519,
+      "pnl_usdt": 16.417682844534607,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "POWERUSDT",
-      "tf": "15m",
-      "candle_ts": 1796521500,
-      "side": "SELL",
-      "upper": 0.0730650958915719,
-      "open": 0.0744,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "MUSDT",
       "tf": "1h",
@@ -9607,6 +9561,15 @@
       "side": "SELL",
       "upper": 0.6649880639026209,
       "open": 0.672,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1796728500,
+      "side": "SELL",
+      "upper": 0.1335278506683798,
+      "open": 0.13591,
       "reported": false
     }
   ],
