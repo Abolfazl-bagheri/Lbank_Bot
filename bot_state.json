@@ -6634,16 +6634,6 @@
   ],
   "pending": [
     {
-      "symbol": "BUSDT",
-      "tf": "15m",
-      "candle_ts": 1796539500,
-      "side": "SELL",
-      "upper": 0.08958024008396684,
-      "open": 0.0915,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "IDOLUSDT",
       "tf": "15m",
       "candle_ts": 1796539500,
@@ -9457,7 +9447,8 @@
       "side": "SELL",
       "upper": 1.0518366203600646,
       "open": 1.104,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9466,7 +9457,8 @@
       "side": "SELL",
       "upper": 0.13700416255850575,
       "open": 0.13923,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "STARUSDT",
@@ -9616,6 +9608,15 @@
       "side": "SELL",
       "upper": 16.010556046394516,
       "open": 16.35,
+      "reported": false
+    },
+    {
+      "symbol": "SNPSUSDT",
+      "tf": "1h",
+      "candle_ts": 1796767200,
+      "side": "SELL",
+      "upper": 434.99168935935234,
+      "open": 445.35,
       "reported": false
     }
   ],
@@ -10035,29 +10036,23 @@
     "PORTALUSDT": 1796774550,
     "1000000BABYDOGEUSDT": 1796774741,
     "SPACE1USDT": 1796776275,
-    "XTENUSDT": 1796810491
+    "XTENUSDT": 1796810583,
+    "QUACKAIUSDT": 1796810604,
+    "MANCERUSDT": 1796810642,
+    "BBXUSDT": 1796810661,
+    "1000BTTCUSDT": 1796810679,
+    "ARROWUSDT": 1796810689,
+    "1000WOJAKUSDT": 1796810712,
+    "1000SATSUSDT": 1796810724,
+    "PIPEDOGUSDT": 1796810722,
+    "NEIRO1USDT": 1796810729,
+    "MEMECOINUSDT": 1796810727,
+    "CZUSDT": 1796810732,
+    "CYBERLEEKUSDT": 1796810741
   },
-  "last_trade_report_ts": 1796766628,
+  "last_trade_report_ts": 1796767608,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796485664,
-      "kind": "gap_result",
-      "symbol": "VISTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796486777,
-      "kind": "gap_result",
-      "symbol": "ZEREBROUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796486780,
       "kind": "gap_result",
@@ -13639,6 +13634,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796767585,
+      "kind": "gap_result",
+      "symbol": "LPTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796767588,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
