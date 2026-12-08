@@ -129,24 +129,30 @@
       "symbol": "STARUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03001,
-      "qty": 6664.4452,
-      "margin": 10.0,
+      "entry": 0.03009654170350128,
+      "qty": 19935.8453,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.029259749999999998,
+      "tp_price": 0.029344128160913745,
       "tf": "4h",
       "opened_at": 1796716965,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0302
+      ],
       "steps": [
         {
           "px": 0.03001,
           "ts": 1796716965
+        },
+        {
+          "px": 0.03014,
+          "ts": 1796717947
         }
       ],
       "entry_candle_ts": 1796716800,
-      "last_leg_candle_ts": 1796716800,
+      "last_leg_candle_ts": 1796717947,
       "dry_run": true,
       "order_id": "PAPER-STARUSDT-1796716965"
     }
@@ -6680,16 +6686,6 @@
   ],
   "pending": [
     {
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "candle_ts": 1796500800,
-      "side": "SELL",
-      "upper": 0.16328362366962976,
-      "open": 0.168,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "DCTYUSDT",
       "tf": "1h",
       "candle_ts": 1796500800,
@@ -9656,6 +9652,15 @@
       "candle_ts": 1796717700,
       "side": "SELL",
       "upper": 0.00566133051519126,
+      "open": 0.00567,
+      "reported": false
+    },
+    {
+      "symbol": "HUSDT",
+      "tf": "15m",
+      "candle_ts": 1796717700,
+      "side": "SELL",
+      "upper": 0.0056468248074735446,
       "open": 0.00567,
       "reported": false
     }
