@@ -32,31 +32,6 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "APEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0463,
-      "qty": 4319.6544,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0451425,
-      "tf": "4h",
-      "opened_at": 1796716900,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0463,
-          "ts": 1796716900
-        }
-      ],
-      "entry_candle_ts": 1796716800,
-      "last_leg_candle_ts": 1796716800,
-      "dry_run": true,
-      "order_id": "PAPER-APEUSDT-1796716900"
-    },
-    {
       "symbol": "HUSDT",
       "side": "SELL",
       "status": "open",
@@ -122,42 +97,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01719406978054747,
-      "qty": 34895.7523,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01676421803603378,
-      "tf": "1h",
-      "opened_at": 1796061650,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.017405
-      ],
-      "steps": [
-        {
-          "px": 0.016881,
-          "ts": 1796061650
-        },
-        {
-          "px": 0.017355,
-          "ts": 1796061984
-        }
-      ],
-      "entry_candle_ts": 1796061600,
-      "last_leg_candle_ts": 1796061984,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1796061650",
-      "closed_at": 1796062295,
-      "close_px": 0.018051,
-      "pnl_usdt": -29.903224671869843,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BLESSUSDT",
       "side": "SELL",
@@ -6657,6 +6596,36 @@
       "pnl_usdt": -65.41264375021878,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "APEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0463,
+      "qty": 4319.6544,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0451425,
+      "tf": "4h",
+      "opened_at": 1796716900,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0463,
+          "ts": 1796716900
+        }
+      ],
+      "entry_candle_ts": 1796716800,
+      "last_leg_candle_ts": 1796716800,
+      "dry_run": true,
+      "order_id": "PAPER-APEUSDT-1796716900",
+      "closed_at": 1796721914,
+      "close_px": 0.045,
+      "pnl_usdt": 5.615550755939536,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
