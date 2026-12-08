@@ -32,39 +32,6 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "WUXIBIOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 6.197139977433562,
-      "qty": 225.9107,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.042211477997722,
-      "tf": "15m",
-      "opened_at": 1796720548,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 6.19,
-          "ts": 1796720548
-        },
-        {
-          "px": 6.203,
-          "ts": 1796721359
-        },
-        {
-          "px": 6.196,
-          "ts": 1796722291
-        }
-      ],
-      "entry_candle_ts": 1796720400,
-      "last_leg_candle_ts": 1796722200,
-      "dry_run": true,
-      "order_id": "PAPER-WUXIBIOUSDT-1796720548"
-    },
-    {
       "symbol": "STONKUSDT",
       "side": "SELL",
       "status": "open",
@@ -97,40 +64,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.7127759998821545,
-      "qty": 841.7792,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.6949565998851006,
-      "tf": "1h",
-      "opened_at": 1796061662,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.6728,
-          "ts": 1796061662
-        },
-        {
-          "px": 0.7346,
-          "ts": 1796065245
-        }
-      ],
-      "entry_candle_ts": 1796061600,
-      "last_leg_candle_ts": 1796065200,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1796061662",
-      "closed_at": 1796066482,
-      "close_px": 0.6942,
-      "pnl_usdt": 15.636890034366179,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "REZUSDT",
       "side": "SELL",
@@ -6636,29 +6569,47 @@
       "pnl_usdt": 100.1733029578158,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 6.197139977433562,
+      "qty": 225.9107,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 6.042211477997722,
+      "tf": "15m",
+      "opened_at": 1796720548,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 6.19,
+          "ts": 1796720548
+        },
+        {
+          "px": 6.203,
+          "ts": 1796721359
+        },
+        {
+          "px": 6.196,
+          "ts": 1796722291
+        }
+      ],
+      "entry_candle_ts": 1796720400,
+      "last_leg_candle_ts": 1796722200,
+      "dry_run": true,
+      "order_id": "PAPER-WUXIBIOUSDT-1796720548",
+      "closed_at": 1796723355,
+      "close_px": 6.035,
+      "pnl_usdt": 36.62914977450493,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "XVGUSDT",
-      "tf": "1h",
-      "candle_ts": 1796515200,
-      "side": "SELL",
-      "upper": 0.0013444551217732,
-      "open": 0.001359,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "candle_ts": 1796515200,
-      "side": "SELL",
-      "upper": 0.005779087760292949,
-      "open": 0.005904,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "ZETAUSDT",
       "tf": "15m",
@@ -9617,6 +9568,24 @@
       "side": "SELL",
       "upper": 6.093,
       "open": 6.093,
+      "reported": false
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "tf": "15m",
+      "candle_ts": 1796723100,
+      "side": "SELL",
+      "upper": 0.011537850719495247,
+      "open": 0.01172,
+      "reported": false
+    },
+    {
+      "symbol": "STONKUSDT",
+      "tf": "15m",
+      "candle_ts": 1796723100,
+      "side": "SELL",
+      "upper": 0.056257444845199914,
+      "open": 0.05645,
       "reported": false
     }
   ],
