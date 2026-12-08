@@ -6624,26 +6624,6 @@
   ],
   "pending": [
     {
-      "symbol": "JELLYJELLYUSDT",
-      "tf": "1h",
-      "candle_ts": 1796540400,
-      "side": "SELL",
-      "upper": 0.038090855096310265,
-      "open": 0.03849,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BUSDT",
-      "tf": "1h",
-      "candle_ts": 1796540400,
-      "side": "SELL",
-      "upper": 0.08745691145132549,
-      "open": 0.0923,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ARIAUSDT",
       "tf": "15m",
       "candle_ts": 1796542200,
@@ -9588,7 +9568,8 @@
       "side": "SELL",
       "upper": 16.010556046394516,
       "open": 16.35,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SNPSUSDT",
@@ -9597,7 +9578,8 @@
       "side": "SELL",
       "upper": 434.99168935935234,
       "open": 445.35,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DCTYUSDT",
@@ -9606,6 +9588,25 @@
       "side": "LONG",
       "upper": 0.0007264920901872738,
       "open": 0.00066,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "tf": "1h",
+      "candle_ts": 1796770800,
+      "side": "SELL",
+      "upper": 0.01449019157543329,
+      "open": 0.0148,
+      "reported": false
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "1h",
+      "candle_ts": 1796770800,
+      "side": "SELL",
+      "upper": 0.006142695947420792,
+      "open": 0.00621,
       "reported": false
     }
   ],
@@ -10042,33 +10043,6 @@
   "last_trade_report_ts": 1796770609,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796486780,
-      "kind": "gap_result",
-      "symbol": "UAIUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796486783,
-      "kind": "gap_result",
-      "symbol": "ACTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796486786,
-      "kind": "gap_result",
-      "symbol": "JCTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796486789,
       "kind": "gap_result",
@@ -13641,6 +13615,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796771092,
+      "kind": "gap_result",
+      "symbol": "BSVUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796771095,
+      "kind": "gap_result",
+      "symbol": "SNPSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796771106,
+      "kind": "gap_result",
+      "symbol": "DCTYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
