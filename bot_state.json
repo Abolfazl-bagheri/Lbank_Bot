@@ -88,31 +88,6 @@
       "order_id": "PAPER-RIVERUSDT-1796731303"
     },
     {
-      "symbol": "INXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.00358,
-      "qty": 55865.9218,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0034904999999999997,
-      "tf": "15m",
-      "opened_at": 1796733053,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00358,
-          "ts": 1796733053
-        }
-      ],
-      "entry_candle_ts": 1796733000,
-      "last_leg_candle_ts": 1796733000,
-      "dry_run": true,
-      "order_id": "PAPER-INXUSDT-1796733053"
-    },
-    {
       "symbol": "RESOLVUSDT",
       "side": "SELL",
       "status": "open",
@@ -139,44 +114,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CYPHUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 1.767214333041364,
-      "qty": 792.2073,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 1.72303397471533,
-      "tf": "15m",
-      "opened_at": 1796074266,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.755,
-          "ts": 1796074266
-        },
-        {
-          "px": 1.754,
-          "ts": 1796075145
-        },
-        {
-          "px": 1.777,
-          "ts": 1796076073
-        }
-      ],
-      "entry_candle_ts": 1796074200,
-      "last_leg_candle_ts": 1796076000,
-      "dry_run": true,
-      "order_id": "PAPER-CYPHUSDT-1796074266",
-      "closed_at": 1796077292,
-      "close_px": 1.838,
-      "pnl_usdt": -56.07691828276429,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MANTRAUSDT",
       "side": "SELL",
@@ -6661,6 +6598,36 @@
       "closed_at": 1796732747,
       "close_px": 0.06714,
       "pnl_usdt": 5.5040556199304715,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "INXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.00358,
+      "qty": 55865.9218,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0034904999999999997,
+      "tf": "15m",
+      "opened_at": 1796733053,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00358,
+          "ts": 1796733053
+        }
+      ],
+      "entry_candle_ts": 1796733000,
+      "last_leg_candle_ts": 1796733000,
+      "dry_run": true,
+      "order_id": "PAPER-INXUSDT-1796733053",
+      "closed_at": 1796733374,
+      "close_px": 0.003484,
+      "pnl_usdt": 5.363128491620097,
       "close_reason": "TP50",
       "why": "TP50"
     }
