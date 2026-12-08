@@ -91,6 +91,31 @@
       "last_leg_candle_ts": 1796767200,
       "dry_run": true,
       "order_id": "PAPER-SNPSUSDT-1796767311"
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 11.01,
+      "qty": 18.1653,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 10.73475,
+      "tf": "15m",
+      "opened_at": 1796773603,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 11.01,
+          "ts": 1796773603
+        }
+      ],
+      "entry_candle_ts": 1796773500,
+      "last_leg_candle_ts": 1796773500,
+      "dry_run": true,
+      "order_id": "PAPER-DAMDUSDT-1796773603"
     }
   ],
   "trade_history": [
@@ -9591,7 +9616,8 @@
       "side": "LONG",
       "upper": 45.27302266355963,
       "open": 44.91,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10027,15 +10053,6 @@
   "last_trade_report_ts": 1796772414,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796487479,
-      "kind": "gap_result",
-      "symbol": "LMTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796488383,
       "kind": "gap_result",
@@ -13623,6 +13640,15 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796773230,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
