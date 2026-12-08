@@ -1,36 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796712307,
+  "updated_at": 1796712543,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "BLESSUSDT",
-      "tf": "1h",
-      "gap": 11.94,
-      "ts": 1796669524
-    },
-    {
-      "kind": "GAP",
-      "symbol": "ARCSOLUSDT",
-      "tf": "1h",
-      "gap": 1.9,
-      "ts": 1796669529
-    },
-    {
-      "kind": "GAP",
-      "symbol": "BLUAIUSDT",
-      "tf": "1h",
-      "gap": 3.7,
-      "ts": 1796669533
-    },
-    {
-      "kind": "GAP",
-      "symbol": "PORTALUSDT",
-      "tf": "1h",
-      "gap": 4.11,
-      "ts": 1796669537
-    },
     {
       "kind": "GAP",
       "symbol": "INITUSDT",
@@ -1402,15 +1374,57 @@
       "tf": "15m",
       "gap": 2.42,
       "ts": 1796712307
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796712313
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796712429
+    },
+    {
+      "kind": "HEARTBEAT",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796712432
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796712543
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "STARUSDT",
+      "side": "SELL",
+      "entry": 0.03299,
+      "tp": 0.03216525,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0329,
+      "pnl": 0.3056,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796712093,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": 0.3056,
+  "equity": 1000.3056,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
