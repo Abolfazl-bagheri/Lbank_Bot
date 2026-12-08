@@ -32,31 +32,6 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.13955,
-      "qty": 1433.1781,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.13606125,
-      "tf": "1h",
-      "opened_at": 1796731259,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.13955,
-          "ts": 1796731259
-        }
-      ],
-      "entry_candle_ts": 1796731200,
-      "last_leg_candle_ts": 1796731200,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1796731259"
-    },
-    {
       "symbol": "STARUSDT",
       "side": "SELL",
       "status": "open",
@@ -133,36 +108,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MANTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.002524,
-      "qty": 79239.3027,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0024609000000000002,
-      "tf": "15m",
-      "opened_at": 1796074254,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002524,
-          "ts": 1796074254
-        }
-      ],
-      "entry_candle_ts": 1796074200,
-      "last_leg_candle_ts": 1796074200,
-      "dry_run": true,
-      "order_id": "PAPER-MANTRAUSDT-1796074254",
-      "closed_at": 1796074521,
-      "close_px": 0.002354,
-      "pnl_usdt": 13.47068145800317,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "RIVERUSDT",
       "side": "SELL",
@@ -6657,19 +6602,39 @@
       "pnl_usdt": 14.351425942962297,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "INITUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.13955,
+      "qty": 1433.1781,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.13606125,
+      "tf": "1h",
+      "opened_at": 1796731259,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.13955,
+          "ts": 1796731259
+        }
+      ],
+      "entry_candle_ts": 1796731200,
+      "last_leg_candle_ts": 1796731200,
+      "dry_run": true,
+      "order_id": "PAPER-INITUSDT-1796731259",
+      "closed_at": 1796732342,
+      "close_px": 0.14596,
+      "pnl_usdt": -9.186671443926905,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "ACTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796527800,
-      "side": "SELL",
-      "upper": 0.010140615750588864,
-      "open": 0.01027,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "AZTECUSDT",
       "tf": "15m",
@@ -9584,7 +9549,8 @@
       "side": "LONG",
       "upper": 0.09904103086425295,
       "open": 0.06804,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LPTUSDT",
@@ -9647,6 +9613,15 @@
       "side": "SELL",
       "upper": 0.13499465971105334,
       "open": 0.13923,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1796732100,
+      "side": "LONG",
+      "upper": 45.92869322164889,
+      "open": 45.57,
       "reported": false
     }
   ],
@@ -10084,15 +10059,6 @@
   "last_trade_report_ts": 1796731614,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796482118,
-      "kind": "gap_result",
-      "symbol": "ALGOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796482120,
       "kind": "gap_result",
@@ -13677,6 +13643,15 @@
     },
     {
       "ts": 1796731605,
+      "kind": "gap_result",
+      "symbol": "ZETAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796732230,
       "kind": "gap_result",
       "symbol": "ZETAUSDT",
       "tf": "15m",
