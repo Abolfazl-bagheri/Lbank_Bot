@@ -26,31 +26,6 @@
       "order_id": "PAPER-ACTUSDT-1796713320"
     },
     {
-      "symbol": "HUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005598,
-      "qty": 35727.0454,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00545805,
-      "tf": "4h",
-      "opened_at": 1796716888,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005598,
-          "ts": 1796716888
-        }
-      ],
-      "entry_candle_ts": 1796716800,
-      "last_leg_candle_ts": 1796716800,
-      "dry_run": true,
-      "order_id": "PAPER-HUSDT-1796716888"
-    },
-    {
       "symbol": "APEUSDT",
       "side": "SELL",
       "status": "open",
@@ -133,36 +108,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KNTQUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.253,
-      "qty": 790.5138,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.246675,
-      "tf": "15m",
-      "opened_at": 1796057113,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.253,
-          "ts": 1796057113
-        }
-      ],
-      "entry_candle_ts": 1796057100,
-      "last_leg_candle_ts": 1796057100,
-      "dry_run": true,
-      "order_id": "PAPER-KNTQUSDT-1796057113",
-      "closed_at": 1796058687,
-      "close_px": 0.2466,
-      "pnl_usdt": 5.059288537549399,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "RIVERUSDT",
       "side": "SELL",
@@ -6657,6 +6602,36 @@
       "pnl_usdt": -13.211772232885458,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "HUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005598,
+      "qty": 35727.0454,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00545805,
+      "tf": "4h",
+      "opened_at": 1796716888,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.005598,
+          "ts": 1796716888
+        }
+      ],
+      "entry_candle_ts": 1796716800,
+      "last_leg_candle_ts": 1796716800,
+      "dry_run": true,
+      "order_id": "PAPER-HUSDT-1796716888",
+      "closed_at": 1796718729,
+      "close_px": 0.005832,
+      "pnl_usdt": -8.360128617363372,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9628,7 +9603,8 @@
       "side": "SELL",
       "upper": 0.00566133051519126,
       "open": 0.00567,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HUSDT",
@@ -9637,7 +9613,8 @@
       "side": "SELL",
       "upper": 0.0056468248074735446,
       "open": 0.00567,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10071,24 +10048,6 @@
   "last_trade_report_ts": 1796718319,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796429283,
-      "kind": "gap_result",
-      "symbol": "FLOKIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796429286,
-      "kind": "gap_result",
-      "symbol": "RATSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796429305,
       "kind": "gap_result",
@@ -13667,6 +13626,24 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796718725,
+      "kind": "gap_result",
+      "symbol": "HUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796718727,
+      "kind": "gap_result",
+      "symbol": "HUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
