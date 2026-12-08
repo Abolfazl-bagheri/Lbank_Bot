@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "EDENUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.06625,
+      "qty": 3018.8679,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.06459375,
+      "tf": "1h",
+      "opened_at": 1796713259,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.06625,
+          "ts": 1796713259
+        }
+      ],
+      "entry_candle_ts": 1796713200,
+      "last_leg_candle_ts": 1796713200,
+      "dry_run": true,
+      "order_id": "PAPER-EDENUSDT-1796713259"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "SWARMSUSDT",
@@ -6536,16 +6562,6 @@
   ],
   "pending": [
     {
-      "symbol": "OURAUSDT",
-      "tf": "1h",
-      "candle_ts": 1796490000,
-      "side": "LONG",
-      "upper": 56.965991123958105,
-      "open": 55.06,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "POWERUSDT",
       "tf": "15m",
       "candle_ts": 1796490900,
@@ -9524,6 +9540,15 @@
       "side": "SELL",
       "upper": 0.03219021353487572,
       "open": 0.03362,
+      "reported": false
+    },
+    {
+      "symbol": "APEUSDT",
+      "tf": "1h",
+      "candle_ts": 1796713200,
+      "side": "SELL",
+      "upper": 0.046316640694221936,
+      "open": 0.0468,
       "reported": false
     }
   ],
