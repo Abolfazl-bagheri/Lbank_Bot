@@ -63,31 +63,6 @@
       "order_id": "PAPER-RESOLVUSDT-1796733085"
     },
     {
-      "symbol": "BSVUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 16.33,
-      "qty": 12.2474,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 15.921749999999998,
-      "tf": "1h",
-      "opened_at": 1796767251,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 16.33,
-          "ts": 1796767251
-        }
-      ],
-      "entry_candle_ts": 1796767200,
-      "last_leg_candle_ts": 1796767200,
-      "dry_run": true,
-      "order_id": "PAPER-BSVUSDT-1796767251"
-    },
-    {
       "symbol": "SNPSUSDT",
       "side": "SELL",
       "status": "open",
@@ -114,46 +89,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CBRSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 112.47060308330055,
-      "qty": 12.447700000000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 109.65883800621803,
-      "tf": "15m",
-      "opened_at": 1796121048,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        111.4
-      ],
-      "steps": [
-        {
-          "px": 108.76,
-          "ts": 1796121048
-        },
-        {
-          "px": 111.04,
-          "ts": 1796121317
-        },
-        {
-          "px": 114.18,
-          "ts": 1796121936
-        }
-      ],
-      "entry_candle_ts": 1796121000,
-      "last_leg_candle_ts": 1796121900,
-      "dry_run": true,
-      "order_id": "PAPER-CBRSUSDT-1796121048",
-      "closed_at": 1796123498,
-      "close_px": 116.85,
-      "pnl_usdt": -54.51340630616368,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "JCTUSDT",
       "side": "SELL",
@@ -6628,6 +6563,36 @@
       "closed_at": 1796766625,
       "close_px": 0.637,
       "pnl_usdt": 10.979228486646893,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BSVUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 16.33,
+      "qty": 12.2474,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 15.921749999999998,
+      "tf": "1h",
+      "opened_at": 1796767251,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 16.33,
+          "ts": 1796767251
+        }
+      ],
+      "entry_candle_ts": 1796767200,
+      "last_leg_candle_ts": 1796767200,
+      "dry_run": true,
+      "order_id": "PAPER-BSVUSDT-1796767251",
+      "closed_at": 1796768417,
+      "close_px": 15.88,
+      "pnl_usdt": 5.511328842620912,
       "close_reason": "TP50",
       "why": "TP50"
     }
