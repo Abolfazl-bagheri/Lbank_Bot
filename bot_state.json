@@ -6657,16 +6657,6 @@
   ],
   "pending": [
     {
-      "symbol": "XVGUSDT",
-      "tf": "15m",
-      "candle_ts": 1796509800,
-      "side": "SELL",
-      "upper": 0.0013572732945294913,
-      "open": 0.001418,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MOGUSDT",
       "tf": "15m",
       "candle_ts": 1796509800,
@@ -9599,7 +9589,8 @@
       "side": "SELL",
       "upper": 0.11284505228323578,
       "open": 0.11388,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "HUSDT",
@@ -9617,7 +9608,8 @@
       "side": "SELL",
       "upper": 6.093,
       "open": 6.093,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "REZUSDT",
@@ -9635,6 +9627,15 @@
       "side": "SELL",
       "upper": 0.007912639991667369,
       "open": 0.00801,
+      "reported": false
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1796721300,
+      "side": "SELL",
+      "upper": 6.093,
+      "open": 6.093,
       "reported": false
     }
   ],
@@ -10065,27 +10066,9 @@
     "1000SATSUSDT": 1796758316,
     "ZKSYNCUSDT": 1796760287
   },
-  "last_trade_report_ts": 1796720195,
+  "last_trade_report_ts": 1796721432,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796443646,
-      "kind": "gap_result",
-      "symbol": "BONKUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796443654,
-      "kind": "gap_result",
-      "symbol": "DOGSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796443658,
       "kind": "gap_result",
@@ -13664,6 +13647,24 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796721426,
+      "kind": "gap_result",
+      "symbol": "ZESTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796721428,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
