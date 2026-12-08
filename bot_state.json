@@ -6640,36 +6640,6 @@
   ],
   "pending": [
     {
-      "symbol": "STRKUSDT",
-      "tf": "4h",
-      "candle_ts": 1796515200,
-      "side": "SELL",
-      "upper": 0.05903552776002053,
-      "open": 0.06354,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AVAAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1796515200,
-      "side": "SELL",
-      "upper": 0.00578484715854687,
-      "open": 0.005904,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CKBUSDT",
-      "tf": "4h",
-      "candle_ts": 1796515200,
-      "side": "SELL",
-      "upper": 0.001693287458597765,
-      "open": 0.001794,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XVGUSDT",
       "tf": "1h",
       "candle_ts": 1796515200,
@@ -9599,7 +9569,8 @@
       "side": "SELL",
       "upper": 0.05553199896984432,
       "open": 0.0558,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "WUXIBIOUSDT",
@@ -9608,7 +9579,8 @@
       "side": "SELL",
       "upper": 6.093,
       "open": 6.093,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STONKUSDT",
@@ -9617,6 +9589,34 @@
       "side": "SELL",
       "upper": 0.05549002234483882,
       "open": 0.0558,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "tf": "15m",
+      "candle_ts": 1796723100,
+      "side": "SELL",
+      "upper": 0.011544228508742432,
+      "open": 0.01172,
+      "reported": false
+    },
+    {
+      "symbol": "STONKUSDT",
+      "tf": "15m",
+      "candle_ts": 1796723100,
+      "side": "SELL",
+      "upper": 0.0562318730290882,
+      "open": 0.05654,
+      "reported": false
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1796723100,
+      "side": "SELL",
+      "upper": 6.093,
+      "open": 6.093,
       "reported": false
     }
   ],
@@ -10045,38 +10045,12 @@
     "MANCERUSDT": 1796758314,
     "MEMECOINUSDT": 1796758315,
     "1000SATSUSDT": 1796758316,
-    "ZKSYNCUSDT": 1796760287
+    "ZKSYNCUSDT": 1796760287,
+    "OROCHIUSDT": 1796766411
   },
   "last_trade_report_ts": 1796722353,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796444319,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796444322,
-      "kind": "gap_result",
-      "symbol": "PATHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796445216,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796445224,
       "kind": "gap_result",
@@ -13649,6 +13623,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796723229,
+      "kind": "gap_result",
+      "symbol": "STONKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796723231,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796723234,
+      "kind": "gap_result",
+      "symbol": "STONKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
