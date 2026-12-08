@@ -1,68 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "STARUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03299,
-      "qty": 6062.4432,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03216525,
-      "tf": "15m",
-      "opened_at": 1796712309,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03299,
-          "ts": 1796712309
-        }
-      ],
-      "entry_candle_ts": 1796712300,
-      "last_leg_candle_ts": 1796712300,
-      "dry_run": true,
-      "order_id": "PAPER-STARUSDT-1796712309"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.09585394046824905,
-      "qty": 6259.5235999999995,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.09345759195654282,
-      "tf": "15m",
-      "opened_at": 1796017638,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.09538
-      ],
-      "steps": [
-        {
-          "px": 0.09721,
-          "ts": 1796017638
-        },
-        {
-          "px": 0.09519,
-          "ts": 1796019984
-        }
-      ],
-      "entry_candle_ts": 1796017500,
-      "last_leg_candle_ts": 1796019984,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1796017638",
-      "closed_at": 1796021189,
-      "close_px": 0.0934,
-      "pnl_usdt": 15.360498209639507,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SWARMSUSDT",
       "side": "SELL",
@@ -6564,6 +6502,36 @@
       "pnl_usdt": 28.913868198658243,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "STARUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03299,
+      "qty": 6062.4432,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03216525,
+      "tf": "15m",
+      "opened_at": 1796712309,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03299,
+          "ts": 1796712309
+        }
+      ],
+      "entry_candle_ts": 1796712300,
+      "last_leg_candle_ts": 1796712300,
+      "dry_run": true,
+      "order_id": "PAPER-STARUSDT-1796712309",
+      "closed_at": 1796712963,
+      "close_px": 0.03203,
+      "pnl_usdt": 5.819945438011493,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9967,7 +9935,6 @@
     "FLOCK1USDT": 1796667543,
     "ATMUSDT": 1796705207,
     "STONKBROKERUSDT": 1796705213,
-    "SAFE1USDT": 1796705245,
     "METEORAUSDT": 1796705414,
     "BARUSDT": 1796706257,
     "QUACKAIUSDT": 1796707044,
@@ -9988,7 +9955,8 @@
     "1000000BABYDOGEUSDT": 1796717203,
     "FIGHT1USDT": 1796755560,
     "XTENUSDT": 1796755567,
-    "1000BTTCUSDT": 1796755596
+    "1000BTTCUSDT": 1796755596,
+    "SAFE1USDT": 1796755727
   },
   "last_trade_report_ts": 1796712429,
   "last_known_version": "2.10.0",
