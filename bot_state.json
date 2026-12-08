@@ -6635,16 +6635,6 @@
   ],
   "pending": [
     {
-      "symbol": "PROMUSDT",
-      "tf": "4h",
-      "candle_ts": 1796544000,
-      "side": "SELL",
-      "upper": 4.3945669230473845,
-      "open": 4.493,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AVAAIUSDT",
       "tf": "4h",
       "candle_ts": 1796544000,
@@ -9607,7 +9597,8 @@
       "side": "SELL",
       "upper": 10.842144088049736,
       "open": 10.825,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9618,6 +9609,15 @@
       "open": 44.91,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1796773500,
+      "side": "SELL",
+      "upper": 10.841408048651848,
+      "open": 10.825,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10050,18 +10050,9 @@
     "CZUSDT": 1796810732,
     "CYBERLEEKUSDT": 1796810741
   },
-  "last_trade_report_ts": 1796772414,
+  "last_trade_report_ts": 1796773746,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796488383,
-      "kind": "gap_result",
-      "symbol": "CKBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796488385,
       "kind": "gap_result",
@@ -13649,6 +13640,15 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796773742,
+      "kind": "gap_result",
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
