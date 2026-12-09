@@ -60,24 +60,28 @@
       "symbol": "NVDUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 6.106,
-      "qty": 32.7547,
-      "margin": 10.0,
+      "entry": 6.147193883541398,
+      "qty": 97.6055,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 5.9533499999999995,
+      "tp_price": 5.993514036452863,
       "tf": "15m",
       "opened_at": 1796784374,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 6.106,
           "ts": 1796784374
+        },
+        {
+          "px": 6.168,
+          "ts": 1796785323
         }
       ],
       "entry_candle_ts": 1796784300,
-      "last_leg_candle_ts": 1796784300,
+      "last_leg_candle_ts": 1796785200,
       "dry_run": true,
       "order_id": "PAPER-NVDUSDT-1796784374"
     },
@@ -6636,26 +6640,6 @@
   ],
   "pending": [
     {
-      "symbol": "ARBUSDT",
-      "tf": "15m",
-      "candle_ts": 1796556600,
-      "side": "SELL",
-      "upper": 0.113420543732049,
-      "open": 0.11319,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RAYUSDT",
-      "tf": "15m",
-      "candle_ts": 1796556600,
-      "side": "SELL",
-      "upper": 1.188038269241382,
-      "open": 1.2016,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1796558400,
@@ -9612,6 +9596,24 @@
       "side": "SELL",
       "upper": 0.06679036330451596,
       "open": 0.0674,
+      "reported": false
+    },
+    {
+      "symbol": "KATUSDT",
+      "tf": "1h",
+      "candle_ts": 1796785200,
+      "side": "SELL",
+      "upper": 0.0024588728991310534,
+      "open": 0.00251,
+      "reported": false
+    },
+    {
+      "symbol": "GUAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796785200,
+      "side": "LONG",
+      "upper": 0.03798935818625494,
+      "open": 0.03486,
       "reported": false
     }
   ],
