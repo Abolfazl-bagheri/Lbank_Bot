@@ -6572,16 +6572,6 @@
   ],
   "pending": [
     {
-      "symbol": "BLESSUSDT",
-      "tf": "1h",
-      "candle_ts": 1796547600,
-      "side": "SELL",
-      "upper": 0.014452402007474453,
-      "open": 0.014629,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XDPUSDT",
       "tf": "1h",
       "candle_ts": 1796547600,
@@ -9547,7 +9537,8 @@
       "side": "SELL",
       "upper": 0.06095743654835772,
       "open": 0.0619,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLENDUSDT",
@@ -9556,6 +9547,16 @@
       "side": "SELL",
       "upper": 0.040362117321145884,
       "open": 0.04176,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "candle_ts": 1796776200,
+      "side": "SELL",
+      "upper": 0.04162935240296747,
+      "open": 0.04248,
       "reported": false
     }
   ],
@@ -9993,24 +9994,6 @@
   "last_trade_report_ts": 1796775921,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796490307,
-      "kind": "gap_result",
-      "symbol": "OURAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796491101,
-      "kind": "gap_result",
-      "symbol": "ZKSYNCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796491104,
       "kind": "gap_result",
@@ -13592,6 +13575,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796776374,
+      "kind": "gap_result",
+      "symbol": "AXISUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796776377,
+      "kind": "gap_result",
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
