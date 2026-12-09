@@ -166,35 +166,6 @@
       "order_id": "PAPER-FRHCUSDT-1796813115"
     },
     {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.13288855037016548,
-      "qty": 4515.0616,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.12956633661091133,
-      "tf": "15m",
-      "opened_at": 1796814081,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.12252,
-          "ts": 1796814081
-        },
-        {
-          "px": 0.13876,
-          "ts": 1796814949
-        }
-      ],
-      "entry_candle_ts": 1796814000,
-      "last_leg_candle_ts": 1796814900,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1796814081"
-    },
-    {
       "symbol": "WOOUSDT",
       "side": "SELL",
       "status": "open",
@@ -246,36 +217,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NVDLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 15.26,
-      "qty": 13.1062,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 14.878499999999999,
-      "tf": "4h",
-      "opened_at": 1796126475,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 15.26,
-          "ts": 1796126475
-        }
-      ],
-      "entry_candle_ts": 1796126400,
-      "last_leg_candle_ts": 1796126400,
-      "dry_run": true,
-      "order_id": "PAPER-NVDLUSDT-1796126475",
-      "closed_at": 1796136077,
-      "close_px": 14.81,
-      "pnl_usdt": 5.897771952817815,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "COAIUSDT",
       "side": "SELL",
@@ -6749,29 +6690,43 @@
       "pnl_usdt": 5.188448360254526,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.13288855037016548,
+      "qty": 4515.0616,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.12956633661091133,
+      "tf": "15m",
+      "opened_at": 1796814081,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.12252,
+          "ts": 1796814081
+        },
+        {
+          "px": 0.13876,
+          "ts": 1796814949
+        }
+      ],
+      "entry_candle_ts": 1796814000,
+      "last_leg_candle_ts": 1796814900,
+      "dry_run": true,
+      "order_id": "PAPER-EDENUSDT-1796814081",
+      "closed_at": 1796815065,
+      "close_px": 0.13876,
+      "pnl_usdt": -26.5099571640118,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "ERAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796588100,
-      "side": "SELL",
-      "upper": 0.0557179065431527,
-      "open": 0.05639,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "candle_ts": 1796590800,
-      "side": "SELL",
-      "upper": 0.013766689857731865,
-      "open": 0.014733,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "JASMYUSDT",
       "tf": "15m",
@@ -9658,7 +9613,8 @@
       "side": "SELL",
       "upper": 174.71842161090498,
       "open": 173.7,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EDENUSDT",
@@ -9667,7 +9623,8 @@
       "side": "SELL",
       "upper": 0.11860786718880775,
       "open": 0.12301,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FRHCUSDT",
@@ -9712,7 +9669,8 @@
       "side": "LONG",
       "upper": 1275.8941231325177,
       "open": 1271.04,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WETUSDT",
@@ -9730,6 +9688,24 @@
       "side": "SELL",
       "upper": 176.18771063720177,
       "open": 177.37,
+      "reported": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "tf": "15m",
+      "candle_ts": 1796814900,
+      "side": "SELL",
+      "upper": 0.1326379811510474,
+      "open": 0.14374,
+      "reported": false
+    },
+    {
+      "symbol": "OPENAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1796814900,
+      "side": "LONG",
+      "upper": 1276.294741106607,
+      "open": 1272.38,
       "reported": false
     }
   ],
@@ -10165,33 +10141,6 @@
   "last_trade_report_ts": 1796814306,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796511884,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796511890,
-      "kind": "gap_result",
-      "symbol": "DCTYUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796511892,
-      "kind": "gap_result",
-      "symbol": "NESUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796513540,
       "kind": "gap_result",
@@ -13758,6 +13707,33 @@
     },
     {
       "ts": 1796814300,
+      "kind": "gap_result",
+      "symbol": "OPENAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796815059,
+      "kind": "gap_result",
+      "symbol": "FRHCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796815061,
+      "kind": "gap_result",
+      "symbol": "EDENUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796815064,
       "kind": "gap_result",
       "symbol": "OPENAIUSDT",
       "tf": "15m",
