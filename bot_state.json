@@ -6557,16 +6557,6 @@
   ],
   "pending": [
     {
-      "symbol": "MONTRAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796552100,
-      "side": "SELL",
-      "upper": 0.024601941909674505,
-      "open": 0.02459,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "15m",
       "candle_ts": 1796552100,
@@ -9511,7 +9501,8 @@
       "side": "SELL",
       "upper": 0.05864898943380342,
       "open": 0.05893,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "KATUSDT",
@@ -9520,7 +9511,8 @@
       "side": "SELL",
       "upper": 0.0023004870275485597,
       "open": 0.00231,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LYNUSDT",
@@ -9529,7 +9521,8 @@
       "side": "LONG",
       "upper": 0.019007683240696994,
       "open": 0.01769,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZETAUSDT",
@@ -9538,6 +9531,15 @@
       "side": "SELL",
       "upper": 0.06176148646361457,
       "open": 0.0624,
+      "reported": false
+    },
+    {
+      "symbol": "KATUSDT",
+      "tf": "15m",
+      "candle_ts": 1796780700,
+      "side": "SELL",
+      "upper": 0.0023921636496996956,
+      "open": 0.00243,
       "reported": false
     }
   ],
@@ -9975,33 +9977,6 @@
   "last_trade_report_ts": 1796780521,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796492024,
-      "kind": "gap_result",
-      "symbol": "OURAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796492890,
-      "kind": "gap_result",
-      "symbol": "POWERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796492893,
-      "kind": "gap_result",
-      "symbol": "VLOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796492895,
       "kind": "gap_result",
@@ -13570,6 +13545,33 @@
       "ts": 1796780008,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796780896,
+      "kind": "gap_result",
+      "symbol": "ZETAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796780903,
+      "kind": "gap_result",
+      "symbol": "KATUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796780907,
+      "kind": "gap_result",
+      "symbol": "LYNUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
