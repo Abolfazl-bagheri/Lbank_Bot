@@ -185,24 +185,30 @@
       "symbol": "MUUUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 12.63,
-      "qty": 15.8353,
-      "margin": 10.0,
+      "entry": 12.84154670153863,
+      "qty": 46.7233,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 12.314250000000001,
+      "tp_price": 12.520508034000164,
       "tf": "15m",
       "opened_at": 1796827618,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        13.0
+      ],
       "steps": [
         {
           "px": 12.63,
           "ts": 1796827618
+        },
+        {
+          "px": 12.95,
+          "ts": 1796828180
         }
       ],
       "entry_candle_ts": 1796827500,
-      "last_leg_candle_ts": 1796827500,
+      "last_leg_candle_ts": 1796828180,
       "dry_run": true,
       "order_id": "PAPER-MUUUSDT-1796827618"
     }
@@ -9671,7 +9677,8 @@
       "side": "SELL",
       "upper": 50.868326963017935,
       "open": 51.01,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "OKLOUSDT",
@@ -10139,7 +10146,6 @@
     "SAFE1USDT": 1796755727,
     "ZKSYNCUSDT": 1796760287,
     "AINBSCUSDT": 1796770004,
-    "ANSEMUSDT": 1796774549,
     "SPORTFUNUSDT": 1796817877,
     "AI1USDT": 1796854555,
     "1000BTTCUSDT": 1796854570,
@@ -10171,15 +10177,6 @@
   "last_trade_report_ts": 1796826872,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796549526,
-      "kind": "gap_result",
-      "symbol": "CARVUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796551467,
       "kind": "gap_result",
@@ -13764,6 +13761,15 @@
     },
     {
       "ts": 1796827701,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796828177,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
