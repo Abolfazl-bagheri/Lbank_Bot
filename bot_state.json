@@ -6652,26 +6652,6 @@
   ],
   "pending": [
     {
-      "symbol": "CNPYUSDT",
-      "tf": "1h",
-      "candle_ts": 1796608800,
-      "side": "SELL",
-      "upper": 0.06041234645635763,
-      "open": 0.0605,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CKBUSDT",
-      "tf": "15m",
-      "candle_ts": 1796608800,
-      "side": "SELL",
-      "upper": 0.001534503433121796,
-      "open": 0.001543,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "1h",
       "candle_ts": 1796608800,
@@ -9613,7 +9593,8 @@
       "side": "SELL",
       "upper": 0.13337005517233155,
       "open": 0.1348,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AEROUSDT",
@@ -9622,7 +9603,8 @@
       "side": "SELL",
       "upper": 0.3284827993457389,
       "open": 0.3328,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PONSUSDT",
@@ -9631,6 +9613,25 @@
       "side": "SELL",
       "upper": 0.13377690978167114,
       "open": 0.1348,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796823900,
+      "side": "SELL",
+      "upper": 0.13668591899242616,
+      "open": 0.1386,
+      "reported": false
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1796823900,
+      "side": "LONG",
+      "upper": 11.521983442660545,
+      "open": 11.06,
       "reported": false
     }
   ],
@@ -10062,38 +10063,13 @@
     "1000000BABYDOGEUSDT": 1796861089,
     "ARGUSUSDT": 1796864619,
     "CANTONUSDT": 1796864617,
-    "STONKBROKERUSDT": 1796866303
+    "STONKBROKERUSDT": 1796866303,
+    "CAPETHUSDT": 1796867185,
+    "EDGEXUSDT": 1796867202
   },
   "last_trade_report_ts": 1796823689,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796540623,
-      "kind": "gap_result",
-      "symbol": "IDOLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796540626,
-      "kind": "gap_result",
-      "symbol": "BUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796540628,
-      "kind": "gap_result",
-      "symbol": "IDOLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796543233,
       "kind": "gap_result",
@@ -13666,6 +13642,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796824043,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796824045,
+      "kind": "gap_result",
+      "symbol": "AEROUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796824048,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
