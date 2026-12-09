@@ -100,24 +100,30 @@
       "symbol": "INITUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.14445,
-      "qty": 1384.5621,
-      "margin": 10.0,
+      "entry": 0.14444999999999997,
+      "qty": 4153.6864000000005,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.14083874999999998,
+      "tp_price": 0.14083874999999996,
       "tf": "15m",
       "opened_at": 1796812228,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.1446
+      ],
       "steps": [
         {
           "px": 0.14445,
           "ts": 1796812228
+        },
+        {
+          "px": 0.14445,
+          "ts": 1796812384
         }
       ],
       "entry_candle_ts": 1796812200,
-      "last_leg_candle_ts": 1796812200,
+      "last_leg_candle_ts": 1796812384,
       "dry_run": true,
       "order_id": "PAPER-INITUSDT-1796812228"
     },
@@ -6666,16 +6672,6 @@
   ],
   "pending": [
     {
-      "symbol": "ERAUSDT",
-      "tf": "1h",
-      "candle_ts": 1796583600,
-      "side": "SELL",
-      "upper": 0.04939113350975462,
-      "open": 0.05055,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AVAAIUSDT",
       "tf": "15m",
       "candle_ts": 1796584500,
@@ -9589,7 +9585,8 @@
       "side": "LONG",
       "upper": 0.046768499998703264,
       "open": 0.038271,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9598,7 +9595,8 @@
       "side": "SELL",
       "upper": 47.478479694908216,
       "open": 47.58,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9607,7 +9605,8 @@
       "side": "SELL",
       "upper": 47.45441105049755,
       "open": 47.53,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9616,7 +9615,8 @@
       "side": "SELL",
       "upper": 47.44327967394893,
       "open": 47.53,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9643,6 +9643,15 @@
       "side": "LONG",
       "upper": 0.04718550885383547,
       "open": 0.036717,
+      "reported": false
+    },
+    {
+      "symbol": "KNTQUSDT",
+      "tf": "15m",
+      "candle_ts": 1796812200,
+      "side": "SELL",
+      "upper": 0.20042416790047668,
+      "open": 0.2006,
       "reported": false
     }
   ],
@@ -10078,42 +10087,6 @@
   "last_trade_report_ts": 1796811469,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796509052,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796509055,
-      "kind": "gap_result",
-      "symbol": "XALUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796509058,
-      "kind": "gap_result",
-      "symbol": "POLYMARKETUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796509060,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796509063,
       "kind": "gap_result",
@@ -13673,6 +13646,42 @@
       "ts": 1796786295,
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796812368,
+      "kind": "gap_result",
+      "symbol": "AGTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796812370,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796812379,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796812381,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
       "tf": "5m",
       "gap": 0.0,
       "filled": true,
