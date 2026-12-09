@@ -1,41 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 47.6752747290169,
-      "qty": 29.365299999999998,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 46.483392860791476,
-      "tf": "5m",
-      "opened_at": 1796811948,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        47.71
-      ],
-      "steps": [
-        {
-          "px": 47.47,
-          "ts": 1796811948
-        },
-        {
-          "px": 47.53,
-          "ts": 1796816065
-        },
-        {
-          "px": 47.8,
-          "ts": 1796819764
-        }
-      ],
-      "entry_candle_ts": 1796811900,
-      "last_leg_candle_ts": 1796819400,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1796811948"
-    },
-    {
       "symbol": "BTCUSDT",
       "side": "SELL",
       "status": "open",
@@ -93,42 +58,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.14922098871190478,
-      "qty": 4020.8821,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.14549046399410717,
-      "tf": "4h",
-      "opened_at": 1796198468,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.1506
-      ],
-      "steps": [
-        {
-          "px": 0.14732,
-          "ts": 1796198468
-        },
-        {
-          "px": 0.15019,
-          "ts": 1796199127
-        }
-      ],
-      "entry_candle_ts": 1796198400,
-      "last_leg_candle_ts": 1796199127,
-      "dry_run": true,
-      "order_id": "PAPER-CTUSDT-1796198468",
-      "closed_at": 1796204183,
-      "close_px": 0.14547,
-      "pnl_usdt": 15.082283307263237,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CATEUSDT",
       "side": "SELL",
@@ -6648,39 +6577,49 @@
       "pnl_usdt": 5.059665871121717,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 47.6752747290169,
+      "qty": 29.365299999999998,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 46.483392860791476,
+      "tf": "5m",
+      "opened_at": 1796811948,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        47.71
+      ],
+      "steps": [
+        {
+          "px": 47.47,
+          "ts": 1796811948
+        },
+        {
+          "px": 47.53,
+          "ts": 1796816065
+        },
+        {
+          "px": 47.8,
+          "ts": 1796819764
+        }
+      ],
+      "entry_candle_ts": 1796811900,
+      "last_leg_candle_ts": 1796819400,
+      "dry_run": true,
+      "order_id": "PAPER-CRCLUSDT-1796811948",
+      "closed_at": 1796826728,
+      "close_px": 49.76,
+      "pnl_usdt": -61.218637878136114,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "TOWNSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796609700,
-      "side": "SELL",
-      "upper": 0.0006517527653229678,
-      "open": 0.000662,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CKBUSDT",
-      "tf": "15m",
-      "candle_ts": 1796609700,
-      "side": "SELL",
-      "upper": 0.001588513145809443,
-      "open": 0.001617,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1796609700,
-      "side": "SELL",
-      "upper": 46950.11705365124,
-      "open": 46981.3,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "ZETAUSDT",
       "tf": "15m",
@@ -9635,6 +9574,33 @@
       "side": "LONG",
       "upper": 4.416504986018664e-07,
       "open": 3.009e-07,
+      "reported": false
+    },
+    {
+      "symbol": "SNPSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796826600,
+      "side": "SELL",
+      "upper": 456.8943787937984,
+      "open": 450.59,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796826600,
+      "side": "SELL",
+      "upper": 49.215756555713426,
+      "open": 48.8,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1796826600,
+      "side": "SELL",
+      "upper": 49.457106275577495,
+      "open": 48.8,
       "reported": false
     }
   ],
