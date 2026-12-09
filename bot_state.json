@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "AXISUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06696726001795651,
-      "qty": 20905.738100000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0652930785175076,
-      "tf": "1h",
-      "opened_at": 1796781667,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0676,
-        0.0671
-      ],
-      "steps": [
-        {
-          "px": 0.0658,
-          "ts": 1796781667
-        },
-        {
-          "px": 0.0675,
-          "ts": 1796782819
-        },
-        {
-          "px": 0.067,
-          "ts": 1796811637
-        }
-      ],
-      "entry_candle_ts": 1796781600,
-      "last_leg_candle_ts": 1796811637,
-      "dry_run": true,
-      "order_id": "PAPER-AXISUSDT-1796781667"
-    },
-    {
       "symbol": "NVDUSDT",
       "side": "SELL",
       "status": "open",
@@ -103,41 +67,6 @@
       "order_id": "PAPER-CRCLUSDT-1796811948"
     },
     {
-      "symbol": "IOTXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.003951325402917788,
-      "qty": 354311.4923,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.003852542267844843,
-      "tf": "15m",
-      "opened_at": 1796816790,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.003772
-      ],
-      "steps": [
-        {
-          "px": 0.003759,
-          "ts": 1796816790
-        },
-        {
-          "px": 0.003759,
-          "ts": 1796816924
-        },
-        {
-          "px": 0.004109,
-          "ts": 1796817631
-        }
-      ],
-      "entry_candle_ts": 1796816700,
-      "last_leg_candle_ts": 1796817600,
-      "dry_run": true,
-      "order_id": "PAPER-IOTXUSDT-1796816790"
-    },
-    {
       "symbol": "MONTRAUSDT",
       "side": "SELL",
       "status": "open",
@@ -164,66 +93,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RAREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01295,
-      "qty": 15444.0154,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.012626249999999999,
-      "tf": "1h",
-      "opened_at": 1796198445,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01295,
-          "ts": 1796198445
-        }
-      ],
-      "entry_candle_ts": 1796198400,
-      "last_leg_candle_ts": 1796198400,
-      "dry_run": true,
-      "order_id": "PAPER-RAREUSDT-1796198445",
-      "closed_at": 1796199048,
-      "close_px": 0.01234,
-      "pnl_usdt": 9.420849420849413,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
-    {
-      "symbol": "DCTYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.00126,
-      "qty": 158730.1587,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0012285,
-      "tf": "4h",
-      "opened_at": 1796198461,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00126,
-          "ts": 1796198461
-        }
-      ],
-      "entry_candle_ts": 1796198400,
-      "last_leg_candle_ts": 1796198400,
-      "dry_run": true,
-      "order_id": "PAPER-DCTYUSDT-1796198461",
-      "closed_at": 1796199056,
-      "close_px": 0.00121,
-      "pnl_usdt": 7.936507936507957,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "STONKUSDT",
       "side": "SELL",
@@ -6680,6 +6549,87 @@
       "pnl_usdt": -60.775824755108516,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "IOTXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.003951325402917788,
+      "qty": 354311.4923,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.003852542267844843,
+      "tf": "15m",
+      "opened_at": 1796816790,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.003772
+      ],
+      "steps": [
+        {
+          "px": 0.003759,
+          "ts": 1796816790
+        },
+        {
+          "px": 0.003759,
+          "ts": 1796816924
+        },
+        {
+          "px": 0.004109,
+          "ts": 1796817631
+        }
+      ],
+      "entry_candle_ts": 1796816700,
+      "last_leg_candle_ts": 1796817600,
+      "dry_run": true,
+      "order_id": "PAPER-IOTXUSDT-1796816790",
+      "closed_at": 1796817980,
+      "close_px": 0.004109,
+      "pnl_usdt": -55.86592178717845,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "AXISUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06696726001795651,
+      "qty": 20905.738100000002,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0652930785175076,
+      "tf": "1h",
+      "opened_at": 1796781667,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.0676,
+        0.0671
+      ],
+      "steps": [
+        {
+          "px": 0.0658,
+          "ts": 1796781667
+        },
+        {
+          "px": 0.0675,
+          "ts": 1796782819
+        },
+        {
+          "px": 0.067,
+          "ts": 1796811637
+        }
+      ],
+      "entry_candle_ts": 1796781600,
+      "last_leg_candle_ts": 1796811637,
+      "dry_run": true,
+      "order_id": "PAPER-AXISUSDT-1796781667",
+      "closed_at": 1796818005,
+      "close_px": 0.0651,
+      "pnl_usdt": 39.03644892202774,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10080,9 +10030,7 @@
     "AINBSCUSDT": 1796770004,
     "ANSEMUSDT": 1796774549,
     "ARROWUSDT": 1796810689,
-    "DAMDUSDT": 1796817843,
     "SPORTFUNUSDT": 1796817877,
-    "CATEUSDT": 1796817924,
     "SPACE1USDT": 1796820422,
     "FIGHT1USDT": 1796825825,
     "AI1USDT": 1796854555,
@@ -10104,7 +10052,7 @@
     "DODOUSDT": 1796861010,
     "1000000BABYDOGEUSDT": 1796861089
   },
-  "last_trade_report_ts": 1796817030,
+  "last_trade_report_ts": 1796817985,
   "last_known_version": "2.10.0",
   "lessons": [
     {
