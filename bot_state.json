@@ -36,35 +36,6 @@
       "order_id": "PAPER-CRCLUSDT-1796811948"
     },
     {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.042511113563104906,
-      "qty": 14113.956300000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.041448335724027285,
-      "tf": "1h",
-      "opened_at": 1796820322,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04208,
-          "ts": 1796820322
-        },
-        {
-          "px": 0.04273,
-          "ts": 1796821274
-        }
-      ],
-      "entry_candle_ts": 1796820300,
-      "last_leg_candle_ts": 1796821200,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1796820322"
-    },
-    {
       "symbol": "BTCUSDT",
       "side": "SELL",
       "status": "open",
@@ -97,36 +68,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BARDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0777,
-      "qty": 2574.0026,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0757575,
-      "tf": "4h",
-      "opened_at": 1796198479,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0777,
-          "ts": 1796198479
-        }
-      ],
-      "entry_candle_ts": 1796198400,
-      "last_leg_candle_ts": 1796198400,
-      "dry_run": true,
-      "order_id": "PAPER-BARDUSDT-1796198479",
-      "closed_at": 1796202334,
-      "close_px": 0.0835,
-      "pnl_usdt": -14.929214929214925,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BLESSUSDT",
       "side": "SELL",
@@ -6638,49 +6579,43 @@
       "pnl_usdt": -8.10313075506446,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "WETUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.042511113563104906,
+      "qty": 14113.956300000002,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.041448335724027285,
+      "tf": "1h",
+      "opened_at": 1796820322,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04208,
+          "ts": 1796820322
+        },
+        {
+          "px": 0.04273,
+          "ts": 1796821274
+        }
+      ],
+      "entry_candle_ts": 1796820300,
+      "last_leg_candle_ts": 1796821200,
+      "dry_run": true,
+      "order_id": "PAPER-WETUSDT-1796820322",
+      "closed_at": 1796822254,
+      "close_px": 0.04062,
+      "pnl_usdt": 26.691094228303445,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "JCTUSDT",
-      "tf": "1h",
-      "candle_ts": 1796601600,
-      "side": "SELL",
-      "upper": 0.0008942881092887685,
-      "open": 0.000914,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ICNTUSDT",
-      "tf": "4h",
-      "candle_ts": 1796601600,
-      "side": "SELL",
-      "upper": 0.27135782327568164,
-      "open": 0.2744,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CTRUSDT",
-      "tf": "1h",
-      "candle_ts": 1796601600,
-      "side": "SELL",
-      "upper": 0.016833951416131105,
-      "open": 0.01692,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "15m",
-      "candle_ts": 1796602500,
-      "side": "SELL",
-      "upper": 47.17918710824744,
-      "open": 47.24,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SILVERUSDT",
       "tf": "15m",
@@ -9568,7 +9503,8 @@
       "side": "SELL",
       "upper": 0.042122751416135494,
       "open": 0.04242,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "IOTXUSDT",
@@ -9613,7 +9549,8 @@
       "side": "LONG",
       "upper": 1279.2403833911083,
       "open": 1274.56,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CHEEMSUSDT",
@@ -9622,6 +9559,42 @@
       "side": "LONG",
       "upper": 4.247766344596286e-07,
       "open": 3.387e-07,
+      "reported": false
+    },
+    {
+      "symbol": "OPENAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1796822100,
+      "side": "LONG",
+      "upper": 1280.6976696344793,
+      "open": 1277.47,
+      "reported": false
+    },
+    {
+      "symbol": "CHEEMSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796822100,
+      "side": "LONG",
+      "upper": 4.472741617977315e-07,
+      "open": 3.04e-07,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1796822100,
+      "side": "SELL",
+      "upper": 45.624104413737044,
+      "open": 45.68,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1796822100,
+      "side": "SELL",
+      "upper": 45.596385655058484,
+      "open": 45.68,
       "reported": false
     }
   ],
@@ -10058,24 +10031,6 @@
   "last_trade_report_ts": 1796821880,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796529962,
-      "kind": "gap_result",
-      "symbol": "HAJIMIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796529965,
-      "kind": "gap_result",
-      "symbol": "SAHARAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796529977,
       "kind": "gap_result",
@@ -13653,6 +13608,24 @@
       "ts": 1796821482,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796822250,
+      "kind": "gap_result",
+      "symbol": "WETUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796822252,
+      "kind": "gap_result",
+      "symbol": "OPENAIUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
