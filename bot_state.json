@@ -75,24 +75,30 @@
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 47.47,
-      "qty": 4.2132,
-      "margin": 10.0,
+      "entry": 47.509983054739536,
+      "qty": 12.628899999999998,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 46.283249999999995,
+      "tp_price": 46.32223347837105,
       "tf": "5m",
       "opened_at": 1796811948,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        47.71
+      ],
       "steps": [
         {
           "px": 47.47,
           "ts": 1796811948
+        },
+        {
+          "px": 47.53,
+          "ts": 1796816065
         }
       ],
       "entry_candle_ts": 1796811900,
-      "last_leg_candle_ts": 1796811300,
+      "last_leg_candle_ts": 1796816065,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1796811948"
     },
@@ -6693,16 +6699,6 @@
   ],
   "pending": [
     {
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "candle_ts": 1796594400,
-      "side": "SELL",
-      "upper": 0.015385373386361475,
-      "open": 0.016135,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "JASMYUSDT",
       "tf": "1h",
       "candle_ts": 1796594400,
@@ -9674,6 +9670,15 @@
       "side": "SELL",
       "upper": 0.016974055722987914,
       "open": 0.01707,
+      "reported": false
+    },
+    {
+      "symbol": "WETUSDT",
+      "tf": "15m",
+      "candle_ts": 1796815800,
+      "side": "SELL",
+      "upper": 0.03668164345752637,
+      "open": 0.03671,
       "reported": false
     }
   ],
