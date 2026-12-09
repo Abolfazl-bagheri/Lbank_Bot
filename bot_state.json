@@ -4,17 +4,18 @@
       "symbol": "BTCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 49525.85465080959,
-      "qty": 0.01211488,
-      "margin": 30.0,
+      "entry": 49811.2686203741,
+      "qty": 0.02810588,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 48287.708284539345,
+      "tp_price": 48565.98690486475,
       "tf": "15m",
       "opened_at": 1796820405,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        49730.2
+        49730.2,
+        50189.5
       ],
       "steps": [
         {
@@ -24,10 +25,14 @@
         {
           "px": 49559.4,
           "ts": 1796820956
+        },
+        {
+          "px": 50027.5,
+          "ts": 1796827246
         }
       ],
       "entry_candle_ts": 1796820300,
-      "last_leg_candle_ts": 1796820956,
+      "last_leg_candle_ts": 1796827246,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1796820405"
     },
@@ -6652,16 +6657,6 @@
   ],
   "pending": [
     {
-      "symbol": "LYNUSDT",
-      "tf": "15m",
-      "candle_ts": 1796613300,
-      "side": "SELL",
-      "upper": 0.014854050441833275,
-      "open": 0.01523,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "EVAAUSDT",
       "tf": "15m",
       "candle_ts": 1796613300,
@@ -9628,6 +9623,16 @@
       "side": "SELL",
       "upper": 49.915849476473525,
       "open": 50.4,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796827200,
+      "side": "SELL",
+      "upper": 50.49156166293738,
+      "open": 50.79,
       "reported": false
     }
   ],
@@ -10065,15 +10070,6 @@
   "last_trade_report_ts": 1796826872,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796544369,
-      "kind": "gap_result",
-      "symbol": "DCTYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796545921,
       "kind": "gap_result",
@@ -13664,6 +13660,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796827227,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
