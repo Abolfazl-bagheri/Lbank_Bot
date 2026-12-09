@@ -39,15 +39,15 @@
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 47.509983054739536,
-      "qty": 12.628899999999998,
-      "margin": 30.0,
+      "entry": 47.6752747290169,
+      "qty": 29.365299999999998,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 46.32223347837105,
+      "tp_price": 46.483392860791476,
       "tf": "5m",
       "opened_at": 1796811948,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
         47.71
       ],
@@ -59,10 +59,14 @@
         {
           "px": 47.53,
           "ts": 1796816065
+        },
+        {
+          "px": 47.8,
+          "ts": 1796819764
         }
       ],
       "entry_candle_ts": 1796811900,
-      "last_leg_candle_ts": 1796816065,
+      "last_leg_candle_ts": 1796819400,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1796811948"
     }
@@ -6609,36 +6613,6 @@
   ],
   "pending": [
     {
-      "symbol": "JCTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796598000,
-      "side": "SELL",
-      "upper": 0.0008409168861626963,
-      "open": 0.000856,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "MOGUSDT",
-      "tf": "15m",
-      "candle_ts": 1796598000,
-      "side": "LONG",
-      "upper": 7.08720023654609e-08,
-      "open": 6.97e-08,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1796598300,
-      "side": "LONG",
-      "upper": 46.52370248490595,
-      "open": 46.36,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1796598300,
@@ -9593,6 +9567,33 @@
       "side": "LONG",
       "upper": 1278.2054114615821,
       "open": 1274.5,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796819700,
+      "side": "SELL",
+      "upper": 47.75103926024907,
+      "open": 47.8,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796819700,
+      "side": "SELL",
+      "upper": 47.76590972492221,
+      "open": 47.85,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796819700,
+      "side": "SELL",
+      "upper": 47.75687742227076,
+      "open": 47.85,
       "reported": false
     }
   ],
