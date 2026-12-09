@@ -32,31 +32,6 @@
       "order_id": "PAPER-AXISUSDT-1796781667"
     },
     {
-      "symbol": "FFUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.05626,
-      "qty": 3554.9236,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0548535,
-      "tf": "1h",
-      "opened_at": 1796781759,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.05626,
-          "ts": 1796781759
-        }
-      ],
-      "entry_candle_ts": 1796781600,
-      "last_leg_candle_ts": 1796781600,
-      "dry_run": true,
-      "order_id": "PAPER-FFUSDT-1796781759"
-    },
-    {
       "symbol": "NVDUSDT",
       "side": "SELL",
       "status": "open",
@@ -112,46 +87,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "INFQUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 8.375831853403817,
-      "qty": 167.1476,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 8.16643605706872,
-      "tf": "1h",
-      "opened_at": 1796126564,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        8.42
-      ],
-      "steps": [
-        {
-          "px": 8.205,
-          "ts": 1796126564
-        },
-        {
-          "px": 8.399,
-          "ts": 1796127456
-        },
-        {
-          "px": 8.408,
-          "ts": 1796130050
-        }
-      ],
-      "entry_candle_ts": 1796126400,
-      "last_leg_candle_ts": 1796130000,
-      "dry_run": true,
-      "order_id": "PAPER-INFQUSDT-1796126564",
-      "closed_at": 1796134820,
-      "close_px": 8.127,
-      "pnl_usdt": 41.59164138709067,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CBRSUSDT",
       "side": "SELL",
@@ -6636,19 +6571,39 @@
       "pnl_usdt": -57.33772199811097,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FFUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.05626,
+      "qty": 3554.9236,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0548535,
+      "tf": "1h",
+      "opened_at": 1796781759,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.05626,
+          "ts": 1796781759
+        }
+      ],
+      "entry_candle_ts": 1796781600,
+      "last_leg_candle_ts": 1796781600,
+      "dry_run": true,
+      "order_id": "PAPER-FFUSDT-1796781759",
+      "closed_at": 1796811464,
+      "close_px": 0.06166,
+      "pnl_usdt": -19.19658727337363,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "ARBUSDT",
-      "tf": "1h",
-      "candle_ts": 1796558400,
-      "side": "SELL",
-      "upper": 0.11147757034978953,
-      "open": 0.11274,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "CATIUSDT",
       "tf": "15m",
@@ -9625,6 +9580,15 @@
       "open": 3768.69,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "AGTUSDT",
+      "tf": "15m",
+      "candle_ts": 1796811300,
+      "side": "LONG",
+      "upper": 0.046768499998703264,
+      "open": 0.038271,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10017,7 +9981,6 @@
     "CANTONUSDT": 1796558779,
     "DRVUSDT": 1796571125,
     "KNTQUSDT": 1796573090,
-    "AI1USDT": 1796626020,
     "APEXUSDT": 1796626026,
     "XVGUSDT": 1796630608,
     "WOTAMALAILEUSDT": 1796630626,
@@ -10038,24 +10001,25 @@
     "ZKSYNCUSDT": 1796760287,
     "AINBSCUSDT": 1796770004,
     "ANSEMUSDT": 1796774549,
-    "XTENUSDT": 1796810583,
-    "QUACKAIUSDT": 1796810604,
-    "MANCERUSDT": 1796810642,
-    "BBXUSDT": 1796810661,
-    "1000BTTCUSDT": 1796810679,
     "ARROWUSDT": 1796810689,
-    "1000WOJAKUSDT": 1796810712,
-    "1000SATSUSDT": 1796810724,
-    "PIPEDOGUSDT": 1796810722,
-    "NEIRO1USDT": 1796810729,
-    "MEMECOINUSDT": 1796810727,
-    "CZUSDT": 1796810732,
-    "CYBERLEEKUSDT": 1796810741,
     "DAMDUSDT": 1796817843,
     "SPORTFUNUSDT": 1796817877,
     "CATEUSDT": 1796817924,
     "SPACE1USDT": 1796820422,
-    "FIGHT1USDT": 1796825825
+    "FIGHT1USDT": 1796825825,
+    "AI1USDT": 1796854555,
+    "1000BTTCUSDT": 1796854570,
+    "BBXUSDT": 1796854603,
+    "XTENUSDT": 1796854606,
+    "1000SATSUSDT": 1796854609,
+    "QUACKAIUSDT": 1796854609,
+    "1000WOJAKUSDT": 1796854610,
+    "NEIRO1USDT": 1796854611,
+    "PIPEDOGUSDT": 1796854616,
+    "MEMECOINUSDT": 1796854620,
+    "MANCERUSDT": 1796854626,
+    "CZUSDT": 1796854628,
+    "CYBERLEEKUSDT": 1796854630
   },
   "last_trade_report_ts": 1796786724,
   "last_known_version": "2.10.0",
