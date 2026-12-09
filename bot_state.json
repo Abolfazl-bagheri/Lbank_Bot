@@ -169,41 +169,6 @@
       "order_id": "PAPER-SHAZUSDT-1796827606"
     },
     {
-      "symbol": "MUUUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 12.959839982967063,
-      "qty": 108.02600000000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 12.635843983392887,
-      "tf": "15m",
-      "opened_at": 1796827618,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        13.0
-      ],
-      "steps": [
-        {
-          "px": 12.63,
-          "ts": 1796827618
-        },
-        {
-          "px": 12.95,
-          "ts": 1796828180
-        },
-        {
-          "px": 13.05,
-          "ts": 1796828532
-        }
-      ],
-      "entry_candle_ts": 1796827500,
-      "last_leg_candle_ts": 1796828400,
-      "dry_run": true,
-      "order_id": "PAPER-MUUUSDT-1796827618"
-    },
-    {
       "symbol": "MSTUUSDT",
       "side": "SELL",
       "status": "open",
@@ -261,36 +226,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.018181,
-      "qty": 11000.495,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.017726475,
-      "tf": "1h",
-      "opened_at": 1796209239,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.018181,
-          "ts": 1796209239
-        }
-      ],
-      "entry_candle_ts": 1796209200,
-      "last_leg_candle_ts": 1796209200,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1796209239",
-      "closed_at": 1796210412,
-      "close_px": 0.017497,
-      "pnl_usdt": 7.524338595236792,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ANIMEUSDT",
       "side": "SELL",
@@ -6818,6 +6753,46 @@
       "closed_at": 1796828807,
       "close_px": 5.517,
       "pnl_usdt": -76.55129052400432,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "MUUUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 12.959839982967063,
+      "qty": 108.02600000000001,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 12.635843983392887,
+      "tf": "15m",
+      "opened_at": 1796827618,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        13.0
+      ],
+      "steps": [
+        {
+          "px": 12.63,
+          "ts": 1796827618
+        },
+        {
+          "px": 12.95,
+          "ts": 1796828180
+        },
+        {
+          "px": 13.05,
+          "ts": 1796828532
+        }
+      ],
+      "entry_candle_ts": 1796827500,
+      "last_leg_candle_ts": 1796828400,
+      "dry_run": true,
+      "order_id": "PAPER-MUUUSDT-1796827618",
+      "closed_at": 1796831478,
+      "close_px": 13.52,
+      "pnl_usdt": -60.51186009061887,
       "close_reason": "STOP",
       "why": "STOP"
     }
