@@ -133,39 +133,6 @@
       "order_id": "PAPER-INITUSDT-1796812228"
     },
     {
-      "symbol": "FRHCUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 180.51067808192684,
-      "qty": 7.755700000000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 175.99791112987867,
-      "tf": "15m",
-      "opened_at": 1796813115,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 181.4,
-          "ts": 1796813115
-        },
-        {
-          "px": 180.27,
-          "ts": 1796814062
-        },
-        {
-          "px": 180.41,
-          "ts": 1796814940
-        }
-      ],
-      "entry_candle_ts": 1796813100,
-      "last_leg_candle_ts": 1796814900,
-      "dry_run": true,
-      "order_id": "PAPER-FRHCUSDT-1796813115"
-    },
-    {
       "symbol": "WOOUSDT",
       "side": "SELL",
       "status": "open",
@@ -192,46 +159,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "HUTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 61.65660421731318,
-      "qty": 22.706400000000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 60.11518911188035,
-      "tf": "1h",
-      "opened_at": 1796125563,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        61.99
-      ],
-      "steps": [
-        {
-          "px": 61.74,
-          "ts": 1796125563
-        },
-        {
-          "px": 61.37,
-          "ts": 1796126543
-        },
-        {
-          "px": 61.78,
-          "ts": 1796127699
-        }
-      ],
-      "entry_candle_ts": 1796125500,
-      "last_leg_candle_ts": 1796127699,
-      "dry_run": true,
-      "order_id": "PAPER-HUTUSDT-1796125563",
-      "closed_at": 1796137575,
-      "close_px": 64.09,
-      "pnl_usdt": -55.253677023051736,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CRMLUSDT",
       "side": "SELL",
@@ -6699,6 +6626,44 @@
       "pnl_usdt": -8.927568781583389,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FRHCUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 180.51067808192684,
+      "qty": 7.755700000000001,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 175.99791112987867,
+      "tf": "15m",
+      "opened_at": 1796813115,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 181.4,
+          "ts": 1796813115
+        },
+        {
+          "px": 180.27,
+          "ts": 1796814062
+        },
+        {
+          "px": 180.41,
+          "ts": 1796814940
+        }
+      ],
+      "entry_candle_ts": 1796813100,
+      "last_leg_candle_ts": 1796814900,
+      "dry_run": true,
+      "order_id": "PAPER-FRHCUSDT-1796813115",
+      "closed_at": 1796815538,
+      "close_px": 175.91,
+      "pnl_usdt": 35.6818188438375,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
