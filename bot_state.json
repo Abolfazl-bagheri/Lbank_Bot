@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "COREUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.006478,
-      "qty": 30873.7265,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00631605,
-      "tf": "1h",
-      "opened_at": 1796778091,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006478,
-          "ts": 1796778091
-        }
-      ],
-      "entry_candle_ts": 1796778000,
-      "last_leg_candle_ts": 1796778000,
-      "dry_run": true,
-      "order_id": "PAPER-COREUSDT-1796778091"
-    },
-    {
       "symbol": "ZETAUSDT",
       "side": "SELL",
       "status": "open",
@@ -52,36 +27,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "VANAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.883,
-      "qty": 226.5006,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.8609249999999999,
-      "tf": "15m",
-      "opened_at": 1796127320,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.883,
-          "ts": 1796127320
-        }
-      ],
-      "entry_candle_ts": 1796127300,
-      "last_leg_candle_ts": 1796127300,
-      "dry_run": true,
-      "order_id": "PAPER-VANAUSDT-1796127320",
-      "closed_at": 1796127586,
-      "close_px": 0.8349,
-      "pnl_usdt": 10.894677236693099,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "VANAUSDT",
       "side": "SELL",
@@ -6572,6 +6517,36 @@
       "closed_at": 1796779221,
       "close_px": 0.01335,
       "pnl_usdt": 5.393586005830887,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "COREUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.006478,
+      "qty": 30873.7265,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00631605,
+      "tf": "1h",
+      "opened_at": 1796778091,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.006478,
+          "ts": 1796778091
+        }
+      ],
+      "entry_candle_ts": 1796778000,
+      "last_leg_candle_ts": 1796778000,
+      "dry_run": true,
+      "order_id": "PAPER-COREUSDT-1796778091",
+      "closed_at": 1796779522,
+      "close_px": 0.006316,
+      "pnl_usdt": 5.0015436863229334,
       "close_reason": "TP50",
       "why": "TP50"
     }
