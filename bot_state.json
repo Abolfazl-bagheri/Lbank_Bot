@@ -6632,26 +6632,6 @@
   ],
   "pending": [
     {
-      "symbol": "MOGUSDT",
-      "tf": "15m",
-      "candle_ts": 1796598900,
-      "side": "LONG",
-      "upper": 7.08672780665185e-08,
-      "open": 6.97e-08,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796598900,
-      "side": "SELL",
-      "upper": 3780.4060094486813,
-      "open": 3784.44,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "15m",
       "candle_ts": 1796598900,
@@ -9506,7 +9486,8 @@
       "side": "LONG",
       "upper": 1278.2054114615821,
       "open": 1274.5,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9555,7 +9536,8 @@
       "side": "SELL",
       "upper": 47.973699495017264,
       "open": 48.08,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "WETUSDT",
@@ -9609,6 +9591,24 @@
       "side": "LONG",
       "upper": 1278.1826419442948,
       "open": 1272.67,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1796820300,
+      "side": "SELL",
+      "upper": 49218.20151435105,
+      "open": 49431.6,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1796820300,
+      "side": "SELL",
+      "upper": 48.01944861287175,
+      "open": 48.18,
       "reported": false
     }
   ],
@@ -10046,24 +10046,6 @@
   "last_trade_report_ts": 1796819815,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796527033,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796527036,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796528855,
       "kind": "gap_result",
@@ -13639,6 +13621,24 @@
     },
     {
       "ts": 1796820034,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796820462,
+      "kind": "gap_result",
+      "symbol": "OPENAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796820465,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
