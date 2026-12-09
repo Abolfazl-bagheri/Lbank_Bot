@@ -139,31 +139,6 @@
       "order_id": "PAPER-INITUSDT-1796812228"
     },
     {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03755,
-      "qty": 5326.2317,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03661125,
-      "tf": "15m",
-      "opened_at": 1796815964,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03755,
-          "ts": 1796815964
-        }
-      ],
-      "entry_candle_ts": 1796815800,
-      "last_leg_candle_ts": 1796815800,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1796815964"
-    },
-    {
       "symbol": "IOTXUSDT",
       "side": "SELL",
       "status": "open",
@@ -215,36 +190,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2315,
-      "qty": 863.9309,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.2257125,
-      "tf": "15m",
-      "opened_at": 1796137282,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.2315,
-          "ts": 1796137282
-        }
-      ],
-      "entry_candle_ts": 1796137200,
-      "last_leg_candle_ts": 1796137200,
-      "dry_run": true,
-      "order_id": "PAPER-COAIUSDT-1796137282",
-      "closed_at": 1796137827,
-      "close_px": 0.2185,
-      "pnl_usdt": 11.23110151187906,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AKEUSDT",
       "side": "SELL",
@@ -6720,29 +6665,39 @@
       "pnl_usdt": -7.934893184130207,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "WETUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03755,
+      "qty": 5326.2317,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03661125,
+      "tf": "15m",
+      "opened_at": 1796815964,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03755,
+          "ts": 1796815964
+        }
+      ],
+      "entry_candle_ts": 1796815800,
+      "last_leg_candle_ts": 1796815800,
+      "dry_run": true,
+      "order_id": "PAPER-WETUSDT-1796815964",
+      "closed_at": 1796816921,
+      "close_px": 0.03568,
+      "pnl_usdt": 9.960053262316892,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1796594700,
-      "side": "LONG",
-      "upper": 44.76356330400907,
-      "open": 44.02,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1796594700,
-      "side": "LONG",
-      "upper": 44.76190598392448,
-      "open": 44.02,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CRCLUSDT",
       "tf": "5m",
@@ -9685,7 +9640,8 @@
       "side": "SELL",
       "upper": 0.016974055722987914,
       "open": 0.01707,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WETUSDT",
@@ -9694,7 +9650,8 @@
       "side": "SELL",
       "upper": 0.03668164345752637,
       "open": 0.03671,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "IOTXUSDT",
@@ -9703,6 +9660,24 @@
       "side": "SELL",
       "upper": 0.0030197811828756847,
       "open": 0.00331,
+      "reported": false
+    },
+    {
+      "symbol": "MONTRAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796816700,
+      "side": "SELL",
+      "upper": 0.02054933641564063,
+      "open": 0.02047,
+      "reported": false
+    },
+    {
+      "symbol": "CHEEMSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796816700,
+      "side": "LONG",
+      "upper": 4.2240048933546803e-07,
+      "open": 3.575e-07,
       "reported": false
     }
   ],
@@ -10138,24 +10113,6 @@
   "last_trade_report_ts": 1796816116,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796515618,
-      "kind": "gap_result",
-      "symbol": "CKBUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796515630,
-      "kind": "gap_result",
-      "symbol": "HBARUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796515641,
       "kind": "gap_result",
@@ -13733,6 +13690,24 @@
       "ts": 1796815939,
       "kind": "gap_result",
       "symbol": "OPENAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796816917,
+      "kind": "gap_result",
+      "symbol": "INUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796816919,
+      "kind": "gap_result",
+      "symbol": "WETUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
