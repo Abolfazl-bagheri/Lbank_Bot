@@ -32,31 +32,6 @@
       "order_id": "PAPER-BTCUSDT-1796820405"
     },
     {
-      "symbol": "ALLOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.12785,
-      "qty": 1564.3332,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.12465375,
-      "tf": "1h",
-      "opened_at": 1796824836,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.12785,
-          "ts": 1796824836
-        }
-      ],
-      "entry_candle_ts": 1796824800,
-      "last_leg_candle_ts": 1796824800,
-      "dry_run": true,
-      "order_id": "PAPER-ALLOUSDT-1796824836"
-    },
-    {
       "symbol": "SNXXUSDT",
       "side": "SELL",
       "status": "open",
@@ -85,24 +60,30 @@
       "symbol": "MARAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 5.134,
-      "qty": 38.956,
-      "margin": 10.0,
+      "entry": 5.181116132954306,
+      "qty": 115.8052,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 5.00565,
+      "tp_price": 5.051588229630448,
       "tf": "15m",
       "opened_at": 1796826773,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        5.219
+      ],
       "steps": [
         {
           "px": 5.134,
           "ts": 1796826773
+        },
+        {
+          "px": 5.205,
+          "ts": 1796826946
         }
       ],
       "entry_candle_ts": 1796826600,
-      "last_leg_candle_ts": 1796826600,
+      "last_leg_candle_ts": 1796826946,
       "dry_run": true,
       "order_id": "PAPER-MARAUSDT-1796826773"
     },
@@ -164,46 +145,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CATEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.022642508224446346,
-      "qty": 61830.6058,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.022076445518835187,
-      "tf": "15m",
-      "opened_at": 1796198500,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.02265
-      ],
-      "steps": [
-        {
-          "px": 0.02212,
-          "ts": 1796198500
-        },
-        {
-          "px": 0.02298,
-          "ts": 1796199331
-        },
-        {
-          "px": 0.02261,
-          "ts": 1796203238
-        }
-      ],
-      "entry_candle_ts": 1796198400,
-      "last_leg_candle_ts": 1796203238,
-      "dry_run": true,
-      "order_id": "PAPER-CATEUSDT-1796198500",
-      "closed_at": 1796204439,
-      "close_px": 0.0219,
-      "pnl_usdt": 45.90973331755532,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "STONKUSDT",
       "side": "SELL",
@@ -6721,6 +6662,36 @@
       "closed_at": 1796826728,
       "close_px": 49.76,
       "pnl_usdt": -61.218637878136114,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.12785,
+      "qty": 1564.3332,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.12465375,
+      "tf": "1h",
+      "opened_at": 1796824836,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.12785,
+          "ts": 1796824836
+        }
+      ],
+      "entry_candle_ts": 1796824800,
+      "last_leg_candle_ts": 1796824800,
+      "dry_run": true,
+      "order_id": "PAPER-ALLOUSDT-1796824836",
+      "closed_at": 1796826945,
+      "close_px": 0.13297,
+      "pnl_usdt": -8.009385999217855,
       "close_reason": "STOP",
       "why": "STOP"
     }
