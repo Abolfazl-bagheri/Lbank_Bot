@@ -6824,16 +6824,6 @@
   ],
   "pending": [
     {
-      "symbol": "AZTECUSDT",
-      "tf": "1h",
-      "candle_ts": 1796626800,
-      "side": "SELL",
-      "upper": 0.00954437294278534,
-      "open": 0.01057,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "B2USDT",
       "tf": "1h",
       "candle_ts": 1796626800,
@@ -9756,7 +9746,8 @@
       "side": "SELL",
       "upper": 5.4721275957038324,
       "open": 5.525,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MUUUSDT",
@@ -9765,7 +9756,8 @@
       "side": "SELL",
       "upper": 13.172002706764834,
       "open": 13.31,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9774,7 +9766,8 @@
       "side": "SELL",
       "upper": 51.71781874248806,
       "open": 51.86,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GOLDUSDT",
@@ -9783,7 +9776,8 @@
       "side": "SELL",
       "upper": 3808.4453469537752,
       "open": 3812.64,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9792,6 +9786,16 @@
       "side": "SELL",
       "upper": 3787.3047454129314,
       "open": 3791.42,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "DCTYUSDT",
+      "tf": "15m",
+      "candle_ts": 1796830200,
+      "side": "LONG",
+      "upper": 0.0006157292268551775,
+      "open": 0.000579,
       "reported": false
     }
   ],
@@ -10168,7 +10172,6 @@
     "AMCUSDT": 1796525199,
     "KOPNUSDT": 1796526158,
     "ASEUSDT": 1796528790,
-    "MUSTOCKUSDT": 1796529833,
     "JPYUSDT": 1796529843,
     "CRWDUSDT": 1796537007,
     "BTCDOMUSDT": 1796540598,
@@ -10225,54 +10228,9 @@
     "ARROWUSDT": 1796872609,
     "FWDIUSDT": 1796872610
   },
-  "last_trade_report_ts": 1796829106,
+  "last_trade_report_ts": 1796830346,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796556724,
-      "kind": "gap_result",
-      "symbol": "AZTECUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796556726,
-      "kind": "gap_result",
-      "symbol": "ESPORTSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796556729,
-      "kind": "gap_result",
-      "symbol": "RAYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796557688,
-      "kind": "gap_result",
-      "symbol": "RAYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796557699,
-      "kind": "gap_result",
-      "symbol": "ARBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796557702,
       "kind": "gap_result",
@@ -13824,6 +13782,51 @@
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796830329,
+      "kind": "gap_result",
+      "symbol": "MARAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796830332,
+      "kind": "gap_result",
+      "symbol": "MUUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796830335,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796830338,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796830341,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
