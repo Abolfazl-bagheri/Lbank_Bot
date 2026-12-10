@@ -6635,16 +6635,6 @@
   ],
   "pending": [
     {
-      "symbol": "BLESSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796667300,
-      "side": "SELL",
-      "upper": 0.021069814655890966,
-      "open": 0.021003,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BBUSDT",
       "tf": "15m",
       "candle_ts": 1796668200,
@@ -9397,7 +9387,8 @@
       "side": "SELL",
       "upper": 5.372730115682325,
       "open": 5.468,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MUUUSDT",
@@ -9406,7 +9397,8 @@
       "side": "SELL",
       "upper": 13.103187172191811,
       "open": 13.52,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "IOTXUSDT",
@@ -9424,7 +9416,8 @@
       "side": "SELL",
       "upper": 0.1411834125479618,
       "open": 0.14324,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SNXXUSDT",
@@ -9433,7 +9426,8 @@
       "side": "SELL",
       "upper": 17.245763140408712,
       "open": 17.582,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HOMEUSDT",
@@ -9478,7 +9472,8 @@
       "side": "SELL",
       "upper": 5.075657851463048,
       "open": 5.137,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MSTRUSDT",
@@ -9505,7 +9500,8 @@
       "side": "SELL",
       "upper": 722.4907699669294,
       "open": 734.23,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ACUUSDT",
@@ -9523,7 +9519,8 @@
       "side": "SELL",
       "upper": 0.07350987431146594,
       "open": 0.07455,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SHAZUSDT",
@@ -9532,7 +9529,8 @@
       "side": "SELL",
       "upper": 22.98028174980458,
       "open": 23.06,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ACUUSDT",
@@ -9541,7 +9539,8 @@
       "side": "SELL",
       "upper": 0.10083196573679427,
       "open": 0.10347,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "IOUSDT",
@@ -9604,6 +9603,15 @@
       "side": "LONG",
       "upper": 339.1381876217696,
       "open": 338.6,
+      "reported": false
+    },
+    {
+      "symbol": "SXTUSDT",
+      "tf": "1h",
+      "candle_ts": 1796882400,
+      "side": "SELL",
+      "upper": 0.007438548478954555,
+      "open": 0.00756,
       "reported": false
     }
   ],
@@ -10038,87 +10046,6 @@
   "last_trade_report_ts": 1796882165,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796586406,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796586408,
-      "kind": "gap_result",
-      "symbol": "XDPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796586411,
-      "kind": "gap_result",
-      "symbol": "SWARMSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796587518,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796587520,
-      "kind": "gap_result",
-      "symbol": "ERAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796587523,
-      "kind": "gap_result",
-      "symbol": "XDPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796588199,
-      "kind": "gap_result",
-      "symbol": "ERAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796589090,
-      "kind": "gap_result",
-      "symbol": "ERAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796590988,
-      "kind": "gap_result",
-      "symbol": "AVAAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796590994,
       "kind": "gap_result",
@@ -13637,6 +13564,87 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796882667,
+      "kind": "gap_result",
+      "symbol": "MARAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796882669,
+      "kind": "gap_result",
+      "symbol": "MUUUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796882673,
+      "kind": "gap_result",
+      "symbol": "ALLOUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796882675,
+      "kind": "gap_result",
+      "symbol": "SNXXUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796882678,
+      "kind": "gap_result",
+      "symbol": "RAMUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796882680,
+      "kind": "gap_result",
+      "symbol": "MUSTOCKUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796882687,
+      "kind": "gap_result",
+      "symbol": "IOUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796882689,
+      "kind": "gap_result",
+      "symbol": "SHAZUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796882698,
+      "kind": "gap_result",
+      "symbol": "ACUUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
