@@ -6616,26 +6616,6 @@
   ],
   "pending": [
     {
-      "symbol": "HUSDT",
-      "tf": "15m",
-      "candle_ts": 1796717700,
-      "side": "SELL",
-      "upper": 0.0056468248074735446,
-      "open": 0.00567,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "HUSDT",
-      "tf": "15m",
-      "candle_ts": 1796718600,
-      "side": "SELL",
-      "upper": 0.005778509674388024,
-      "open": 0.0058,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1796720100,
@@ -9583,7 +9563,8 @@
       "side": "SELL",
       "upper": 0.1714451915679058,
       "open": 0.1742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RAMUSDT",
@@ -9592,7 +9573,8 @@
       "side": "LONG",
       "upper": 5.041,
       "open": 5.041,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DOGSUSDT",
@@ -9600,6 +9582,25 @@
       "candle_ts": 1796897700,
       "side": "LONG",
       "upper": 2.1949067449845635e-05,
+      "open": 2.186e-05,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1796898600,
+      "side": "LONG",
+      "upper": 5.041,
+      "open": 5.041,
+      "reported": false
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796898600,
+      "side": "LONG",
+      "upper": 2.1950505803116735e-05,
       "open": 2.186e-05,
       "reported": false
     }
@@ -10037,33 +10038,6 @@
   "last_trade_report_ts": 1796898021,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796619826,
-      "kind": "gap_result",
-      "symbol": "LYNUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796619829,
-      "kind": "gap_result",
-      "symbol": "CNPYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796620619,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796620621,
       "kind": "gap_result",
@@ -13633,6 +13607,33 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796898751,
+      "kind": "gap_result",
+      "symbol": "API3USDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796898759,
+      "kind": "gap_result",
+      "symbol": "RAMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796898762,
+      "kind": "gap_result",
+      "symbol": "DOGSUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
