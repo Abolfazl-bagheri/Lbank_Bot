@@ -34,74 +34,9 @@
       "last_leg_candle_ts": 1796884823,
       "dry_run": true,
       "order_id": "PAPER-CELRUSDT-1796883390"
-    },
-    {
-      "symbol": "NOMUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.001209,
-      "qty": 165425.9719,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.001178775,
-      "tf": "15m",
-      "opened_at": 1796886928,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.001209,
-          "ts": 1796886928
-        }
-      ],
-      "entry_candle_ts": 1796886900,
-      "last_leg_candle_ts": 1796886900,
-      "dry_run": true,
-      "order_id": "PAPER-NOMUSDT-1796886928"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STRKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03631975321565627,
-      "qty": 38546.5174,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.03541175938526486,
-      "tf": "15m",
-      "opened_at": 1796302855,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.03571
-      ],
-      "steps": [
-        {
-          "px": 0.03487,
-          "ts": 1796302855
-        },
-        {
-          "px": 0.0356,
-          "ts": 1796303207
-        },
-        {
-          "px": 0.03708,
-          "ts": 1796303748
-        }
-      ],
-      "entry_candle_ts": 1796302800,
-      "last_leg_candle_ts": 1796303700,
-      "dry_run": true,
-      "order_id": "PAPER-STRKUSDT-1796302855",
-      "closed_at": 1796304059,
-      "close_px": 0.03834,
-      "pnl_usdt": -77.87347786443705,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "FHEUSDT",
       "side": "SELL",
@@ -6641,6 +6576,36 @@
       "pnl_usdt": -8.08625336927222,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "NOMUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.001209,
+      "qty": 165425.9719,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.001178775,
+      "tf": "15m",
+      "opened_at": 1796886928,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.001209,
+          "ts": 1796886928
+        }
+      ],
+      "entry_candle_ts": 1796886900,
+      "last_leg_candle_ts": 1796886900,
+      "dry_run": true,
+      "order_id": "PAPER-NOMUSDT-1796886928",
+      "closed_at": 1796887541,
+      "close_px": 0.001172,
+      "pnl_usdt": 6.120760959470624,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
