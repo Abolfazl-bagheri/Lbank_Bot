@@ -34,6 +34,31 @@
       "last_leg_candle_ts": 1796884823,
       "dry_run": true,
       "order_id": "PAPER-CELRUSDT-1796883390"
+    },
+    {
+      "symbol": "CHILLGUYUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.007708,
+      "qty": 25947.068,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.007515299999999999,
+      "tf": "1h",
+      "opened_at": 1796893283,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.007708,
+          "ts": 1796893283
+        }
+      ],
+      "entry_candle_ts": 1796893200,
+      "last_leg_candle_ts": 1796893200,
+      "dry_run": true,
+      "order_id": "PAPER-CHILLGUYUSDT-1796893283"
     }
   ],
   "trade_history": [
@@ -6610,16 +6635,6 @@
   ],
   "pending": [
     {
-      "symbol": "DRIFTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796714100,
-      "side": "SELL",
-      "upper": 0.007859857006770292,
-      "open": 0.0078,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AXISUSDT",
       "tf": "15m",
       "candle_ts": 1796715000,
@@ -9597,6 +9612,16 @@
       "upper": 48.361116430088494,
       "open": 47.26,
       "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796892600,
+      "side": "LONG",
+      "upper": 48.125760516361694,
+      "open": 47.12,
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10029,18 +10054,9 @@
     "DCTYUSDT": 1796933136,
     "POETUSDT": 1796934871
   },
-  "last_trade_report_ts": 1796892022,
+  "last_trade_report_ts": 1796892971,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796609846,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796610726,
       "kind": "gap_result",
@@ -13628,6 +13644,15 @@
       "kind": "gap_result",
       "symbol": "CLSKUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796892967,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
