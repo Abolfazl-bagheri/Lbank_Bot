@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796882468,
+  "updated_at": 1796882485,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "MSTUUSDT",
-      "tf": "15m",
-      "gap": 1.99,
-      "ts": 1796828409
-    },
-    {
-      "kind": "GAP",
-      "symbol": "MARAUSDT",
-      "tf": "15m",
-      "gap": 4.2,
-      "ts": 1796828414
-    },
     {
       "kind": "GAP",
       "symbol": "MUUUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "1h",
       "gap": 1.76,
       "ts": 1796882468
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796882473
+    },
+    {
+      "kind": "SELL",
+      "symbol": "FNUSDT",
+      "tf": "15m",
+      "gap": 1.01,
+      "ts": 1796882485
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "LAUSDT",
+      "side": "SELL",
+      "entry": 0.03631,
+      "tp": 0.03540225,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.03631,
+      "pnl": -0.24,
+      "tf": "1h"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796880802,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": -0.24,
+  "equity": 999.76,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
