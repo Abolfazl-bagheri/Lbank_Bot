@@ -111,31 +111,6 @@
       "order_id": "PAPER-EVAAUSDT-1796965279"
     },
     {
-      "symbol": "BLURUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.003566,
-      "qty": 56085.2496,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00347685,
-      "tf": "15m",
-      "opened_at": 1796965296,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.003566,
-          "ts": 1796965296
-        }
-      ],
-      "entry_candle_ts": 1796965200,
-      "last_leg_candle_ts": 1796965200,
-      "dry_run": true,
-      "order_id": "PAPER-BLURUSDT-1796965296"
-    },
-    {
       "symbol": "KOMAUSDT",
       "side": "SELL",
       "status": "open",
@@ -162,42 +137,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BANUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05320999999999999,
-      "qty": 11276.076000000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.051879749999999995,
-      "tf": "15m",
-      "opened_at": 1796375768,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.05332
-      ],
-      "steps": [
-        {
-          "px": 0.05321,
-          "ts": 1796375768
-        },
-        {
-          "px": 0.05321,
-          "ts": 1796375940
-        }
-      ],
-      "entry_candle_ts": 1796375700,
-      "last_leg_candle_ts": 1796375940,
-      "dry_run": true,
-      "order_id": "PAPER-BANUSDT-1796375768",
-      "closed_at": 1796376052,
-      "close_px": 0.05186,
-      "pnl_usdt": 15.222702499530053,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6723,6 +6662,36 @@
       "pnl_usdt": -24.45722768602707,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BLURUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.003566,
+      "qty": 56085.2496,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00347685,
+      "tf": "15m",
+      "opened_at": 1796965296,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.003566,
+          "ts": 1796965296
+        }
+      ],
+      "entry_candle_ts": 1796965200,
+      "last_leg_candle_ts": 1796965200,
+      "dry_run": true,
+      "order_id": "PAPER-BLURUSDT-1796965296",
+      "closed_at": 1796965545,
+      "close_px": 0.003464,
+      "pnl_usdt": 5.720695457094789,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
