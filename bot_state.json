@@ -62,31 +62,6 @@
       "order_id": "PAPER-BABYUSDT-1796976046"
     },
     {
-      "symbol": "TAGUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0007831,
-      "qty": 255395.2241,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0007635224999999999,
-      "tf": "4h",
-      "opened_at": 1796976072,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0007831,
-          "ts": 1796976072
-        }
-      ],
-      "entry_candle_ts": 1796976000,
-      "last_leg_candle_ts": 1796976000,
-      "dry_run": true,
-      "order_id": "PAPER-TAGUSDT-1796976072"
-    },
-    {
       "symbol": "EVAAUSDT",
       "side": "SELL",
       "status": "open",
@@ -194,42 +169,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ALGOUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.11436759824195655,
-      "qty": 5246.2412,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.11150840828590763,
-      "tf": "15m",
-      "opened_at": 1796481021,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.11498
-      ],
-      "steps": [
-        {
-          "px": 0.11363,
-          "ts": 1796481021
-        },
-        {
-          "px": 0.11474,
-          "ts": 1796481692
-        }
-      ],
-      "entry_candle_ts": 1796481000,
-      "last_leg_candle_ts": 1796481692,
-      "dry_run": true,
-      "order_id": "PAPER-ALGOUSDT-1796481021",
-      "closed_at": 1796486830,
-      "close_px": 0.11921,
-      "pnl_usdt": -25.404407362645692,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CKBUSDT",
       "side": "SELL",
@@ -6704,6 +6643,36 @@
       "closed_at": 1796977942,
       "close_px": 0.003612,
       "pnl_usdt": 6.741573033707854,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "TAGUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0007831,
+      "qty": 255395.2241,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0007635224999999999,
+      "tf": "4h",
+      "opened_at": 1796976072,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0007831,
+          "ts": 1796976072
+        }
+      ],
+      "entry_candle_ts": 1796976000,
+      "last_leg_candle_ts": 1796976000,
+      "dry_run": true,
+      "order_id": "PAPER-TAGUSDT-1796976072",
+      "closed_at": 1796978417,
+      "close_px": 0.0007632,
+      "pnl_usdt": 5.082364959775251,
       "close_reason": "TP50",
       "why": "TP50"
     }
