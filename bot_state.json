@@ -35,6 +35,31 @@
       "last_leg_candle_ts": 1796973675,
       "dry_run": true,
       "order_id": "PAPER-RIVERUSDT-1796968847"
+    },
+    {
+      "symbol": "BABYUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.006665,
+      "qty": 30007.5019,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.006498375,
+      "tf": "1h",
+      "opened_at": 1796976046,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.006665,
+          "ts": 1796976046
+        }
+      ],
+      "entry_candle_ts": 1796976000,
+      "last_leg_candle_ts": 1796976000,
+      "dry_run": true,
+      "order_id": "PAPER-BABYUSDT-1796976046"
     }
   ],
   "trade_history": [
@@ -6564,16 +6589,6 @@
   ],
   "pending": [
     {
-      "symbol": "KATUSDT",
-      "tf": "15m",
-      "candle_ts": 1796778900,
-      "side": "SELL",
-      "upper": 0.002276197500703102,
-      "open": 0.00228,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "15m",
       "candle_ts": 1796778900,
@@ -9548,6 +9563,16 @@
       "upper": 3688.993578965277,
       "open": 3688.2,
       "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1796975400,
+      "side": "LONG",
+      "upper": 45.37815769409767,
+      "open": 44.78,
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9901,7 +9926,6 @@
     "FUTUUSDT": 1795950239,
     "1000LUNCUSDT": 1795952823,
     "JUVUSDT": 1795954591,
-    "KIMIUSDT": 1795955516,
     "HK1888USDT": 1795976331,
     "XZNUSDT": 1795982734,
     "GOATSEUSUSDT": 1796027474,
@@ -9946,7 +9970,6 @@
     "RGTIUSDT": 1796870038,
     "CATEUSDT": 1796875426,
     "AI1USDT": 1796924780,
-    "ARGUSUSDT": 1796924781,
     "EDGEXUSDT": 1796924792,
     "RIOTUSDT": 1796924836,
     "METEORAUSDT": 1796924838,
@@ -9985,18 +10008,9 @@
     "ARGUSDT": 1797007598,
     "APROUSDT": 1797011180
   },
-  "last_trade_report_ts": 1796974552,
+  "last_trade_report_ts": 1796975498,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796681081,
-      "kind": "gap_result",
-      "symbol": "HUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796682759,
       "kind": "gap_result",
@@ -13587,6 +13601,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1796975729,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
