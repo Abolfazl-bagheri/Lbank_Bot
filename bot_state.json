@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "HEMIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0027179109176931377,
-      "qty": 515101.5035,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.002649963144750809,
-      "tf": "1h",
-      "opened_at": 1796965267,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.002714,
-        0.002737
-      ],
-      "steps": [
-        {
-          "px": 0.002692,
-          "ts": 1796965267
-        },
-        {
-          "px": 0.002705,
-          "ts": 1796965853
-        },
-        {
-          "px": 0.002731,
-          "ts": 1796966789
-        }
-      ],
-      "entry_candle_ts": 1796965200,
-      "last_leg_candle_ts": 1796966789,
-      "dry_run": true,
-      "order_id": "PAPER-HEMIUSDT-1796965267"
-    },
-    {
       "symbol": "ACTUSDT",
       "side": "SELL",
       "status": "open",
@@ -88,42 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FOLKSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 2.5709968908076144,
-      "qty": 233.3725,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 2.506721968537424,
-      "tf": "1h",
-      "opened_at": 1796389295,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        2.577
-      ],
-      "steps": [
-        {
-          "px": 2.575,
-          "ts": 1796389295
-        },
-        {
-          "px": 2.569,
-          "ts": 1796389589
-        }
-      ],
-      "entry_candle_ts": 1796389200,
-      "last_leg_candle_ts": 1796389589,
-      "dry_run": true,
-      "order_id": "PAPER-FOLKSUSDT-1796389295",
-      "closed_at": 1796410588,
-      "close_px": 2.714,
-      "pnl_usdt": -33.37299466296859,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6645,6 +6573,47 @@
       "pnl_usdt": -15.701492537313428,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "HEMIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0027179109176931377,
+      "qty": 515101.5035,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.002649963144750809,
+      "tf": "1h",
+      "opened_at": 1796965267,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.002714,
+        0.002737
+      ],
+      "steps": [
+        {
+          "px": 0.002692,
+          "ts": 1796965267
+        },
+        {
+          "px": 0.002705,
+          "ts": 1796965853
+        },
+        {
+          "px": 0.002731,
+          "ts": 1796966789
+        }
+      ],
+      "entry_candle_ts": 1796965200,
+      "last_leg_candle_ts": 1796966789,
+      "dry_run": true,
+      "order_id": "PAPER-HEMIUSDT-1796965267",
+      "closed_at": 1796967616,
+      "close_px": 0.002642,
+      "pnl_usdt": 39.10182783348746,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
