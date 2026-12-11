@@ -6616,16 +6616,6 @@
   "pending": [
     {
       "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1796771400,
-      "side": "LONG",
-      "upper": 3745.908519330786,
-      "open": 3736.54,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
       "tf": "15m",
       "candle_ts": 1796771700,
       "side": "LONG",
@@ -9536,7 +9526,8 @@
       "side": "SELL",
       "upper": 0.7026348292716379,
       "open": 0.711,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TAGUSDT",
@@ -9554,7 +9545,8 @@
       "side": "SELL",
       "upper": 0.7651857472811162,
       "open": 0.7883,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ACTUSDT",
@@ -9599,6 +9591,15 @@
       "side": "SELL",
       "upper": 0.7267853466928926,
       "open": 0.74,
+      "reported": false
+    },
+    {
+      "symbol": "IRYSUSDT",
+      "tf": "15m",
+      "candle_ts": 1796969700,
+      "side": "SELL",
+      "upper": 0.012603049784339933,
+      "open": 0.0127,
       "reported": false
     }
   ],
@@ -10041,24 +10042,6 @@
   "last_trade_report_ts": 1796969447,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796670334,
-      "kind": "gap_result",
-      "symbol": "UVXYUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796670337,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796670340,
       "kind": "gap_result",
@@ -13634,6 +13617,24 @@
     },
     {
       "ts": 1796969116,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796969847,
+      "kind": "gap_result",
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796969850,
       "kind": "gap_result",
       "symbol": "EVAAUSDT",
       "tf": "15m",
