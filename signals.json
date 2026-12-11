@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1797030162,
+  "updated_at": 1797030176,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796974552
-    },
-    {
-      "kind": "HEARTBEAT",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796974552
-    },
     {
       "kind": "POS",
       "symbol": "—",
@@ -1402,15 +1388,43 @@
       "tf": "1h",
       "gap": 2.03,
       "ts": 1797030162
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1797030168
+    },
+    {
+      "kind": "SELL",
+      "symbol": "MOGUSDT",
+      "tf": "1h",
+      "gap": 1.8,
+      "ts": 1797030176
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "XPLUSDT",
+      "side": "SELL",
+      "entry": 0.02545,
+      "tp": 0.02481375,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.02545,
+      "pnl": -0.24,
+      "tf": "1h"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796958374,
   "realized": -464.467,
   "closed_n": 38,
-  "open_upnl": 0,
-  "equity": 535.533,
+  "open_upnl": -0.24,
+  "equity": 535.293,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
