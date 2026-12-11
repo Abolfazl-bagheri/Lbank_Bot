@@ -85,64 +85,9 @@
       "last_leg_candle_ts": 1796979600,
       "dry_run": true,
       "order_id": "PAPER-BLUAIUSDT-1796979661"
-    },
-    {
-      "symbol": "BARDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06357,
-      "qty": 3146.1381,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.06198075,
-      "tf": "15m",
-      "opened_at": 1796979680,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06357,
-          "ts": 1796979680
-        }
-      ],
-      "entry_candle_ts": 1796979600,
-      "last_leg_candle_ts": 1796979600,
-      "dry_run": true,
-      "order_id": "PAPER-BARDUSDT-1796979680"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CKBUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0018005,
-      "qty": 111080.2555,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0017554875,
-      "tf": "1h",
-      "opened_at": 1796490050,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0018005,
-          "ts": 1796490050
-        }
-      ],
-      "entry_candle_ts": 1796490000,
-      "last_leg_candle_ts": 1796490000,
-      "dry_run": true,
-      "order_id": "PAPER-CKBUSDT-1796490050",
-      "closed_at": 1796490680,
-      "close_px": 0.0016819,
-      "pnl_usdt": 13.174118300472086,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZKSYNCUSDT",
       "side": "SELL",
@@ -6614,6 +6559,36 @@
       "closed_at": 1796979916,
       "close_px": 30.7,
       "pnl_usdt": -11.06909590924716,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "BARDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06357,
+      "qty": 3146.1381,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.06198075,
+      "tf": "15m",
+      "opened_at": 1796979680,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.06357,
+          "ts": 1796979680
+        }
+      ],
+      "entry_candle_ts": 1796979600,
+      "last_leg_candle_ts": 1796979600,
+      "dry_run": true,
+      "order_id": "PAPER-BARDUSDT-1796979680",
+      "closed_at": 1796979918,
+      "close_px": 0.06672,
+      "pnl_usdt": -9.910335063709297,
       "close_reason": "STOP",
       "why": "STOP"
     }
