@@ -171,24 +171,30 @@
       "symbol": "OPNUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.02786,
-      "qty": 7178.7509,
-      "margin": 10.0,
+      "entry": 0.027859999999999996,
+      "qty": 21536.2527,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0271635,
+      "tp_price": 0.027163499999999997,
       "tf": "15m",
       "opened_at": 1796978770,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.02796
+      ],
       "steps": [
         {
           "px": 0.02786,
           "ts": 1796978770
+        },
+        {
+          "px": 0.02786,
+          "ts": 1796978898
         }
       ],
       "entry_candle_ts": 1796978700,
-      "last_leg_candle_ts": 1796978700,
+      "last_leg_candle_ts": 1796978898,
       "dry_run": true,
       "order_id": "PAPER-OPNUSDT-1796978770"
     }
@@ -6704,16 +6710,6 @@
   ],
   "pending": [
     {
-      "symbol": "FFUSDT",
-      "tf": "15m",
-      "candle_ts": 1796782500,
-      "side": "SELL",
-      "upper": 0.056783124740158494,
-      "open": 0.05744,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GUAUSDT",
       "tf": "15m",
       "candle_ts": 1796784300,
@@ -9688,6 +9684,15 @@
       "open": 3696.45,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "OPNUSDT",
+      "tf": "15m",
+      "candle_ts": 1796978700,
+      "side": "SELL",
+      "upper": 0.027300966700373568,
+      "open": 0.02796,
+      "reported": false
     }
   ],
   "paper_days": [
