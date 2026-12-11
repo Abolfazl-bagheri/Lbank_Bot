@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.7070217037587093,
-      "qty": 1980.1372,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.6893461611647416,
-      "tf": "15m",
-      "opened_at": 1796968847,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.713,
-        0.705
-      ],
-      "steps": [
-        {
-          "px": 0.7135,
-          "ts": 1796968847
-        },
-        {
-          "px": 0.7103,
-          "ts": 1796971264
-        },
-        {
-          "px": 0.7038,
-          "ts": 1796973675
-        }
-      ],
-      "entry_candle_ts": 1796968800,
-      "last_leg_candle_ts": 1796973675,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1796968847"
-    },
-    {
       "symbol": "MAVUSDT",
       "side": "SELL",
       "status": "open",
@@ -88,36 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ZKSYNCUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006278,
-      "qty": 31857.2794,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.006121049999999999,
-      "tf": "15m",
-      "opened_at": 1796490937,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006278,
-          "ts": 1796490937
-        }
-      ],
-      "entry_candle_ts": 1796490900,
-      "last_leg_candle_ts": 1796490900,
-      "dry_run": true,
-      "order_id": "PAPER-ZKSYNCUSDT-1796490937",
-      "closed_at": 1796491289,
-      "close_px": 0.006092,
-      "pnl_usdt": 5.92545396623127,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CLAUDIAUSDT",
       "side": "SELL",
@@ -6591,6 +6525,47 @@
       "pnl_usdt": -9.910335063709297,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.7070217037587093,
+      "qty": 1980.1372,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.6893461611647416,
+      "tf": "15m",
+      "opened_at": 1796968847,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.713,
+        0.705
+      ],
+      "steps": [
+        {
+          "px": 0.7135,
+          "ts": 1796968847
+        },
+        {
+          "px": 0.7103,
+          "ts": 1796971264
+        },
+        {
+          "px": 0.7038,
+          "ts": 1796973675
+        }
+      ],
+      "entry_candle_ts": 1796968800,
+      "last_leg_candle_ts": 1796973675,
+      "dry_run": true,
+      "order_id": "PAPER-RIVERUSDT-1796968847",
+      "closed_at": 1797025728,
+      "close_px": 0.9615,
+      "pnl_usdt": -503.9019493231765,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9953,7 +9928,6 @@
     "APEXUSDT": 1796626026,
     "NIULAIUSDT": 1796630656,
     "CHRUSDT": 1796630669,
-    "LONGXIAUSDT": 1796630675,
     "LIGHT1USDT": 1796643104,
     "FLOCK1USDT": 1796667543,
     "ATMUSDT": 1796705207,
@@ -9979,7 +9953,6 @@
     "AEHRUSDT": 1796924853,
     "1000BTTCUSDT": 1796924904,
     "FWDIUSDT": 1796929452,
-    "MUSTOCKUSDT": 1796933007,
     "POETUSDT": 1796934871,
     "IRENONUSDT": 1796939374,
     "FIGHT1USDT": 1797002179,
@@ -9987,30 +9960,29 @@
     "SYNUSDT": 1797002193,
     "ARROWUSDT": 1797002194,
     "ZCATUSDT": 1797002195,
-    "CAPETHUSDT": 1797002196,
-    "UP2USDT": 1797002205,
     "AMCUSDT": 1797002206,
     "STONKBROKERUSDT": 1797002251,
-    "1000WOJAKUSDT": 1797002257,
-    "CZUSDT": 1797002260,
-    "PIPEDOGUSDT": 1797002261,
     "GALUSDT": 1797002262,
-    "1000SATSUSDT": 1797002264,
-    "MEMECOINUSDT": 1797002269,
     "MANCERUSDT": 1797002272,
-    "NEIRO1USDT": 1797002275,
-    "CYBERLEEKUSDT": 1797002284,
-    "B3USDT": 1797002289,
     "PORTALUSDT": 1797004938,
     "DAMDUSDT": 1797004956,
     "ANDDUSDT": 1797005004,
     "PORUSDT": 1797005157,
     "NGASUSDT": 1797005041,
     "DCTYUSDT": 1797005163,
-    "1000000BABYDOGEUSDT": 1797005166,
     "ARGUSDT": 1797007598,
-    "APROUSDT": 1797011180,
-    "ARGUSUSDT": 1797019568
+    "ARGUSUSDT": 1797019568,
+    "CAPETHUSDT": 1797068777,
+    "APROUSDT": 1797068779,
+    "UP2USDT": 1797068861,
+    "1000WOJAKUSDT": 1797068866,
+    "1000SATSUSDT": 1797068867,
+    "NEIRO1USDT": 1797068870,
+    "CYBERLEEKUSDT": 1797068872,
+    "CZUSDT": 1797068873,
+    "PIPEDOGUSDT": 1797068875,
+    "MEMECOINUSDT": 1797068877,
+    "B3USDT": 1797068886
   },
   "last_trade_report_ts": 1796979392,
   "last_known_version": "2.10.0",
