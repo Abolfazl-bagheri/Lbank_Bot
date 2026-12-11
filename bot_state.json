@@ -30,23 +30,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 27.88,
-      "qty": 7.1736,
-      "margin": 10.0,
+      "qty": 21.5208,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 27.183,
       "tf": "15m",
       "opened_at": 1796959817,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        27.99
+      ],
       "steps": [
         {
           "px": 27.88,
           "ts": 1796959817
+        },
+        {
+          "px": 27.88,
+          "ts": 1796959991
         }
       ],
       "entry_candle_ts": 1796959800,
-      "last_leg_candle_ts": 1796959800,
+      "last_leg_candle_ts": 1796959991,
       "dry_run": true,
       "order_id": "PAPER-MINIMAXUSDT-1796959817"
     },
@@ -6660,36 +6666,6 @@
       "tf": "15m",
       "candle_ts": 1796723100,
       "side": "SELL",
-      "upper": 0.0562318730290882,
-      "open": 0.05654,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "candle_ts": 1796723100,
-      "side": "SELL",
-      "upper": 6.093,
-      "open": 6.093,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "tf": "15m",
-      "candle_ts": 1796723100,
-      "side": "SELL",
-      "upper": 0.011537850719495247,
-      "open": 0.01172,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "STONKUSDT",
-      "tf": "15m",
-      "candle_ts": 1796723100,
-      "side": "SELL",
       "upper": 0.056257444845199914,
       "open": 0.05645,
       "reported": true,
@@ -9613,7 +9589,8 @@
       "side": "SELL",
       "upper": 0.0006362249754280932,
       "open": 0.0006555,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9622,7 +9599,8 @@
       "side": "LONG",
       "upper": 47465.3026287044,
       "open": 46490.8,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9631,7 +9609,8 @@
       "side": "LONG",
       "upper": 45.83162431342376,
       "open": 44.93,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MINIMAXUSDT",
@@ -9640,6 +9619,33 @@
       "side": "SELL",
       "upper": 27.380241295452457,
       "open": 27.8,
+      "reported": false
+    },
+    {
+      "symbol": "WOOUSDT",
+      "tf": "15m",
+      "candle_ts": 1796959800,
+      "side": "SELL",
+      "upper": 0.014919742645265998,
+      "open": 0.01539,
+      "reported": false
+    },
+    {
+      "symbol": "ZHIPUUSDT",
+      "tf": "15m",
+      "candle_ts": 1796959800,
+      "side": "SELL",
+      "upper": 53.90905325081487,
+      "open": 54.49,
+      "reported": false
+    },
+    {
+      "symbol": "DCTYUSDT",
+      "tf": "15m",
+      "candle_ts": 1796959800,
+      "side": "LONG",
+      "upper": 0.0005335481972187864,
+      "open": 0.000487,
       "reported": false
     }
   ],
@@ -10073,33 +10079,6 @@
   "last_trade_report_ts": 1796959523,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796623467,
-      "kind": "gap_result",
-      "symbol": "ANSEMUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796623476,
-      "kind": "gap_result",
-      "symbol": "XPINUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796623479,
-      "kind": "gap_result",
-      "symbol": "AEONUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796623488,
       "kind": "gap_result",
@@ -13669,6 +13648,33 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796959984,
+      "kind": "gap_result",
+      "symbol": "TAGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796959987,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1796959989,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
