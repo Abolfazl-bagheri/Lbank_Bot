@@ -143,79 +143,32 @@
       "order_id": "PAPER-MAVUSDT-1796976186"
     },
     {
-      "symbol": "OPNUSDT",
+      "symbol": "BLUAIUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.027859999999999996,
-      "qty": 21536.2527,
-      "margin": 30.0,
+      "entry": 0.006692,
+      "qty": 29886.4316,
+      "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.027163499999999997,
-      "tf": "15m",
-      "opened_at": 1796978770,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.02796
-      ],
+      "tp_price": 0.0065247,
+      "tf": "1h",
+      "opened_at": 1796979661,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
       "steps": [
         {
-          "px": 0.02786,
-          "ts": 1796978770
-        },
-        {
-          "px": 0.02786,
-          "ts": 1796978898
+          "px": 0.006692,
+          "ts": 1796979661
         }
       ],
-      "entry_candle_ts": 1796978700,
-      "last_leg_candle_ts": 1796978898,
+      "entry_candle_ts": 1796979600,
+      "last_leg_candle_ts": 1796979600,
       "dry_run": true,
-      "order_id": "PAPER-OPNUSDT-1796978770"
+      "order_id": "PAPER-BLUAIUSDT-1796979661"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MERLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.026754932065424494,
-      "qty": 52326.8008,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.02608605876378888,
-      "tf": "15m",
-      "opened_at": 1796486545,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.02661,
-        0.02696
-      ],
-      "steps": [
-        {
-          "px": 0.02673,
-          "ts": 1796486545
-        },
-        {
-          "px": 0.02654,
-          "ts": 1796487045
-        },
-        {
-          "px": 0.02687,
-          "ts": 1796487627
-        }
-      ],
-      "entry_candle_ts": 1796486400,
-      "last_leg_candle_ts": 1796487627,
-      "dry_run": true,
-      "order_id": "PAPER-MERLUSDT-1796486545",
-      "closed_at": 1796488524,
-      "close_px": 0.02789,
-      "pnl_usdt": -59.39447368133311,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CKBUSDT",
       "side": "SELL",
@@ -6681,19 +6634,45 @@
       "pnl_usdt": 6.914130954277537,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "OPNUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.027859999999999996,
+      "qty": 21536.2527,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.027163499999999997,
+      "tf": "15m",
+      "opened_at": 1796978770,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.02796
+      ],
+      "steps": [
+        {
+          "px": 0.02786,
+          "ts": 1796978770
+        },
+        {
+          "px": 0.02786,
+          "ts": 1796978898
+        }
+      ],
+      "entry_candle_ts": 1796978700,
+      "last_leg_candle_ts": 1796978898,
+      "dry_run": true,
+      "order_id": "PAPER-OPNUSDT-1796978770",
+      "closed_at": 1796979391,
+      "close_px": 0.02712,
+      "pnl_usdt": 15.936826992103324,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "GUAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796784300,
-      "side": "LONG",
-      "upper": 0.037832428219577184,
-      "open": 0.03495,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "NVDUSDT",
       "tf": "15m",
@@ -9668,6 +9647,15 @@
       "upper": 0.027300966700373568,
       "open": 0.02796,
       "reported": false
+    },
+    {
+      "symbol": "BABYUSDT",
+      "tf": "1h",
+      "candle_ts": 1796979600,
+      "side": "SELL",
+      "upper": 0.006369702458632711,
+      "open": 0.00644,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10104,7 +10092,7 @@
     "APROUSDT": 1797011180,
     "ARGUSUSDT": 1797019568
   },
-  "last_trade_report_ts": 1796978425,
+  "last_trade_report_ts": 1796979392,
   "last_known_version": "2.10.0",
   "lessons": [
     {
