@@ -32,35 +32,6 @@
       "order_id": "PAPER-RIVERUSDT-1796968847"
     },
     {
-      "symbol": "BABYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005724796576852162,
-      "qty": 104807.2175,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.005581676662430858,
-      "tf": "1h",
-      "opened_at": 1796971531,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005804,
-          "ts": 1796971531
-        },
-        {
-          "px": 0.005686,
-          "ts": 1796972477
-        }
-      ],
-      "entry_candle_ts": 1796971500,
-      "last_leg_candle_ts": 1796972400,
-      "dry_run": true,
-      "order_id": "PAPER-BABYUSDT-1796971531"
-    },
-    {
       "symbol": "TAGUSDT",
       "side": "SELL",
       "status": "open",
@@ -112,36 +83,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "UAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03907,
-      "qty": 5119.0171,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03809325,
-      "tf": "4h",
-      "opened_at": 1796457669,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03907,
-          "ts": 1796457669
-        }
-      ],
-      "entry_candle_ts": 1796457600,
-      "last_leg_candle_ts": 1796457600,
-      "dry_run": true,
-      "order_id": "PAPER-UAIUSDT-1796457669",
-      "closed_at": 1796458716,
-      "close_px": 0.03801,
-      "pnl_usdt": 5.426158177629887,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZEREBROUSDT",
       "side": "SELL",
@@ -6646,6 +6587,40 @@
       "pnl_usdt": 5.879563774300629,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BABYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005724796576852162,
+      "qty": 104807.2175,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.005581676662430858,
+      "tf": "1h",
+      "opened_at": 1796971531,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.005804,
+          "ts": 1796971531
+        },
+        {
+          "px": 0.005686,
+          "ts": 1796972477
+        }
+      ],
+      "entry_candle_ts": 1796971500,
+      "last_leg_candle_ts": 1796972400,
+      "dry_run": true,
+      "order_id": "PAPER-BABYUSDT-1796971531",
+      "closed_at": 1796973017,
+      "close_px": 0.006139,
+      "pnl_usdt": -43.41150826102457,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
