@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796958921,
+  "updated_at": 1796959066,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1796890298
-    },
-    {
-      "kind": "GAP",
-      "symbol": "POWERUSDT",
-      "tf": "15m",
-      "gap": 1.99,
-      "ts": 1796890428
-    },
     {
       "kind": "GAP",
       "symbol": "CHILLGUYUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 3.65,
       "ts": 1796958921
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796958926
+    },
+    {
+      "kind": "SELL",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.2,
+      "ts": 1796959066
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "TAGUSDT",
+      "side": "SELL",
+      "entry": 0.0006603,
+      "tp": 0.0006437925,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0006603,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1796958374,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": -0.24,
+  "equity": 999.76,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
