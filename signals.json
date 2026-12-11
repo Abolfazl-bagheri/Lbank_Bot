@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1796976070,
+  "updated_at": 1796976080,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "ACTUSDT",
-      "tf": "1h",
-      "gap": 6.89,
-      "ts": 1796968289
-    },
-    {
-      "kind": "GAP",
-      "symbol": "TAGUSDT",
-      "tf": "1h",
-      "gap": 9.07,
-      "ts": 1796968293
-    },
     {
       "kind": "GAP",
       "symbol": "EVAAUSDT",
@@ -1402,6 +1388,20 @@
       "tf": "4h",
       "gap": 5.83,
       "ts": 1796976070
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1796976075
+    },
+    {
+      "kind": "SELL",
+      "symbol": "EVAAUSDT",
+      "tf": "4h",
+      "gap": 7.73,
+      "ts": 1796976080
     }
   ],
   "trades": [
@@ -1430,14 +1430,27 @@
       "px": 0.006665,
       "pnl": -0.24,
       "tf": "1h"
+    },
+    {
+      "symbol": "TAGUSDT",
+      "side": "SELL",
+      "entry": 0.0007831,
+      "tp": 0.0007635224999999999,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0007831,
+      "pnl": -0.24,
+      "tf": "4h"
     }
   ],
   "start": 1000.0,
   "session_start": 1796958374,
   "realized": -26.2475,
   "closed_n": 27,
-  "open_upnl": -11.1837,
-  "equity": 962.5688,
+  "open_upnl": -11.4237,
+  "equity": 962.3288,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
