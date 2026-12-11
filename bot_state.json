@@ -37,62 +37,6 @@
       "order_id": "PAPER-RIVERUSDT-1796968847"
     },
     {
-      "symbol": "MINIMAXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 29.09,
-      "qty": 6.8752,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 28.36275,
-      "tf": "4h",
-      "opened_at": 1796976090,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 29.09,
-          "ts": 1796976090
-        }
-      ],
-      "entry_candle_ts": 1796976000,
-      "last_leg_candle_ts": 1796976000,
-      "dry_run": true,
-      "order_id": "PAPER-MINIMAXUSDT-1796976090"
-    },
-    {
-      "symbol": "PRLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.05965195188475513,
-      "qty": 10058.3464,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.05816065308763625,
-      "tf": "1h",
-      "opened_at": 1796976151,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.05951
-      ],
-      "steps": [
-        {
-          "px": 0.06006,
-          "ts": 1796976151
-        },
-        {
-          "px": 0.05945,
-          "ts": 1796976621
-        }
-      ],
-      "entry_candle_ts": 1796976000,
-      "last_leg_candle_ts": 1796976621,
-      "dry_run": true,
-      "order_id": "PAPER-PRLUSDT-1796976151"
-    },
-    {
       "symbol": "MAVUSDT",
       "side": "SELL",
       "status": "open",
@@ -169,66 +113,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CKBUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0019013,
-      "qty": 105191.185,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0018537675,
-      "tf": "15m",
-      "opened_at": 1796489130,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0019013,
-          "ts": 1796489130
-        }
-      ],
-      "entry_candle_ts": 1796489100,
-      "last_leg_candle_ts": 1796489100,
-      "dry_run": true,
-      "order_id": "PAPER-CKBUSDT-1796489130",
-      "closed_at": 1796489830,
-      "close_px": 0.0017862,
-      "pnl_usdt": 12.107505391048242,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
-    {
-      "symbol": "ZKSYNCUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.005882,
-      "qty": 34002.0401,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00573495,
-      "tf": "15m",
-      "opened_at": 1796490037,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005882,
-          "ts": 1796490037
-        }
-      ],
-      "entry_candle_ts": 1796490000,
-      "last_leg_candle_ts": 1796490000,
-      "dry_run": true,
-      "order_id": "PAPER-ZKSYNCUSDT-1796490037",
-      "closed_at": 1796490352,
-      "close_px": 0.006116,
-      "pnl_usdt": -7.956477388643313,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CKBUSDT",
       "side": "SELL",
@@ -6666,6 +6550,72 @@
       "pnl_usdt": 6.541635408852223,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PRLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.05965195188475513,
+      "qty": 10058.3464,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.05816065308763625,
+      "tf": "1h",
+      "opened_at": 1796976151,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.05951
+      ],
+      "steps": [
+        {
+          "px": 0.06006,
+          "ts": 1796976151
+        },
+        {
+          "px": 0.05945,
+          "ts": 1796976621
+        }
+      ],
+      "entry_candle_ts": 1796976000,
+      "last_leg_candle_ts": 1796976621,
+      "dry_run": true,
+      "order_id": "PAPER-PRLUSDT-1796976151",
+      "closed_at": 1796979884,
+      "close_px": 0.05764,
+      "pnl_usdt": 20.23690914901294,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "MINIMAXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 29.09,
+      "qty": 6.8752,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 28.36275,
+      "tf": "4h",
+      "opened_at": 1796976090,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 29.09,
+          "ts": 1796976090
+        }
+      ],
+      "entry_candle_ts": 1796976000,
+      "last_leg_candle_ts": 1796976000,
+      "dry_run": true,
+      "order_id": "PAPER-MINIMAXUSDT-1796976090",
+      "closed_at": 1796979916,
+      "close_px": 30.7,
+      "pnl_usdt": -11.06909590924716,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
