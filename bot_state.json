@@ -1,41 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "MINIMAXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 27.75385917681996,
-      "qty": 50.4434,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 27.06001269739946,
-      "tf": "1h",
-      "opened_at": 1796959817,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        27.99
-      ],
-      "steps": [
-        {
-          "px": 27.88,
-          "ts": 1796959817
-        },
-        {
-          "px": 27.88,
-          "ts": 1796959991
-        },
-        {
-          "px": 27.66,
-          "ts": 1796961684
-        }
-      ],
-      "entry_candle_ts": 1796959800,
-      "last_leg_candle_ts": 1796961600,
-      "dry_run": true,
-      "order_id": "PAPER-MINIMAXUSDT-1796959817"
-    },
-    {
       "symbol": "HEMIUSDT",
       "side": "SELL",
       "status": "open",
@@ -148,36 +113,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AMDLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 36.9,
-      "qty": 5.4201,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 35.9775,
-      "tf": "15m",
-      "opened_at": 1796388383,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 36.9,
-          "ts": 1796388383
-        }
-      ],
-      "entry_candle_ts": 1796388300,
-      "last_leg_candle_ts": 1796388300,
-      "dry_run": true,
-      "order_id": "PAPER-AMDLUSDT-1796388383",
-      "closed_at": 1796393123,
-      "close_px": 35.58,
-      "pnl_usdt": 7.154471544715449,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SSPCUSDT",
       "side": "SELL",
@@ -6703,18 +6638,49 @@
       "pnl_usdt": -10.879785090664868,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "MINIMAXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 27.75385917681996,
+      "qty": 50.4434,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 27.06001269739946,
+      "tf": "1h",
+      "opened_at": 1796959817,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        27.99
+      ],
+      "steps": [
+        {
+          "px": 27.88,
+          "ts": 1796959817
+        },
+        {
+          "px": 27.88,
+          "ts": 1796959991
+        },
+        {
+          "px": 27.66,
+          "ts": 1796961684
+        }
+      ],
+      "entry_candle_ts": 1796959800,
+      "last_leg_candle_ts": 1796961600,
+      "dry_run": true,
+      "order_id": "PAPER-MINIMAXUSDT-1796959817",
+      "closed_at": 1796967160,
+      "close_px": 26.94,
+      "pnl_usdt": 41.0538527376969,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "INXUSDT",
-      "tf": "15m",
-      "candle_ts": 1796733000,
-      "side": "SELL",
-      "upper": 0.0034756886852070684,
-      "open": 0.003554,
-      "reported": false
-    },
     {
       "symbol": "GUAUSDT",
       "tf": "15m",
@@ -9659,7 +9625,8 @@
       "side": "SELL",
       "upper": 0.5761564572818301,
       "open": 0.5895,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ACTUSDT",
@@ -9668,7 +9635,8 @@
       "side": "SELL",
       "upper": 0.012661059320393053,
       "open": 0.01281,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ACTUSDT",
@@ -9686,6 +9654,15 @@
       "side": "SELL",
       "upper": 0.6373049496344371,
       "open": 0.6696,
+      "reported": false
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "tf": "15m",
+      "candle_ts": 1796967000,
+      "side": "SELL",
+      "upper": 0.0062142401933374496,
+      "open": 0.00635,
       "reported": false
     }
   ],
@@ -10127,24 +10104,6 @@
   "last_trade_report_ts": 1796966419,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796664791,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796665223,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796665226,
       "kind": "gap_result",
@@ -13726,6 +13685,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1796967155,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1796967157,
+      "kind": "gap_result",
+      "symbol": "ACTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
