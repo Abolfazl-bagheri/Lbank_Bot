@@ -6562,16 +6562,6 @@
   ],
   "pending": [
     {
-      "symbol": "OPENAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1796813100,
-      "side": "LONG",
-      "upper": 1276.3019237763694,
-      "open": 1266.58,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "FRHCUSDT",
       "tf": "15m",
       "candle_ts": 1796814000,
@@ -9531,7 +9521,8 @@
       "side": "SELL",
       "upper": 0.13210130149319024,
       "open": 0.1343,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PONSUSDT",
@@ -9549,6 +9540,15 @@
       "side": "SELL",
       "upper": 0.09207817098946043,
       "open": 0.09349,
+      "reported": false
+    },
+    {
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797041700,
+      "side": "SELL",
+      "upper": 0.13533711335121665,
+      "open": 0.1373,
       "reported": false
     }
   ],
@@ -9987,18 +9987,9 @@
     "OGFANUSDT": 1797077814,
     "1000BTTCUSDT": 1797080638
   },
-  "last_trade_report_ts": 1797040603,
+  "last_trade_report_ts": 1797041842,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796723231,
-      "kind": "gap_result",
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796723234,
       "kind": "gap_result",
@@ -13583,6 +13574,15 @@
     },
     {
       "ts": 1797041072,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797041840,
       "kind": "gap_result",
       "symbol": "PONSUSDT",
       "tf": "15m",
