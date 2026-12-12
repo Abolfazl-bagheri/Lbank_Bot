@@ -1,41 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "DGAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.8398734369401157,
-      "qty": 1666.9179,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.8188766010166129,
-      "tf": "4h",
-      "opened_at": 1797087670,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.855
-      ],
-      "steps": [
-        {
-          "px": 0.8472,
-          "ts": 1797087670
-        },
-        {
-          "px": 0.8519,
-          "ts": 1797088886
-        },
-        {
-          "px": 0.8322,
-          "ts": 1797091334
-        }
-      ],
-      "entry_candle_ts": 1797087600,
-      "last_leg_candle_ts": 1797091200,
-      "dry_run": true,
-      "order_id": "PAPER-DGAIUSDT-1797087670"
-    },
-    {
       "symbol": "DYMUSDT",
       "side": "SELL",
       "status": "open",
@@ -137,36 +102,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.07194,
-      "qty": 2780.0945,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0701415,
-      "tf": "15m",
-      "opened_at": 1796519851,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.07194,
-          "ts": 1796519851
-        }
-      ],
-      "entry_candle_ts": 1796519700,
-      "last_leg_candle_ts": 1796519700,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1796519851",
-      "closed_at": 1796520310,
-      "close_px": 0.06979,
-      "pnl_usdt": 5.977203224909644,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "POWERUSDT",
       "side": "SELL",
@@ -6655,6 +6590,46 @@
       "closed_at": 1797091548,
       "close_px": 0.0927,
       "pnl_usdt": 38.96683443538873,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "DGAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.8398734369401157,
+      "qty": 1666.9179,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.8188766010166129,
+      "tf": "4h",
+      "opened_at": 1797087670,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.855
+      ],
+      "steps": [
+        {
+          "px": 0.8472,
+          "ts": 1797087670
+        },
+        {
+          "px": 0.8519,
+          "ts": 1797088886
+        },
+        {
+          "px": 0.8322,
+          "ts": 1797091334
+        }
+      ],
+      "entry_candle_ts": 1797087600,
+      "last_leg_candle_ts": 1797091200,
+      "dry_run": true,
+      "order_id": "PAPER-DGAIUSDT-1797087670",
+      "closed_at": 1797092322,
+      "close_px": 0.8188,
+      "pnl_usdt": 35.12768759975161,
       "close_reason": "TP50",
       "why": "TP50"
     }
