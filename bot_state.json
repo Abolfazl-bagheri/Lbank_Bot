@@ -6566,56 +6566,6 @@
   ],
   "pending": [
     {
-      "symbol": "MARAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796829300,
-      "side": "SELL",
-      "upper": 5.4721275957038324,
-      "open": 5.525,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "MUUUSDT",
-      "tf": "15m",
-      "candle_ts": 1796829300,
-      "side": "SELL",
-      "upper": 13.172002706764834,
-      "open": 13.31,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1796829300,
-      "side": "SELL",
-      "upper": 51.71781874248806,
-      "open": 51.86,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "15m",
-      "candle_ts": 1796829300,
-      "side": "SELL",
-      "upper": 3808.4453469537752,
-      "open": 3812.64,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796829300,
-      "side": "SELL",
-      "upper": 3787.3047454129314,
-      "open": 3791.42,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "DCTYUSDT",
       "tf": "15m",
       "candle_ts": 1796830200,
@@ -8804,7 +8754,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -8822,7 +8773,8 @@
       "side": "SELL",
       "upper": 0.8292758684660804,
       "open": 0.8417,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DGAIUSDT",
@@ -8849,6 +8801,15 @@
       "side": "SELL",
       "upper": 0.08488772256633695,
       "open": 0.08562,
+      "reported": false
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797088500,
+      "side": "SELL",
+      "upper": 0.20380474032453566,
+      "open": 0.20864,
       "reported": false
     }
   ],
@@ -9288,24 +9249,6 @@
   "last_trade_report_ts": 1797088297,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796731592,
-      "kind": "gap_result",
-      "symbol": "STARUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796731594,
-      "kind": "gap_result",
-      "symbol": "RIVERUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796731596,
       "kind": "gap_result",
@@ -12887,6 +12830,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797088615,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797088617,
+      "kind": "gap_result",
+      "symbol": "DGAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
