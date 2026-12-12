@@ -1,35 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "PONSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.13526501976244487,
-      "qty": 4435.7366,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.13188339426838375,
-      "tf": "15m",
-      "opened_at": 1797040835,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1346,
-          "ts": 1797040835
-        },
-        {
-          "px": 0.1356,
-          "ts": 1797041860
-        }
-      ],
-      "entry_candle_ts": 1797040800,
-      "last_leg_candle_ts": 1797041700,
-      "dry_run": true,
-      "order_id": "PAPER-PONSUSDT-1797040835"
-    },
-    {
       "symbol": "BERAUSDT",
       "side": "SELL",
       "status": "open",
@@ -62,36 +33,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DCTYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.00084,
-      "qty": 238095.2381,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0008190000000000001,
-      "tf": "1h",
-      "opened_at": 1796497305,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00084,
-          "ts": 1796497305
-        }
-      ],
-      "entry_candle_ts": 1796497200,
-      "last_leg_candle_ts": 1796497200,
-      "dry_run": true,
-      "order_id": "PAPER-DCTYUSDT-1796497305",
-      "closed_at": 1796500096,
-      "close_px": 0.00088,
-      "pnl_usdt": -9.523809523809522,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ARXUSDT",
       "side": "SELL",
@@ -6557,19 +6498,43 @@
       "pnl_usdt": 6.032408150168436,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PONSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.13526501976244487,
+      "qty": 4435.7366,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.13188339426838375,
+      "tf": "15m",
+      "opened_at": 1797040835,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1346,
+          "ts": 1797040835
+        },
+        {
+          "px": 0.1356,
+          "ts": 1797041860
+        }
+      ],
+      "entry_candle_ts": 1797040800,
+      "last_leg_candle_ts": 1797041700,
+      "dry_run": true,
+      "order_id": "PAPER-PONSUSDT-1797040835",
+      "closed_at": 1797042889,
+      "close_px": 0.1317,
+      "pnl_usdt": 15.813488670045595,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "WETUSDT",
-      "tf": "1h",
-      "candle_ts": 1796814000,
-      "side": "SELL",
-      "upper": 0.03464657964611946,
-      "open": 0.03463,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "EDENUSDT",
       "tf": "1h",
@@ -9546,6 +9511,15 @@
       "candle_ts": 1797042600,
       "side": "SELL",
       "upper": 0.06831786197316571,
+      "open": 0.0692,
+      "reported": false
+    },
+    {
+      "symbol": "BERAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797042600,
+      "side": "SELL",
+      "upper": 0.0684445640052561,
       "open": 0.0692,
       "reported": false
     }
