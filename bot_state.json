@@ -8772,7 +8772,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STRNUSDT",
@@ -8808,7 +8809,8 @@
       "side": "SELL",
       "upper": 0.17847924026430176,
       "open": 0.1793,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -8853,6 +8855,15 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "candle_ts": 1797092100,
+      "side": "SELL",
+      "upper": 0.005937913392806527,
+      "open": 0.00604,
       "reported": false
     }
   ],
@@ -9295,24 +9306,6 @@
   "last_trade_report_ts": 1797091555,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796771095,
-      "kind": "gap_result",
-      "symbol": "SNPSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796771106,
-      "kind": "gap_result",
-      "symbol": "DCTYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796771875,
       "kind": "gap_result",
@@ -12890,6 +12883,24 @@
       "ts": 1797091545,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797092220,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797092222,
+      "kind": "gap_result",
+      "symbol": "KNTQUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
