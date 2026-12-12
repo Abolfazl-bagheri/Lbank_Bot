@@ -8767,7 +8767,8 @@
       "side": "SELL",
       "upper": 0.08865507710904479,
       "open": 0.09154,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DYMUSDT",
@@ -8785,7 +8786,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "KNTQUSDT",
@@ -8822,7 +8824,8 @@
       "side": "SELL",
       "upper": 0.19985885240767262,
       "open": 0.20411,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "STONKUSDT",
@@ -8891,7 +8894,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COREUSDT",
@@ -8900,7 +8904,8 @@
       "side": "SELL",
       "upper": 0.006156670483911017,
       "open": 0.00623,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CARDSUSDT",
@@ -8909,7 +8914,8 @@
       "side": "SELL",
       "upper": 0.1341933467044846,
       "open": 0.13391,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PONSUSDT",
@@ -8923,6 +8929,24 @@
     {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
+      "candle_ts": 1797094800,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "1h",
+      "candle_ts": 1797094800,
+      "side": "SELL",
+      "upper": 0.005975536123887126,
+      "open": 0.00611,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "1h",
       "candle_ts": 1797094800,
       "side": "LONG",
       "upper": 0.014347,
@@ -9363,65 +9387,13 @@
     "STRNUSDT": 1797134529,
     "KNTQUSDT": 1797134612,
     "ANSEMUSDT": 1797134634,
-    "1000000BABYDOGEUSDT": 1797134708
+    "1000000BABYDOGEUSDT": 1797134708,
+    "OROCHIUSDT": 1797138187,
+    "ATMUSDT": 1797138189
   },
   "last_trade_report_ts": 1797094304,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796774824,
-      "kind": "gap_result",
-      "symbol": "STARUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796774831,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796774834,
-      "kind": "gap_result",
-      "symbol": "RIVERUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796774845,
-      "kind": "gap_result",
-      "symbol": "LPTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796774848,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796774883,
-      "kind": "gap_result",
-      "symbol": "SAGAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796774886,
       "kind": "gap_result",
@@ -12963,6 +12935,60 @@
       "ts": 1797094021,
       "kind": "gap_result",
       "symbol": "STONKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797095012,
+      "kind": "gap_result",
+      "symbol": "STRNUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797095014,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797095016,
+      "kind": "gap_result",
+      "symbol": "ARIAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797095019,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797095021,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797095023,
+      "kind": "gap_result",
+      "symbol": "CARDSUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
