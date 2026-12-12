@@ -6583,16 +6583,6 @@
   ],
   "pending": [
     {
-      "symbol": "DCTYUSDT",
-      "tf": "15m",
-      "candle_ts": 1796830200,
-      "side": "LONG",
-      "upper": 0.0006157292268551775,
-      "open": 0.000579,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MARAUSDT",
       "tf": "1h",
       "candle_ts": 1796832000,
@@ -8809,7 +8799,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STRNUSDT",
@@ -8818,7 +8809,8 @@
       "side": "SELL",
       "upper": 0.08488772256633695,
       "open": 0.08562,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ARIAUSDT",
@@ -8827,7 +8819,8 @@
       "side": "SELL",
       "upper": 0.20380474032453566,
       "open": 0.20864,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STRNUSDT",
@@ -8836,7 +8829,8 @@
       "side": "SELL",
       "upper": 0.08475816829509494,
       "open": 0.08562,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DGAIUSDT",
@@ -8845,7 +8839,8 @@
       "side": "SELL",
       "upper": 0.83903745031724,
       "open": 0.8427,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -8854,6 +8849,24 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "STRNUSDT",
+      "tf": "15m",
+      "candle_ts": 1797089400,
+      "side": "SELL",
+      "upper": 0.09081155461460828,
+      "open": 0.09429,
+      "reported": false
+    },
+    {
+      "symbol": "KNTQUSDT",
+      "tf": "15m",
+      "candle_ts": 1797089400,
+      "side": "SELL",
+      "upper": 0.17757997002607023,
+      "open": 0.1768,
       "reported": false
     }
   ],
@@ -9292,51 +9305,6 @@
   "last_trade_report_ts": 1797089197,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796731596,
-      "kind": "gap_result",
-      "symbol": "AXISUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796731599,
-      "kind": "gap_result",
-      "symbol": "BASEDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796731601,
-      "kind": "gap_result",
-      "symbol": "SOFTBANKUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796731603,
-      "kind": "gap_result",
-      "symbol": "RIVERUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796731605,
-      "kind": "gap_result",
-      "symbol": "ZETAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796732230,
       "kind": "gap_result",
@@ -12885,6 +12853,51 @@
     },
     {
       "ts": 1797088617,
+      "kind": "gap_result",
+      "symbol": "DGAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797089531,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797089534,
+      "kind": "gap_result",
+      "symbol": "STRNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797089536,
+      "kind": "gap_result",
+      "symbol": "ARIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797089538,
+      "kind": "gap_result",
+      "symbol": "STRNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797089540,
       "kind": "gap_result",
       "symbol": "DGAIUSDT",
       "tf": "15m",
