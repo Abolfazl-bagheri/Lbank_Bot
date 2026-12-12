@@ -8976,7 +8976,8 @@
       "side": "SELL",
       "upper": 0.025438966208902774,
       "open": 0.025445,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -8985,7 +8986,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9003,7 +9005,8 @@
       "side": "SELL",
       "upper": 0.13433051150210282,
       "open": 0.13391,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MOGUSDT",
@@ -9012,6 +9015,34 @@
       "side": "SELL",
       "upper": 4.74598536605323e-08,
       "open": 4.8e-08,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "candle_ts": 1797099300,
+      "side": "SELL",
+      "upper": 0.026061033628366786,
+      "open": 0.026406,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797099300,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "AKEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797099300,
+      "side": "SELL",
+      "upper": 0.0005783020983943306,
+      "open": 0.0005889,
       "reported": false
     }
   ],
@@ -9456,42 +9487,6 @@
   "last_trade_report_ts": 1797099083,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796779998,
-      "kind": "gap_result",
-      "symbol": "BMTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796780005,
-      "kind": "gap_result",
-      "symbol": "KATUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796780008,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796780896,
-      "kind": "gap_result",
-      "symbol": "ZETAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796780903,
       "kind": "gap_result",
@@ -13049,6 +13044,42 @@
     },
     {
       "ts": 1797098601,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797099415,
+      "kind": "gap_result",
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797099417,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797099420,
+      "kind": "gap_result",
+      "symbol": "CARDSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797099422,
       "kind": "gap_result",
       "symbol": "MOGUSDT",
       "tf": "15m",
