@@ -6561,26 +6561,6 @@
   ],
   "pending": [
     {
-      "symbol": "FRHCUSDT",
-      "tf": "1h",
-      "candle_ts": 1796814000,
-      "side": "SELL",
-      "upper": 176.86164277489448,
-      "open": 173.7,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WOOUSDT",
-      "tf": "1h",
-      "candle_ts": 1796814000,
-      "side": "SELL",
-      "upper": 0.00961809974548656,
-      "open": 0.00981,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "WETUSDT",
       "tf": "1h",
       "candle_ts": 1796814000,
@@ -9528,7 +9508,8 @@
       "side": "SELL",
       "upper": 0.13533711335121665,
       "open": 0.1373,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PONSUSDT",
@@ -9537,7 +9518,8 @@
       "side": "SELL",
       "upper": 0.13494843380494798,
       "open": 0.1373,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BERAUSDT",
@@ -9546,6 +9528,25 @@
       "side": "SELL",
       "upper": 0.06736502170362252,
       "open": 0.0676,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797042600,
+      "side": "LONG",
+      "upper": 0.06581453952903603,
+      "open": 0.05647,
+      "reported": false
+    },
+    {
+      "symbol": "BERAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797042600,
+      "side": "SELL",
+      "upper": 0.06831786197316571,
+      "open": 0.0692,
       "reported": false
     }
   ],
@@ -9984,36 +9985,9 @@
     "OGFANUSDT": 1797077814,
     "1000BTTCUSDT": 1797080638
   },
-  "last_trade_report_ts": 1797041842,
+  "last_trade_report_ts": 1797042755,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796723234,
-      "kind": "gap_result",
-      "symbol": "STONKUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796724228,
-      "kind": "gap_result",
-      "symbol": "HUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796724230,
-      "kind": "gap_result",
-      "symbol": "REZUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796724232,
       "kind": "gap_result",
@@ -13586,6 +13560,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797042744,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797042747,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797042752,
+      "kind": "gap_result",
+      "symbol": "BERAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
