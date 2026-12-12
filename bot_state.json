@@ -35,24 +35,30 @@
       "symbol": "IDOLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.027787,
-      "qty": 7197.6104,
-      "margin": 10.0,
+      "entry": 0.027786999999999996,
+      "qty": 21592.8312,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.027092324999999997,
+      "tp_price": 0.027092324999999993,
       "tf": "15m",
       "opened_at": 1797099442,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.027855
+      ],
       "steps": [
         {
           "px": 0.027787,
           "ts": 1797099442
+        },
+        {
+          "px": 0.027787,
+          "ts": 1797099532
         }
       ],
       "entry_candle_ts": 1797099300,
-      "last_leg_candle_ts": 1797099300,
+      "last_leg_candle_ts": 1797099532,
       "dry_run": true,
       "order_id": "PAPER-IDOLUSDT-1797099442"
     }
@@ -9068,6 +9074,15 @@
       "side": "SELL",
       "upper": 0.0005783020983943306,
       "open": 0.0005889,
+      "reported": false
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "candle_ts": 1797099300,
+      "side": "SELL",
+      "upper": 0.02650306665936106,
+      "open": 0.026406,
       "reported": false
     }
   ],
