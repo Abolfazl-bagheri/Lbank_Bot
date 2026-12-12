@@ -55,23 +55,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.0864,
-      "qty": 2314.8148,
-      "margin": 10.0,
+      "qty": 6944.4444,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.08424000000000001,
       "tf": "15m",
       "opened_at": 1797088640,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.08674
+      ],
       "steps": [
         {
           "px": 0.0864,
           "ts": 1797088640
+        },
+        {
+          "px": 0.0864,
+          "ts": 1797088735
         }
       ],
       "entry_candle_ts": 1797088500,
-      "last_leg_candle_ts": 1797088500,
+      "last_leg_candle_ts": 1797088735,
       "dry_run": true,
       "order_id": "PAPER-STRNUSDT-1797088640"
     }
@@ -8835,6 +8841,24 @@
       "side": "SELL",
       "upper": 0.20380474032453566,
       "open": 0.20864,
+      "reported": false
+    },
+    {
+      "symbol": "STRNUSDT",
+      "tf": "15m",
+      "candle_ts": 1797088500,
+      "side": "SELL",
+      "upper": 0.08475816829509494,
+      "open": 0.08562,
+      "reported": false
+    },
+    {
+      "symbol": "DGAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797088500,
+      "side": "SELL",
+      "upper": 0.83903745031724,
+      "open": 0.8427,
       "reported": false
     }
   ],
