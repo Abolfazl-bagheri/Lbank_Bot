@@ -8935,7 +8935,8 @@
       "side": "SELL",
       "upper": 0.14939753808700437,
       "open": 0.1517,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -8944,7 +8945,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COREUSDT",
@@ -8959,6 +8961,15 @@
       "symbol": "CLAUDIAUSDT",
       "tf": "1h",
       "candle_ts": 1797094800,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797095700,
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
@@ -9400,29 +9411,12 @@
     "ANSEMUSDT": 1797134634,
     "1000000BABYDOGEUSDT": 1797134708,
     "OROCHIUSDT": 1797138187,
-    "ATMUSDT": 1797138189
+    "ATMUSDT": 1797138189,
+    "DRVUSDT": 1797138991
   },
   "last_trade_report_ts": 1797095412,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796774886,
-      "kind": "gap_result",
-      "symbol": "COREUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796774897,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796774900,
       "kind": "gap_result",
@@ -13000,6 +12994,24 @@
       "ts": 1797095023,
       "kind": "gap_result",
       "symbol": "CARDSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797095813,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797095815,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
