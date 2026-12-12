@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "DYMUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01062,
-      "qty": 18832.3917,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.010354499999999999,
-      "tf": "4h",
-      "opened_at": 1797091256,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01062,
-          "ts": 1797091256
-        }
-      ],
-      "entry_candle_ts": 1797091200,
-      "last_leg_candle_ts": 1797091200,
-      "dry_run": true,
-      "order_id": "PAPER-DYMUSDT-1797091256"
-    },
-    {
       "symbol": "ARIAUSDT",
       "side": "SELL",
       "status": "open",
@@ -102,36 +77,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.07444,
-      "qty": 2686.7276,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.072579,
-      "tf": "15m",
-      "opened_at": 1796521530,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.07444,
-          "ts": 1796521530
-        }
-      ],
-      "entry_candle_ts": 1796521500,
-      "last_leg_candle_ts": 1796521500,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1796521530",
-      "closed_at": 1796522157,
-      "close_px": 0.0689,
-      "pnl_usdt": 14.884470714669538,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EULUSDT",
       "side": "SELL",
@@ -6630,6 +6575,36 @@
       "closed_at": 1797092322,
       "close_px": 0.8188,
       "pnl_usdt": 35.12768759975161,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01062,
+      "qty": 18832.3917,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.010354499999999999,
+      "tf": "4h",
+      "opened_at": 1797091256,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01062,
+          "ts": 1797091256
+        }
+      ],
+      "entry_candle_ts": 1797091200,
+      "last_leg_candle_ts": 1797091200,
+      "dry_run": true,
+      "order_id": "PAPER-DYMUSDT-1797091256",
+      "closed_at": 1797092408,
+      "close_px": 0.01035,
+      "pnl_usdt": 5.084745762711854,
       "close_reason": "TP50",
       "why": "TP50"
     }
