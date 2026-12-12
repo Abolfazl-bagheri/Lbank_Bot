@@ -1,77 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "BERAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06908107492535852,
-      "qty": 20266.0425,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06735404805222456,
-      "tf": "15m",
-      "opened_at": 1797041882,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0688,
-        0.0697
-      ],
-      "steps": [
-        {
-          "px": 0.06845,
-          "ts": 1797041882
-        },
-        {
-          "px": 0.06859,
-          "ts": 1797042387
-        },
-        {
-          "px": 0.06949,
-          "ts": 1797042998
-        }
-      ],
-      "entry_candle_ts": 1797041700,
-      "last_leg_candle_ts": 1797042998,
-      "dry_run": true,
-      "order_id": "PAPER-BERAUSDT-1797041882"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "ARXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.16725832163802762,
-      "qty": 3587.2655,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.16307686359707693,
-      "tf": "1h",
-      "opened_at": 1796499926,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1656,
-          "ts": 1796499926
-        },
-        {
-          "px": 0.1681,
-          "ts": 1796500868
-        }
-      ],
-      "entry_candle_ts": 1796499900,
-      "last_leg_candle_ts": 1796500800,
-      "dry_run": true,
-      "order_id": "PAPER-ARXUSDT-1796499926",
-      "closed_at": 1796509064,
-      "close_px": 0.177,
-      "pnl_usdt": -34.945986303945496,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "DCTYUSDT",
       "side": "SELL",
@@ -6537,6 +6466,47 @@
       "pnl_usdt": 15.813488670045595,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BERAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06908107492535852,
+      "qty": 20266.0425,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.06735404805222456,
+      "tf": "15m",
+      "opened_at": 1797041882,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.0688,
+        0.0697
+      ],
+      "steps": [
+        {
+          "px": 0.06845,
+          "ts": 1797041882
+        },
+        {
+          "px": 0.06859,
+          "ts": 1797042387
+        },
+        {
+          "px": 0.06949,
+          "ts": 1797042998
+        }
+      ],
+      "entry_candle_ts": 1797041700,
+      "last_leg_candle_ts": 1797042998,
+      "dry_run": true,
+      "order_id": "PAPER-BERAUSDT-1797041882",
+      "closed_at": 1797044711,
+      "close_px": 0.06726,
+      "pnl_usdt": 36.90598182290363,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9450,7 +9420,8 @@
       "side": "SELL",
       "upper": 0.1328355701644371,
       "open": 0.1343,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "UBUSDT",
@@ -9459,7 +9430,8 @@
       "side": "SELL",
       "upper": 0.09207817098946043,
       "open": 0.09349,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PONSUSDT",
@@ -9528,7 +9500,8 @@
       "side": "LONG",
       "upper": 0.06617505115480693,
       "open": 0.05591,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9966,36 +9939,9 @@
     "OGFANUSDT": 1797077814,
     "1000BTTCUSDT": 1797080638
   },
-  "last_trade_report_ts": 1797043682,
+  "last_trade_report_ts": 1797044691,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796724238,
-      "kind": "gap_result",
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796724241,
-      "kind": "gap_result",
-      "symbol": "PORTALUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796724243,
-      "kind": "gap_result",
-      "symbol": "STONKUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796725029,
       "kind": "gap_result",
@@ -13564,6 +13510,33 @@
       "ts": 1797043680,
       "kind": "gap_result",
       "symbol": "BERAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797044673,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797044676,
+      "kind": "gap_result",
+      "symbol": "UBUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797044687,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
