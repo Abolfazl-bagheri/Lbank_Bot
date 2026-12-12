@@ -1,56 +1,5 @@
 {
-  "open_trades": [
-    {
-      "symbol": "XPLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02545,
-      "qty": 7858.5462,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.02481375,
-      "tf": "1h",
-      "opened_at": 1797030164,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02545,
-          "ts": 1797030164
-        }
-      ],
-      "entry_candle_ts": 1797030000,
-      "last_leg_candle_ts": 1797030000,
-      "dry_run": true,
-      "order_id": "PAPER-XPLUSDT-1797030164"
-    },
-    {
-      "symbol": "COMPUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 12.01,
-      "qty": 16.6528,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 11.70975,
-      "tf": "4h",
-      "opened_at": 1797033746,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 12.01,
-          "ts": 1797033746
-        }
-      ],
-      "entry_candle_ts": 1797033600,
-      "last_leg_candle_ts": 1797033600,
-      "dry_run": true,
-      "order_id": "PAPER-COMPUSDT-1797033746"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "symbol": "ALGOUSDT",
@@ -6562,36 +6511,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1796785800,
-      "side": "SELL",
-      "upper": 3768.2674150277453,
-      "open": 3768.69,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AGTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796811300,
-      "side": "LONG",
-      "upper": 0.046768499998703264,
-      "open": 0.038271,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1796811900,
-      "side": "SELL",
-      "upper": 47.478479694908216,
-      "open": 47.58,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1796811900,
@@ -9326,7 +9245,8 @@
       "side": "SELL",
       "upper": 0.0007374265201931182,
       "open": 0.0007875,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EVAAUSDT",
@@ -9335,7 +9255,8 @@
       "side": "SELL",
       "upper": 0.5791933763877639,
       "open": 0.628,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MINIMAXUSDT",
@@ -9344,7 +9265,8 @@
       "side": "SELL",
       "upper": 28.54900437685874,
       "open": 29.1,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BABYUSDT",
@@ -9353,7 +9275,8 @@
       "side": "SELL",
       "upper": 0.006225256582199697,
       "open": 0.00665,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLURUSDT",
@@ -9362,7 +9285,8 @@
       "side": "SELL",
       "upper": 0.003610097751819469,
       "open": 0.00375,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MAVUSDT",
@@ -9391,7 +9315,8 @@
       "side": "SELL",
       "upper": 0.11219358840473732,
       "open": 0.1134,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MAVUSDT",
@@ -9400,7 +9325,8 @@
       "side": "SELL",
       "upper": 0.0059108857885993875,
       "open": 0.006,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PRLUSDT",
@@ -9409,7 +9335,8 @@
       "side": "SELL",
       "upper": 0.058695267792889784,
       "open": 0.06,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SAHARAUSDT",
@@ -9526,7 +9453,8 @@
       "side": "SELL",
       "upper": 0.024933968911444334,
       "open": 0.02546,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MOGUSDT",
@@ -9535,7 +9463,8 @@
       "side": "LONG",
       "upper": 7.253746587676445e-08,
       "open": 5.33e-08,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LONGXIAUSDT",
@@ -9546,20 +9475,36 @@
       "open": 0.01028,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "COMPUSDT",
+      "tf": "4h",
+      "candle_ts": 1797033600,
+      "side": "SELL",
+      "upper": 11.803030658788382,
+      "open": 12.03,
+      "reported": false
+    },
+    {
+      "symbol": "PIUSDT",
+      "tf": "4h",
+      "candle_ts": 1797033600,
+      "side": "SELL",
+      "upper": 0.05240468298713747,
+      "open": 0.0531,
+      "reported": false
+    },
+    {
+      "symbol": "SOONUSDT",
+      "tf": "4h",
+      "candle_ts": 1797033600,
+      "side": "SELL",
+      "upper": 0.23968588531239315,
+      "open": 0.2421,
+      "reported": false
     }
   ],
   "paper_days": [
-    {
-      "from": 1794356927,
-      "to": 1794441754,
-      "start": 1000.0,
-      "realized": 516.0503,
-      "unrealized_closed": 0.0,
-      "net": 516.0503,
-      "trades": 22,
-      "tp_trades": 22,
-      "reset_trades": 0
-    },
     {
       "from": 1794441755,
       "to": 1794531444,
@@ -9878,10 +9823,21 @@
       "trades": 12,
       "tp_trades": 11,
       "reset_trades": 1
+    },
+    {
+      "from": 1796958374,
+      "to": 1797034065,
+      "start": 1000.0,
+      "realized": -464.467,
+      "unrealized_closed": 0.042,
+      "net": -464.4249,
+      "trades": 40,
+      "tp_trades": 38,
+      "reset_trades": 2
     }
   ],
-  "paper_session_start": 1796958374,
-  "last_daily_report_date": "2026-12-11",
+  "paper_session_start": 1797034066,
+  "last_daily_report_date": "2026-12-12",
   "kline_blacklist": {
     "SOYBEANUSDT": 1794376183,
     "UBIKUSDT": 1794387803,
@@ -9975,101 +9931,17 @@
     "MEMECOINUSDT": 1797068877,
     "B3USDT": 1797068886,
     "AI1USDT": 1797069829,
-    "BIO1USDT": 1797072408
+    "BIO1USDT": 1797072408,
+    "LONGXIAUSDT": 1797076961,
+    "ANSEMUSDT": 1797077087,
+    "STARUSDT": 1797077105,
+    "MUSTOCKUSDT": 1797077147,
+    "METASTOCKUSDT": 1797077153,
+    "1000000BABYDOGEUSDT": 1797077166
   },
-  "last_trade_report_ts": 1797032915,
+  "last_trade_report_ts": 1797034063,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796719630,
-      "kind": "gap_result",
-      "symbol": "HUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796720651,
-      "kind": "gap_result",
-      "symbol": "XNYUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796720653,
-      "kind": "gap_result",
-      "symbol": "ZETAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796720655,
-      "kind": "gap_result",
-      "symbol": "STARUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796720657,
-      "kind": "gap_result",
-      "symbol": "RIVERUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796720659,
-      "kind": "gap_result",
-      "symbol": "AXISUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796720661,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796721426,
-      "kind": "gap_result",
-      "symbol": "ZESTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796721428,
-      "kind": "gap_result",
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796722345,
-      "kind": "gap_result",
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796722347,
       "kind": "gap_result",
@@ -13576,6 +13448,96 @@
       "kind": "gap_result",
       "symbol": "LONGXIAUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797033997,
+      "kind": "gap_result",
+      "symbol": "TAGUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034017,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034020,
+      "kind": "gap_result",
+      "symbol": "MINIMAXUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797034024,
+      "kind": "gap_result",
+      "symbol": "BABYUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034027,
+      "kind": "gap_result",
+      "symbol": "BLURUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034030,
+      "kind": "gap_result",
+      "symbol": "MMTUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034033,
+      "kind": "gap_result",
+      "symbol": "MAVUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034041,
+      "kind": "gap_result",
+      "symbol": "PRLUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797034055,
+      "kind": "gap_result",
+      "symbol": "XPLUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797034058,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
