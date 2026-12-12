@@ -9500,7 +9500,8 @@
       "side": "SELL",
       "upper": 0.017381612864047827,
       "open": 0.0175,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -9942,15 +9943,6 @@
   "last_trade_report_ts": 1797035112,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796722347,
-      "kind": "gap_result",
-      "symbol": "ZESTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796722349,
       "kind": "gap_result",
@@ -13541,6 +13533,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797035560,
+      "kind": "gap_result",
+      "symbol": "INUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
