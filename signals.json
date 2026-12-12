@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1797040833,
+  "updated_at": 1797040863,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1797029244
-    },
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1797029390
-    },
     {
       "kind": "GAP",
       "symbol": "BOMEUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 1.86,
       "ts": 1797040833
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1797040837
+    },
+    {
+      "kind": "SELL",
+      "symbol": "PONSUSDT",
+      "tf": "1h",
+      "gap": 1.31,
+      "ts": 1797040863
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "PONSUSDT",
+      "side": "SELL",
+      "entry": 0.1346,
+      "tp": 0.131235,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.1346,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1797034066,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": -0.24,
+  "equity": 999.76,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
