@@ -9120,7 +9120,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MONUSDT",
@@ -9129,6 +9130,16 @@
       "side": "SELL",
       "upper": 0.007007588793967289,
       "open": 0.00709,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797103800,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
       "reported": false
     }
   ],
@@ -9573,24 +9584,6 @@
   "last_trade_report_ts": 1797103095,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796782722,
-      "kind": "gap_result",
-      "symbol": "AUCTIONUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796783580,
-      "kind": "gap_result",
-      "symbol": "ZETAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796783586,
       "kind": "gap_result",
@@ -13168,6 +13161,24 @@
       "ts": 1797102997,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797103906,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797103908,
+      "kind": "gap_result",
+      "symbol": "MONUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
