@@ -4,24 +4,30 @@
       "symbol": "ARIAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.20541,
-      "qty": 973.6624,
-      "margin": 10.0,
+      "entry": 0.20294192780083878,
+      "qty": 2956.5108,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.20027475,
+      "tp_price": 0.1978683796058178,
       "tf": "1h",
       "opened_at": 1797091352,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.20199
+      ],
       "steps": [
         {
           "px": 0.20541,
           "ts": 1797091352
+        },
+        {
+          "px": 0.20173,
+          "ts": 1797096706
         }
       ],
       "entry_candle_ts": 1797091200,
-      "last_leg_candle_ts": 1797091200,
+      "last_leg_candle_ts": 1797096706,
       "dry_run": true,
       "order_id": "PAPER-ARIAUSDT-1797091352"
     },
@@ -8948,7 +8954,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PONSUSDT",
@@ -8957,6 +8964,16 @@
       "side": "SELL",
       "upper": 0.1535414212331559,
       "open": 0.1545,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797096600,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
       "reported": false
     }
   ],
@@ -9401,24 +9418,6 @@
   "last_trade_report_ts": 1797096312,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796774900,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796775489,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796776374,
       "kind": "gap_result",
@@ -13000,6 +12999,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797096702,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797096704,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
