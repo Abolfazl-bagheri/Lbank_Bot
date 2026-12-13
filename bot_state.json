@@ -6635,26 +6635,6 @@
     {
       "symbol": "RAMUSDT",
       "tf": "15m",
-      "candle_ts": 1796894100,
-      "side": "LONG",
-      "upper": 5.094623835392471,
-      "open": 5.041,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DOGSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796894100,
-      "side": "LONG",
-      "upper": 2.195427120293784e-05,
-      "open": 2.186e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RAMUSDT",
-      "tf": "15m",
       "candle_ts": 1796895000,
       "side": "LONG",
       "upper": 5.041,
@@ -9021,7 +9001,8 @@
       "side": "SELL",
       "upper": 0.1341226438758666,
       "open": 0.1389,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ARKUSDT",
@@ -9030,6 +9011,15 @@
       "side": "SELL",
       "upper": 0.13157445883567193,
       "open": 0.1389,
+      "reported": false
+    },
+    {
+      "symbol": "SONICUSDT",
+      "tf": "15m",
+      "candle_ts": 1797153300,
+      "side": "LONG",
+      "upper": 0.01807965354223847,
+      "open": 0.01781,
       "reported": false
     }
   ],
@@ -9431,7 +9421,6 @@
     "UP2USDT": 1797068861,
     "B3USDT": 1797068886,
     "BIO1USDT": 1797072408,
-    "1000BTTCUSDT": 1797080638,
     "CAPETHUSDT": 1797127378,
     "O1USDT": 1797127392,
     "PORUSDT": 1797128198,
@@ -9464,20 +9453,12 @@
     "MONTRAUSDT": 1797192227,
     "1000000BABYDOGEUSDT": 1797192340,
     "XTENUSDT": 1797193917,
-    "ATMUSDT": 1797195811
+    "ATMUSDT": 1797195811,
+    "1000BTTCUSDT": 1797196618
   },
   "last_trade_report_ts": 1797153073,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796815064,
-      "kind": "gap_result",
-      "symbol": "OPENAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796815931,
       "kind": "gap_result",
@@ -13068,6 +13049,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797153488,
+      "kind": "gap_result",
+      "symbol": "ARKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
