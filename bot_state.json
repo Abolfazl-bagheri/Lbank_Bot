@@ -59,72 +59,9 @@
       "last_leg_candle_ts": 1797147000,
       "dry_run": true,
       "order_id": "PAPER-ICNTUSDT-1797146135"
-    },
-    {
-      "symbol": "MONTRAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01499,
-      "qty": 13342.2282,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01461525,
-      "tf": "15m",
-      "opened_at": 1797147058,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01499,
-          "ts": 1797147058
-        }
-      ],
-      "entry_candle_ts": 1797147000,
-      "last_leg_candle_ts": 1797147000,
-      "dry_run": true,
-      "order_id": "PAPER-MONTRAUSDT-1797147058"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.09195919819829336,
-      "qty": 15224.143199999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.08966021824333602,
-      "tf": "1h",
-      "opened_at": 1796538671,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0901,
-          "ts": 1796538671
-        },
-        {
-          "px": 0.09213,
-          "ts": 1796539556
-        },
-        {
-          "px": 0.09235,
-          "ts": 1796540500
-        }
-      ],
-      "entry_candle_ts": 1796538600,
-      "last_leg_candle_ts": 1796540400,
-      "dry_run": true,
-      "order_id": "PAPER-BUSDT-1796538671",
-      "closed_at": 1796542810,
-      "close_px": 0.08963,
-      "pnl_usdt": 35.46004686316653,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ARIAUSDT",
       "side": "SELL",
@@ -6650,6 +6587,36 @@
       "pnl_usdt": -29.329010970795327,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "MONTRAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01499,
+      "qty": 13342.2282,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.01461525,
+      "tf": "15m",
+      "opened_at": 1797147058,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01499,
+          "ts": 1797147058
+        }
+      ],
+      "entry_candle_ts": 1797147000,
+      "last_leg_candle_ts": 1797147000,
+      "dry_run": true,
+      "order_id": "PAPER-MONTRAUSDT-1797147058",
+      "closed_at": 1797148114,
+      "close_px": 0.01419,
+      "pnl_usdt": 10.673782521681126,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9197,7 +9164,8 @@
       "side": "SELL",
       "upper": 0.31269409590945213,
       "open": 0.3184,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MONTRAUSDT",
@@ -9206,7 +9174,8 @@
       "side": "SELL",
       "upper": 0.01470725175929661,
       "open": 0.0147,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -9638,29 +9607,12 @@
     "MEMECOINUSDT": 1797185171,
     "OGFANUSDT": 1797185821,
     "FIGUSDT": 1797186854,
-    "JUVUSDT": 1797189563
+    "JUVUSDT": 1797189563,
+    "SANTOSUSDT": 1797191256
   },
   "last_trade_report_ts": 1797147335,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796812379,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796812381,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796813237,
       "kind": "gap_result",
@@ -13238,6 +13190,24 @@
       "ts": 1797147164,
       "kind": "gap_result",
       "symbol": "EULUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797148104,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797148112,
+      "kind": "gap_result",
+      "symbol": "MONTRAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
