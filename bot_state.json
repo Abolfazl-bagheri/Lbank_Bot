@@ -1,62 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.3324,
-      "qty": 601.6847,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.32409,
-      "tf": "15m",
-      "opened_at": 1797160677,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.3324,
-          "ts": 1797160677
-        }
-      ],
-      "entry_candle_ts": 1797160500,
-      "last_leg_candle_ts": 1797160500,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797160677"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "MONTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02473,
-      "qty": 8087.3433,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.024111749999999998,
-      "tf": "15m",
-      "opened_at": 1796551241,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02473,
-          "ts": 1796551241
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796551200,
-      "dry_run": true,
-      "order_id": "PAPER-MONTRAUSDT-1796551241",
-      "closed_at": 1796551812,
-      "close_px": 0.0239,
-      "pnl_usdt": 6.712494945410411,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AKEUSDT",
       "side": "SELL",
@@ -6595,6 +6539,36 @@
       "pnl_usdt": 5.994411988823966,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.3324,
+      "qty": 601.6847,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.32409,
+      "tf": "15m",
+      "opened_at": 1797160677,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.3324,
+          "ts": 1797160677
+        }
+      ],
+      "entry_candle_ts": 1797160500,
+      "last_leg_candle_ts": 1797160500,
+      "dry_run": true,
+      "order_id": "PAPER-ICNTUSDT-1797160677",
+      "closed_at": 1797162621,
+      "close_px": 0.3474,
+      "pnl_usdt": -9.025270758122751,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
