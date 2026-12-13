@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "EULUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.7874,
-      "qty": 254.0005,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.7677149999999999,
-      "tf": "1h",
-      "opened_at": 1797159640,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.7874,
-          "ts": 1797159640
-        }
-      ],
-      "entry_candle_ts": 1797159600,
-      "last_leg_candle_ts": 1797159600,
-      "dry_run": true,
-      "order_id": "PAPER-EULUSDT-1797159640"
-    },
-    {
       "symbol": "ICNTUSDT",
       "side": "SELL",
       "status": "open",
@@ -52,36 +27,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BSVUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 13.04,
-      "qty": 15.3374,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 12.713999999999999,
-      "tf": "1h",
-      "opened_at": 1796547707,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 13.04,
-          "ts": 1796547707
-        }
-      ],
-      "entry_candle_ts": 1796547600,
-      "last_leg_candle_ts": 1796547600,
-      "dry_run": true,
-      "order_id": "PAPER-BSVUSDT-1796547707",
-      "closed_at": 1796550949,
-      "close_px": 13.55,
-      "pnl_usdt": -7.822085889570576,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MONTRAUSDT",
       "side": "SELL",
@@ -6620,6 +6565,36 @@
       "pnl_usdt": -68.82938422544505,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "EULUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.7874,
+      "qty": 254.0005,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.7677149999999999,
+      "tf": "1h",
+      "opened_at": 1797159640,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.7874,
+          "ts": 1797159640
+        }
+      ],
+      "entry_candle_ts": 1797159600,
+      "last_leg_candle_ts": 1797159600,
+      "dry_run": true,
+      "order_id": "PAPER-EULUSDT-1797159640",
+      "closed_at": 1797160837,
+      "close_px": 0.7638,
+      "pnl_usdt": 5.994411988823966,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
