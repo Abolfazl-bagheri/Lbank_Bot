@@ -6663,26 +6663,6 @@
       "reported": false
     },
     {
-      "symbol": "FNUSDT",
-      "tf": "15m",
-      "candle_ts": 1796887800,
-      "side": "LONG",
-      "upper": 338.88541778552917,
-      "open": 338.6,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DCTYUSDT",
-      "tf": "15m",
-      "candle_ts": 1796887800,
-      "side": "LONG",
-      "upper": 0.0005060220225349219,
-      "open": 0.000476,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1796889300,
@@ -9197,7 +9177,8 @@
       "side": "SELL",
       "upper": 0.29983708436468864,
       "open": 0.3057,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "EULUSDT",
@@ -9206,7 +9187,8 @@
       "side": "SELL",
       "upper": 0.7420267072544193,
       "open": 0.7516,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ICNTUSDT",
@@ -9215,6 +9197,15 @@
       "side": "SELL",
       "upper": 0.31269409590945213,
       "open": 0.3184,
+      "reported": false
+    },
+    {
+      "symbol": "MONTRAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797147000,
+      "side": "SELL",
+      "upper": 0.01470725175929661,
+      "open": 0.0147,
       "reported": false
     }
   ],
@@ -9652,24 +9643,6 @@
   "last_trade_report_ts": 1797146415,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796812368,
-      "kind": "gap_result",
-      "symbol": "AGTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796812370,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796812379,
       "kind": "gap_result",
@@ -13247,6 +13220,24 @@
       "ts": 1797145495,
       "kind": "gap_result",
       "symbol": "CLSKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797147161,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797147164,
+      "kind": "gap_result",
+      "symbol": "EULUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
