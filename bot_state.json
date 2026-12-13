@@ -6633,36 +6633,6 @@
       "reported": false
     },
     {
-      "symbol": "API3USDT",
-      "tf": "15m",
-      "candle_ts": 1796897700,
-      "side": "SELL",
-      "upper": 0.1714451915679058,
-      "open": 0.1742,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "candle_ts": 1796897700,
-      "side": "LONG",
-      "upper": 5.041,
-      "open": 5.041,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DOGSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796897700,
-      "side": "LONG",
-      "upper": 2.1949067449845635e-05,
-      "open": 2.186e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "RAMUSDT",
       "tf": "15m",
       "candle_ts": 1796898600,
@@ -8901,7 +8871,8 @@
       "side": "SELL",
       "upper": 0.031333839512664316,
       "open": 0.032255,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AGTUSDT",
@@ -8910,6 +8881,15 @@
       "side": "SELL",
       "upper": 0.031151691532871426,
       "open": 0.032255,
+      "reported": false
+    },
+    {
+      "symbol": "AGTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797156900,
+      "side": "SELL",
+      "upper": 0.0321401151048207,
+      "open": 0.032473,
       "reported": false
     }
   ],
@@ -9348,15 +9328,6 @@
   "last_trade_report_ts": 1797156260,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796815936,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796815939,
       "kind": "gap_result",
@@ -12947,6 +12918,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797157067,
+      "kind": "gap_result",
+      "symbol": "AGTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
