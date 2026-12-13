@@ -6647,36 +6647,6 @@
       "reported": false
     },
     {
-      "symbol": "FNUSDT",
-      "tf": "15m",
-      "candle_ts": 1796883300,
-      "side": "LONG",
-      "upper": 338.7201623459899,
-      "open": 338.6,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "NOMUSDT",
-      "tf": "15m",
-      "candle_ts": 1796883300,
-      "side": "SELL",
-      "upper": 0.0010441644715384593,
-      "open": 0.001064,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CELRUSDT",
-      "tf": "15m",
-      "candle_ts": 1796883300,
-      "side": "SELL",
-      "upper": 0.0016389665631459979,
-      "open": 0.001633,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "NOMUSDT",
       "tf": "15m",
       "candle_ts": 1796884200,
@@ -9175,7 +9145,8 @@
       "side": "SELL",
       "upper": 0.07808370408436881,
       "open": 0.0789,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MOGUSDT",
@@ -9211,6 +9182,15 @@
       "side": "SELL",
       "upper": 4.024098542625085,
       "open": 4.066,
+      "reported": false
+    },
+    {
+      "symbol": "BARDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797142500,
+      "side": "SELL",
+      "upper": 0.08261160398734008,
+      "open": 0.0854,
       "reported": false
     }
   ],
@@ -9646,20 +9626,12 @@
     "PIPEDOGUSDT": 1797185160,
     "1000SATSUSDT": 1797185159,
     "NEIRO1USDT": 1797185170,
-    "MEMECOINUSDT": 1797185171
+    "MEMECOINUSDT": 1797185171,
+    "OGFANUSDT": 1797185821
   },
   "last_trade_report_ts": 1797142230,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796785582,
-      "kind": "gap_result",
-      "symbol": "FFUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796785585,
       "kind": "gap_result",
@@ -13250,6 +13222,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797142671,
+      "kind": "gap_result",
+      "symbol": "BARDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
