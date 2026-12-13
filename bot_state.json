@@ -68,64 +68,9 @@
       "last_leg_candle_ts": 1797148800,
       "dry_run": true,
       "order_id": "PAPER-ICNTUSDT-1797146135"
-    },
-    {
-      "symbol": "ARKUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.1388,
-      "qty": 1440.9222,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.13533,
-      "tf": "15m",
-      "opened_at": 1797152429,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1388,
-          "ts": 1797152429
-        }
-      ],
-      "entry_candle_ts": 1797152400,
-      "last_leg_candle_ts": 1797152400,
-      "dry_run": true,
-      "order_id": "PAPER-ARKUSDT-1797152429"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NAORISUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02768,
-      "qty": 7225.4335,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.026987999999999998,
-      "tf": "1h",
-      "opened_at": 1796529693,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02768,
-          "ts": 1796529693
-        }
-      ],
-      "entry_candle_ts": 1796529600,
-      "last_leg_candle_ts": 1796529600,
-      "dry_run": true,
-      "order_id": "PAPER-NAORISUSDT-1796529693",
-      "closed_at": 1796545030,
-      "close_px": 0.02695,
-      "pnl_usdt": 5.274566473988425,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BSVUSDT",
       "side": "SELL",
@@ -6645,6 +6590,36 @@
       "pnl_usdt": -10.101010101010067,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ARKUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.1388,
+      "qty": 1440.9222,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.13533,
+      "tf": "15m",
+      "opened_at": 1797152429,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1388,
+          "ts": 1797152429
+        }
+      ],
+      "entry_candle_ts": 1797152400,
+      "last_leg_candle_ts": 1797152400,
+      "dry_run": true,
+      "order_id": "PAPER-ARKUSDT-1797152429",
+      "closed_at": 1797152711,
+      "close_px": 0.1277,
+      "pnl_usdt": 15.99423631123919,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -6656,26 +6631,6 @@
       "upper": 0.10191767212582775,
       "open": 0.10347,
       "reported": false
-    },
-    {
-      "symbol": "CHILLGUYUSDT",
-      "tf": "1h",
-      "candle_ts": 1796893200,
-      "side": "SELL",
-      "upper": 0.007565180966568318,
-      "open": 0.00768,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "DOGSUSDT",
-      "tf": "15m",
-      "candle_ts": 1796893200,
-      "side": "LONG",
-      "upper": 2.1954839637304498e-05,
-      "open": 2.186e-05,
-      "reported": true,
-      "filled": true
     },
     {
       "symbol": "RAMUSDT",
@@ -9009,7 +8964,8 @@
       "side": "SELL",
       "upper": 0.30390890317933444,
       "open": 0.3072,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ETCUSDT",
@@ -9045,7 +9001,8 @@
       "side": "SELL",
       "upper": 4.815092387167976,
       "open": 4.86,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ARKUSDT",
@@ -9054,6 +9011,25 @@
       "side": "SELL",
       "upper": 0.12553135765249857,
       "open": 0.1283,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "ARKUSDT",
+      "tf": "15m",
+      "candle_ts": 1797152400,
+      "side": "SELL",
+      "upper": 0.1341226438758666,
+      "open": 0.1389,
+      "reported": false
+    },
+    {
+      "symbol": "ARKUSDT",
+      "tf": "1h",
+      "candle_ts": 1797152400,
+      "side": "SELL",
+      "upper": 0.13157445883567193,
+      "open": 0.1389,
       "reported": false
     }
   ],
@@ -9487,38 +9463,12 @@
     "HAJIMIUSDT": 1797192214,
     "MONTRAUSDT": 1797192227,
     "1000000BABYDOGEUSDT": 1797192340,
-    "XTENUSDT": 1797193917
+    "XTENUSDT": 1797193917,
+    "ATMUSDT": 1797195811
   },
   "last_trade_report_ts": 1797152166,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796814300,
-      "kind": "gap_result",
-      "symbol": "OPENAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796815059,
-      "kind": "gap_result",
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796815061,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796815064,
       "kind": "gap_result",
@@ -13091,6 +13041,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797152685,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797152688,
+      "kind": "gap_result",
+      "symbol": "CLSKUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797152691,
+      "kind": "gap_result",
+      "symbol": "ARKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
