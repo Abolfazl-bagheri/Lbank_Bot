@@ -6658,46 +6658,6 @@
       "reported": false
     },
     {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1796896800,
-      "side": "LONG",
-      "upper": 0.15915669597538276,
-      "open": 0.14741,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "API3USDT",
-      "tf": "15m",
-      "candle_ts": 1796896800,
-      "side": "SELL",
-      "upper": 0.16629421721916657,
-      "open": 0.1657,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "candle_ts": 1796896800,
-      "side": "LONG",
-      "upper": 5.041,
-      "open": 5.041,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "API3USDT",
-      "tf": "1h",
-      "candle_ts": 1796896800,
-      "side": "SELL",
-      "upper": 0.16402744765111918,
-      "open": 0.1657,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "5m",
       "candle_ts": 1796897400,
@@ -8986,7 +8946,8 @@
       "side": "SELL",
       "upper": 0.13157445883567193,
       "open": 0.1389,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SONICUSDT",
@@ -8997,6 +8958,24 @@
       "open": 0.01781,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "AGTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797156000,
+      "side": "SELL",
+      "upper": 0.031333839512664316,
+      "open": 0.032255,
+      "reported": false
+    },
+    {
+      "symbol": "AGTUSDT",
+      "tf": "1h",
+      "candle_ts": 1797156000,
+      "side": "SELL",
+      "upper": 0.031151691532871426,
+      "open": 0.032255,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -9431,18 +9410,9 @@
     "ATMUSDT": 1797195811,
     "1000BTTCUSDT": 1797196618
   },
-  "last_trade_report_ts": 1797154873,
+  "last_trade_report_ts": 1797156260,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796815933,
-      "kind": "gap_result",
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796815936,
       "kind": "gap_result",
@@ -13030,6 +13000,15 @@
       "kind": "gap_result",
       "symbol": "SONICUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797156255,
+      "kind": "gap_result",
+      "symbol": "ARKUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
