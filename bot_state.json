@@ -100,31 +100,6 @@
       "order_id": "PAPER-DAMDUSDT-1797214555"
     },
     {
-      "symbol": "TAIKOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06973,
-      "qty": 2868.2059,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.06798675,
-      "tf": "4h",
-      "opened_at": 1797220870,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06973,
-          "ts": 1797220870
-        }
-      ],
-      "entry_candle_ts": 1797220800,
-      "last_leg_candle_ts": 1797220800,
-      "dry_run": true,
-      "order_id": "PAPER-TAIKOUSDT-1797220870"
-    },
-    {
       "symbol": "CLANKERUSDT",
       "side": "SELL",
       "status": "open",
@@ -151,47 +126,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STONKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05490317834232755,
-      "qty": 25499.4345,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.05353059888376936,
-      "tf": "15m",
-      "opened_at": 1796553028,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.05493,
-        0.05526
-      ],
-      "steps": [
-        {
-          "px": 0.05437,
-          "ts": 1796553028
-        },
-        {
-          "px": 0.05482,
-          "ts": 1796555474
-        },
-        {
-          "px": 0.05508,
-          "ts": 1796556315
-        }
-      ],
-      "entry_candle_ts": 1796553000,
-      "last_leg_candle_ts": 1796556315,
-      "dry_run": true,
-      "order_id": "PAPER-STONKUSDT-1796553028",
-      "closed_at": 1796558781,
-      "close_px": 0.053503,
-      "pnl_usdt": 35.70375592895899,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BSVUSDT",
       "side": "SELL",
@@ -6728,6 +6662,36 @@
       "pnl_usdt": 5.0412249705536,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "TAIKOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06973,
+      "qty": 2868.2059,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.06798675,
+      "tf": "4h",
+      "opened_at": 1797220870,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.06973,
+          "ts": 1797220870
+        }
+      ],
+      "entry_candle_ts": 1797220800,
+      "last_leg_candle_ts": 1797220800,
+      "dry_run": true,
+      "order_id": "PAPER-TAIKOUSDT-1797220870",
+      "closed_at": 1797221831,
+      "close_px": 0.06647,
+      "pnl_usdt": 9.350351355227303,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -6748,16 +6712,6 @@
       "upper": 0.03649493405673744,
       "open": 0.03739,
       "reported": false
-    },
-    {
-      "symbol": "TAGUSDT",
-      "tf": "15m",
-      "candle_ts": 1796962500,
-      "side": "SELL",
-      "upper": 0.0006927679173101993,
-      "open": 0.000698,
-      "reported": true,
-      "filled": false
     },
     {
       "symbol": "TAGUSDT",
@@ -9242,7 +9196,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BYDUSDT",
@@ -9305,6 +9260,15 @@
       "side": "LONG",
       "upper": 0.001746060223871808,
       "open": 0.001244,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797221700,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
       "reported": false
     }
   ],
@@ -9740,15 +9704,6 @@
   "last_trade_report_ts": 1797221163,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796825023,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796826924,
       "kind": "gap_result",
@@ -13335,6 +13290,15 @@
       "ts": 1797221137,
       "kind": "gap_result",
       "symbol": "EDENUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797221829,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
