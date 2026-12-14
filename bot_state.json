@@ -6714,26 +6714,6 @@
       "reported": false
     },
     {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796966100,
-      "side": "SELL",
-      "upper": 0.5761564572818301,
-      "open": 0.5895,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ACTUSDT",
-      "tf": "15m",
-      "candle_ts": 1796966100,
-      "side": "SELL",
-      "upper": 0.012661059320393053,
-      "open": 0.01281,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ACTUSDT",
       "tf": "15m",
       "candle_ts": 1796967000,
@@ -9204,7 +9184,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9240,6 +9221,24 @@
       "side": "LONG",
       "upper": 3726.536784566051,
       "open": 3687.56,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797225300,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797225300,
+      "side": "SELL",
+      "upper": 0.02655832246420137,
+      "open": 0.02684,
       "reported": false
     }
   ],
@@ -9631,7 +9630,6 @@
     "NGASUSDT": 1797005041,
     "DCTYUSDT": 1797005163,
     "UP2USDT": 1797068861,
-    "B3USDT": 1797068886,
     "BIO1USDT": 1797072408,
     "CAPETHUSDT": 1797127378,
     "AEHRUSDT": 1797131004,
@@ -9670,20 +9668,12 @@
     "CANTONUSDT": 1797260598,
     "TRUMPSOLUSDT": 1797261501,
     "O1USDT": 1797263199,
-    "1000000BABYDOGEUSDT": 1797264277
+    "1000000BABYDOGEUSDT": 1797264277,
+    "B3USDT": 1797268592
   },
   "last_trade_report_ts": 1797225018,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796828735,
-      "kind": "gap_result",
-      "symbol": "ALLOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796828739,
       "kind": "gap_result",
@@ -13268,6 +13258,15 @@
     },
     {
       "ts": 1797224635,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797225423,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
