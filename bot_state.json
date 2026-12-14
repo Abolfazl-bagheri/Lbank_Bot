@@ -6666,26 +6666,6 @@
       "reported": false
     },
     {
-      "symbol": "XPLUSDT",
-      "tf": "1h",
-      "candle_ts": 1797030000,
-      "side": "SELL",
-      "upper": 0.024933968911444334,
-      "open": 0.02546,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "MOGUSDT",
-      "tf": "1h",
-      "candle_ts": 1797030000,
-      "side": "LONG",
-      "upper": 7.253746587676445e-08,
-      "open": 5.33e-08,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "LONGXIAUSDT",
       "tf": "15m",
       "candle_ts": 1797031800,
@@ -9026,7 +9006,8 @@
       "side": "LONG",
       "upper": 0.060345538746696854,
       "open": 0.0539,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "YPFUSDT",
@@ -9035,7 +9016,8 @@
       "side": "LONG",
       "upper": 34.44,
       "open": 34.44,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9044,7 +9026,8 @@
       "side": "LONG",
       "upper": 47155.55112620347,
       "open": 45664.7,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9053,6 +9036,25 @@
       "side": "LONG",
       "upper": 44.36370413619612,
       "open": 42.94,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "NVDUSDT",
+      "tf": "1h",
+      "candle_ts": 1797289200,
+      "side": "SELL",
+      "upper": 6.450972423005083,
+      "open": 6.407,
+      "reported": false
+    },
+    {
+      "symbol": "TWLOUSDT",
+      "tf": "15m",
+      "candle_ts": 1797289200,
+      "side": "LONG",
+      "upper": 171.20000115490703,
+      "open": 171.2,
       "reported": false
     }
   ],
@@ -9460,7 +9462,6 @@
     "1000BTTCUSDT": 1797256023,
     "ASEUSDT": 1797256034,
     "FIGUSDT": 1797257003,
-    "PORUSDT": 1797257023,
     "FLOCK1USDT": 1797257041,
     "AINBSCUSDT": 1797257051,
     "DRVUSDT": 1797257050,
@@ -9481,47 +9482,12 @@
     "CYBERLEEKUSDT": 1797329209,
     "MEMECOINUSDT": 1797329207,
     "ARGUSUSDT": 1797329216,
-    "CAPETHUSDT": 1797331612
+    "CAPETHUSDT": 1797331612,
+    "PORUSDT": 1797331792
   },
-  "last_trade_report_ts": 1797288023,
+  "last_trade_report_ts": 1797288960,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796832388,
-      "kind": "gap_result",
-      "symbol": "USARUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796882667,
-      "kind": "gap_result",
-      "symbol": "MARAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796882669,
-      "kind": "gap_result",
-      "symbol": "MUUUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796882673,
-      "kind": "gap_result",
-      "symbol": "ALLOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796882675,
       "kind": "gap_result",
@@ -13082,6 +13048,42 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797289487,
+      "kind": "gap_result",
+      "symbol": "TAIKOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797289492,
+      "kind": "gap_result",
+      "symbol": "YPFUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797289496,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797289499,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
