@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1797212751,
+  "updated_at": 1797212761,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1797152166
-    },
-    {
-      "kind": "HEARTBEAT",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1797152167
-    },
     {
       "kind": "GAP",
       "symbol": "TAIKOUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 2.8,
       "ts": 1797212751
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1797212756
+    },
+    {
+      "kind": "SELL",
+      "symbol": "CARVUSDT",
+      "tf": "15m",
+      "gap": 1.38,
+      "ts": 1797212761
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "LAOPUUSDT",
+      "side": "SELL",
+      "entry": 35.28,
+      "tp": 34.398,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 35.28,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1797212282,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": -0.24,
+  "equity": 999.76,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
