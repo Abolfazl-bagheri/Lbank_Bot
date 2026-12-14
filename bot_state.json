@@ -129,75 +129,9 @@
       "last_leg_candle_ts": 1797223006,
       "dry_run": true,
       "order_id": "PAPER-BIRBUSDT-1797222737"
-    },
-    {
-      "symbol": "MIRAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03008,
-      "qty": 6648.9362,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.029328,
-      "tf": "15m",
-      "opened_at": 1797228006,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03008,
-          "ts": 1797228006
-        }
-      ],
-      "entry_candle_ts": 1797228000,
-      "last_leg_candle_ts": 1797228000,
-      "dry_run": true,
-      "order_id": "PAPER-MIRAUSDT-1797228006"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "XNYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.003609241099977139,
-      "qty": 387893.1778,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0035190100724777104,
-      "tf": "15m",
-      "opened_at": 1796551363,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.003611,
-        0.003634
-      ],
-      "steps": [
-        {
-          "px": 0.003589,
-          "ts": 1796551363
-        },
-        {
-          "px": 0.003598,
-          "ts": 1796553343
-        },
-        {
-          "px": 0.00362,
-          "ts": 1796559545
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796559545,
-      "dry_run": true,
-      "order_id": "PAPER-XNYUSDT-1796551363",
-      "closed_at": 1796582504,
-      "close_px": 0.003751,
-      "pnl_usdt": -54.98731022243498,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "AVAAIUSDT",
       "side": "SELL",
@@ -6719,6 +6653,36 @@
       "closed_at": 1797228313,
       "close_px": 0.010387,
       "pnl_usdt": 17.46822995004646,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03008,
+      "qty": 6648.9362,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.029328,
+      "tf": "15m",
+      "opened_at": 1797228006,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03008,
+          "ts": 1797228006
+        }
+      ],
+      "entry_candle_ts": 1797228000,
+      "last_leg_candle_ts": 1797228000,
+      "dry_run": true,
+      "order_id": "PAPER-MIRAUSDT-1797228006",
+      "closed_at": 1797228614,
+      "close_px": 0.02891,
+      "pnl_usdt": 7.779255319148919,
       "close_reason": "TP50",
       "why": "TP50"
     }
