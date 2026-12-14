@@ -34,37 +34,6 @@
       "order_id": "PAPER-LAOPUUSDT-1797212753"
     },
     {
-      "symbol": "DAMDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 10.676664590647594,
-      "qty": 56.1973,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 10.409747975881404,
-      "tf": "15m",
-      "opened_at": 1797214555,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        10.71
-      ],
-      "steps": [
-        {
-          "px": 10.67,
-          "ts": 1797214555
-        },
-        {
-          "px": 10.68,
-          "ts": 1797217568
-        }
-      ],
-      "entry_candle_ts": 1797214500,
-      "last_leg_candle_ts": 1797217568,
-      "dry_run": true,
-      "order_id": "PAPER-DAMDUSDT-1797214555"
-    },
-    {
       "symbol": "EDENUSDT",
       "side": "SELL",
       "status": "open",
@@ -91,36 +60,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "XDPUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01357,
-      "qty": 14738.3935,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01323075,
-      "tf": "15m",
-      "opened_at": 1796586319,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01357,
-          "ts": 1796586319
-        }
-      ],
-      "entry_candle_ts": 1796586300,
-      "last_leg_candle_ts": 1796586300,
-      "dry_run": true,
-      "order_id": "PAPER-XDPUSDT-1796586319",
-      "closed_at": 1796587545,
-      "close_px": 0.01314,
-      "pnl_usdt": 6.337509211495944,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AVAAIUSDT",
       "side": "SELL",
@@ -6676,6 +6615,42 @@
       "pnl_usdt": 39.242187257830295,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 10.676664590647594,
+      "qty": 56.1973,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 10.409747975881404,
+      "tf": "15m",
+      "opened_at": 1797214555,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        10.71
+      ],
+      "steps": [
+        {
+          "px": 10.67,
+          "ts": 1797214555
+        },
+        {
+          "px": 10.68,
+          "ts": 1797217568
+        }
+      ],
+      "entry_candle_ts": 1797214500,
+      "last_leg_candle_ts": 1797217568,
+      "dry_run": true,
+      "order_id": "PAPER-DAMDUSDT-1797214555",
+      "closed_at": 1797286674,
+      "close_px": 11.1,
+      "pnl_usdt": -23.79031798319677,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9017,6 +8992,15 @@
       "side": "SELL",
       "upper": 0.04954834775616607,
       "open": 0.05005,
+      "reported": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "tf": "15m",
+      "candle_ts": 1797286500,
+      "side": "SELL",
+      "upper": 0.1847980002914982,
+      "open": 0.19442,
       "reported": false
     }
   ],
