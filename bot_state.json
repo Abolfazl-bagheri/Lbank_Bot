@@ -94,37 +94,6 @@
       "order_id": "PAPER-SAPIENUSDT-1797213656"
     },
     {
-      "symbol": "GMTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.004583937007876832,
-      "qty": 130891.851,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004469338582679911,
-      "tf": "1h",
-      "opened_at": 1797213666,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00461
-      ],
-      "steps": [
-        {
-          "px": 0.00456,
-          "ts": 1797213666
-        },
-        {
-          "px": 0.004596,
-          "ts": 1797213937
-        }
-      ],
-      "entry_candle_ts": 1797213600,
-      "last_leg_candle_ts": 1797213937,
-      "dry_run": true,
-      "order_id": "PAPER-GMTUSDT-1797213666"
-    },
-    {
       "symbol": "TAIKOUSDT",
       "side": "SELL",
       "status": "open",
@@ -176,36 +145,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AKEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.000533,
-      "qty": 375234.5216,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.000519675,
-      "tf": "15m",
-      "opened_at": 1796551254,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.000533,
-          "ts": 1796551254
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796551200,
-      "dry_run": true,
-      "order_id": "PAPER-AKEUSDT-1796551254",
-      "closed_at": 1796551815,
-      "close_px": 0.000516,
-      "pnl_usdt": 6.378986866791777,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MONTRAUSDT",
       "side": "SELL",
@@ -6744,6 +6683,42 @@
       "pnl_usdt": -9.025270758122751,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "GMTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.004583937007876832,
+      "qty": 130891.851,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.004469338582679911,
+      "tf": "1h",
+      "opened_at": 1797213666,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00461
+      ],
+      "steps": [
+        {
+          "px": 0.00456,
+          "ts": 1797213666
+        },
+        {
+          "px": 0.004596,
+          "ts": 1797213937
+        }
+      ],
+      "entry_candle_ts": 1797213600,
+      "last_leg_candle_ts": 1797213937,
+      "dry_run": true,
+      "order_id": "PAPER-GMTUSDT-1797213666",
+      "closed_at": 1797214653,
+      "close_px": 0.004464,
+      "pnl_usdt": 15.698776968889923,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9083,7 +9058,8 @@
       "side": "LONG",
       "upper": 0.3610081347002269,
       "open": 0.3224,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SAPIENUSDT",
@@ -9119,7 +9095,8 @@
       "side": "SELL",
       "upper": 34.49040716550741,
       "open": 34.63,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POPMARTUSDT",
@@ -9182,6 +9159,15 @@
       "side": "SELL",
       "upper": 7.020351228811629,
       "open": 7.169,
+      "reported": false
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797214500,
+      "side": "SELL",
+      "upper": 10.429,
+      "open": 10.429,
       "reported": false
     }
   ],
@@ -9617,24 +9603,6 @@
   "last_trade_report_ts": 1797214292,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796820023,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796820026,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796820028,
       "kind": "gap_result",
@@ -13212,6 +13180,24 @@
       "ts": 1797213898,
       "kind": "gap_result",
       "symbol": "ANDDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797214649,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797214652,
+      "kind": "gap_result",
+      "symbol": "LAOPUUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
