@@ -9130,7 +9130,8 @@
       "side": "SELL",
       "upper": 34.79484274679999,
       "open": 34.63,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SPKUSDT",
@@ -9139,7 +9140,8 @@
       "side": "SELL",
       "upper": 0.013660983356373016,
       "open": 0.01374,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HK1810USDT",
@@ -9148,6 +9150,16 @@
       "side": "SELL",
       "upper": 25.040112844912333,
       "open": 25.16,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "LAOPUUSDT",
+      "tf": "15m",
+      "candle_ts": 1797216300,
+      "side": "SELL",
+      "upper": 34.91598638343629,
+      "open": 34.63,
       "reported": false
     }
   ],
@@ -9579,36 +9591,9 @@
     "AINBSCUSDT": 1797257051,
     "DRVUSDT": 1797257050
   },
-  "last_trade_report_ts": 1797215193,
+  "last_trade_report_ts": 1797216104,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796820465,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796821457,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796821460,
-      "kind": "gap_result",
-      "symbol": "IOTXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796821463,
       "kind": "gap_result",
@@ -13177,6 +13162,33 @@
       "ts": 1797215525,
       "kind": "gap_result",
       "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797216418,
+      "kind": "gap_result",
+      "symbol": "LAOPUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797216423,
+      "kind": "gap_result",
+      "symbol": "SPKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797216425,
+      "kind": "gap_result",
+      "symbol": "HK1810USDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
