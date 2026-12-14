@@ -72,51 +72,32 @@
       "symbol": "SAPIENUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.038,
-      "qty": 5263.1579,
-      "margin": 10.0,
+      "entry": 0.03848357012130746,
+      "qty": 15591.0691,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.03705,
+      "tp_price": 0.037521480868274774,
       "tf": "1h",
       "opened_at": 1797213656,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03884
+      ],
       "steps": [
         {
           "px": 0.038,
           "ts": 1797213656
+        },
+        {
+          "px": 0.03873,
+          "ts": 1797214816
         }
       ],
       "entry_candle_ts": 1797213600,
-      "last_leg_candle_ts": 1797213600,
+      "last_leg_candle_ts": 1797214816,
       "dry_run": true,
       "order_id": "PAPER-SAPIENUSDT-1797213656"
-    },
-    {
-      "symbol": "TAIKOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.08099,
-      "qty": 2469.4407,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.07896525,
-      "tf": "1h",
-      "opened_at": 1797213722,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08099,
-          "ts": 1797213722
-        }
-      ],
-      "entry_candle_ts": 1797213600,
-      "last_leg_candle_ts": 1797213600,
-      "dry_run": true,
-      "order_id": "PAPER-TAIKOUSDT-1797213722"
     },
     {
       "symbol": "DAMDUSDT",
@@ -145,36 +126,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MONTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02512,
-      "qty": 7961.7834,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.024492,
-      "tf": "15m",
-      "opened_at": 1796552124,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02512,
-          "ts": 1796552124
-        }
-      ],
-      "entry_candle_ts": 1796552100,
-      "last_leg_candle_ts": 1796552100,
-      "dry_run": true,
-      "order_id": "PAPER-MONTRAUSDT-1796552124",
-      "closed_at": 1796553313,
-      "close_px": 0.02388,
-      "pnl_usdt": 9.872611464968164,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "PROMUSDT",
       "side": "SELL",
@@ -6719,6 +6670,36 @@
       "pnl_usdt": 15.698776968889923,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "TAIKOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.08099,
+      "qty": 2469.4407,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.07896525,
+      "tf": "1h",
+      "opened_at": 1797213722,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.08099,
+          "ts": 1797213722
+        }
+      ],
+      "entry_candle_ts": 1797213600,
+      "last_leg_candle_ts": 1797213600,
+      "dry_run": true,
+      "order_id": "PAPER-TAIKOUSDT-1797213722",
+      "closed_at": 1797214656,
+      "close_px": 0.0781,
+      "pnl_usdt": 7.1366835411779315,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9567,7 +9548,6 @@
     "O1USDT": 1797127392,
     "AEHRUSDT": 1797131004,
     "EDGEXUSDT": 1797133676,
-    "LONGXIAUSDT": 1797134525,
     "ARROWUSDT": 1797184975,
     "CITYUSDT": 1797184977,
     "GOATSEUSUSDT": 1797185009,
