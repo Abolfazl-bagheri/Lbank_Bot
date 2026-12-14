@@ -100,31 +100,6 @@
       "order_id": "PAPER-DAMDUSDT-1797214555"
     },
     {
-      "symbol": "SAPIENUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04245,
-      "qty": 4711.4252,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.04138875,
-      "tf": "1h",
-      "opened_at": 1797220838,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04245,
-          "ts": 1797220838
-        }
-      ],
-      "entry_candle_ts": 1797220800,
-      "last_leg_candle_ts": 1797220800,
-      "dry_run": true,
-      "order_id": "PAPER-SAPIENUSDT-1797220838"
-    },
-    {
       "symbol": "TAIKOUSDT",
       "side": "SELL",
       "status": "open",
@@ -176,47 +151,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ELSAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08887527036476373,
-      "qty": 15752.4133,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.08665338860564463,
-      "tf": "15m",
-      "opened_at": 1796551343,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.09023,
-        0.08838
-      ],
-      "steps": [
-        {
-          "px": 0.09,
-          "ts": 1796551343
-        },
-        {
-          "px": 0.09,
-          "ts": 1796551483
-        },
-        {
-          "px": 0.08805,
-          "ts": 1796552370
-        }
-      ],
-      "entry_candle_ts": 1796551200,
-      "last_leg_candle_ts": 1796552370,
-      "dry_run": true,
-      "order_id": "PAPER-ELSAUSDT-1796551343",
-      "closed_at": 1796556312,
-      "close_px": 0.09237,
-      "pnl_usdt": -55.05042594245145,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "STONKUSDT",
       "side": "SELL",
@@ -6764,6 +6698,36 @@
       "pnl_usdt": 34.91860242713376,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "SAPIENUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04245,
+      "qty": 4711.4252,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.04138875,
+      "tf": "1h",
+      "opened_at": 1797220838,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04245,
+          "ts": 1797220838
+        }
+      ],
+      "entry_candle_ts": 1797220800,
+      "last_leg_candle_ts": 1797220800,
+      "dry_run": true,
+      "order_id": "PAPER-SAPIENUSDT-1797220838",
+      "closed_at": 1797221163,
+      "close_px": 0.04138,
+      "pnl_usdt": 5.0412249705536,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9793,7 +9757,7 @@
     "O1USDT": 1797263199,
     "1000000BABYDOGEUSDT": 1797264277
   },
-  "last_trade_report_ts": 1797220250,
+  "last_trade_report_ts": 1797221163,
   "last_known_version": "2.10.0",
   "lessons": [
     {
