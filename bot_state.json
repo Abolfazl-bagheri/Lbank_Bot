@@ -6710,36 +6710,6 @@
     {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
-      "candle_ts": 1797042600,
-      "side": "LONG",
-      "upper": 0.06581453952903603,
-      "open": 0.05647,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BERAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797042600,
-      "side": "SELL",
-      "upper": 0.06831786197316571,
-      "open": 0.0692,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BERAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797042600,
-      "side": "SELL",
-      "upper": 0.0684445640052561,
-      "open": 0.0692,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
       "candle_ts": 1797043500,
       "side": "LONG",
       "upper": 0.06617505115480693,
@@ -9254,7 +9224,8 @@
       "side": "SELL",
       "upper": 11.034000050689695,
       "open": 11.034,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MANTRAUSDT",
@@ -9263,6 +9234,15 @@
       "side": "SELL",
       "upper": 0.001646175412755364,
       "open": 0.001677,
+      "reported": false
+    },
+    {
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "candle_ts": 1797301800,
+      "side": "SELL",
+      "upper": 0.010523056594267523,
+      "open": 0.01079,
       "reported": false
     }
   ],
@@ -9704,15 +9684,6 @@
   "last_trade_report_ts": 1797301212,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796890013,
-      "kind": "gap_result",
-      "symbol": "NOMUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1796890016,
       "kind": "gap_result",
@@ -13300,6 +13271,15 @@
       "kind": "gap_result",
       "symbol": "CFGUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797302022,
+      "kind": "gap_result",
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
