@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "ARTYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 59.71806355706272,
-      "qty": 23.4435,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 58.225111968136154,
-      "tf": "15m",
-      "opened_at": 1797294678,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        60.54,
-        59.21
-      ],
-      "steps": [
-        {
-          "px": 60.58,
-          "ts": 1797294678
-        },
-        {
-          "px": 60.47,
-          "ts": 1797294993
-        },
-        {
-          "px": 59.14,
-          "ts": 1797296172
-        }
-      ],
-      "entry_candle_ts": 1797294600,
-      "last_leg_candle_ts": 1797296172,
-      "dry_run": true,
-      "order_id": "PAPER-ARTYUSDT-1797294678"
-    },
-    {
       "symbol": "GOLDUSDT",
       "side": "SELL",
       "status": "open",
@@ -94,47 +58,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CARVUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01988678653622334,
-      "qty": 70398.5029,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.019389616872817757,
-      "tf": "15m",
-      "opened_at": 1796548569,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01985,
-        0.02003
-      ],
-      "steps": [
-        {
-          "px": 0.01979,
-          "ts": 1796548569
-        },
-        {
-          "px": 0.01979,
-          "ts": 1796548627
-        },
-        {
-          "px": 0.01996,
-          "ts": 1796553612
-        }
-      ],
-      "entry_candle_ts": 1796548500,
-      "last_leg_candle_ts": 1796553612,
-      "dry_run": true,
-      "order_id": "PAPER-CARVUSDT-1796548569",
-      "closed_at": 1796588805,
-      "close_px": 0.02066,
-      "pnl_usdt": -54.43307028591965,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "AVAAIUSDT",
       "side": "SELL",
@@ -6679,6 +6602,47 @@
       "pnl_usdt": 8.455114822546978,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ARTYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 59.71806355706272,
+      "qty": 23.4435,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 58.225111968136154,
+      "tf": "15m",
+      "opened_at": 1797294678,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        60.54,
+        59.21
+      ],
+      "steps": [
+        {
+          "px": 60.58,
+          "ts": 1797294678
+        },
+        {
+          "px": 60.47,
+          "ts": 1797294993
+        },
+        {
+          "px": 59.14,
+          "ts": 1797296172
+        }
+      ],
+      "entry_candle_ts": 1797294600,
+      "last_leg_candle_ts": 1797296172,
+      "dry_run": true,
+      "order_id": "PAPER-ARTYUSDT-1797294678",
+      "closed_at": 1797296650,
+      "close_px": 54.19,
+      "pnl_usdt": 129.59711884315618,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9317,6 +9281,15 @@
       "open": 3687.03,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CFGUSDT",
+      "tf": "1h",
+      "candle_ts": 1797296400,
+      "side": "SELL",
+      "upper": 0.054014151230702266,
+      "open": 0.05632,
+      "reported": false
     }
   ],
   "paper_days": [
