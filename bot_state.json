@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "CFGUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.05809,
+      "qty": 3442.9334,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.05663775,
+      "tf": "15m",
+      "opened_at": 1797293731,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.05809,
+          "ts": 1797293731
+        }
+      ],
+      "entry_candle_ts": 1797293700,
+      "last_leg_candle_ts": 1797293700,
+      "dry_run": true,
+      "order_id": "PAPER-CFGUSDT-1797293731"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "ERAUSDT",
@@ -9058,6 +9084,15 @@
       "side": "SELL",
       "upper": 6.3486404835523915,
       "open": 6.407,
+      "reported": false
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797293700,
+      "side": "LONG",
+      "upper": 0.03607978177332519,
+      "open": 0.02998,
       "reported": false
     }
   ],
