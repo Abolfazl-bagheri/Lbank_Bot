@@ -99,24 +99,30 @@
       "symbol": "XAUTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 3675.54,
-      "qty": 0.054414,
-      "margin": 10.0,
+      "entry": 3671.811451834989,
+      "qty": 0.163407,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 3583.6515,
+      "tp_price": 3580.016165539114,
       "tf": "5m",
       "opened_at": 1797302154,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        3678.19
+      ],
       "steps": [
         {
           "px": 3675.54,
           "ts": 1797302154
+        },
+        {
+          "px": 3669.95,
+          "ts": 1797303968
         }
       ],
       "entry_candle_ts": 1797302100,
-      "last_leg_candle_ts": 1797301800,
+      "last_leg_candle_ts": 1797303968,
       "dry_run": true,
       "order_id": "PAPER-XAUTUSDT-1797302154"
     },
@@ -9368,7 +9374,8 @@
       "side": "LONG",
       "upper": 0.058150419124366234,
       "open": 0.05424,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9377,7 +9384,8 @@
       "side": "SELL",
       "upper": 0.010915444080789413,
       "open": 0.01114,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SILVERUSDT",
@@ -9386,7 +9394,8 @@
       "side": "SELL",
       "upper": 42.39270793663973,
       "open": 42.41,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZHIPUUSDT",
@@ -9422,6 +9431,15 @@
       "side": "SELL",
       "upper": 0.0016432696834356509,
       "open": 0.001693,
+      "reported": false
+    },
+    {
+      "symbol": "BANKUSDT",
+      "tf": "1h",
+      "candle_ts": 1797303600,
+      "side": "SELL",
+      "upper": 0.011130056706528934,
+      "open": 0.01128,
       "reported": false
     }
   ],
@@ -9863,33 +9881,6 @@
   "last_trade_report_ts": 1797303042,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796890675,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796891553,
-      "kind": "gap_result",
-      "symbol": "CHILLGUYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796891556,
-      "kind": "gap_result",
-      "symbol": "FNUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796891560,
       "kind": "gap_result",
@@ -13462,6 +13453,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797303958,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797303962,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797303965,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
