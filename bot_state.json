@@ -9225,7 +9225,8 @@
       "side": "SELL",
       "upper": 0.30338677208553877,
       "open": 0.3056,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DDOGUSDT",
@@ -9234,7 +9235,8 @@
       "side": "LONG",
       "upper": 190.14000160219305,
       "open": 190.14,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9243,6 +9245,25 @@
       "side": "LONG",
       "upper": 45941.19979721086,
       "open": 44394.8,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797378300,
+      "side": "SELL",
+      "upper": 0.3140273178496349,
+      "open": 0.3138,
+      "reported": false
+    },
+    {
+      "symbol": "DDOGUSDT",
+      "tf": "15m",
+      "candle_ts": 1797378300,
+      "side": "LONG",
+      "upper": 190.14000157962664,
+      "open": 190.14,
       "reported": false
     }
   ],
@@ -9680,36 +9701,9 @@
     "LWLGUSDT": 1797411798,
     "TRUMPSOLUSDT": 1797417289
   },
-  "last_trade_report_ts": 1797377169,
+  "last_trade_report_ts": 1797378485,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796962023,
-      "kind": "gap_result",
-      "symbol": "NOMUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796962035,
-      "kind": "gap_result",
-      "symbol": "PORTALUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796962037,
-      "kind": "gap_result",
-      "symbol": "ACTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796962650,
       "kind": "gap_result",
@@ -13279,6 +13273,33 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797378474,
+      "kind": "gap_result",
+      "symbol": "FRAXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797378477,
+      "kind": "gap_result",
+      "symbol": "DDOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797378480,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
