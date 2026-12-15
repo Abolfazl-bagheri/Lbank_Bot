@@ -8987,7 +8987,8 @@
       "side": "SELL",
       "upper": 0.00939196813817564,
       "open": 0.00956,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TZAUSDT",
@@ -8996,7 +8997,8 @@
       "side": "SELL",
       "upper": 56.450992146543086,
       "open": 56.22,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RAREUSDT",
@@ -9005,6 +9007,15 @@
       "side": "SELL",
       "upper": 0.00965409257240352,
       "open": 0.00975,
+      "reported": false
+    },
+    {
+      "symbol": "TZAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797370200,
+      "side": "SELL",
+      "upper": 56.48837627550886,
+      "open": 56.22,
       "reported": false
     }
   ],
@@ -9443,27 +9454,9 @@
     "1000000BABYDOGEUSDT": 1797408359,
     "LWLGUSDT": 1797411798
   },
-  "last_trade_report_ts": 1797369499,
+  "last_trade_report_ts": 1797370420,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796898762,
-      "kind": "gap_result",
-      "symbol": "DOGSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796899657,
-      "kind": "gap_result",
-      "symbol": "RAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796899659,
       "kind": "gap_result",
@@ -13039,6 +13032,24 @@
     },
     {
       "ts": 1797368659,
+      "kind": "gap_result",
+      "symbol": "TZAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797370413,
+      "kind": "gap_result",
+      "symbol": "RAREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797370415,
       "kind": "gap_result",
       "symbol": "TZAUSDT",
       "tf": "15m",
