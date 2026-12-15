@@ -32,31 +32,6 @@
       "order_id": "PAPER-GOLDUSDT-1797294721"
     },
     {
-      "symbol": "MANTRAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.001679,
-      "qty": 119118.5229,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0016370249999999999,
-      "tf": "15m",
-      "opened_at": 1797301822,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.001679,
-          "ts": 1797301822
-        }
-      ],
-      "entry_candle_ts": 1797301800,
-      "last_leg_candle_ts": 1797301800,
-      "dry_run": true,
-      "order_id": "PAPER-MANTRAUSDT-1797301822"
-    },
-    {
       "symbol": "BANKUSDT",
       "side": "SELL",
       "status": "open",
@@ -105,39 +80,34 @@
       "last_leg_candle_ts": 1797301800,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1797302109"
-    }
-  ],
-  "trade_history": [
+    },
     {
-      "symbol": "JASMYUSDT",
+      "symbol": "XAUTUSDT",
       "side": "SELL",
-      "status": "closed",
-      "entry": 0.003135,
-      "qty": 63795.8533,
+      "status": "open",
+      "entry": 3675.54,
+      "qty": 0.054414,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.0030566250000000003,
-      "tf": "15m",
-      "opened_at": 1796594424,
+      "tp_price": 3583.6515,
+      "tf": "5m",
+      "opened_at": 1797302154,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.003135,
-          "ts": 1796594424
+          "px": 3675.54,
+          "ts": 1797302154
         }
       ],
-      "entry_candle_ts": 1796594400,
-      "last_leg_candle_ts": 1796594400,
+      "entry_candle_ts": 1797302100,
+      "last_leg_candle_ts": 1797301800,
       "dry_run": true,
-      "order_id": "PAPER-JASMYUSDT-1796594424",
-      "closed_at": 1796594760,
-      "close_px": 0.003054,
-      "pnl_usdt": 5.1674641148325575,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
+      "order_id": "PAPER-XAUTUSDT-1797302154"
+    }
+  ],
+  "trade_history": [
     {
       "symbol": "AVAAIUSDT",
       "side": "SELL",
@@ -6693,6 +6663,36 @@
       "pnl_usdt": 16.395784961600274,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MANTRAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.001679,
+      "qty": 119118.5229,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0016370249999999999,
+      "tf": "15m",
+      "opened_at": 1797301822,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.001679,
+          "ts": 1797301822
+        }
+      ],
+      "entry_candle_ts": 1797301800,
+      "last_leg_candle_ts": 1797301800,
+      "dry_run": true,
+      "order_id": "PAPER-MANTRAUSDT-1797301822",
+      "closed_at": 1797302128,
+      "close_px": 0.001588,
+      "pnl_usdt": 10.839785586658719,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9278,6 +9278,24 @@
       "upper": 3693.4547049434786,
       "open": 3696.84,
       "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1797302100,
+      "side": "SELL",
+      "upper": 42.412377447091735,
+      "open": 42.48,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797302100,
+      "side": "SELL",
+      "upper": 3671.3142685829475,
+      "open": 3675.28,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -9715,7 +9733,7 @@
     "ARROWUSDT": 1797337906,
     "B3USDT": 1797337933
   },
-  "last_trade_report_ts": 1797301212,
+  "last_trade_report_ts": 1797302128,
   "last_known_version": "2.10.0",
   "lessons": [
     {
