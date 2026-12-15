@@ -40,17 +40,18 @@
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 42.48666614738601,
-      "qty": 14.1221,
-      "margin": 30.0,
+      "entry": 42.74453440479716,
+      "qty": 32.752700000000004,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 41.42449949370136,
+      "tp_price": 41.675921044677224,
       "tf": "5m",
       "opened_at": 1797302109,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        42.59
+        42.59,
+        42.99
       ],
       "steps": [
         {
@@ -60,10 +61,14 @@
         {
           "px": 42.49,
           "ts": 1797303037
+        },
+        {
+          "px": 42.94,
+          "ts": 1797371275
         }
       ],
       "entry_candle_ts": 1797302100,
-      "last_leg_candle_ts": 1797303037,
+      "last_leg_candle_ts": 1797371275,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1797302109"
     },
@@ -9007,7 +9012,8 @@
       "side": "SELL",
       "upper": 0.00965409257240352,
       "open": 0.00975,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TZAUSDT",
@@ -9015,6 +9021,16 @@
       "candle_ts": 1797370200,
       "side": "SELL",
       "upper": 56.48837627550886,
+      "open": 56.22,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TZAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797371100,
+      "side": "SELL",
+      "upper": 56.51980766068859,
       "open": 56.22,
       "reported": false
     }
@@ -9456,24 +9472,6 @@
   "last_trade_report_ts": 1797370420,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796899659,
-      "kind": "gap_result",
-      "symbol": "DOGSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796900651,
-      "kind": "gap_result",
-      "symbol": "API3USDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796900655,
       "kind": "gap_result",
@@ -13049,6 +13047,24 @@
     },
     {
       "ts": 1797370415,
+      "kind": "gap_result",
+      "symbol": "TZAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797371271,
+      "kind": "gap_result",
+      "symbol": "RAREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797371274,
       "kind": "gap_result",
       "symbol": "TZAUSDT",
       "tf": "15m",
