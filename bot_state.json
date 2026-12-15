@@ -8833,7 +8833,8 @@
       "side": "SELL",
       "upper": 0.016296441096887798,
       "open": 0.01655,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BASEDUSDT",
@@ -8941,6 +8942,15 @@
       "side": "SELL",
       "upper": 75.46782290421916,
       "open": 75.96,
+      "reported": false
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797365700,
+      "side": "SELL",
+      "upper": 0.24759874565810372,
+      "open": 0.2551,
       "reported": false
     }
   ],
@@ -9382,15 +9392,6 @@
   "last_trade_report_ts": 1797365309,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796897874,
-      "kind": "gap_result",
-      "symbol": "API3USDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796897876,
       "kind": "gap_result",
@@ -12981,6 +12982,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797365894,
+      "kind": "gap_result",
+      "symbol": "SCRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
