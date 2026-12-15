@@ -6737,16 +6737,6 @@
       "reported": false
     },
     {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797043500,
-      "side": "LONG",
-      "upper": 0.06617505115480693,
-      "open": 0.05591,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EVAAUSDT",
       "tf": "15m",
       "candle_ts": 1797045300,
@@ -9263,7 +9253,8 @@
       "side": "SELL",
       "upper": 0.001646175412755364,
       "open": 0.001677,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9272,7 +9263,8 @@
       "side": "SELL",
       "upper": 0.010523056594267523,
       "open": 0.01079,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "GOLDUSDT",
@@ -9341,6 +9333,24 @@
       "side": "LONG",
       "upper": 0.058150419124366234,
       "open": 0.05424,
+      "reported": false
+    },
+    {
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "candle_ts": 1797302700,
+      "side": "SELL",
+      "upper": 0.010915444080789413,
+      "open": 0.01114,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797302700,
+      "side": "SELL",
+      "upper": 42.39270793663973,
+      "open": 42.41,
       "reported": false
     }
   ],
@@ -9782,24 +9792,6 @@
   "last_trade_report_ts": 1797302128,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796890669,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796890672,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796890675,
       "kind": "gap_result",
@@ -13381,6 +13373,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797302874,
+      "kind": "gap_result",
+      "symbol": "MANTRAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797302876,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
