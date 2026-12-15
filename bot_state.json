@@ -129,31 +129,6 @@
       "order_id": "PAPER-DODOUSDT-1797361245"
     },
     {
-      "symbol": "SCRUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01662,
-      "qty": 12033.6943,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0162045,
-      "tf": "15m",
-      "opened_at": 1797364830,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01662,
-          "ts": 1797364830
-        }
-      ],
-      "entry_candle_ts": 1797364800,
-      "last_leg_candle_ts": 1797364800,
-      "dry_run": true,
-      "order_id": "PAPER-SCRUSDT-1797364830"
-    },
-    {
       "symbol": "ARKUSDT",
       "side": "SELL",
       "status": "open",
@@ -205,42 +180,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "LABUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.021393207429470172,
-      "qty": 28046.285299999996,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.020858377243733416,
-      "tf": "15m",
-      "opened_at": 1796610762,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.0215
-      ],
-      "steps": [
-        {
-          "px": 0.02132,
-          "ts": 1796610762
-        },
-        {
-          "px": 0.02143,
-          "ts": 1796611223
-        }
-      ],
-      "entry_candle_ts": 1796610600,
-      "last_leg_candle_ts": 1796611223,
-      "dry_run": true,
-      "order_id": "PAPER-LABUSDT-1796610762",
-      "closed_at": 1796611730,
-      "close_px": 0.02073,
-      "pnl_usdt": 18.600504809481915,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CKBUSDT",
       "side": "SELL",
@@ -6788,6 +6727,36 @@
       "pnl_usdt": 5.387205387205385,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "SCRUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01662,
+      "qty": 12033.6943,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0162045,
+      "tf": "15m",
+      "opened_at": 1797364830,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01662,
+          "ts": 1797364830
+        }
+      ],
+      "entry_candle_ts": 1797364800,
+      "last_leg_candle_ts": 1797364800,
+      "dry_run": true,
+      "order_id": "PAPER-SCRUSDT-1797364830",
+      "closed_at": 1797365417,
+      "close_px": 0.01607,
+      "pnl_usdt": 6.618531889289993,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9421,7 +9390,7 @@
     "CRWDUSDT": 1797408367,
     "1000000BABYDOGEUSDT": 1797408359
   },
-  "last_trade_report_ts": 1797364165,
+  "last_trade_report_ts": 1797365309,
   "last_known_version": "2.10.0",
   "lessons": [
     {
