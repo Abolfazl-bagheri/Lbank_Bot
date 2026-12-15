@@ -32,39 +32,6 @@
       "order_id": "PAPER-GOLDUSDT-1797294721"
     },
     {
-      "symbol": "BANKUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.011218272445652131,
-      "qty": 124796.3986,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.010937815634510828,
-      "tf": "1h",
-      "opened_at": 1797301879,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01083,
-          "ts": 1797301879
-        },
-        {
-          "px": 0.01114,
-          "ts": 1797302744
-        },
-        {
-          "px": 0.01136,
-          "ts": 1797303711
-        }
-      ],
-      "entry_candle_ts": 1797301800,
-      "last_leg_candle_ts": 1797303600,
-      "dry_run": true,
-      "order_id": "PAPER-BANKUSDT-1797301879"
-    },
-    {
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -125,110 +92,9 @@
       "last_leg_candle_ts": 1797303968,
       "dry_run": true,
       "order_id": "PAPER-XAUTUSDT-1797302154"
-    },
-    {
-      "symbol": "MANTRAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.001688,
-      "qty": 355450.2369,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0016458,
-      "tf": "1h",
-      "opened_at": 1797303692,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00169
-      ],
-      "steps": [
-        {
-          "px": 0.001688,
-          "ts": 1797303692
-        },
-        {
-          "px": 0.001688,
-          "ts": 1797303974
-        }
-      ],
-      "entry_candle_ts": 1797303600,
-      "last_leg_candle_ts": 1797303974,
-      "dry_run": true,
-      "order_id": "PAPER-MANTRAUSDT-1797303692"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AVAAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.016139,
-      "qty": 12392.3415,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.015735525,
-      "tf": "1h",
-      "opened_at": 1796594452,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.016139,
-          "ts": 1796594452
-        }
-      ],
-      "entry_candle_ts": 1796594400,
-      "last_leg_candle_ts": 1796594400,
-      "dry_run": true,
-      "order_id": "PAPER-AVAAIUSDT-1796594452",
-      "closed_at": 1796597199,
-      "close_px": 0.01715,
-      "pnl_usdt": -12.52865728979488,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
-    {
-      "symbol": "JCTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.000881843193898458,
-      "qty": 1587583.8354,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0008597971140509965,
-      "tf": "15m",
-      "opened_at": 1796598035,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.000882
-      ],
-      "steps": [
-        {
-          "px": 0.000856,
-          "ts": 1796598035
-        },
-        {
-          "px": 0.000879,
-          "ts": 1796598673
-        },
-        {
-          "px": 0.00089,
-          "ts": 1796598921
-        }
-      ],
-      "entry_candle_ts": 1796598000,
-      "last_leg_candle_ts": 1796598900,
-      "dry_run": true,
-      "order_id": "PAPER-JCTUSDT-1796598035",
-      "closed_at": 1796599129,
-      "close_px": 0.000939,
-      "pnl_usdt": -90.7412214505028,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "JCTUSDT",
       "side": "SELL",
@@ -6744,6 +6610,80 @@
       "pnl_usdt": 10.839785586658719,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MANTRAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.001688,
+      "qty": 355450.2369,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0016458,
+      "tf": "1h",
+      "opened_at": 1797303692,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00169
+      ],
+      "steps": [
+        {
+          "px": 0.001688,
+          "ts": 1797303692
+        },
+        {
+          "px": 0.001688,
+          "ts": 1797303974
+        }
+      ],
+      "entry_candle_ts": 1797303600,
+      "last_leg_candle_ts": 1797303974,
+      "dry_run": true,
+      "order_id": "PAPER-MANTRAUSDT-1797303692",
+      "closed_at": 1797303996,
+      "close_px": 0.001634,
+      "pnl_usdt": 19.194312796208532,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.011218272445652131,
+      "qty": 124796.3986,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.010937815634510828,
+      "tf": "1h",
+      "opened_at": 1797301879,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01083,
+          "ts": 1797301879
+        },
+        {
+          "px": 0.01114,
+          "ts": 1797302744
+        },
+        {
+          "px": 0.01136,
+          "ts": 1797303711
+        }
+      ],
+      "entry_candle_ts": 1797301800,
+      "last_leg_candle_ts": 1797303600,
+      "dry_run": true,
+      "order_id": "PAPER-BANKUSDT-1797301879",
+      "closed_at": 1797304272,
+      "close_px": 0.01172,
+      "pnl_usdt": -62.613791873030536,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9884,7 +9824,7 @@
     "ARROWUSDT": 1797337906,
     "B3USDT": 1797337933
   },
-  "last_trade_report_ts": 1797303042,
+  "last_trade_report_ts": 1797303977,
   "last_known_version": "2.10.0",
   "lessons": [
     {
