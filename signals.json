@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1797380136,
+  "updated_at": 1797380148,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "LITUSDT",
-      "tf": "1h",
-      "gap": 1.59,
-      "ts": 1797367894
-    },
-    {
-      "kind": "GAP",
-      "symbol": "TZAUSDT",
-      "tf": "1h",
-      "gap": 2.03,
-      "ts": 1797367898
-    },
     {
       "kind": "GAP",
       "symbol": "CFGUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 1.64,
       "ts": 1797380136
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1797380141
+    },
+    {
+      "kind": "SELL",
+      "symbol": "ARKUSDT",
+      "tf": "15m",
+      "gap": 1.06,
+      "ts": 1797380148
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "IMXUSDT",
+      "side": "SELL",
+      "entry": 0.0739,
+      "tp": 0.07205249999999999,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0739,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1797379642,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": -0.24,
+  "equity": 999.76,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
