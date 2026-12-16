@@ -34,31 +34,6 @@
       "order_id": "PAPER-WUXIBIOUSDT-1797412575"
     },
     {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.16903,
-      "qty": 1183.2219,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.16480425,
-      "tf": "4h",
-      "opened_at": 1797422444,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.16903,
-          "ts": 1797422444
-        }
-      ],
-      "entry_candle_ts": 1797422400,
-      "last_leg_candle_ts": 1797422400,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797422444"
-    },
-    {
       "symbol": "PREDICTUSDT",
       "side": "SELL",
       "status": "open",
@@ -95,47 +70,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ELSAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.10097323013621627,
-      "qty": 13865.061099999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.09844889938281086,
-      "tf": "1h",
-      "opened_at": 1796616101,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.10096,
-        0.10176
-      ],
-      "steps": [
-        {
-          "px": 0.10005,
-          "ts": 1796616101
-        },
-        {
-          "px": 0.10063,
-          "ts": 1796617289
-        },
-        {
-          "px": 0.10138,
-          "ts": 1796621169
-        }
-      ],
-      "entry_candle_ts": 1796616000,
-      "last_leg_candle_ts": 1796621169,
-      "dry_run": true,
-      "order_id": "PAPER-ELSAUSDT-1796616101",
-      "closed_at": 1796662086,
-      "close_px": 0.11559,
-      "pnl_usdt": -202.6624064783438,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "SAPIENUSDT",
       "side": "SELL",
@@ -6638,6 +6572,36 @@
       "closed_at": 1797423529,
       "close_px": 0.05173,
       "pnl_usdt": 6.254681647940092,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "POWERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.16903,
+      "qty": 1183.2219,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.16480425,
+      "tf": "4h",
+      "opened_at": 1797422444,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.16903,
+          "ts": 1797422444
+        }
+      ],
+      "entry_candle_ts": 1797422400,
+      "last_leg_candle_ts": 1797422400,
+      "dry_run": true,
+      "order_id": "PAPER-POWERUSDT-1797422444",
+      "closed_at": 1797423621,
+      "close_px": 0.16158,
+      "pnl_usdt": 8.815003253860274,
       "close_reason": "TP50",
       "why": "TP50"
     }
