@@ -9564,7 +9564,8 @@
       "side": "SELL",
       "upper": 0.4766194441115677,
       "open": 0.4903,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "KNTQUSDT",
@@ -9573,7 +9574,8 @@
       "side": "SELL",
       "upper": 0.17428571248095753,
       "open": 0.1749,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WUXIBIOUSDT",
@@ -9582,7 +9584,8 @@
       "side": "SELL",
       "upper": 5.657000054055571,
       "open": 5.657,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9591,7 +9594,8 @@
       "side": "LONG",
       "upper": 3659.376533252121,
       "open": 3631.19,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GOLDUSDT",
@@ -9600,7 +9604,8 @@
       "side": "LONG",
       "upper": 3678.065329505271,
       "open": 3648.52,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9631,6 +9636,33 @@
       "open": 3629.96,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797427800,
+      "side": "SELL",
+      "upper": 0.4859405585090981,
+      "open": 0.4912,
+      "reported": false
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1797427800,
+      "side": "SELL",
+      "upper": 5.657000054055571,
+      "open": 5.657,
+      "reported": false
+    },
+    {
+      "symbol": "AEVOUSDT",
+      "tf": "15m",
+      "candle_ts": 1797427800,
+      "side": "SELL",
+      "upper": 0.014420530868089709,
+      "open": 0.01459,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10066,54 +10098,9 @@
     "LWLGUSDT": 1797466634,
     "CANTONUSDT": 1797469453
   },
-  "last_trade_report_ts": 1797426693,
+  "last_trade_report_ts": 1797427603,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797035560,
-      "kind": "gap_result",
-      "symbol": "INUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797039162,
-      "kind": "gap_result",
-      "symbol": "BABYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797040086,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797041072,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797041840,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797042744,
       "kind": "gap_result",
@@ -13665,6 +13652,51 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797427999,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797428001,
+      "kind": "gap_result",
+      "symbol": "KNTQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428004,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428006,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428016,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
