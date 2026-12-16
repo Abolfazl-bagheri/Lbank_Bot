@@ -34,41 +34,6 @@
       "order_id": "PAPER-WUXIBIOUSDT-1797412575"
     },
     {
-      "symbol": "PREDICTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.7747016683090343,
-      "qty": 1807.1471999999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.7553341266013084,
-      "tf": "15m",
-      "opened_at": 1797422572,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.7728
-      ],
-      "steps": [
-        {
-          "px": 0.76,
-          "ts": 1797422572
-        },
-        {
-          "px": 0.7709,
-          "ts": 1797423042
-        },
-        {
-          "px": 0.7804,
-          "ts": 1797423320
-        }
-      ],
-      "entry_candle_ts": 1797422400,
-      "last_leg_candle_ts": 1797423300,
-      "dry_run": true,
-      "order_id": "PAPER-PREDICTUSDT-1797422572"
-    },
-    {
       "symbol": "TRIAUSDT",
       "side": "SELL",
       "status": "open",
@@ -123,100 +88,9 @@
       "last_leg_candle_ts": 1797426717,
       "dry_run": true,
       "order_id": "PAPER-BLUAIUSDT-1797426070"
-    },
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.4931,
-      "qty": 405.5972,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.4807725,
-      "tf": "15m",
-      "opened_at": 1797426964,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.4931,
-          "ts": 1797426964
-        }
-      ],
-      "entry_candle_ts": 1797426900,
-      "last_leg_candle_ts": 1797426900,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797426964"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03016608734204433,
-      "qty": 19889.8848,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.029411935158493222,
-      "tf": "15m",
-      "opened_at": 1796628761,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03033
-      ],
-      "steps": [
-        {
-          "px": 0.02998,
-          "ts": 1796628761
-        },
-        {
-          "px": 0.03026,
-          "ts": 1796628918
-        }
-      ],
-      "entry_candle_ts": 1796628600,
-      "last_leg_candle_ts": 1796628918,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1796628761",
-      "closed_at": 1796662090,
-      "close_px": 0.03786,
-      "pnl_usdt": -153.0310358923914,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
-    {
-      "symbol": "ASRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.5775,
-      "qty": 346.3203,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.5630625,
-      "tf": "1h",
-      "opened_at": 1796662945,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.5775,
-          "ts": 1796662945
-        }
-      ],
-      "entry_candle_ts": 1796662800,
-      "last_leg_candle_ts": 1796662800,
-      "dry_run": true,
-      "order_id": "PAPER-ASRUSDT-1796662945",
-      "closed_at": 1796663422,
-      "close_px": 0.5614,
-      "pnl_usdt": 5.575757575757577,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "4USDT",
       "side": "SELL",
@@ -6685,45 +6559,79 @@
       "pnl_usdt": 5.531074304816893,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.7747016683090343,
+      "qty": 1807.1471999999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.7553341266013084,
+      "tf": "15m",
+      "opened_at": 1797422572,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.7728
+      ],
+      "steps": [
+        {
+          "px": 0.76,
+          "ts": 1797422572
+        },
+        {
+          "px": 0.7709,
+          "ts": 1797423042
+        },
+        {
+          "px": 0.7804,
+          "ts": 1797423320
+        }
+      ],
+      "entry_candle_ts": 1797422400,
+      "last_leg_candle_ts": 1797423300,
+      "dry_run": true,
+      "order_id": "PAPER-PREDICTUSDT-1797422572",
+      "closed_at": 1797428471,
+      "close_px": 0.7551,
+      "pnl_usdt": 35.42310124689327,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.4931,
+      "qty": 405.5972,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.4807725,
+      "tf": "15m",
+      "opened_at": 1797426964,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.4931,
+          "ts": 1797426964
+        }
+      ],
+      "entry_candle_ts": 1797426900,
+      "last_leg_candle_ts": 1797426900,
+      "dry_run": true,
+      "order_id": "PAPER-ICNTUSDT-1797426964",
+      "closed_at": 1797428471,
+      "close_px": 0.4675,
+      "pnl_usdt": 10.383289393632104,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "ACUUSDT",
-      "tf": "15m",
-      "candle_ts": 1796832000,
-      "side": "SELL",
-      "upper": 0.10191767212582775,
-      "open": 0.10347,
-      "reported": false
-    },
-    {
-      "symbol": "SAPIENUSDT",
-      "tf": "15m",
-      "candle_ts": 1796901300,
-      "side": "SELL",
-      "upper": 0.03649493405673744,
-      "open": 0.03739,
-      "reported": false
-    },
-    {
-      "symbol": "ELSAUSDT",
-      "tf": "15m",
-      "candle_ts": 1796979600,
-      "side": "SELL",
-      "upper": 0.11246799147701285,
-      "open": 0.11336,
-      "reported": false
-    },
-    {
-      "symbol": "BARDUSDT",
-      "tf": "15m",
-      "candle_ts": 1796979600,
-      "side": "SELL",
-      "upper": 0.06036458002023442,
-      "open": 0.0619,
-      "reported": false
-    },
     {
       "symbol": "EVAAUSDT",
       "tf": "15m",
@@ -9663,6 +9571,46 @@
       "upper": 0.014420530868089709,
       "open": 0.01459,
       "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797428100,
+      "side": "LONG",
+      "upper": 3659.7120792338937,
+      "open": 3619.5,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "candle_ts": 1797428100,
+      "side": "LONG",
+      "upper": 3678.3847195543485,
+      "open": 3636.94,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "candle_ts": 1797428100,
+      "side": "LONG",
+      "upper": 3678.7943073159363,
+      "open": 3636.94,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797428100,
+      "side": "LONG",
+      "upper": 3659.7866507176172,
+      "open": 3619.5,
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10101,42 +10049,6 @@
   "last_trade_report_ts": 1797427603,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797042744,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797042747,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797042752,
-      "kind": "gap_result",
-      "symbol": "BERAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797043673,
-      "kind": "gap_result",
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797043677,
       "kind": "gap_result",
@@ -13697,6 +13609,42 @@
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428419,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428430,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428433,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428444,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
