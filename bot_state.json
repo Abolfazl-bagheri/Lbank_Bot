@@ -6752,26 +6752,6 @@
       "filled": true
     },
     {
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "15m",
-      "candle_ts": 1797230700,
-      "side": "SELL",
-      "upper": 112.3004452962015,
-      "open": 112.71,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "NEWTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797230700,
-      "side": "SELL",
-      "upper": 0.029339776899573514,
-      "open": 0.0291,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SAPIENUSDT",
       "tf": "15m",
       "candle_ts": 1797231600,
@@ -9694,7 +9674,8 @@
       "side": "SELL",
       "upper": 63.1,
       "open": 63.1,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9703,7 +9684,8 @@
       "side": "SELL",
       "upper": 6.165600576546202e-05,
       "open": 6.13e-05,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FLRUSDT",
@@ -9711,6 +9693,25 @@
       "candle_ts": 1797460200,
       "side": "SELL",
       "upper": 0.003880000028627991,
+      "open": 0.00388,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797461100,
+      "side": "SELL",
+      "upper": 63.1,
+      "open": 63.1,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797461100,
+      "side": "SELL",
+      "upper": 0.003880000028530497,
       "open": 0.00388,
       "reported": false
     }
@@ -10149,36 +10150,9 @@
     "1000SATSUSDT": 1797499982,
     "B3USDT": 1797499984
   },
-  "last_trade_report_ts": 1797460393,
+  "last_trade_report_ts": 1797461307,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797103906,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797103908,
-      "kind": "gap_result",
-      "symbol": "MONUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797104835,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797142020,
       "kind": "gap_result",
@@ -13745,6 +13719,33 @@
     },
     {
       "ts": 1797460387,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797461287,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797461290,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797461301,
       "kind": "gap_result",
       "symbol": "FLRUSDT",
       "tf": "15m",
