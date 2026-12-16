@@ -37,84 +37,33 @@
       "symbol": "TAKEUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.05906,
-      "qty": 3386.3867,
-      "margin": 10.0,
+      "entry": 0.05935260668952547,
+      "qty": 10109.075799999999,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0575835,
+      "tp_price": 0.05786879152228733,
       "tf": "15m",
       "opened_at": 1797417923,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.05906,
           "ts": 1797417923
+        },
+        {
+          "px": 0.0595,
+          "ts": 1797418850
         }
       ],
       "entry_candle_ts": 1797417900,
-      "last_leg_candle_ts": 1797417900,
+      "last_leg_candle_ts": 1797418800,
       "dry_run": true,
       "order_id": "PAPER-TAKEUSDT-1797417923"
-    },
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.20963,
-      "qty": 954.0619,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.20438925,
-      "tf": "15m",
-      "opened_at": 1797417940,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.20963,
-          "ts": 1797417940
-        }
-      ],
-      "entry_candle_ts": 1797417900,
-      "last_leg_candle_ts": 1797417900,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797417940"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CKBUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.00193,
-      "qty": 103626.943,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00188175,
-      "tf": "15m",
-      "opened_at": 1796623238,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00193,
-          "ts": 1796623238
-        }
-      ],
-      "entry_candle_ts": 1796623200,
-      "last_leg_candle_ts": 1796623200,
-      "dry_run": true,
-      "order_id": "PAPER-CKBUSDT-1796623238",
-      "closed_at": 1796625130,
-      "close_px": 0.0018239,
-      "pnl_usdt": 10.994818652849744,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CNPYUSDT",
       "side": "SELL",
@@ -6641,6 +6590,36 @@
       "closed_at": 1797417391,
       "close_px": 0.3576,
       "pnl_usdt": 5.281786005989677,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "POWERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.20963,
+      "qty": 954.0619,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.20438925,
+      "tf": "15m",
+      "opened_at": 1797417940,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.20963,
+          "ts": 1797417940
+        }
+      ],
+      "entry_candle_ts": 1797417900,
+      "last_leg_candle_ts": 1797417900,
+      "dry_run": true,
+      "order_id": "PAPER-POWERUSDT-1797417940",
+      "closed_at": 1797418588,
+      "close_px": 0.19153,
+      "pnl_usdt": 17.26852072699518,
       "close_reason": "TP50",
       "why": "TP50"
     }
