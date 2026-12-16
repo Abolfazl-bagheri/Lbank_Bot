@@ -187,24 +187,28 @@
       "symbol": "TTMIUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 65.71,
-      "qty": 3.0437,
-      "margin": 10.0,
+      "entry": 66.03585593220339,
+      "qty": 9.086,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 64.06724999999999,
+      "tp_price": 64.3849595338983,
       "tf": "15m",
       "opened_at": 1797452167,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 65.71,
           "ts": 1797452167
+        },
+        {
+          "px": 66.2,
+          "ts": 1797453060
         }
       ],
       "entry_candle_ts": 1797452100,
-      "last_leg_candle_ts": 1797452100,
+      "last_leg_candle_ts": 1797453000,
       "dry_run": true,
       "order_id": "PAPER-TTMIUSDT-1797452167"
     }
@@ -6760,16 +6764,6 @@
   ],
   "pending": [
     {
-      "symbol": "TAIKOUSDT",
-      "tf": "4h",
-      "candle_ts": 1797220800,
-      "side": "SELL",
-      "upper": 0.06210444754193661,
-      "open": 0.0701,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CLANKERUSDT",
       "tf": "4h",
       "candle_ts": 1797220800,
@@ -9731,6 +9725,15 @@
       "side": "SELL",
       "upper": 0.0038800000287615047,
       "open": 0.00388,
+      "reported": false
+    },
+    {
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1797453000,
+      "side": "SELL",
+      "upper": 3.547,
+      "open": 3.547,
       "reported": false
     }
   ],
