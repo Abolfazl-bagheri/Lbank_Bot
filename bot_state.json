@@ -6633,15 +6633,6 @@
   ],
   "pending": [
     {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797045300,
-      "side": "SELL",
-      "upper": 0.7789043569370411,
-      "open": 0.7903,
-      "reported": false
-    },
-    {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1797104700,
@@ -9552,7 +9543,8 @@
       "side": "SELL",
       "upper": 0.4859405585090981,
       "open": 0.4912,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WUXIBIOUSDT",
@@ -9561,7 +9553,8 @@
       "side": "SELL",
       "upper": 5.657000054055571,
       "open": 5.657,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AEVOUSDT",
@@ -9570,7 +9563,8 @@
       "side": "SELL",
       "upper": 0.014420530868089709,
       "open": 0.01459,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XAUTUSDT",
@@ -9611,6 +9605,15 @@
       "open": 3619.5,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1797428700,
+      "side": "SELL",
+      "upper": 5.657000054055571,
+      "open": 5.657,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10046,36 +10049,9 @@
     "LWLGUSDT": 1797466634,
     "CANTONUSDT": 1797469453
   },
-  "last_trade_report_ts": 1797427603,
+  "last_trade_report_ts": 1797428949,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797043677,
-      "kind": "gap_result",
-      "symbol": "BERAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797043680,
-      "kind": "gap_result",
-      "symbol": "BERAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797044673,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797044676,
       "kind": "gap_result",
@@ -13648,6 +13624,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797428940,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428943,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797428946,
+      "kind": "gap_result",
+      "symbol": "AEVOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
