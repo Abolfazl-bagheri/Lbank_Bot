@@ -143,24 +143,30 @@
       "symbol": "GRVTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.1249,
-      "qty": 1601.281,
-      "margin": 10.0,
+      "entry": 0.12489999999999998,
+      "qty": 4803.843,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.1217775,
+      "tp_price": 0.12177749999999998,
       "tf": "15m",
       "opened_at": 1797430564,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.1253
+      ],
       "steps": [
         {
           "px": 0.1249,
           "ts": 1797430564
+        },
+        {
+          "px": 0.1249,
+          "ts": 1797430728
         }
       ],
       "entry_candle_ts": 1797430500,
-      "last_leg_candle_ts": 1797430500,
+      "last_leg_candle_ts": 1797430728,
       "dry_run": true,
       "order_id": "PAPER-GRVTUSDT-1797430564"
     }
@@ -6708,36 +6714,6 @@
   ],
   "pending": [
     {
-      "symbol": "POPMARTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797212700,
-      "side": "SELL",
-      "upper": 17.663806375052907,
-      "open": 17.898,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "LAOPUUSDT",
-      "tf": "15m",
-      "candle_ts": 1797212700,
-      "side": "SELL",
-      "upper": 34.2915485433888,
-      "open": 34.63,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CARVUSDT",
-      "tf": "15m",
-      "candle_ts": 1797212700,
-      "side": "SELL",
-      "upper": 0.02128190474917187,
-      "open": 0.02117,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ANDDUSDT",
       "tf": "15m",
       "candle_ts": 1797212700,
@@ -9653,7 +9629,8 @@
       "side": "SELL",
       "upper": 0.08148644605273973,
       "open": 0.0829,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WUXIBIOUSDT",
@@ -9662,7 +9639,8 @@
       "side": "SELL",
       "upper": 5.657000054055571,
       "open": 5.657,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AEVOUSDT",
@@ -9689,6 +9667,33 @@
       "side": "SELL",
       "upper": 0.04061902077747736,
       "open": 0.0409,
+      "reported": false
+    },
+    {
+      "symbol": "GRVTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797430500,
+      "side": "SELL",
+      "upper": 0.12247263824329922,
+      "open": 0.1233,
+      "reported": false
+    },
+    {
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797430500,
+      "side": "SELL",
+      "upper": 132.4192609460977,
+      "open": 130.14,
+      "reported": false
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1797430500,
+      "side": "SELL",
+      "upper": 5.657000054055571,
+      "open": 5.657,
       "reported": false
     }
   ],
@@ -10122,29 +10127,12 @@
     "1000000BABYDOGEUSDT": 1797465981,
     "ZILUSDT": 1797465982,
     "LWLGUSDT": 1797466634,
-    "CANTONUSDT": 1797469453
+    "CANTONUSDT": 1797469453,
+    "AEHRUSDT": 1797473831
   },
   "last_trade_report_ts": 1797429936,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797085032,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797085034,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797085914,
       "kind": "gap_result",
@@ -13720,6 +13708,24 @@
     },
     {
       "ts": 1797429931,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797430717,
+      "kind": "gap_result",
+      "symbol": "BARDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797430723,
       "kind": "gap_result",
       "symbol": "WUXIBIOUSDT",
       "tf": "15m",
