@@ -9016,7 +9016,8 @@
       "side": "SELL",
       "upper": 5.657000054055571,
       "open": 5.657,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9035,7 +9036,8 @@
       "side": "LONG",
       "upper": 41.126392145964694,
       "open": 40.28,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "REDUSDT",
@@ -9053,6 +9055,15 @@
       "side": "SELL",
       "upper": 0.19903461648980325,
       "open": 0.20088,
+      "reported": false
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1797413400,
+      "side": "SELL",
+      "upper": 5.657000054055571,
+      "open": 5.657,
       "reported": false
     }
   ],
@@ -9457,7 +9468,6 @@
     "CZUSDT": 1797329205,
     "CAPETHUSDT": 1797331612,
     "PORUSDT": 1797331792,
-    "AXLUSDT": 1797336142,
     "TSTUSDT": 1797336233,
     "STXSTOCKUSDT": 1797336247,
     "HK1810USDT": 1797336281,
@@ -9488,24 +9498,6 @@
   "last_trade_report_ts": 1797413129,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796969111,
-      "kind": "gap_result",
-      "symbol": "BLURUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796969113,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796969116,
       "kind": "gap_result",
@@ -13081,6 +13073,24 @@
     },
     {
       "ts": 1797413127,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797413640,
+      "kind": "gap_result",
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797413643,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
