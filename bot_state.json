@@ -9179,7 +9179,8 @@
       "side": "SELL",
       "upper": 7.087407614034828,
       "open": 7.056,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "IMXUSDT",
@@ -9188,7 +9189,8 @@
       "side": "SELL",
       "upper": 0.07269104016318048,
       "open": 0.075,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ARKUSDT",
@@ -9197,7 +9199,8 @@
       "side": "LONG",
       "upper": 0.15383259489432474,
       "open": 0.135,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9206,7 +9209,8 @@
       "side": "LONG",
       "upper": 0.011995200114680292,
       "open": 0.01101,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DDOGUSDT",
@@ -9214,6 +9218,25 @@
       "candle_ts": 1797380100,
       "side": "LONG",
       "upper": 190.14,
+      "open": 190.14,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "IMXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797381000,
+      "side": "SELL",
+      "upper": 0.07479027537298044,
+      "open": 0.0762,
+      "reported": false
+    },
+    {
+      "symbol": "DDOGUSDT",
+      "tf": "15m",
+      "candle_ts": 1797381000,
+      "side": "LONG",
+      "upper": 190.14000160964488,
       "open": 190.14,
       "reported": false
     }
@@ -9615,7 +9638,6 @@
     "FLOCK1USDT": 1797257041,
     "AINBSCUSDT": 1797257051,
     "SPACE1USDT": 1797272175,
-    "STONKBROKERUSDT": 1797274104,
     "BARUSDT": 1797329167,
     "CZUSDT": 1797329205,
     "ARGUSUSDT": 1797329216,
@@ -9650,56 +9672,12 @@
     "1000000BABYDOGEUSDT": 1797408359,
     "LWLGUSDT": 1797411798,
     "TRUMPSOLUSDT": 1797417289,
-    "WOTAMALAILEUSDT": 1797422627
+    "WOTAMALAILEUSDT": 1797422627,
+    "STONKBROKERUSDT": 1797424300
   },
   "last_trade_report_ts": 1797380718,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1796968046,
-      "kind": "gap_result",
-      "symbol": "ACTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796968049,
-      "kind": "gap_result",
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796968051,
-      "kind": "gap_result",
-      "symbol": "BULLAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1796969097,
-      "kind": "gap_result",
-      "symbol": "TAGUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1796969099,
-      "kind": "gap_result",
-      "symbol": "MINIMAXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1796969102,
       "kind": "gap_result",
@@ -13248,6 +13226,51 @@
     },
     {
       "ts": 1797380345,
+      "kind": "gap_result",
+      "symbol": "DDOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797381188,
+      "kind": "gap_result",
+      "symbol": "NVDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797381192,
+      "kind": "gap_result",
+      "symbol": "IMXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797381198,
+      "kind": "gap_result",
+      "symbol": "ARKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797381201,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797381203,
       "kind": "gap_result",
       "symbol": "DDOGUSDT",
       "tf": "15m",
