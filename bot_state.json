@@ -6769,16 +6769,6 @@
   ],
   "pending": [
     {
-      "symbol": "BANKUSDT",
-      "tf": "15m",
-      "candle_ts": 1797303600,
-      "side": "SELL",
-      "upper": 0.011203933829889797,
-      "open": 0.01128,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MANTRAUSDT",
       "tf": "1h",
       "candle_ts": 1797303600,
@@ -9727,7 +9717,8 @@
       "side": "SELL",
       "upper": 0.015138098665090435,
       "open": 0.01548,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "JELLYJELLYUSDT",
@@ -9736,7 +9727,8 @@
       "side": "LONG",
       "upper": 0.06937006555472046,
       "open": 0.06481,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DOGSUSDT",
@@ -9745,6 +9737,16 @@
       "side": "SELL",
       "upper": 2.1114965329309057e-05,
       "open": 2.152e-05,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "AEONUSDT",
+      "tf": "15m",
+      "candle_ts": 1797478200,
+      "side": "SELL",
+      "upper": 0.015889733693505246,
+      "open": 0.01626,
       "reported": false
     }
   ],
@@ -10175,38 +10177,12 @@
     "AI1USDT": 1797505427,
     "ASEUSDT": 1797513408,
     "MEDIATEKUSDT": 1797513445,
-    "AEHRUSDT": 1797517160
+    "AEHRUSDT": 1797517160,
+    "ARGUSUSDT": 1797521551
   },
   "last_trade_report_ts": 1797477948,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797221110,
-      "kind": "gap_result",
-      "symbol": "ETCUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797221112,
-      "kind": "gap_result",
-      "symbol": "KAIAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797221115,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797221122,
       "kind": "gap_result",
@@ -13775,6 +13751,33 @@
       "ts": 1797477515,
       "kind": "gap_result",
       "symbol": "COOKIEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797478382,
+      "kind": "gap_result",
+      "symbol": "AEONUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797478384,
+      "kind": "gap_result",
+      "symbol": "JELLYJELLYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797478387,
+      "kind": "gap_result",
+      "symbol": "DOGSUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
