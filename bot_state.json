@@ -145,24 +145,28 @@
       "symbol": "FILUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.4508,
-      "qty": 443.6557,
-      "margin": 10.0,
+      "entry": 0.45748342025899813,
+      "qty": 1311.5229,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.43953,
+      "tp_price": 0.44604633475252314,
       "tf": "15m",
       "opened_at": 1797526073,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.4508,
           "ts": 1797526073
+        },
+        {
+          "px": 0.4609,
+          "ts": 1797526872
         }
       ],
       "entry_candle_ts": 1797525900,
-      "last_leg_candle_ts": 1797525900,
+      "last_leg_candle_ts": 1797526800,
       "dry_run": true,
       "order_id": "PAPER-FILUSDT-1797526073"
     },
@@ -6778,16 +6782,6 @@
       "tf": "5m",
       "candle_ts": 1797428100,
       "side": "LONG",
-      "upper": 3678.3847195543485,
-      "open": 3636.94,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1797428100,
-      "side": "LONG",
       "upper": 3678.7943073159363,
       "open": 3636.94,
       "reported": true,
@@ -9744,6 +9738,15 @@
       "side": "SELL",
       "upper": 0.4403824242431187,
       "open": 0.4398,
+      "reported": false
+    },
+    {
+      "symbol": "BOTUSDT",
+      "tf": "1h",
+      "candle_ts": 1797526800,
+      "side": "SELL",
+      "upper": 23.326326421283085,
+      "open": 23.69,
       "reported": false
     }
   ],
