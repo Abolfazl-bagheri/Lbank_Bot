@@ -1,39 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "FLRUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.003943427639605673,
-      "qty": 355021.09530000004,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0038448419486155315,
-      "tf": "15m",
-      "opened_at": 1797466621,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00394,
-          "ts": 1797466621
-        },
-        {
-          "px": 0.003942,
-          "ts": 1797467515
-        },
-        {
-          "px": 0.003945,
-          "ts": 1797468423
-        }
-      ],
-      "entry_candle_ts": 1797466500,
-      "last_leg_candle_ts": 1797468300,
-      "dry_run": true,
-      "order_id": "PAPER-FLRUSDT-1797466621"
-    },
-    {
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -203,46 +170,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "XNYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004532663871998904,
-      "qty": 308869.1417,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.004419347275198931,
-      "tf": "1h",
-      "opened_at": 1796713269,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.004543
-      ],
-      "steps": [
-        {
-          "px": 0.004464,
-          "ts": 1796713269
-        },
-        {
-          "px": 0.004531,
-          "ts": 1796714436
-        },
-        {
-          "px": 0.004551,
-          "ts": 1796716855
-        }
-      ],
-      "entry_candle_ts": 1796713200,
-      "last_leg_candle_ts": 1796716800,
-      "dry_run": true,
-      "order_id": "PAPER-XNYUSDT-1796713269",
-      "closed_at": 1796717438,
-      "close_px": 0.004413,
-      "pnl_usdt": 36.960477443165125,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZETAUSDT",
       "side": "SELL",
@@ -6784,19 +6711,47 @@
       "pnl_usdt": 57.762249439692205,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "FLRUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.003943427639605673,
+      "qty": 355021.09530000004,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0038448419486155315,
+      "tf": "15m",
+      "opened_at": 1797466621,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00394,
+          "ts": 1797466621
+        },
+        {
+          "px": 0.003942,
+          "ts": 1797467515
+        },
+        {
+          "px": 0.003945,
+          "ts": 1797468423
+        }
+      ],
+      "entry_candle_ts": 1797466500,
+      "last_leg_candle_ts": 1797468300,
+      "dry_run": true,
+      "order_id": "PAPER-FLRUSDT-1797466621",
+      "closed_at": 1797541546,
+      "close_px": 0.004099,
+      "pnl_usdt": -55.231469791553444,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797453000,
-      "side": "SELL",
-      "upper": 0.003880000028359077,
-      "open": 0.00388,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CSOPSAMSUNG2LUSDT",
       "tf": "15m",
@@ -9758,6 +9713,15 @@
       "upper": 17.244917547299046,
       "open": 17.54,
       "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797541500,
+      "side": "LONG",
+      "upper": 3701.357979419259,
+      "open": 3688.47,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10115,7 +10079,6 @@
     "MASTOCKUSDT": 1796472295,
     "XBRUSDT": 1796523424,
     "XTIUSDT": 1796523432,
-    "KOPNUSDT": 1796526158,
     "JPYUSDT": 1796529843,
     "BTCDOMUSDT": 1796540598,
     "OSCRUSDT": 1796552195,
