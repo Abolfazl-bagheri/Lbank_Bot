@@ -6752,46 +6752,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797376800,
-      "side": "LONG",
-      "upper": 43.01390274693999,
-      "open": 42.73,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797376800,
-      "side": "LONG",
-      "upper": 3693.4902516097054,
-      "open": 3684.5,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797376800,
-      "side": "LONG",
-      "upper": 43.01822207884678,
-      "open": 42.73,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797377100,
-      "side": "LONG",
-      "upper": 3694.057217434315,
-      "open": 3682.31,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1797377100,
@@ -9635,7 +9595,8 @@
       "side": "SELL",
       "upper": 267.464330116311,
       "open": 286.63,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ARXUSDT",
@@ -9698,7 +9659,8 @@
       "side": "SELL",
       "upper": 62.512739015037496,
       "open": 63.38,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TEMUSDT",
@@ -9734,6 +9696,42 @@
       "side": "SELL",
       "upper": 0.007758853652906314,
       "open": 0.00793,
+      "reported": false
+    },
+    {
+      "symbol": "MRNAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797509700,
+      "side": "SELL",
+      "upper": 282.3920531983454,
+      "open": 293.0,
+      "reported": false
+    },
+    {
+      "symbol": "TEMUSDT",
+      "tf": "15m",
+      "candle_ts": 1797509700,
+      "side": "SELL",
+      "upper": 63.395893242259504,
+      "open": 63.9,
+      "reported": false
+    },
+    {
+      "symbol": "JASMYUSDT",
+      "tf": "15m",
+      "candle_ts": 1797509700,
+      "side": "SELL",
+      "upper": 0.002874966012208394,
+      "open": 0.002915,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797509700,
+      "side": "SELL",
+      "upper": 0.003928,
+      "open": 0.003928,
       "reported": false
     }
   ],
@@ -10168,29 +10166,12 @@
     "CYBERLEEKUSDT": 1797550333,
     "MEMECOINUSDT": 1797550338,
     "B3USDT": 1797550358,
-    "STXSTOCKUSDT": 1797552239
+    "STXSTOCKUSDT": 1797552239,
+    "BIO1USDT": 1797553002
   },
   "last_trade_report_ts": 1797509188,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797233513,
-      "kind": "gap_result",
-      "symbol": "NEWTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797286059,
-      "kind": "gap_result",
-      "symbol": "MIRAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797286069,
       "kind": "gap_result",
@@ -13772,6 +13753,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797509830,
+      "kind": "gap_result",
+      "symbol": "MRNAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797509833,
+      "kind": "gap_result",
+      "symbol": "TEMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
