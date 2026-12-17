@@ -33,24 +33,30 @@
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 41.67,
-      "qty": 4.7996,
-      "margin": 10.0,
+      "entry": 41.609956725567976,
+      "qty": 14.419599999999999,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 40.62825,
+      "tp_price": 40.56970780742878,
       "tf": "5m",
       "opened_at": 1797467760,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        41.68
+      ],
       "steps": [
         {
           "px": 41.67,
           "ts": 1797467760
+        },
+        {
+          "px": 41.58,
+          "ts": 1797468040
         }
       ],
       "entry_candle_ts": 1797467700,
-      "last_leg_candle_ts": 1797467400,
+      "last_leg_candle_ts": 1797468040,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1797467760"
     }
@@ -9564,7 +9570,8 @@
       "side": "SELL",
       "upper": 41.57719306759152,
       "open": 41.66,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9573,7 +9580,8 @@
       "side": "SELL",
       "upper": 41.57078832378536,
       "open": 41.65,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9582,7 +9590,8 @@
       "side": "SELL",
       "upper": 41.58046509447229,
       "open": 41.65,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10019,33 +10028,6 @@
   "last_trade_report_ts": 1797467119,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797161570,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797212913,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797212916,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797212918,
       "kind": "gap_result",
@@ -13615,6 +13597,33 @@
       "kind": "gap_result",
       "symbol": "FLRUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797468032,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797468035,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797468037,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
