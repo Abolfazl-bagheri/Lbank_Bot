@@ -170,17 +170,18 @@
       "symbol": "CSOPSKHYNIX2LUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 1.9513328775886465,
-      "qty": 307.4821,
-      "margin": 30.0,
+      "entry": 1.9402384101242751,
+      "qty": 721.5608,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 1.9025495556489302,
+      "tp_price": 1.8917324498711683,
       "tf": "15m",
       "opened_at": 1797510688,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        1.959
+        1.959,
+        1.936
       ],
       "steps": [
         {
@@ -190,10 +191,14 @@
         {
           "px": 1.952,
           "ts": 1797513950
+        },
+        {
+          "px": 1.932,
+          "ts": 1797514347
         }
       ],
       "entry_candle_ts": 1797510600,
-      "last_leg_candle_ts": 1797513950,
+      "last_leg_candle_ts": 1797514347,
       "dry_run": true,
       "order_id": "PAPER-CSOPSKHYNIX2LUSDT-1797510688"
     }
@@ -6758,16 +6763,6 @@
   ],
   "pending": [
     {
-      "symbol": "DDOGUSDT",
-      "tf": "15m",
-      "candle_ts": 1797379200,
-      "side": "LONG",
-      "upper": 190.14,
-      "open": 190.14,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "TZAUSDT",
       "tf": "1h",
       "candle_ts": 1797379200,
@@ -9712,7 +9707,8 @@
       "side": "SELL",
       "upper": 0.9972942624983818,
       "open": 1.026,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TTMIUSDT",
@@ -9721,7 +9717,8 @@
       "side": "SELL",
       "upper": 69.16,
       "open": 69.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLRUSDT",
@@ -9730,7 +9727,8 @@
       "side": "SELL",
       "upper": 0.003928,
       "open": 0.003928,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9739,6 +9737,16 @@
       "side": "SELL",
       "upper": 43.701084475797146,
       "open": 43.75,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797514200,
+      "side": "SELL",
+      "upper": 0.003928,
+      "open": 0.003928,
       "reported": false
     }
   ],
@@ -10179,42 +10187,6 @@
   "last_trade_report_ts": 1797513954,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797292103,
-      "kind": "gap_result",
-      "symbol": "TWLOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797293203,
-      "kind": "gap_result",
-      "symbol": "TAIKOUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797293214,
-      "kind": "gap_result",
-      "symbol": "CLANKERUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797293222,
-      "kind": "gap_result",
-      "symbol": "SAPIENUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797293224,
       "kind": "gap_result",
@@ -13774,6 +13746,42 @@
       "ts": 1797513435,
       "kind": "gap_result",
       "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797514329,
+      "kind": "gap_result",
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797514331,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797514334,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797514345,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
