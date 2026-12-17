@@ -6724,16 +6724,6 @@
   ],
   "pending": [
     {
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "candle_ts": 1797427800,
-      "side": "SELL",
-      "upper": 5.657000054055571,
-      "open": 5.657,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AEVOUSDT",
       "tf": "15m",
       "candle_ts": 1797427800,
@@ -9685,7 +9675,8 @@
       "side": "SELL",
       "upper": 44.3286363061954,
       "open": 44.4,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BOTUSDT",
@@ -9694,6 +9685,16 @@
       "side": "SELL",
       "upper": 23.227018343814002,
       "open": 23.29,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797525000,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
       "reported": false
     }
   ],
@@ -10128,24 +10129,6 @@
   "last_trade_report_ts": 1797524722,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797365292,
-      "kind": "gap_result",
-      "symbol": "OKTAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797365295,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797365297,
       "kind": "gap_result",
@@ -13727,6 +13710,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797525148,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797525151,
+      "kind": "gap_result",
+      "symbol": "BOTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
