@@ -6752,26 +6752,6 @@
   ],
   "pending": [
     {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1797377400,
-      "side": "LONG",
-      "upper": 45941.19979721086,
-      "open": 44394.8,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FRAXUSDT",
-      "tf": "15m",
-      "candle_ts": 1797378300,
-      "side": "SELL",
-      "upper": 0.3140273178496349,
-      "open": 0.3138,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "DDOGUSDT",
       "tf": "15m",
       "candle_ts": 1797378300,
@@ -9715,7 +9695,8 @@
       "side": "SELL",
       "upper": 69.16,
       "open": 69.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CSOPSKHYNIX2LUSDT",
@@ -9724,12 +9705,32 @@
       "side": "SELL",
       "upper": 1.8861916407865267,
       "open": 1.885,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLRUSDT",
       "tf": "15m",
       "candle_ts": 1797510600,
+      "side": "SELL",
+      "upper": 0.003928,
+      "open": 0.003928,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797511500,
+      "side": "SELL",
+      "upper": 69.16,
+      "open": 69.16,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797511500,
       "side": "SELL",
       "upper": 0.003928,
       "open": 0.003928,
@@ -10173,33 +10174,6 @@
   "last_trade_report_ts": 1797510998,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797286082,
-      "kind": "gap_result",
-      "symbol": "ZKPUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797287580,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797288022,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797288486,
       "kind": "gap_result",
@@ -13766,6 +13740,33 @@
     },
     {
       "ts": 1797510765,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797511643,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797511645,
+      "kind": "gap_result",
+      "symbol": "CSOPSKHYNIX2LUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797511648,
       "kind": "gap_result",
       "symbol": "FLRUSDT",
       "tf": "15m",
