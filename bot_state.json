@@ -165,75 +165,9 @@
       "last_leg_candle_ts": 1797507187,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797472026"
-    },
-    {
-      "symbol": "AMDLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 34.91125106603693,
-      "qty": 40.1018,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 34.038469789386006,
-      "tf": "15m",
-      "opened_at": 1797473750,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        34.89,
-        35.09
-      ],
-      "steps": [
-        {
-          "px": 34.92,
-          "ts": 1797473750
-        },
-        {
-          "px": 34.79,
-          "ts": 1797474784
-        },
-        {
-          "px": 34.97,
-          "ts": 1797476125
-        }
-      ],
-      "entry_candle_ts": 1797473700,
-      "last_leg_candle_ts": 1797476125,
-      "dry_run": true,
-      "order_id": "PAPER-AMDLUSDT-1797473750"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STARUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03048,
-      "qty": 6561.6798,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.029717999999999998,
-      "tf": "1h",
-      "opened_at": 1796713289,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03048,
-          "ts": 1796713289
-        }
-      ],
-      "entry_candle_ts": 1796713200,
-      "last_leg_candle_ts": 1796713200,
-      "dry_run": true,
-      "order_id": "PAPER-STARUSDT-1796713289",
-      "closed_at": 1796713513,
-      "close_px": 0.02955,
-      "pnl_usdt": 6.102362204724411,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ACEUSDT",
       "side": "SELL",
@@ -6748,6 +6682,47 @@
       "pnl_usdt": 5.5555555555555465,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AMDLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 34.91125106603693,
+      "qty": 40.1018,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 34.038469789386006,
+      "tf": "15m",
+      "opened_at": 1797473750,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        34.89,
+        35.09
+      ],
+      "steps": [
+        {
+          "px": 34.92,
+          "ts": 1797473750
+        },
+        {
+          "px": 34.79,
+          "ts": 1797474784
+        },
+        {
+          "px": 34.97,
+          "ts": 1797476125
+        }
+      ],
+      "entry_candle_ts": 1797473700,
+      "last_leg_candle_ts": 1797476125,
+      "dry_run": true,
+      "order_id": "PAPER-AMDLUSDT-1797473750",
+      "closed_at": 1797510344,
+      "close_px": 36.28,
+      "pnl_usdt": -54.88913886023695,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
