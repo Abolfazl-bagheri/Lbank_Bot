@@ -6788,16 +6788,6 @@
   ],
   "pending": [
     {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "1h",
-      "candle_ts": 1797454800,
-      "side": "SELL",
-      "upper": 3.718201559435968,
-      "open": 3.795,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "FNUSDT",
       "tf": "1h",
       "candle_ts": 1797454800,
@@ -9701,7 +9691,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9740,7 +9731,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9758,6 +9750,15 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "INFQUSDT",
+      "tf": "1h",
+      "candle_ts": 1797548400,
+      "side": "SELL",
+      "upper": 9.672606342008507,
+      "open": 9.83,
       "reported": false
     }
   ],
@@ -10197,24 +10198,6 @@
   "last_trade_report_ts": 1797547726,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797415565,
-      "kind": "gap_result",
-      "symbol": "TZAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797415576,
-      "kind": "gap_result",
-      "symbol": "POWERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797415580,
       "kind": "gap_result",
@@ -13796,6 +13779,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797548604,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797548607,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
