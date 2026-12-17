@@ -6785,46 +6785,6 @@
   "pending": [
     {
       "symbol": "WUXIBIOUSDT",
-      "tf": "1h",
-      "candle_ts": 1797429600,
-      "side": "SELL",
-      "upper": 5.768033384196394,
-      "open": 5.657,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FFUSDT",
-      "tf": "15m",
-      "candle_ts": 1797430500,
-      "side": "SELL",
-      "upper": 0.04061902077747736,
-      "open": 0.0409,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GRVTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797430500,
-      "side": "SELL",
-      "upper": 0.12247263824329922,
-      "open": 0.1233,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797430500,
-      "side": "SELL",
-      "upper": 132.4192609460977,
-      "open": 130.14,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "WUXIBIOUSDT",
       "tf": "15m",
       "candle_ts": 1797430500,
       "side": "SELL",
@@ -9703,7 +9663,8 @@
       "side": "SELL",
       "upper": 0.4521348620227728,
       "open": 0.4581,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AKEUSDT",
@@ -9730,7 +9691,8 @@
       "side": "SELL",
       "upper": 0.07056625007596924,
       "open": 0.0718,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRDOUSDT",
@@ -9759,6 +9721,42 @@
       "open": 3693.23,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "FILUSDT",
+      "tf": "15m",
+      "candle_ts": 1797527700,
+      "side": "SELL",
+      "upper": 0.46451052234373746,
+      "open": 0.4728,
+      "reported": false
+    },
+    {
+      "symbol": "AKEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797527700,
+      "side": "SELL",
+      "upper": 0.0005858195669107498,
+      "open": 0.0005966,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797527700,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "EIGENUSDT",
+      "tf": "15m",
+      "candle_ts": 1797527700,
+      "side": "SELL",
+      "upper": 0.0714874402312323,
+      "open": 0.0722,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10187,29 +10185,12 @@
     "AEHRUSDT": 1797561249,
     "ARGUSUSDT": 1797564876,
     "BNCSTOCKUSDT": 1797566738,
-    "RIOTUSDT": 1797568460
+    "RIOTUSDT": 1797568460,
+    "STONKBROKERUSDT": 1797571007
   },
   "last_trade_report_ts": 1797527500,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797372286,
-      "kind": "gap_result",
-      "symbol": "TZAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797373098,
-      "kind": "gap_result",
-      "symbol": "DDOGUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797373101,
       "kind": "gap_result",
@@ -13791,6 +13772,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797527843,
+      "kind": "gap_result",
+      "symbol": "FILUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797527846,
+      "kind": "gap_result",
+      "symbol": "EIGENUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
