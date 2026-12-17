@@ -178,24 +178,28 @@
       "symbol": "INFQUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 9.857,
-      "qty": 20.2901,
-      "margin": 10.0,
+      "entry": 9.789435852212007,
+      "qty": 61.290499999999994,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 9.610574999999999,
-      "tf": "15m",
+      "tp_price": 9.544699955906706,
+      "tf": "1h",
       "opened_at": 1797542176,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 9.857,
           "ts": 1797542176
+        },
+        {
+          "px": 9.756,
+          "ts": 1797548540
         }
       ],
       "entry_candle_ts": 1797542100,
-      "last_leg_candle_ts": 1797542100,
+      "last_leg_candle_ts": 1797548400,
       "dry_run": true,
       "order_id": "PAPER-INFQUSDT-1797542176"
     }
@@ -6784,26 +6788,6 @@
   ],
   "pending": [
     {
-      "symbol": "TTMIUSDT",
-      "tf": "1h",
-      "candle_ts": 1797454800,
-      "side": "SELL",
-      "upper": 64.82029248779962,
-      "open": 63.1,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FNUSDT",
-      "tf": "15m",
-      "candle_ts": 1797454800,
-      "side": "SELL",
-      "upper": 351.35017543603135,
-      "open": 346.9,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CSOPSAMSUNG2LUSDT",
       "tf": "1h",
       "candle_ts": 1797454800,
@@ -9757,6 +9741,24 @@
       "upper": 0.014347,
       "open": 0.014347,
       "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797548400,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "1h",
+      "candle_ts": 1797548400,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10192,7 +10194,7 @@
     "FWDIUSDT": 1797586300,
     "METEORAUSDT": 1797590803
   },
-  "last_trade_report_ts": 1797546820,
+  "last_trade_report_ts": 1797547726,
   "last_known_version": "2.10.0",
   "lessons": [
     {
