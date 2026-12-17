@@ -6696,16 +6696,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797294300,
-      "side": "SELL",
-      "upper": 3661.4400330688636,
-      "open": 3664.02,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1797294300,
@@ -9667,7 +9657,8 @@
       "side": "SELL",
       "upper": 0.4314869525905564,
       "open": 0.4423,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FLRUSDT",
@@ -9675,6 +9666,16 @@
       "candle_ts": 1797470100,
       "side": "SELL",
       "upper": 0.0038800000131318465,
+      "open": 0.00388,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797471000,
+      "side": "SELL",
+      "upper": 0.0038800000172173,
       "open": 0.00388,
       "reported": false
     }
@@ -10110,27 +10111,9 @@
     "ASEUSDT": 1797513408,
     "MEDIATEKUSDT": 1797513445
   },
-  "last_trade_report_ts": 1797470806,
+  "last_trade_report_ts": 1797470798,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797215520,
-      "kind": "gap_result",
-      "symbol": "LAOPUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797215522,
-      "kind": "gap_result",
-      "symbol": "ANDDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797215525,
       "kind": "gap_result",
@@ -13709,6 +13692,24 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797471183,
+      "kind": "gap_result",
+      "symbol": "B2USDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797471195,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
