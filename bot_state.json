@@ -6767,16 +6767,6 @@
   ],
   "pending": [
     {
-      "symbol": "SCRUSDT",
-      "tf": "4h",
-      "candle_ts": 1797364800,
-      "side": "SELL",
-      "upper": 0.016345373677272488,
-      "open": 0.01655,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ORCLUSDT",
       "tf": "4h",
       "candle_ts": 1797364800,
@@ -9743,12 +9733,23 @@
       "side": "SELL",
       "upper": 0.2063916759515649,
       "open": 0.20964,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TTMIUSDT",
       "tf": "15m",
       "candle_ts": 1797485400,
+      "side": "LONG",
+      "upper": 69.16,
+      "open": 69.16,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797486300,
       "side": "LONG",
       "upper": 69.16,
       "open": 69.16,
@@ -10192,24 +10193,6 @@
   "last_trade_report_ts": 1797486109,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797227233,
-      "kind": "gap_result",
-      "symbol": "CARDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797228216,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797228219,
       "kind": "gap_result",
@@ -13785,6 +13768,24 @@
     },
     {
       "ts": 1797485565,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797486454,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797486457,
       "kind": "gap_result",
       "symbol": "TTMIUSDT",
       "tf": "15m",
