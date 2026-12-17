@@ -6641,26 +6641,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797294300,
-      "side": "SELL",
-      "upper": 3661.7467414789207,
-      "open": 3664.02,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797294300,
-      "side": "SELL",
-      "upper": 42.12621408972656,
-      "open": 42.16,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1797294300,
@@ -9580,7 +9560,8 @@
       "side": "SELL",
       "upper": 0.003880000022496754,
       "open": 0.00388,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9619,6 +9600,24 @@
       "side": "SELL",
       "upper": 1355.8,
       "open": 1355.8,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797468300,
+      "side": "SELL",
+      "upper": 0.003880000022743111,
+      "open": 0.00388,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797468300,
+      "side": "SELL",
+      "upper": 44381.58045218485,
+      "open": 44433.0,
       "reported": false
     }
   ],
@@ -10056,15 +10055,6 @@
   "last_trade_report_ts": 1797468042,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797212918,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797213879,
       "kind": "gap_result",
@@ -13652,6 +13642,15 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797468502,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
