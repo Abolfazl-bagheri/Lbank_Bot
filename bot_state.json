@@ -191,68 +191,9 @@
       "last_leg_candle_ts": 1797476125,
       "dry_run": true,
       "order_id": "PAPER-AMDLUSDT-1797473750"
-    },
-    {
-      "symbol": "AEONUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.016917102616124752,
-      "qty": 35467.0663,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01649417505072163,
-      "tf": "1h",
-      "opened_at": 1797478234,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0162,
-          "ts": 1797478234
-        },
-        {
-          "px": 0.0173,
-          "ts": 1797480074
-        }
-      ],
-      "entry_candle_ts": 1797478200,
-      "last_leg_candle_ts": 1797480000,
-      "dry_run": true,
-      "order_id": "PAPER-AEONUSDT-1797478234"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "UVXYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 21.88,
-      "qty": 9.1408,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 21.333,
-      "tf": "4h",
-      "opened_at": 1796673763,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 21.88,
-          "ts": 1796673763
-        }
-      ],
-      "entry_candle_ts": 1796673600,
-      "last_leg_candle_ts": 1796673600,
-      "dry_run": true,
-      "order_id": "PAPER-UVXYUSDT-1796673763",
-      "closed_at": 1796676071,
-      "close_px": 21.32,
-      "pnl_usdt": 5.118829981718452,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BBUSDT",
       "side": "SELL",
@@ -6769,19 +6710,43 @@
       "pnl_usdt": 5.415244596131977,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AEONUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.016917102616124752,
+      "qty": 35467.0663,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.01649417505072163,
+      "tf": "1h",
+      "opened_at": 1797478234,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0162,
+          "ts": 1797478234
+        },
+        {
+          "px": 0.0173,
+          "ts": 1797480074
+        }
+      ],
+      "entry_candle_ts": 1797478200,
+      "last_leg_candle_ts": 1797480000,
+      "dry_run": true,
+      "order_id": "PAPER-AEONUSDT-1797478234",
+      "closed_at": 1797481083,
+      "close_px": 0.0162,
+      "pnl_usdt": 25.433526026185017,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "MONTRAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797361200,
-      "side": "SELL",
-      "upper": 0.011521846225157452,
-      "open": 0.01209,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "OKTAUSDT",
       "tf": "1h",
@@ -9741,7 +9706,8 @@
       "side": "LONG",
       "upper": 69.16,
       "open": 69.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LITUSDT",
@@ -9759,6 +9725,15 @@
       "side": "SELL",
       "upper": 59.13443968088607,
       "open": 59.95,
+      "reported": false
+    },
+    {
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797480900,
+      "side": "LONG",
+      "upper": 69.16,
+      "open": 69.16,
       "reported": false
     }
   ],
@@ -10199,15 +10174,6 @@
   "last_trade_report_ts": 1797480487,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797224625,
-      "kind": "gap_result",
-      "symbol": "LAOPUUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797224627,
       "kind": "gap_result",
@@ -13792,6 +13758,15 @@
     },
     {
       "ts": 1797480476,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797481080,
       "kind": "gap_result",
       "symbol": "TTMIUSDT",
       "tf": "15m",
