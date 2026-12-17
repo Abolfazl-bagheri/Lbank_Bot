@@ -6752,26 +6752,6 @@
   ],
   "pending": [
     {
-      "symbol": "FRAXUSDT",
-      "tf": "15m",
-      "candle_ts": 1797377400,
-      "side": "SELL",
-      "upper": 0.30338677208553877,
-      "open": 0.3056,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DDOGUSDT",
-      "tf": "15m",
-      "candle_ts": 1797377400,
-      "side": "LONG",
-      "upper": 190.14000160219305,
-      "open": 190.14,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "15m",
       "candle_ts": 1797377400,
@@ -9695,7 +9675,8 @@
       "side": "SELL",
       "upper": 282.3920531983454,
       "open": 293.0,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TEMUSDT",
@@ -9704,7 +9685,8 @@
       "side": "SELL",
       "upper": 63.395893242259504,
       "open": 63.9,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "JASMYUSDT",
@@ -9713,7 +9695,8 @@
       "side": "SELL",
       "upper": 0.002874966012208394,
       "open": 0.002915,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLRUSDT",
@@ -9722,7 +9705,8 @@
       "side": "SELL",
       "upper": 0.003928,
       "open": 0.003928,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TTMIUSDT",
@@ -9731,6 +9715,24 @@
       "side": "SELL",
       "upper": 69.16,
       "open": 69.16,
+      "reported": false
+    },
+    {
+      "symbol": "CSOPSKHYNIX2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1797510600,
+      "side": "SELL",
+      "upper": 1.8861916407865267,
+      "open": 1.885,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797510600,
+      "side": "SELL",
+      "upper": 0.003928,
+      "open": 0.003928,
       "reported": false
     }
   ],
@@ -10165,47 +10167,12 @@
     "MEMECOINUSDT": 1797550338,
     "B3USDT": 1797550358,
     "STXSTOCKUSDT": 1797552239,
-    "BIO1USDT": 1797553002
+    "BIO1USDT": 1797553002,
+    "OGFANUSDT": 1797553901
   },
   "last_trade_report_ts": 1797510090,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797286069,
-      "kind": "gap_result",
-      "symbol": "MONUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797286073,
-      "kind": "gap_result",
-      "symbol": "SAPIENUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797286077,
-      "kind": "gap_result",
-      "symbol": "WOOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797286079,
-      "kind": "gap_result",
-      "symbol": "NEWTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797286082,
       "kind": "gap_result",
@@ -13769,6 +13736,42 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797510744,
+      "kind": "gap_result",
+      "symbol": "MRNAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797510750,
+      "kind": "gap_result",
+      "symbol": "TEMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797510754,
+      "kind": "gap_result",
+      "symbol": "JASMYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797510765,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
