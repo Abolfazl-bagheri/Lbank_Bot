@@ -142,41 +142,6 @@
       "order_id": "PAPER-CRCLUSDT-1797519008"
     },
     {
-      "symbol": "FILUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.46477607990058567,
-      "qty": 3012.2032,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.453156677903071,
-      "tf": "15m",
-      "opened_at": 1797526073,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.4717
-      ],
-      "steps": [
-        {
-          "px": 0.4508,
-          "ts": 1797526073
-        },
-        {
-          "px": 0.4609,
-          "ts": 1797526872
-        },
-        {
-          "px": 0.4704,
-          "ts": 1797527158
-        }
-      ],
-      "entry_candle_ts": 1797525900,
-      "last_leg_candle_ts": 1797527158,
-      "dry_run": true,
-      "order_id": "PAPER-FILUSDT-1797526073"
-    },
-    {
       "symbol": "BOTUSDT",
       "side": "SELL",
       "status": "open",
@@ -203,42 +168,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DRIFTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.008179999999999998,
-      "qty": 73349.6333,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.007975499999999998,
-      "tf": "15m",
-      "opened_at": 1796714280,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00821
-      ],
-      "steps": [
-        {
-          "px": 0.00818,
-          "ts": 1796714280
-        },
-        {
-          "px": 0.00818,
-          "ts": 1796714355
-        }
-      ],
-      "entry_candle_ts": 1796714100,
-      "last_leg_candle_ts": 1796714355,
-      "dry_run": true,
-      "order_id": "PAPER-DRIFTUSDT-1796714280",
-      "closed_at": 1796714714,
-      "close_px": 0.00762,
-      "pnl_usdt": 41.07579462102676,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "XNYUSDT",
       "side": "SELL",
@@ -6780,6 +6709,46 @@
       "pnl_usdt": -55.38815501499702,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FILUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.46477607990058567,
+      "qty": 3012.2032,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.453156677903071,
+      "tf": "15m",
+      "opened_at": 1797526073,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.4717
+      ],
+      "steps": [
+        {
+          "px": 0.4508,
+          "ts": 1797526073
+        },
+        {
+          "px": 0.4609,
+          "ts": 1797526872
+        },
+        {
+          "px": 0.4704,
+          "ts": 1797527158
+        }
+      ],
+      "entry_candle_ts": 1797525900,
+      "last_leg_candle_ts": 1797527158,
+      "dry_run": true,
+      "order_id": "PAPER-FILUSDT-1797526073",
+      "closed_at": 1797536114,
+      "close_px": 0.4456,
+      "pnl_usdt": 57.762249439692205,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
