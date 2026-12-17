@@ -216,70 +216,9 @@
       "last_leg_candle_ts": 1797483600,
       "dry_run": true,
       "order_id": "PAPER-NOTUSDT-1797483658"
-    },
-    {
-      "symbol": "DOGSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 2.208e-05,
-      "qty": 9057971.0145,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 2.1527999999999998e-05,
-      "tf": "1h",
-      "opened_at": 1797483676,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 2.208e-05,
-          "ts": 1797483676
-        }
-      ],
-      "entry_candle_ts": 1797483600,
-      "last_leg_candle_ts": 1797483600,
-      "dry_run": true,
-      "order_id": "PAPER-DOGSUSDT-1797483676"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BBUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004917997204976781,
-      "qty": 122000.88269999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004795047274852361,
-      "tf": "1h",
-      "opened_at": 1796677257,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00496
-      ],
-      "steps": [
-        {
-          "px": 0.004861,
-          "ts": 1796677257
-        },
-        {
-          "px": 0.004947,
-          "ts": 1796678472
-        }
-      ],
-      "entry_candle_ts": 1796677200,
-      "last_leg_candle_ts": 1796678472,
-      "dry_run": true,
-      "order_id": "PAPER-BBUSDT-1796677257",
-      "closed_at": 1796679158,
-      "close_px": 0.004681,
-      "pnl_usdt": 28.913868198658243,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "STARUSDT",
       "side": "SELL",
@@ -6794,6 +6733,36 @@
       "pnl_usdt": 25.433526026185017,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 2.208e-05,
+      "qty": 9057971.0145,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 2.1527999999999998e-05,
+      "tf": "1h",
+      "opened_at": 1797483676,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 2.208e-05,
+          "ts": 1797483676
+        }
+      ],
+      "entry_candle_ts": 1797483600,
+      "last_leg_candle_ts": 1797483600,
+      "dry_run": true,
+      "order_id": "PAPER-DOGSUSDT-1797483676",
+      "closed_at": 1797486020,
+      "close_px": 2.309e-05,
+      "pnl_usdt": -9.148550724637701,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
