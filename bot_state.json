@@ -160,24 +160,30 @@
       "symbol": "AMDLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 34.92,
-      "qty": 5.7274,
-      "margin": 10.0,
+      "entry": 34.83322566037736,
+      "qty": 17.225,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 34.047000000000004,
+      "tp_price": 33.96239501886792,
       "tf": "15m",
       "opened_at": 1797473750,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        34.89
+      ],
       "steps": [
         {
           "px": 34.92,
           "ts": 1797473750
+        },
+        {
+          "px": 34.79,
+          "ts": 1797474784
         }
       ],
       "entry_candle_ts": 1797473700,
-      "last_leg_candle_ts": 1797473700,
+      "last_leg_candle_ts": 1797474784,
       "dry_run": true,
       "order_id": "PAPER-AMDLUSDT-1797473750"
     },
@@ -6777,16 +6783,6 @@
   ],
   "pending": [
     {
-      "symbol": "DATAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797298200,
-      "side": "SELL",
-      "upper": 0.06663660114620562,
-      "open": 0.0674,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "DAMDUSDT",
       "tf": "15m",
       "candle_ts": 1797300900,
@@ -9747,7 +9743,8 @@
       "side": "SELL",
       "upper": 34.37646082267325,
       "open": 34.3,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "EDENUSDT",
@@ -9756,6 +9753,15 @@
       "side": "SELL",
       "upper": 0.062431507920741515,
       "open": 0.06348,
+      "reported": false
+    },
+    {
+      "symbol": "COOKIEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797474600,
+      "side": "SELL",
+      "upper": 0.005660253985932572,
+      "open": 0.00544,
       "reported": false
     }
   ],
@@ -10193,15 +10199,6 @@
   "last_trade_report_ts": 1797474022,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797217437,
-      "kind": "gap_result",
-      "symbol": "LINEAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797217439,
       "kind": "gap_result",
@@ -13792,6 +13789,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797474780,
+      "kind": "gap_result",
+      "symbol": "AMDLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
