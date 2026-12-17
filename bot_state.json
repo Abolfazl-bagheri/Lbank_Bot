@@ -6752,26 +6752,6 @@
   ],
   "pending": [
     {
-      "symbol": "TZAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797371100,
-      "side": "SELL",
-      "upper": 56.51980766068859,
-      "open": 56.22,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RAREUSDT",
-      "tf": "1h",
-      "candle_ts": 1797372000,
-      "side": "SELL",
-      "upper": 0.009439228841088615,
-      "open": 0.00967,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "DDOGUSDT",
       "tf": "15m",
       "candle_ts": 1797372000,
@@ -9729,12 +9709,32 @@
       "side": "SELL",
       "upper": 142.17964629957783,
       "open": 141.7,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLRUSDT",
       "tf": "15m",
       "candle_ts": 1797507000,
+      "side": "SELL",
+      "upper": 0.003928,
+      "open": 0.003928,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797507900,
+      "side": "SELL",
+      "upper": 142.1395098326814,
+      "open": 141.7,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797507900,
       "side": "SELL",
       "upper": 0.003928,
       "open": 0.003928,
@@ -10177,24 +10177,6 @@
   "last_trade_report_ts": 1797507192,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797231837,
-      "kind": "gap_result",
-      "symbol": "MIRAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797231840,
-      "kind": "gap_result",
-      "symbol": "MOCAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797231845,
       "kind": "gap_result",
@@ -13770,6 +13752,24 @@
     },
     {
       "ts": 1797507185,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797508046,
+      "kind": "gap_result",
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797508048,
       "kind": "gap_result",
       "symbol": "FLRUSDT",
       "tf": "15m",
