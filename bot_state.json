@@ -146,23 +146,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 43.39,
-      "qty": 4.6094,
-      "margin": 10.0,
+      "qty": 13.8281,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 42.30525,
       "tf": "5m",
       "opened_at": 1797519008,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        43.54
+      ],
       "steps": [
         {
           "px": 43.39,
           "ts": 1797519008
+        },
+        {
+          "px": 43.39,
+          "ts": 1797519024
         }
       ],
       "entry_candle_ts": 1797519000,
-      "last_leg_candle_ts": 1797518700,
+      "last_leg_candle_ts": 1797519024,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1797519008"
     }
@@ -6739,16 +6745,6 @@
   "pending": [
     {
       "symbol": "WUXIBIOUSDT",
-      "tf": "1h",
-      "candle_ts": 1797415200,
-      "side": "SELL",
-      "upper": 5.797720677423839,
-      "open": 5.657,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WUXIBIOUSDT",
       "tf": "15m",
       "candle_ts": 1797416100,
       "side": "SELL",
@@ -9716,6 +9712,15 @@
       "side": "SELL",
       "upper": 102.60134588046994,
       "open": 103.76,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1797519000,
+      "side": "SELL",
+      "upper": 43.36156155842687,
+      "open": 43.46,
       "reported": false
     }
   ],
