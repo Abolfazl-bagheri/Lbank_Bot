@@ -6798,26 +6798,6 @@
   ],
   "pending": [
     {
-      "symbol": "ARKUSDT",
-      "tf": "4h",
-      "candle_ts": 1797364800,
-      "side": "SELL",
-      "upper": 0.14243317296096422,
-      "open": 0.1464,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SCRUSDT",
-      "tf": "1h",
-      "candle_ts": 1797364800,
-      "side": "SELL",
-      "upper": 0.016061059320042523,
-      "open": 0.01655,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "FRAXUSDT",
       "tf": "4h",
       "candle_ts": 1797364800,
@@ -9661,7 +9641,8 @@
       "side": "SELL",
       "upper": 0.0004085119322903689,
       "open": 0.0004436,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "B2USDT",
@@ -9679,7 +9660,8 @@
       "side": "SELL",
       "upper": 0.01608317805217346,
       "open": 0.01683,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "NOTUSDT",
@@ -9764,7 +9746,8 @@
       "side": "LONG",
       "upper": 69.16,
       "open": 69.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9773,7 +9756,8 @@
       "side": "SELL",
       "upper": 6.299299797569789e-05,
       "open": 6.28e-05,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "NOTUSDT",
@@ -9782,6 +9766,24 @@
       "side": "SELL",
       "upper": 0.00044284704179986675,
       "open": 0.0004415,
+      "reported": false
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "tf": "1h",
+      "candle_ts": 1797483600,
+      "side": "SELL",
+      "upper": 2.174139588060737e-05,
+      "open": 2.206e-05,
+      "reported": false
+    },
+    {
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797483600,
+      "side": "LONG",
+      "upper": 69.16,
+      "open": 69.16,
       "reported": false
     }
   ],
@@ -10222,42 +10224,6 @@
   "last_trade_report_ts": 1797483395,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797226326,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797226329,
-      "kind": "gap_result",
-      "symbol": "MIRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797226331,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797226337,
-      "kind": "gap_result",
-      "symbol": "MIRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797227228,
       "kind": "gap_result",
@@ -13821,6 +13787,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797483864,
+      "kind": "gap_result",
+      "symbol": "NOTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797483866,
+      "kind": "gap_result",
+      "symbol": "AEONUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797483869,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797483872,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
