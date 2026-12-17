@@ -193,31 +193,6 @@
       "order_id": "PAPER-AMDLUSDT-1797473750"
     },
     {
-      "symbol": "NOTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0004151,
-      "qty": 481811.6117,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0004047225,
-      "tf": "15m",
-      "opened_at": 1797476441,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0004151,
-          "ts": 1797476441
-        }
-      ],
-      "entry_candle_ts": 1797476400,
-      "last_leg_candle_ts": 1797476400,
-      "dry_run": true,
-      "order_id": "PAPER-NOTUSDT-1797476441"
-    },
-    {
       "symbol": "AEONUSDT",
       "side": "SELL",
       "status": "open",
@@ -244,36 +219,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BBUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.005217,
-      "qty": 38336.2085,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.005086575,
-      "tf": "15m",
-      "opened_at": 1796672779,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005217,
-          "ts": 1796672779
-        }
-      ],
-      "entry_candle_ts": 1796672700,
-      "last_leg_candle_ts": 1796672700,
-      "dry_run": true,
-      "order_id": "PAPER-BBUSDT-1796672779",
-      "closed_at": 1796673072,
-      "close_px": 0.005025,
-      "pnl_usdt": 7.360552041403118,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZETAUSDT",
       "side": "SELL",
@@ -6788,6 +6733,36 @@
       "closed_at": 1797477020,
       "close_px": 0.0154,
       "pnl_usdt": -8.108108108108105,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "NOTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0004151,
+      "qty": 481811.6117,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0004047225,
+      "tf": "15m",
+      "opened_at": 1797476441,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0004151,
+          "ts": 1797476441
+        }
+      ],
+      "entry_candle_ts": 1797476400,
+      "last_leg_candle_ts": 1797476400,
+      "dry_run": true,
+      "order_id": "PAPER-NOTUSDT-1797476441",
+      "closed_at": 1797477647,
+      "close_px": 0.0004353,
+      "pnl_usdt": -9.732594555528792,
       "close_reason": "STOP",
       "why": "STOP"
     }
