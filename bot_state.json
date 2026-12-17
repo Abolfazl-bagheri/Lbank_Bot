@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "FLRUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.00394,
+      "qty": 50761.4213,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0038415,
+      "tf": "15m",
+      "opened_at": 1797466621,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00394,
+          "ts": 1797466621
+        }
+      ],
+      "entry_candle_ts": 1797466500,
+      "last_leg_candle_ts": 1797466500,
+      "dry_run": true,
+      "order_id": "PAPER-FLRUSDT-1797466621"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "ONEUSDT",
@@ -6551,16 +6577,6 @@
   ],
   "pending": [
     {
-      "symbol": "SOXSUSDT",
-      "tf": "4h",
-      "candle_ts": 1797292800,
-      "side": "SELL",
-      "upper": 51.392405050091924,
-      "open": 52.12,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "NVDUSDT",
       "tf": "4h",
       "candle_ts": 1797292800,
@@ -9531,6 +9547,15 @@
       "side": "SELL",
       "upper": 0.14827265146040264,
       "open": 0.14969,
+      "reported": false
+    },
+    {
+      "symbol": "BWETUSDT",
+      "tf": "15m",
+      "candle_ts": 1797466500,
+      "side": "SELL",
+      "upper": 630.5078440171802,
+      "open": 625.5,
       "reported": false
     }
   ],
