@@ -134,17 +134,18 @@
       "symbol": "BTCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 45221.5,
-      "qty": 0.01326803,
-      "margin": 30.0,
+      "entry": 45518.09113379933,
+      "qty": 0.03075703,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 44090.9625,
+      "tp_price": 44380.138855454345,
       "tf": "15m",
       "opened_at": 1797472026,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        45373.2
+        45373.2,
+        45839.0
       ],
       "steps": [
         {
@@ -154,10 +155,14 @@
         {
           "px": 45221.5,
           "ts": 1797472078
+        },
+        {
+          "px": 45743.1,
+          "ts": 1797507187
         }
       ],
       "entry_candle_ts": 1797471900,
-      "last_leg_candle_ts": 1797472078,
+      "last_leg_candle_ts": 1797507187,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797472026"
     },
@@ -6747,26 +6752,6 @@
   ],
   "pending": [
     {
-      "symbol": "RAREUSDT",
-      "tf": "15m",
-      "candle_ts": 1797370200,
-      "side": "SELL",
-      "upper": 0.00965409257240352,
-      "open": 0.00975,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "TZAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797370200,
-      "side": "SELL",
-      "upper": 56.48837627550886,
-      "open": 56.22,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "TZAUSDT",
       "tf": "15m",
       "candle_ts": 1797371100,
@@ -9724,7 +9709,8 @@
       "side": "LONG",
       "upper": 69.16,
       "open": 69.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLRUSDT",
@@ -9732,6 +9718,25 @@
       "candle_ts": 1797491700,
       "side": "SELL",
       "upper": 0.003948752023326272,
+      "open": 0.003928,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "VICRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797507000,
+      "side": "SELL",
+      "upper": 142.17964629957783,
+      "open": 141.7,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797507000,
+      "side": "SELL",
+      "upper": 0.003928,
       "open": 0.003928,
       "reported": false
     }
@@ -10148,19 +10153,9 @@
     "LWLGUSDT": 1797466634,
     "CANTONUSDT": 1797469453,
     "SYNUSDT": 1797494784,
-    "STXSTOCKUSDT": 1797494707,
     "BNCSTOCKUSDT": 1797494793,
     "PNUTUSDT": 1797494829,
     "O1USDT": 1797496345,
-    "SIMOUSDT": 1797496348,
-    "1000WOJAKUSDT": 1797499971,
-    "MEMECOINUSDT": 1797499974,
-    "CYBERLEEKUSDT": 1797499977,
-    "PIPEDOGUSDT": 1797499979,
-    "NEIRO1USDT": 1797499981,
-    "1000SATSUSDT": 1797499982,
-    "B3USDT": 1797499984,
-    "AI1USDT": 1797505427,
     "ASEUSDT": 1797513408,
     "MEDIATEKUSDT": 1797513445,
     "AEHRUSDT": 1797517160,
@@ -10168,29 +10163,20 @@
     "XTENUSDT": 1797522503,
     "MONTRAUSDT": 1797523357,
     "ZILUSDT": 1797523573,
-    "1000000BABYDOGEUSDT": 1797523574
+    "1000000BABYDOGEUSDT": 1797523574,
+    "AI1USDT": 1797550269,
+    "1000WOJAKUSDT": 1797550304,
+    "SIMOUSDT": 1797550308,
+    "PIPEDOGUSDT": 1797550327,
+    "NEIRO1USDT": 1797550329,
+    "1000SATSUSDT": 1797550330,
+    "CYBERLEEKUSDT": 1797550333,
+    "MEMECOINUSDT": 1797550338,
+    "B3USDT": 1797550358
   },
   "last_trade_report_ts": 1797491155,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797230816,
-      "kind": "gap_result",
-      "symbol": "WETUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797231832,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797231837,
       "kind": "gap_result",
@@ -13768,6 +13754,24 @@
       "ts": 1797491861,
       "kind": "gap_result",
       "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797507182,
+      "kind": "gap_result",
+      "symbol": "TTMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797507185,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
