@@ -60,17 +60,18 @@
       "symbol": "STRNUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.06276751824599075,
-      "qty": 22304.5301,
+      "entry": 0.06265463681948953,
+      "qty": 22344.715,
       "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.06119833028984098,
+      "tp_price": 0.06108827089900229,
       "tf": "15m",
       "opened_at": 1797567447,
       "adds": 2,
       "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.0624
+        0.0624,
+        0.06315
       ],
       "steps": [
         {
@@ -82,12 +83,12 @@
           "ts": 1797567515
         },
         {
-          "px": 0.0632,
-          "ts": 1797568242
+          "px": 0.063,
+          "ts": 1797567992
         }
       ],
       "entry_candle_ts": 1797567300,
-      "last_leg_candle_ts": 1797568200,
+      "last_leg_candle_ts": 1797567992,
       "dry_run": true,
       "order_id": "PAPER-STRNUSDT-1797567447"
     },
@@ -95,26 +96,26 @@
       "symbol": "MOVRUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.215,
-      "qty": 930.2326,
+      "entry": 0.2151,
+      "qty": 929.8001,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.209625,
+      "tp_price": 0.2097225,
       "tf": "15m",
-      "opened_at": 1797569256,
+      "opened_at": 1797569245,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.215,
-          "ts": 1797569256
+          "px": 0.2151,
+          "ts": 1797569245
         }
       ],
       "entry_candle_ts": 1797569100,
       "last_leg_candle_ts": 1797569100,
       "dry_run": true,
-      "order_id": "PAPER-MOVRUSDT-1797569256"
+      "order_id": "PAPER-MOVRUSDT-1797569245"
     }
   ],
   "trade_history": [
@@ -6652,21 +6653,21 @@
       "leverage": 20,
       "tp_price": 0.20241,
       "tf": "15m",
-      "opened_at": 1797568223,
+      "opened_at": 1797568225,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.2076,
-          "ts": 1797568223
+          "ts": 1797568225
         }
       ],
       "entry_candle_ts": 1797568200,
       "last_leg_candle_ts": 1797568200,
       "dry_run": true,
-      "order_id": "PAPER-MOVRUSDT-1797568223",
-      "closed_at": 1797568614,
+      "order_id": "PAPER-MOVRUSDT-1797568225",
+      "closed_at": 1797568609,
       "close_px": 0.2178,
       "pnl_usdt": -9.82658959537571,
       "close_reason": "STOP",
@@ -6700,14 +6701,14 @@
         },
         {
           "px": 0.06977,
-          "ts": 1797568591
+          "ts": 1797568587
         }
       ],
       "entry_candle_ts": 1797564600,
-      "last_leg_candle_ts": 1797568591,
+      "last_leg_candle_ts": 1797568587,
       "dry_run": true,
       "order_id": "PAPER-JELLYJELLYUSDT-1797564774",
-      "closed_at": 1797569504,
+      "closed_at": 1797569506,
       "close_px": 0.06797,
       "pnl_usdt": 48.25038044948978,
       "close_reason": "TP50",
@@ -6715,16 +6716,6 @@
     }
   ],
   "pending": [
-    {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1797485400,
-      "side": "SELL",
-      "upper": 0.2063916759515649,
-      "open": 0.20964,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "TTMIUSDT",
       "tf": "15m",
@@ -9613,6 +9604,16 @@
       "filled": true
     },
     {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797567900,
+      "side": "LONG",
+      "upper": 3670.3710094598046,
+      "open": 3661.27,
+      "reported": true,
+      "filled": true
+    },
+    {
       "symbol": "MOVRUSDT",
       "tf": "15m",
       "candle_ts": 1797568200,
@@ -10141,20 +10142,11 @@
     "O1USDT": 1797604290,
     "ARGUSDT": 1797606988,
     "ARGUSUSDT": 1797609890,
-    "OGFANUSDT": 1797612398
+    "OGFANUSDT": 1797612396
   },
-  "last_trade_report_ts": 1797569507,
+  "last_trade_report_ts": 1797569509,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797460387,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797461287,
       "kind": "gap_result",
@@ -13639,7 +13631,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568324,
+      "ts": 1797568317,
       "kind": "gap_result",
       "symbol": "CLSKUSDT",
       "tf": "15m",
@@ -13648,7 +13640,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568327,
+      "ts": 1797568319,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
@@ -13657,7 +13649,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568330,
+      "ts": 1797568321,
       "kind": "gap_result",
       "symbol": "STRNUSDT",
       "tf": "15m",
@@ -13666,7 +13658,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568332,
+      "ts": 1797568323,
       "kind": "gap_result",
       "symbol": "ONDSUSDT",
       "tf": "15m",
@@ -13675,7 +13667,16 @@
       "note": "filled"
     },
     {
-      "ts": 1797569226,
+      "ts": 1797568326,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797569219,
       "kind": "gap_result",
       "symbol": "MOVRUSDT",
       "tf": "15m",
@@ -13684,7 +13685,7 @@
       "note": "miss"
     },
     {
-      "ts": 1797569229,
+      "ts": 1797569221,
       "kind": "gap_result",
       "symbol": "STRNUSDT",
       "tf": "15m",
@@ -13693,7 +13694,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797569231,
+      "ts": 1797569223,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
@@ -13702,7 +13703,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797570207,
+      "ts": 1797570199,
       "kind": "gap_result",
       "symbol": "AXISUSDT",
       "tf": "1h",
@@ -13711,7 +13712,7 @@
       "note": "miss"
     },
     {
-      "ts": 1797570210,
+      "ts": 1797570202,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "1h",
@@ -13720,7 +13721,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797570212,
+      "ts": 1797570204,
       "kind": "gap_result",
       "symbol": "MOVRUSDT",
       "tf": "15m",
@@ -13729,7 +13730,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797570215,
+      "ts": 1797570206,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
@@ -13738,7 +13739,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797570217,
+      "ts": 1797570208,
       "kind": "gap_result",
       "symbol": "MOVRUSDT",
       "tf": "15m",
