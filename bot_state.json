@@ -95,64 +95,9 @@
       "last_leg_candle_ts": 1797598517,
       "dry_run": true,
       "order_id": "PAPER-ONDSUSDT-1797597050"
-    },
-    {
-      "symbol": "DRIFTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.00669,
-      "qty": 29895.3662,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00652275,
-      "tf": "15m",
-      "opened_at": 1797600644,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00669,
-          "ts": 1797600644
-        }
-      ],
-      "entry_candle_ts": 1797600600,
-      "last_leg_candle_ts": 1797600600,
-      "dry_run": true,
-      "order_id": "PAPER-DRIFTUSDT-1797600644"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BMTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01372,
-      "qty": 14577.2595,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.013377,
-      "tf": "15m",
-      "opened_at": 1796778982,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01372,
-          "ts": 1796778982
-        }
-      ],
-      "entry_candle_ts": 1796778900,
-      "last_leg_candle_ts": 1796778900,
-      "dry_run": true,
-      "order_id": "PAPER-BMTUSDT-1796778982",
-      "closed_at": 1796779221,
-      "close_px": 0.01335,
-      "pnl_usdt": 5.393586005830887,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "COREUSDT",
       "side": "SELL",
@@ -6714,39 +6659,39 @@
       "pnl_usdt": -8.110742834860568,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "DRIFTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.00669,
+      "qty": 29895.3662,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00652275,
+      "tf": "15m",
+      "opened_at": 1797600644,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.00669,
+          "ts": 1797600644
+        }
+      ],
+      "entry_candle_ts": 1797600600,
+      "last_leg_candle_ts": 1797600600,
+      "dry_run": true,
+      "order_id": "PAPER-DRIFTUSDT-1797600644",
+      "closed_at": 1797600920,
+      "close_px": 0.00645,
+      "pnl_usdt": 7.174887892376676,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1797527100,
-      "side": "SELL",
-      "upper": 3692.2558269538267,
-      "open": 3693.23,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FILUSDT",
-      "tf": "15m",
-      "candle_ts": 1797527700,
-      "side": "SELL",
-      "upper": 0.46451052234373746,
-      "open": 0.4728,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AKEUSDT",
-      "tf": "15m",
-      "candle_ts": 1797527700,
-      "side": "SELL",
-      "upper": 0.0005858195669107498,
-      "open": 0.0005966,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
@@ -9709,6 +9654,33 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797600900,
+      "side": "LONG",
+      "upper": 3652.452986546669,
+      "open": 3625.72,
+      "reported": false
+    },
+    {
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "candle_ts": 1797600900,
+      "side": "LONG",
+      "upper": 3671.664167273208,
+      "open": 3644.44,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1797600900,
+      "side": "LONG",
+      "upper": 42.863298397302934,
+      "open": 42.37,
       "reported": false
     }
   ],
