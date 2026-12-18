@@ -132,23 +132,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 142.95,
-      "qty": 1.3991,
-      "margin": 10.0,
+      "qty": 4.1973,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 139.37625,
       "tf": "15m",
       "opened_at": 1797604354,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        143.3
+      ],
       "steps": [
         {
           "px": 142.95,
           "ts": 1797604354
+        },
+        {
+          "px": 142.95,
+          "ts": 1797604457
         }
       ],
       "entry_candle_ts": 1797604200,
-      "last_leg_candle_ts": 1797604200,
+      "last_leg_candle_ts": 1797604457,
       "dry_run": true,
       "order_id": "PAPER-CBRSUSDT-1797604354"
     },
@@ -6774,16 +6780,6 @@
   ],
   "pending": [
     {
-      "symbol": "CRDOUSDT",
-      "tf": "4h",
-      "candle_ts": 1797537600,
-      "side": "SELL",
-      "upper": 104.90048044786614,
-      "open": 105.36,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EIGENUSDT",
       "tf": "4h",
       "candle_ts": 1797537600,
@@ -9762,6 +9758,15 @@
       "side": "SELL",
       "upper": 4.296908600569746,
       "open": 4.27,
+      "reported": false
+    },
+    {
+      "symbol": "QNTXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797604200,
+      "side": "SELL",
+      "upper": 59.20482962357489,
+      "open": 58.43,
       "reported": false
     }
   ],
