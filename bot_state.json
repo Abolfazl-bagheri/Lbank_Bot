@@ -92,23 +92,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.0622,
-      "qty": 3215.4341,
-      "margin": 10.0,
+      "qty": 9646.3023,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.060645,
       "tf": "15m",
       "opened_at": 1797567447,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0624
+      ],
       "steps": [
         {
           "px": 0.0622,
           "ts": 1797567447
+        },
+        {
+          "px": 0.0622,
+          "ts": 1797567515
         }
       ],
       "entry_candle_ts": 1797567300,
-      "last_leg_candle_ts": 1797567300,
+      "last_leg_candle_ts": 1797567515,
       "dry_run": true,
       "order_id": "PAPER-STRNUSDT-1797567447"
     }
@@ -6701,26 +6707,6 @@
   ],
   "pending": [
     {
-      "symbol": "TTMIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797480000,
-      "side": "LONG",
-      "upper": 69.16,
-      "open": 69.16,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "LITUSDT",
-      "tf": "4h",
-      "candle_ts": 1797480000,
-      "side": "SELL",
-      "upper": 2.4634021399578994,
-      "open": 2.499,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "KIOXIAUSDT",
       "tf": "4h",
       "candle_ts": 1797480000,
@@ -9691,6 +9677,24 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "STRNUSDT",
+      "tf": "15m",
+      "candle_ts": 1797567300,
+      "side": "SELL",
+      "upper": 0.06123489620405146,
+      "open": 0.06165,
+      "reported": false
+    },
+    {
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797567300,
+      "side": "LONG",
+      "upper": 4.219020835593051,
+      "open": 4.179,
       "reported": false
     }
   ],
