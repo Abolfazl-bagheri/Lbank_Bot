@@ -100,41 +100,6 @@
       "order_id": "PAPER-INFQUSDT-1797604344"
     },
     {
-      "symbol": "QNTXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 62.03551008742583,
-      "qty": 22.567700000000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 60.48462233524018,
-      "tf": "15m",
-      "opened_at": 1797604381,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        62.81
-      ],
-      "steps": [
-        {
-          "px": 60.33,
-          "ts": 1797604381
-        },
-        {
-          "px": 62.65,
-          "ts": 1797604829
-        },
-        {
-          "px": 62.17,
-          "ts": 1797605147
-        }
-      ],
-      "entry_candle_ts": 1797604200,
-      "last_leg_candle_ts": 1797605100,
-      "dry_run": true,
-      "order_id": "PAPER-QNTXUSDT-1797604381"
-    },
-    {
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
@@ -221,36 +186,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KATUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.002499,
-      "qty": 80032.0128,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0024365249999999997,
-      "tf": "1h",
-      "opened_at": 1796785276,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002499,
-          "ts": 1796785276
-        }
-      ],
-      "entry_candle_ts": 1796785200,
-      "last_leg_candle_ts": 1796785200,
-      "dry_run": true,
-      "order_id": "PAPER-KATUSDT-1796785276",
-      "closed_at": 1796811468,
-      "close_px": 0.003012,
-      "pnl_usdt": -41.05642256902761,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "KNTQUSDT",
       "side": "SELL",
@@ -6820,6 +6755,46 @@
       "pnl_usdt": 10.551558752997616,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "QNTXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 62.03551008742583,
+      "qty": 22.567700000000002,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 60.48462233524018,
+      "tf": "15m",
+      "opened_at": 1797604381,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        62.81
+      ],
+      "steps": [
+        {
+          "px": 60.33,
+          "ts": 1797604381
+        },
+        {
+          "px": 62.65,
+          "ts": 1797604829
+        },
+        {
+          "px": 62.17,
+          "ts": 1797605147
+        }
+      ],
+      "entry_candle_ts": 1797604200,
+      "last_leg_candle_ts": 1797605100,
+      "dry_run": true,
+      "order_id": "PAPER-QNTXUSDT-1797604381",
+      "closed_at": 1797606614,
+      "close_px": 64.98,
+      "pnl_usdt": -66.45042285933275,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
