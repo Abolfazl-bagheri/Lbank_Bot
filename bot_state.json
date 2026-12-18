@@ -104,42 +104,6 @@
       "order_id": "PAPER-QNTXUSDT-1797606932"
     },
     {
-      "symbol": "ONDSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 4.541678145217565,
-      "qty": 308.2561,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 4.428136191587126,
-      "tf": "15m",
-      "opened_at": 1797606966,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        4.48,
-        4.618
-      ],
-      "steps": [
-        {
-          "px": 4.463,
-          "ts": 1797606966
-        },
-        {
-          "px": 4.464,
-          "ts": 1797612443
-        },
-        {
-          "px": 4.602,
-          "ts": 1797623312
-        }
-      ],
-      "entry_candle_ts": 1797606900,
-      "last_leg_candle_ts": 1797623312,
-      "dry_run": true,
-      "order_id": "PAPER-ONDSUSDT-1797606966"
-    },
-    {
       "symbol": "CCLUSDT",
       "side": "SELL",
       "status": "open",
@@ -210,36 +174,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MONTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0209,
-      "qty": 9569.378,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.020377499999999996,
-      "tf": "15m",
-      "opened_at": 1796816808,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0209,
-          "ts": 1796816808
-        }
-      ],
-      "entry_candle_ts": 1796816700,
-      "last_leg_candle_ts": 1796816700,
-      "dry_run": true,
-      "order_id": "PAPER-MONTRAUSDT-1796816808",
-      "closed_at": 1796818638,
-      "close_px": 0.01981,
-      "pnl_usdt": 10.430622009569353,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "NVDUSDT",
       "side": "SELL",
@@ -6809,39 +6743,50 @@
       "pnl_usdt": 37.381839134233246,
       "close_reason": "TP50",
       "why": "TP50"
-    }
-  ],
-  "pending": [
-    {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797567300,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "STRNUSDT",
-      "tf": "15m",
-      "candle_ts": 1797567300,
-      "side": "SELL",
-      "upper": 0.06123489620405146,
-      "open": 0.06165,
-      "reported": true,
-      "filled": true
     },
     {
       "symbol": "ONDSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 4.541678145217565,
+      "qty": 308.2561,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 4.428136191587126,
       "tf": "15m",
-      "candle_ts": 1797567300,
-      "side": "LONG",
-      "upper": 4.219020835593051,
-      "open": 4.179,
-      "reported": true,
-      "filled": true
-    },
+      "opened_at": 1797606966,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        4.48,
+        4.618
+      ],
+      "steps": [
+        {
+          "px": 4.463,
+          "ts": 1797606966
+        },
+        {
+          "px": 4.464,
+          "ts": 1797612443
+        },
+        {
+          "px": 4.602,
+          "ts": 1797623312
+        }
+      ],
+      "entry_candle_ts": 1797606900,
+      "last_leg_candle_ts": 1797623312,
+      "dry_run": true,
+      "order_id": "PAPER-ONDSUSDT-1797606966",
+      "closed_at": 1797629542,
+      "close_px": 4.726,
+      "pnl_usdt": -56.81833640438363,
+      "close_reason": "STOP",
+      "why": "STOP"
+    }
+  ],
+  "pending": [
     {
       "symbol": "MOVRUSDT",
       "tf": "15m",
@@ -9782,7 +9727,8 @@
       "side": "SELL",
       "upper": 40.452426222777504,
       "open": 40.45,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RDWUSDT",
@@ -9791,6 +9737,34 @@
       "side": "SELL",
       "upper": 6.5206992229317695,
       "open": 6.462,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "ANUUUSDT",
+      "tf": "15m",
+      "candle_ts": 1797629400,
+      "side": "SELL",
+      "upper": 41.174818626488495,
+      "open": 41.07,
+      "reported": false
+    },
+    {
+      "symbol": "RDWUSDT",
+      "tf": "15m",
+      "candle_ts": 1797629400,
+      "side": "SELL",
+      "upper": 6.507002566654846,
+      "open": 6.462,
+      "reported": false
+    },
+    {
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "candle_ts": 1797629400,
+      "side": "SELL",
+      "upper": 2.4866288442304287,
+      "open": 2.466,
       "reported": false
     }
   ],
@@ -10234,24 +10208,6 @@
   "last_trade_report_ts": 1797629193,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797549622,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797549915,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797549917,
       "kind": "gap_result",
@@ -13829,6 +13785,24 @@
       "ts": 1797628648,
       "kind": "gap_result",
       "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797629529,
+      "kind": "gap_result",
+      "symbol": "ANUUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797629540,
+      "kind": "gap_result",
+      "symbol": "RDWUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
