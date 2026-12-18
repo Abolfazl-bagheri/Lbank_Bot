@@ -6588,16 +6588,6 @@
   ],
   "pending": [
     {
-      "symbol": "AMDLUSDT",
-      "tf": "4h",
-      "candle_ts": 1797465600,
-      "side": "SELL",
-      "upper": 33.603746165895906,
-      "open": 33.95,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "GRVTUSDT",
       "tf": "4h",
       "candle_ts": 1797465600,
@@ -9539,7 +9529,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9557,7 +9548,8 @@
       "side": "SELL",
       "upper": 0.01261632488744505,
       "open": 0.01261,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9578,6 +9570,15 @@
       "open": 43.6,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797560100,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10012,27 +10013,9 @@
     "BIO1USDT": 1797596292,
     "ZCATUSDT": 1797601568
   },
-  "last_trade_report_ts": 1797558991,
+  "last_trade_report_ts": 1797559907,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797430717,
-      "kind": "gap_result",
-      "symbol": "BARDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797430723,
-      "kind": "gap_result",
-      "symbol": "WUXIBIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797431603,
       "kind": "gap_result",
@@ -13611,6 +13594,24 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797560209,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797560211,
+      "kind": "gap_result",
+      "symbol": "SIRENUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
