@@ -6657,16 +6657,6 @@
   ],
   "pending": [
     {
-      "symbol": "FILUSDT",
-      "tf": "15m",
-      "candle_ts": 1797525900,
-      "side": "SELL",
-      "upper": 0.4403824242431187,
-      "open": 0.4398,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BOTUSDT",
       "tf": "1h",
       "candle_ts": 1797526800,
@@ -9630,7 +9620,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9645,6 +9636,15 @@
       "symbol": "CLAUDIAUSDT",
       "tf": "4h",
       "candle_ts": 1797595200,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797596100,
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
@@ -10023,7 +10023,6 @@
     "UP2USDT": 1797068861,
     "CITYUSDT": 1797184977,
     "GOATSEUSUSDT": 1797185009,
-    "OROCHIUSDT": 1797185122,
     "JUVUSDT": 1797189563,
     "SANTOSUSDT": 1797191256,
     "HAJIMIUSDT": 1797192214,
@@ -10087,20 +10086,12 @@
     "NEIRO1USDT": 1797638759,
     "MEMECOINUSDT": 1797638769,
     "CYBERLEEKUSDT": 1797638763,
-    "1000000BABYDOGEUSDT": 1797638738
+    "1000000BABYDOGEUSDT": 1797638738,
+    "OROCHIUSDT": 1797639390
   },
   "last_trade_report_ts": 1797595603,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797509833,
-      "kind": "gap_result",
-      "symbol": "TEMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797510744,
       "kind": "gap_result",
@@ -13688,6 +13679,15 @@
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797596215,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
