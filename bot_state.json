@@ -124,24 +124,28 @@
       "symbol": "CCLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 31.256,
-      "qty": 6.3988,
-      "margin": 10.0,
+      "entry": 31.46529683198121,
+      "qty": 19.0687,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 30.4746,
+      "tp_price": 30.67866441118168,
       "tf": "15m",
       "opened_at": 1797607846,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 31.256,
           "ts": 1797607846
+        },
+        {
+          "px": 31.571,
+          "ts": 1797608822
         }
       ],
       "entry_candle_ts": 1797607800,
-      "last_leg_candle_ts": 1797607800,
+      "last_leg_candle_ts": 1797608700,
       "dry_run": true,
       "order_id": "PAPER-CCLUSDT-1797607846"
     },
@@ -6837,16 +6841,6 @@
   ],
   "pending": [
     {
-      "symbol": "SFPUSDT",
-      "tf": "15m",
-      "candle_ts": 1797550200,
-      "side": "LONG",
-      "upper": 0.1538515587011002,
-      "open": 0.1538,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1797550500,
@@ -9812,6 +9806,15 @@
       "side": "SELL",
       "upper": 0.2147905279917287,
       "open": 0.2228,
+      "reported": false
+    },
+    {
+      "symbol": "FFUSDT",
+      "tf": "15m",
+      "candle_ts": 1797608700,
+      "side": "SELL",
+      "upper": 0.051296958478366586,
+      "open": 0.05214,
       "reported": false
     }
   ],
