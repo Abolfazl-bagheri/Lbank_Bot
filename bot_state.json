@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.07167,
+      "qty": 2790.5679,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.06987825,
+      "tf": "15m",
+      "opened_at": 1797564774,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.07167,
+          "ts": 1797564774
+        }
+      ],
+      "entry_candle_ts": 1797564600,
+      "last_leg_candle_ts": 1797564600,
+      "dry_run": true,
+      "order_id": "PAPER-JELLYJELLYUSDT-1797564774"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "EDENUSDT",
@@ -6588,16 +6614,6 @@
   ],
   "pending": [
     {
-      "symbol": "NOTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797476400,
-      "side": "SELL",
-      "upper": 0.0003924005563898717,
-      "open": 0.0004149,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "AEONUSDT",
       "tf": "15m",
       "candle_ts": 1797476400,
@@ -9574,6 +9590,15 @@
       "side": "LONG",
       "upper": 5.020000064481456,
       "open": 5.02,
+      "reported": false
+    },
+    {
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797564600,
+      "side": "LONG",
+      "upper": 4.20742099751992,
+      "open": 4.205,
       "reported": false
     }
   ],
