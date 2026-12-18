@@ -36,37 +36,6 @@
       "order_id": "PAPER-KIIUSDT-1797566570"
     },
     {
-      "symbol": "COAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.18906467572004965,
-      "qty": 3173.5172000000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.1843380588270484,
-      "tf": "1h",
-      "opened_at": 1797602485,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.1898
-      ],
-      "steps": [
-        {
-          "px": 0.1882,
-          "ts": 1797602485
-        },
-        {
-          "px": 0.1895,
-          "ts": 1797603048
-        }
-      ],
-      "entry_candle_ts": 1797602400,
-      "last_leg_candle_ts": 1797603048,
-      "dry_run": true,
-      "order_id": "PAPER-COAIUSDT-1797602485"
-    },
-    {
       "symbol": "INFQUSDT",
       "side": "SELL",
       "status": "open",
@@ -236,40 +205,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.13288855037016548,
-      "qty": 4515.0616,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.12956633661091133,
-      "tf": "15m",
-      "opened_at": 1796814081,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.12252,
-          "ts": 1796814081
-        },
-        {
-          "px": 0.13876,
-          "ts": 1796814949
-        }
-      ],
-      "entry_candle_ts": 1796814000,
-      "last_leg_candle_ts": 1796814900,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1796814081",
-      "closed_at": 1796815065,
-      "close_px": 0.13876,
-      "pnl_usdt": -26.5099571640118,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "WETUSDT",
       "side": "SELL",
@@ -6845,59 +6780,45 @@
       "pnl_usdt": 5.126953125000011,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "COAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.18906467572004965,
+      "qty": 3173.5172000000002,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.1843380588270484,
+      "tf": "1h",
+      "opened_at": 1797602485,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.1898
+      ],
+      "steps": [
+        {
+          "px": 0.1882,
+          "ts": 1797602485
+        },
+        {
+          "px": 0.1895,
+          "ts": 1797603048
+        }
+      ],
+      "entry_candle_ts": 1797602400,
+      "last_leg_candle_ts": 1797603048,
+      "dry_run": true,
+      "order_id": "PAPER-COAIUSDT-1797602485",
+      "closed_at": 1797607069,
+      "close_px": 0.1842,
+      "pnl_usdt": 15.438132062023563,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797548700,
-      "side": "LONG",
-      "upper": 43.55879140038706,
-      "open": 43.46,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797548700,
-      "side": "LONG",
-      "upper": 43.556741176823394,
-      "open": 43.46,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797549000,
-      "side": "LONG",
-      "upper": 43.56443380035365,
-      "open": 43.42,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797549000,
-      "side": "LONG",
-      "upper": 43.570626007627794,
-      "open": 43.42,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797549000,
-      "side": "LONG",
-      "upper": 43.566311155855026,
-      "open": 43.42,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SFPUSDT",
       "tf": "15m",
@@ -9642,7 +9563,8 @@
       "side": "SELL",
       "upper": 62.629402694536914,
       "open": 63.79,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "EDENUSDT",
@@ -9669,7 +9591,8 @@
       "side": "SELL",
       "upper": 202.76133076283566,
       "open": 205.01,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HEMIUSDT",
@@ -9696,7 +9619,8 @@
       "side": "SELL",
       "upper": 4.32558303057628,
       "open": 4.332,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INFQUSDT",
@@ -9705,7 +9629,8 @@
       "side": "SELL",
       "upper": 10.212756868345224,
       "open": 10.39,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PLTRUSDT",
@@ -9822,6 +9747,51 @@
       "side": "SELL",
       "upper": 0.06793581872175256,
       "open": 0.06815,
+      "reported": false
+    },
+    {
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797606900,
+      "side": "SELL",
+      "upper": 4.3893506130154885,
+      "open": 4.415,
+      "reported": false
+    },
+    {
+      "symbol": "SHAZUSDT",
+      "tf": "15m",
+      "candle_ts": 1797606900,
+      "side": "SELL",
+      "upper": 33.65352635158094,
+      "open": 34.14,
+      "reported": false
+    },
+    {
+      "symbol": "CCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1797606900,
+      "side": "SELL",
+      "upper": 30.561492850823818,
+      "open": 30.465,
+      "reported": false
+    },
+    {
+      "symbol": "AGPUUSDT",
+      "tf": "15m",
+      "candle_ts": 1797606900,
+      "side": "SELL",
+      "upper": 5.713975389387284,
+      "open": 5.608,
+      "reported": false
+    },
+    {
+      "symbol": "AKAMUSDT",
+      "tf": "15m",
+      "candle_ts": 1797606900,
+      "side": "SELL",
+      "upper": 115.23548290486895,
+      "open": 115.1,
       "reported": false
     }
   ],
@@ -10265,42 +10235,6 @@
   "last_trade_report_ts": 1797606338,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797520023,
-      "kind": "gap_result",
-      "symbol": "HUTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797520026,
-      "kind": "gap_result",
-      "symbol": "NBISUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797520631,
-      "kind": "gap_result",
-      "symbol": "BOTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797521537,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797521540,
       "kind": "gap_result",
@@ -13864,6 +13798,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797607061,
+      "kind": "gap_result",
+      "symbol": "QNTXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797607063,
+      "kind": "gap_result",
+      "symbol": "PLTRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797607065,
+      "kind": "gap_result",
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797607068,
+      "kind": "gap_result",
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
