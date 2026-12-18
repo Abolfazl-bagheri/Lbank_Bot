@@ -6813,16 +6813,6 @@
   ],
   "pending": [
     {
-      "symbol": "ONDSUSDT",
-      "tf": "15m",
-      "candle_ts": 1797563700,
-      "side": "LONG",
-      "upper": 4.207420997519924,
-      "open": 4.205,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CLSKUSDT",
       "tf": "15m",
       "candle_ts": 1797563700,
@@ -9669,7 +9659,8 @@
       "side": "SELL",
       "upper": 10.288557219852299,
       "open": 10.43,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "QNTXUSDT",
@@ -9768,7 +9759,8 @@
       "side": "SELL",
       "upper": 129.3313500771623,
       "open": 128.46,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CCLUSDT",
@@ -9795,6 +9787,15 @@
       "side": "SELL",
       "upper": 6.285150006406382,
       "open": 6.297,
+      "reported": false
+    },
+    {
+      "symbol": "TWSTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797624900,
+      "side": "SELL",
+      "upper": 129.13435659757698,
+      "open": 128.46,
       "reported": false
     }
   ],
@@ -10238,24 +10239,6 @@
   "last_trade_report_ts": 1797624487,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797543118,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797543120,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797544006,
       "kind": "gap_result",
@@ -13837,6 +13820,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797625042,
+      "kind": "gap_result",
+      "symbol": "LUNRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797625049,
+      "kind": "gap_result",
+      "symbol": "TWSTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
