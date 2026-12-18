@@ -6673,26 +6673,6 @@
   ],
   "pending": [
     {
-      "symbol": "CLSKUSDT",
-      "tf": "4h",
-      "candle_ts": 1797523200,
-      "side": "SELL",
-      "upper": 4.953654640064581,
-      "open": 5.107,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "WLDUSDT",
-      "tf": "4h",
-      "candle_ts": 1797523200,
-      "side": "SELL",
-      "upper": 0.2267015466214773,
-      "open": 0.2371,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BOTUSDT",
       "tf": "4h",
       "candle_ts": 1797523200,
@@ -9601,7 +9581,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRDOUSDT",
@@ -9610,7 +9591,8 @@
       "side": "SELL",
       "upper": 102.95381601314264,
       "open": 102.88,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XAUTUSDT",
@@ -9619,7 +9601,8 @@
       "side": "LONG",
       "upper": 3671.2894683862987,
       "open": 3641.83,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GOLDUSDT",
@@ -9628,7 +9611,8 @@
       "side": "LONG",
       "upper": 3688.8542822643844,
       "open": 3659.4,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9659,6 +9643,24 @@
       "open": 43.08,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797587100,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797587100,
+      "side": "LONG",
+      "upper": 3672.983803765266,
+      "open": 3639.08,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10093,47 +10095,12 @@
     "DRVUSDT": 1797614213,
     "SPACE1USDT": 1797619610,
     "STARUSDT": 1797624147,
-    "SKY1USDT": 1797626028
+    "SKY1USDT": 1797626028,
+    "FIGHT1USDT": 1797630408
   },
   "last_trade_report_ts": 1797586862,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797483866,
-      "kind": "gap_result",
-      "symbol": "AEONUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797483869,
-      "kind": "gap_result",
-      "symbol": "TTMIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797483872,
-      "kind": "gap_result",
-      "symbol": "TOSHIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797484663,
-      "kind": "gap_result",
-      "symbol": "TTMIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797485565,
       "kind": "gap_result",
@@ -13694,6 +13661,42 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797587231,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797587234,
+      "kind": "gap_result",
+      "symbol": "CRDOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797587245,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797587248,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
