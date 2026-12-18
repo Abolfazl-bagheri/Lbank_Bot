@@ -6704,26 +6704,6 @@
   ],
   "pending": [
     {
-      "symbol": "TTMIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797511500,
-      "side": "SELL",
-      "upper": 69.16,
-      "open": 69.16,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797511500,
-      "side": "SELL",
-      "upper": 0.003928,
-      "open": 0.003928,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "B2USDT",
       "tf": "15m",
       "candle_ts": 1797511500,
@@ -9617,7 +9597,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EGLDUSDT",
@@ -9626,7 +9607,8 @@
       "side": "SELL",
       "upper": 2.4722862636912306,
       "open": 2.499,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "STARUSDT",
@@ -9653,7 +9635,8 @@
       "side": "LONG",
       "upper": 9.750000086814367,
       "open": 9.75,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9692,6 +9675,24 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797578100,
+      "side": "SELL",
+      "upper": 2.5923563611056535,
+      "open": 2.681,
+      "reported": false
+    },
+    {
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "candle_ts": 1797578100,
+      "side": "LONG",
+      "upper": 9.750000086814367,
+      "open": 9.75,
       "reported": false
     }
   ],
@@ -10133,33 +10134,6 @@
   "last_trade_report_ts": 1797577428,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797466072,
-      "kind": "gap_result",
-      "symbol": "ALABUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797466075,
-      "kind": "gap_result",
-      "symbol": "GRVTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797466078,
-      "kind": "gap_result",
-      "symbol": "TTMIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797466081,
       "kind": "gap_result",
@@ -13729,6 +13703,33 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797578239,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797578250,
+      "kind": "gap_result",
+      "symbol": "EGLDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797578253,
+      "kind": "gap_result",
+      "symbol": "INFQUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
