@@ -90,70 +90,9 @@
       "last_leg_candle_ts": 1797568200,
       "dry_run": true,
       "order_id": "PAPER-STRNUSDT-1797567447"
-    },
-    {
-      "symbol": "MOVRUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.2166602316473352,
-      "qty": 2769.3131000000003,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.2112437258561518,
-      "tf": "15m",
-      "opened_at": 1797569256,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.218
-      ],
-      "steps": [
-        {
-          "px": 0.215,
-          "ts": 1797569256
-        },
-        {
-          "px": 0.2175,
-          "ts": 1797570682
-        }
-      ],
-      "entry_candle_ts": 1797569100,
-      "last_leg_candle_ts": 1797570682,
-      "dry_run": true,
-      "order_id": "PAPER-MOVRUSDT-1797569256"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.6108,
-      "qty": 327.4394,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.59553,
-      "tf": "1h",
-      "opened_at": 1796716945,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.6108,
-          "ts": 1796716945
-        }
-      ],
-      "entry_candle_ts": 1796716800,
-      "last_leg_candle_ts": 1796716800,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1796716945",
-      "closed_at": 1796719217,
-      "close_px": 0.5951,
-      "pnl_usdt": 5.14079895219386,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "STARUSDT",
       "side": "SELL",
@@ -6718,6 +6657,42 @@
       "pnl_usdt": 48.25038044948978,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MOVRUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.2166602316473352,
+      "qty": 2769.3131000000003,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.2112437258561518,
+      "tf": "15m",
+      "opened_at": 1797569256,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.218
+      ],
+      "steps": [
+        {
+          "px": 0.215,
+          "ts": 1797569256
+        },
+        {
+          "px": 0.2175,
+          "ts": 1797570682
+        }
+      ],
+      "entry_candle_ts": 1797569100,
+      "last_leg_candle_ts": 1797570682,
+      "dry_run": true,
+      "order_id": "PAPER-MOVRUSDT-1797569256",
+      "closed_at": 1797572415,
+      "close_px": 0.2263,
+      "pnl_usdt": -26.69553599025713,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
