@@ -191,84 +191,9 @@
       "last_leg_candle_ts": 1797610045,
       "dry_run": true,
       "order_id": "PAPER-ZSUSDT-1797607862"
-    },
-    {
-      "symbol": "FFUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.05257875916802677,
-      "qty": 26626.722,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0512642901888261,
-      "tf": "15m",
-      "opened_at": 1797608808,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.05242
-      ],
-      "steps": [
-        {
-          "px": 0.05234,
-          "ts": 1797608808
-        },
-        {
-          "px": 0.05226,
-          "ts": 1797609034
-        },
-        {
-          "px": 0.0528,
-          "ts": 1797609651
-        }
-      ],
-      "entry_candle_ts": 1797608700,
-      "last_leg_candle_ts": 1797609600,
-      "dry_run": true,
-      "order_id": "PAPER-FFUSDT-1797608808"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IOTXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.003951325402917788,
-      "qty": 354311.4923,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.003852542267844843,
-      "tf": "15m",
-      "opened_at": 1796816790,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.003772
-      ],
-      "steps": [
-        {
-          "px": 0.003759,
-          "ts": 1796816790
-        },
-        {
-          "px": 0.003759,
-          "ts": 1796816924
-        },
-        {
-          "px": 0.004109,
-          "ts": 1796817631
-        }
-      ],
-      "entry_candle_ts": 1796816700,
-      "last_leg_candle_ts": 1796817600,
-      "dry_run": true,
-      "order_id": "PAPER-IOTXUSDT-1796816790",
-      "closed_at": 1796817980,
-      "close_px": 0.004109,
-      "pnl_usdt": -55.86592178717845,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "AXISUSDT",
       "side": "SELL",
@@ -6829,6 +6754,46 @@
       "pnl_usdt": -8.360836083608387,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FFUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.05257875916802677,
+      "qty": 26626.722,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0512642901888261,
+      "tf": "15m",
+      "opened_at": 1797608808,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.05242
+      ],
+      "steps": [
+        {
+          "px": 0.05234,
+          "ts": 1797608808
+        },
+        {
+          "px": 0.05226,
+          "ts": 1797609034
+        },
+        {
+          "px": 0.0528,
+          "ts": 1797609651
+        }
+      ],
+      "entry_candle_ts": 1797608700,
+      "last_leg_candle_ts": 1797609600,
+      "dry_run": true,
+      "order_id": "PAPER-FFUSDT-1797608808",
+      "closed_at": 1797612019,
+      "close_px": 0.05104,
+      "pnl_usdt": 40.972112490389165,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
