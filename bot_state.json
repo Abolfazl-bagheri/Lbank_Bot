@@ -36,39 +36,6 @@
       "order_id": "PAPER-KIIUSDT-1797566570"
     },
     {
-      "symbol": "INFQUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 10.281397173204043,
-      "qty": 136.1683,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 10.024362243873941,
-      "tf": "15m",
-      "opened_at": 1797604344,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 9.998,
-          "ts": 1797604344
-        },
-        {
-          "px": 10.383,
-          "ts": 1797605134
-        },
-        {
-          "px": 10.304,
-          "ts": 1797606130
-        }
-      ],
-      "entry_candle_ts": 1797604200,
-      "last_leg_candle_ts": 1797606000,
-      "dry_run": true,
-      "order_id": "PAPER-INFQUSDT-1797604344"
-    },
-    {
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
@@ -205,36 +172,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03562,
-      "qty": 5614.8231,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.034729499999999996,
-      "tf": "15m",
-      "opened_at": 1796814927,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03562,
-          "ts": 1796814927
-        }
-      ],
-      "entry_candle_ts": 1796814900,
-      "last_leg_candle_ts": 1796814900,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1796814927",
-      "closed_at": 1796815513,
-      "close_px": 0.03721,
-      "pnl_usdt": -8.927568781583389,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "FRHCUSDT",
       "side": "SELL",
@@ -6816,6 +6753,44 @@
       "pnl_usdt": 15.438132062023563,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "INFQUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 10.281397173204043,
+      "qty": 136.1683,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 10.024362243873941,
+      "tf": "15m",
+      "opened_at": 1797604344,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 9.998,
+          "ts": 1797604344
+        },
+        {
+          "px": 10.383,
+          "ts": 1797605134
+        },
+        {
+          "px": 10.304,
+          "ts": 1797606130
+        }
+      ],
+      "entry_candle_ts": 1797604200,
+      "last_leg_candle_ts": 1797606000,
+      "dry_run": true,
+      "order_id": "PAPER-INFQUSDT-1797604344",
+      "closed_at": 1797607213,
+      "close_px": 10.682,
+      "pnl_usdt": -54.54939130024499,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
