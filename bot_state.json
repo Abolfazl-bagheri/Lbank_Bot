@@ -176,75 +176,9 @@
       "last_leg_candle_ts": 1797580800,
       "dry_run": true,
       "order_id": "PAPER-AXISUSDT-1797580928"
-    },
-    {
-      "symbol": "FLOKIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 1.78e-05,
-      "qty": 11235955.0562,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 1.7355e-05,
-      "tf": "15m",
-      "opened_at": 1797581716,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.78e-05,
-          "ts": 1797581716
-        }
-      ],
-      "entry_candle_ts": 1797581700,
-      "last_leg_candle_ts": 1797581700,
-      "dry_run": true,
-      "order_id": "PAPER-FLOKIUSDT-1797581716"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1365458101790492,
-      "qty": 10252.9694,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.13313216492457297,
-      "tf": "15m",
-      "opened_at": 1796728527,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.13626,
-        0.13749
-      ],
-      "steps": [
-        {
-          "px": 0.13584,
-          "ts": 1796728527
-        },
-        {
-          "px": 0.13584,
-          "ts": 1796728642
-        },
-        {
-          "px": 0.13708,
-          "ts": 1796728872
-        }
-      ],
-      "entry_candle_ts": 1796728500,
-      "last_leg_candle_ts": 1796728872,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1796728527",
-      "closed_at": 1796729808,
-      "close_px": 0.14244,
-      "pnl_usdt": -60.43294729080775,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "LPTUSDT",
       "side": "SELL",
@@ -6796,19 +6730,39 @@
       "pnl_usdt": -71.39943565017137,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FLOKIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 1.78e-05,
+      "qty": 11235955.0562,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 1.7355e-05,
+      "tf": "15m",
+      "opened_at": 1797581716,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 1.78e-05,
+          "ts": 1797581716
+        }
+      ],
+      "entry_candle_ts": 1797581700,
+      "last_leg_candle_ts": 1797581700,
+      "dry_run": true,
+      "order_id": "PAPER-FLOKIUSDT-1797581716",
+      "closed_at": 1797581942,
+      "close_px": 1.872e-05,
+      "pnl_usdt": -10.33707865168541,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "NVDLUSDT",
-      "tf": "15m",
-      "candle_ts": 1797518700,
-      "side": "SELL",
-      "upper": 10.385929626450505,
-      "open": 10.54,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "NBISUSDT",
       "tf": "15m",
@@ -9784,6 +9738,15 @@
       "candle_ts": 1797581700,
       "side": "SELL",
       "upper": 0.4810605384947399,
+      "open": 0.4858,
+      "reported": false
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797581700,
+      "side": "SELL",
+      "upper": 0.48192231731379326,
       "open": 0.4858,
       "reported": false
     }
