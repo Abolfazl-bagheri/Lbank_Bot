@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "AXISUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.061599675852239216,
-      "qty": 9740.311,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06005968395593324,
-      "tf": "4h",
-      "opened_at": 1797566468,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.0617
-      ],
-      "steps": [
-        {
-          "px": 0.0618,
-          "ts": 1797566468
-        },
-        {
-          "px": 0.0615,
-          "ts": 1797566788
-        }
-      ],
-      "entry_candle_ts": 1797566400,
-      "last_leg_candle_ts": 1797566788,
-      "dry_run": true,
-      "order_id": "PAPER-AXISUSDT-1797566468"
-    },
-    {
       "symbol": "KIIUSDT",
       "side": "SELL",
       "status": "open",
@@ -114,36 +83,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "APEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0463,
-      "qty": 4319.6544,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0451425,
-      "tf": "4h",
-      "opened_at": 1796716900,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0463,
-          "ts": 1796716900
-        }
-      ],
-      "entry_candle_ts": 1796716800,
-      "last_leg_candle_ts": 1796716800,
-      "dry_run": true,
-      "order_id": "PAPER-APEUSDT-1796716900",
-      "closed_at": 1796721914,
-      "close_px": 0.045,
-      "pnl_usdt": 5.615550755939536,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "HUSDT",
       "side": "SELL",
@@ -6713,39 +6652,45 @@
       "pnl_usdt": 46.11502294934117,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AXISUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.061599675852239216,
+      "qty": 9740.311,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.06005968395593324,
+      "tf": "4h",
+      "opened_at": 1797566468,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0617
+      ],
+      "steps": [
+        {
+          "px": 0.0618,
+          "ts": 1797566468
+        },
+        {
+          "px": 0.0615,
+          "ts": 1797566788
+        }
+      ],
+      "entry_candle_ts": 1797566400,
+      "last_leg_candle_ts": 1797566788,
+      "dry_run": true,
+      "order_id": "PAPER-AXISUSDT-1797566468",
+      "closed_at": 1797574623,
+      "close_px": 0.0641,
+      "pnl_usdt": -24.353934787823057,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797507900,
-      "side": "SELL",
-      "upper": 142.1395098326814,
-      "open": 141.7,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797507900,
-      "side": "SELL",
-      "upper": 0.003928,
-      "open": 0.003928,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MRNAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797508800,
-      "side": "SELL",
-      "upper": 267.464330116311,
-      "open": 286.63,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "ARXUSDT",
       "tf": "1h",
@@ -9660,7 +9605,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANUSDT",
@@ -9687,7 +9633,8 @@
       "side": "LONG",
       "upper": 9.750000086814367,
       "open": 9.75,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ONDSUSDT",
@@ -9696,7 +9643,8 @@
       "side": "LONG",
       "upper": 4.217241724847831,
       "open": 4.179,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STARUSDT",
@@ -9705,6 +9653,33 @@
       "side": "SELL",
       "upper": 0.035391360582035486,
       "open": 0.03603,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797574500,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "candle_ts": 1797574500,
+      "side": "LONG",
+      "upper": 9.750000086814367,
+      "open": 9.75,
+      "reported": false
+    },
+    {
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797574500,
+      "side": "LONG",
+      "upper": 4.215536483877465,
+      "open": 4.179,
       "reported": false
     }
   ],
@@ -10146,33 +10121,6 @@
   "last_trade_report_ts": 1797574239,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797463102,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797463114,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797463531,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797463534,
       "kind": "gap_result",
@@ -13741,6 +13689,33 @@
       "ts": 1797573824,
       "kind": "gap_result",
       "symbol": "BEATUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797574617,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797574620,
+      "kind": "gap_result",
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797574622,
+      "kind": "gap_result",
+      "symbol": "ONDSUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
