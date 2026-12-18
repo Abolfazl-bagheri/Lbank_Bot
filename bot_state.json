@@ -166,62 +166,32 @@
       "order_id": "PAPER-CRCLUSDT-1797604506"
     },
     {
-      "symbol": "AXTIUSDT",
+      "symbol": "EDENUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 41.7,
-      "qty": 4.7962,
+      "entry": 0.08192,
+      "qty": 2441.4062,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 40.6575,
-      "tf": "15m",
-      "opened_at": 1797605117,
+      "tp_price": 0.079872,
+      "tf": "1h",
+      "opened_at": 1797606068,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 41.7,
-          "ts": 1797605117
+          "px": 0.08192,
+          "ts": 1797606068
         }
       ],
-      "entry_candle_ts": 1797605100,
-      "last_leg_candle_ts": 1797605100,
+      "entry_candle_ts": 1797606000,
+      "last_leg_candle_ts": 1797606000,
       "dry_run": true,
-      "order_id": "PAPER-AXTIUSDT-1797605117"
+      "order_id": "PAPER-EDENUSDT-1797606068"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FFUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05626,
-      "qty": 3554.9236,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0548535,
-      "tf": "1h",
-      "opened_at": 1796781759,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.05626,
-          "ts": 1796781759
-        }
-      ],
-      "entry_candle_ts": 1796781600,
-      "last_leg_candle_ts": 1796781600,
-      "dry_run": true,
-      "order_id": "PAPER-FFUSDT-1796781759",
-      "closed_at": 1796811464,
-      "close_px": 0.06166,
-      "pnl_usdt": -19.19658727337363,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "KATUSDT",
       "side": "SELL",
@@ -6791,19 +6761,39 @@
       "pnl_usdt": 38.87505973544793,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AXTIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 41.7,
+      "qty": 4.7962,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 40.6575,
+      "tf": "15m",
+      "opened_at": 1797605117,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 41.7,
+          "ts": 1797605117
+        }
+      ],
+      "entry_candle_ts": 1797605100,
+      "last_leg_candle_ts": 1797605100,
+      "dry_run": true,
+      "order_id": "PAPER-AXTIUSDT-1797605117",
+      "closed_at": 1797605813,
+      "close_px": 39.5,
+      "pnl_usdt": 10.551558752997616,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "AGPUUSDT",
-      "tf": "15m",
-      "candle_ts": 1797540300,
-      "side": "SELL",
-      "upper": 5.703533055883589,
-      "open": 5.7,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
@@ -9774,6 +9764,15 @@
       "side": "LONG",
       "upper": 3650.5440926644305,
       "open": 3618.2,
+      "reported": false
+    },
+    {
+      "symbol": "QNTXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797606000,
+      "side": "SELL",
+      "upper": 62.629402694536914,
+      "open": 63.79,
       "reported": false
     }
   ],
