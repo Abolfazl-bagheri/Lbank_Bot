@@ -6693,16 +6693,6 @@
   ],
   "pending": [
     {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797527700,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EIGENUSDT",
       "tf": "15m",
       "candle_ts": 1797527700,
@@ -9663,7 +9653,8 @@
       "side": "LONG",
       "upper": 3652.452986546669,
       "open": 3625.72,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GOLDUSDT",
@@ -9672,7 +9663,8 @@
       "side": "LONG",
       "upper": 3671.664167273208,
       "open": 3644.44,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9681,6 +9673,16 @@
       "side": "LONG",
       "upper": 42.863298397302934,
       "open": 42.37,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797601200,
+      "side": "LONG",
+      "upper": 3652.3561032474176,
+      "open": 3628.92,
       "reported": false
     }
   ],
@@ -10121,36 +10123,9 @@
     "ARROWUSDT": 1797642180,
     "OSCRUSDT": 1797642303
   },
-  "last_trade_report_ts": 1797600335,
+  "last_trade_report_ts": 1797601249,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797512628,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797512630,
-      "kind": "gap_result",
-      "symbol": "MRNAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797512633,
-      "kind": "gap_result",
-      "symbol": "TEMUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797512640,
       "kind": "gap_result",
@@ -13720,6 +13695,33 @@
       "kind": "gap_result",
       "symbol": "WCTUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797601218,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797601221,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797601224,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
