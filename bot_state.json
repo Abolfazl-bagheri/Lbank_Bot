@@ -33,17 +33,18 @@
       "symbol": "ICNTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.476999328575742,
-      "qty": 1257.8634,
-      "margin": 30.0,
+      "entry": 0.48283145099195307,
+      "qty": 2899.5626,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.46507434536134845,
+      "tp_price": 0.4707606647171542,
       "tf": "15m",
       "opened_at": 1797579955,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.4786
+        0.4786,
+        0.4891
       ],
       "steps": [
         {
@@ -53,10 +54,14 @@
         {
           "px": 0.4774,
           "ts": 1797581438
+        },
+        {
+          "px": 0.4873,
+          "ts": 1797581828
         }
       ],
       "entry_candle_ts": 1797579900,
-      "last_leg_candle_ts": 1797581438,
+      "last_leg_candle_ts": 1797581828,
       "dry_run": true,
       "order_id": "PAPER-ICNTUSDT-1797579955"
     },
@@ -6795,26 +6800,6 @@
   ],
   "pending": [
     {
-      "symbol": "SHAZUSDT",
-      "tf": "15m",
-      "candle_ts": 1797518700,
-      "side": "SELL",
-      "upper": 31.320553617266,
-      "open": 31.91,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "AMDLUSDT",
-      "tf": "15m",
-      "candle_ts": 1797518700,
-      "side": "SELL",
-      "upper": 37.179743670531195,
-      "open": 37.71,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "NVDLUSDT",
       "tf": "15m",
       "candle_ts": 1797518700,
@@ -9691,7 +9676,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STARUSDT",
@@ -9781,6 +9767,24 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "FLOKIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797581700,
+      "side": "SELL",
+      "upper": 1.7251506077911153e-05,
+      "open": 1.77e-05,
+      "reported": false
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797581700,
+      "side": "SELL",
+      "upper": 0.4810605384947399,
+      "open": 0.4858,
       "reported": false
     }
   ],
@@ -10221,15 +10225,6 @@
   "last_trade_report_ts": 1797581194,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797472077,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797473070,
       "kind": "gap_result",
@@ -13816,6 +13811,15 @@
       "ts": 1797581186,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797581826,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
