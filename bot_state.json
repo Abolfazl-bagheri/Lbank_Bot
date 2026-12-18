@@ -6676,26 +6676,6 @@
   ],
   "pending": [
     {
-      "symbol": "NOTUSDT",
-      "tf": "4h",
-      "candle_ts": 1797480000,
-      "side": "SELL",
-      "upper": 0.00038077374872781087,
-      "open": 0.0004436,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AEONUSDT",
-      "tf": "4h",
-      "candle_ts": 1797480000,
-      "side": "SELL",
-      "upper": 0.015602559603625513,
-      "open": 0.01683,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "TTMIUSDT",
       "tf": "15m",
       "candle_ts": 1797480000,
@@ -9582,7 +9562,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AXISUSDT",
@@ -9627,7 +9608,8 @@
       "side": "LONG",
       "upper": 5.020000072015799,
       "open": 5.02,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "KIIUSDT",
@@ -9667,6 +9649,24 @@
       "open": 3662.09,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CLSKUSDT",
+      "tf": "15m",
+      "candle_ts": 1797567300,
+      "side": "LONG",
+      "upper": 5.020000064481456,
+      "open": 5.02,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797567300,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10105,24 +10105,6 @@
   "last_trade_report_ts": 1797566768,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797457712,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797458708,
-      "kind": "gap_result",
-      "symbol": "SHAZUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797458712,
       "kind": "gap_result",
@@ -13701,6 +13683,24 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797567402,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797567405,
+      "kind": "gap_result",
+      "symbol": "CLSKUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
