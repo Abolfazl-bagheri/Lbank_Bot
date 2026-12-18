@@ -24,81 +24,9 @@
       "last_leg_candle_ts": 1797566400,
       "dry_run": true,
       "order_id": "PAPER-KIIUSDT-1797566570"
-    },
-    {
-      "symbol": "BANUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.051322569637001075,
-      "qty": 27278.4471,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.050039505396076045,
-      "tf": "1h",
-      "opened_at": 1797573654,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.05189,
-        0.05126
-      ],
-      "steps": [
-        {
-          "px": 0.05137,
-          "ts": 1797573654
-        },
-        {
-          "px": 0.05177,
-          "ts": 1797574003
-        },
-        {
-          "px": 0.05109,
-          "ts": 1797574884
-        }
-      ],
-      "entry_candle_ts": 1797573600,
-      "last_leg_candle_ts": 1797574884,
-      "dry_run": true,
-      "order_id": "PAPER-BANUSDT-1797573654"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STONKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05674263771631464,
-      "qty": 10574.0591,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.05532407177340677,
-      "tf": "15m",
-      "opened_at": 1796722374,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.05683
-      ],
-      "steps": [
-        {
-          "px": 0.0568,
-          "ts": 1796722374
-        },
-        {
-          "px": 0.056714,
-          "ts": 1796722551
-        }
-      ],
-      "entry_candle_ts": 1796722200,
-      "last_leg_candle_ts": 1796722551,
-      "dry_run": true,
-      "order_id": "PAPER-STONKUSDT-1796722374",
-      "closed_at": 1796728638,
-      "close_px": 0.05519,
-      "pnl_usdt": 16.417682844534607,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "INITUSDT",
       "side": "SELL",
@@ -6650,29 +6578,50 @@
       "pnl_usdt": -7.982477488439988,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BANUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.051322569637001075,
+      "qty": 27278.4471,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.050039505396076045,
+      "tf": "1h",
+      "opened_at": 1797573654,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.05189,
+        0.05126
+      ],
+      "steps": [
+        {
+          "px": 0.05137,
+          "ts": 1797573654
+        },
+        {
+          "px": 0.05177,
+          "ts": 1797574003
+        },
+        {
+          "px": 0.05109,
+          "ts": 1797574884
+        }
+      ],
+      "entry_candle_ts": 1797573600,
+      "last_leg_candle_ts": 1797574884,
+      "dry_run": true,
+      "order_id": "PAPER-BANUSDT-1797573654",
+      "closed_at": 1797579128,
+      "close_px": 0.05394,
+      "pnl_usdt": -71.39943565017137,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "FLRUSDT",
-      "tf": "1h",
-      "candle_ts": 1797512400,
-      "side": "SELL",
-      "upper": 0.003968284480201787,
-      "open": 0.003928,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "RIVERUSDT",
-      "tf": "15m",
-      "candle_ts": 1797513300,
-      "side": "SELL",
-      "upper": 0.9972942624983818,
-      "open": 1.026,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "TTMIUSDT",
       "tf": "15m",
@@ -9585,7 +9534,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EGLDUSDT",
@@ -9594,7 +9544,8 @@
       "side": "SELL",
       "upper": 2.5923563611056535,
       "open": 2.681,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INFQUSDT",
@@ -9603,7 +9554,8 @@
       "side": "LONG",
       "upper": 9.750000086814367,
       "open": 9.75,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9644,6 +9596,24 @@
       "open": 3657.57,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797579000,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "candle_ts": 1797579000,
+      "side": "LONG",
+      "upper": 9.750000086814367,
+      "open": 9.75,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10084,33 +10054,6 @@
   "last_trade_report_ts": 1797578360,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797467603,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797468032,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797468035,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797468037,
       "kind": "gap_result",
@@ -13680,6 +13623,33 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797579122,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797579124,
+      "kind": "gap_result",
+      "symbol": "EGLDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797579127,
+      "kind": "gap_result",
+      "symbol": "INFQUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
