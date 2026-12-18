@@ -30,42 +30,6 @@
       "order_id": "PAPER-KIIUSDT-1797566570"
     },
     {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.48283145099195307,
-      "qty": 2899.5626,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.4707606647171542,
-      "tf": "15m",
-      "opened_at": 1797579955,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.4786,
-        0.4891
-      ],
-      "steps": [
-        {
-          "px": 0.4762,
-          "ts": 1797579955
-        },
-        {
-          "px": 0.4774,
-          "ts": 1797581438
-        },
-        {
-          "px": 0.4873,
-          "ts": 1797581828
-        }
-      ],
-      "entry_candle_ts": 1797579900,
-      "last_leg_candle_ts": 1797581828,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797579955"
-    },
-    {
       "symbol": "STARUSDT",
       "side": "SELL",
       "status": "open",
@@ -184,36 +148,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "LPTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 1.087,
-      "qty": 183.9926,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 1.059825,
-      "tf": "1h",
-      "opened_at": 1796731247,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.087,
-          "ts": 1796731247
-        }
-      ],
-      "entry_candle_ts": 1796731200,
-      "last_leg_candle_ts": 1796731200,
-      "dry_run": true,
-      "order_id": "PAPER-LPTUSDT-1796731247",
-      "closed_at": 1796731813,
-      "close_px": 1.009,
-      "pnl_usdt": 14.351425942962297,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "INITUSDT",
       "side": "SELL",
@@ -6765,6 +6699,47 @@
       "pnl_usdt": -10.33707865168541,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.48283145099195307,
+      "qty": 2899.5626,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.4707606647171542,
+      "tf": "15m",
+      "opened_at": 1797579955,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.4786,
+        0.4891
+      ],
+      "steps": [
+        {
+          "px": 0.4762,
+          "ts": 1797579955
+        },
+        {
+          "px": 0.4774,
+          "ts": 1797581438
+        },
+        {
+          "px": 0.4873,
+          "ts": 1797581828
+        }
+      ],
+      "entry_candle_ts": 1797579900,
+      "last_leg_candle_ts": 1797581828,
+      "dry_run": true,
+      "order_id": "PAPER-ICNTUSDT-1797579955",
+      "closed_at": 1797582916,
+      "close_px": 0.5057,
+      "pnl_usdt": -66.30878859587656,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10167,7 +10142,6 @@
     "STONKBROKERUSDT": 1797571007,
     "MONTRAUSDT": 1797580937,
     "KNTQUSDT": 1797581124,
-    "SKY1USDT": 1797582699,
     "ARROWUSDT": 1797583746,
     "KOPNUSDT": 1797585418,
     "FWDIUSDT": 1797586300,
@@ -10191,7 +10165,8 @@
     "POETUSDT": 1797614208,
     "DRVUSDT": 1797614213,
     "SPACE1USDT": 1797619610,
-    "STARUSDT": 1797624147
+    "STARUSDT": 1797624147,
+    "SKY1USDT": 1797626028
   },
   "last_trade_report_ts": 1797582105,
   "last_known_version": "2.10.0",
