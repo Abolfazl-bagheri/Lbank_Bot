@@ -6688,36 +6688,6 @@
   "pending": [
     {
       "symbol": "TEMUSDT",
-      "tf": "15m",
-      "candle_ts": 1797508800,
-      "side": "SELL",
-      "upper": 62.512739015037496,
-      "open": 63.38,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "TEMUSDT",
-      "tf": "1h",
-      "candle_ts": 1797508800,
-      "side": "SELL",
-      "upper": 62.84095011449403,
-      "open": 63.38,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ENAUSDT",
-      "tf": "4h",
-      "candle_ts": 1797508800,
-      "side": "SELL",
-      "upper": 0.11109888004944146,
-      "open": 0.11261,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "TEMUSDT",
       "tf": "4h",
       "candle_ts": 1797508800,
       "side": "SELL",
@@ -9637,7 +9607,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INFQUSDT",
@@ -9646,7 +9617,8 @@
       "side": "LONG",
       "upper": 9.750000086814367,
       "open": 9.75,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ONDSUSDT",
@@ -9655,7 +9627,8 @@
       "side": "LONG",
       "upper": 4.213546745216403,
       "open": 4.179,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INFQUSDT",
@@ -9664,7 +9637,8 @@
       "side": "LONG",
       "upper": 9.750000086814367,
       "open": 9.75,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9673,6 +9647,33 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "STARUSDT",
+      "tf": "15m",
+      "candle_ts": 1797576300,
+      "side": "SELL",
+      "upper": 0.0402604770612324,
+      "open": 0.04113,
+      "reported": false
+    },
+    {
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "candle_ts": 1797576300,
+      "side": "LONG",
+      "upper": 9.750000086814367,
+      "open": 9.75,
+      "reported": false
+    },
+    {
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797576300,
+      "side": "LONG",
+      "upper": 4.211248441991111,
+      "open": 4.179,
       "reported": false
     }
   ],
@@ -10108,47 +10109,12 @@
     "ARGUSUSDT": 1797609890,
     "OGFANUSDT": 1797612398,
     "POETUSDT": 1797614208,
-    "DRVUSDT": 1797614213
+    "DRVUSDT": 1797614213,
+    "SPACE1USDT": 1797619610
   },
   "last_trade_report_ts": 1797576073,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797463990,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797463994,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797463997,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797464001,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797464961,
       "kind": "gap_result",
@@ -13706,6 +13672,42 @@
     },
     {
       "ts": 1797575536,
+      "kind": "gap_result",
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797576427,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797576430,
+      "kind": "gap_result",
+      "symbol": "INFQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797576433,
+      "kind": "gap_result",
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797576435,
       "kind": "gap_result",
       "symbol": "INFQUSDT",
       "tf": "15m",
