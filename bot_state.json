@@ -74,24 +74,28 @@
       "symbol": "QNTXUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 65.14,
-      "qty": 3.0703,
-      "margin": 10.0,
+      "entry": 65.06662531313373,
+      "qty": 9.2213,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 63.5115,
-      "tf": "15m",
+      "tp_price": 63.439959680305385,
+      "tf": "1h",
       "opened_at": 1797606932,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 65.14,
           "ts": 1797606932
+        },
+        {
+          "px": 65.03,
+          "ts": 1797609665
         }
       ],
       "entry_candle_ts": 1797606900,
-      "last_leg_candle_ts": 1797606900,
+      "last_leg_candle_ts": 1797609600,
       "dry_run": true,
       "order_id": "PAPER-QNTXUSDT-1797606932"
     },
@@ -6826,16 +6830,6 @@
   ],
   "pending": [
     {
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1797551100,
-      "side": "LONG",
-      "upper": 45.24209311542011,
-      "open": 43.36,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1797552000,
@@ -9802,6 +9796,15 @@
       "side": "SELL",
       "upper": 115.98501915898674,
       "open": 115.1,
+      "reported": false
+    },
+    {
+      "symbol": "FFUSDT",
+      "tf": "15m",
+      "candle_ts": 1797609600,
+      "side": "SELL",
+      "upper": 0.05282253964608169,
+      "open": 0.05382,
       "reported": false
     }
   ],
