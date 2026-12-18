@@ -9607,7 +9607,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "KAVAUSDT",
@@ -9616,7 +9617,8 @@
       "side": "SELL",
       "upper": 0.02585240786083335,
       "open": 0.02618,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "KAVAUSDT",
@@ -9625,7 +9627,8 @@
       "side": "SELL",
       "upper": 0.025837576843090418,
       "open": 0.02618,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10064,33 +10067,6 @@
   "last_trade_report_ts": 1797592814,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797508048,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797509128,
-      "kind": "gap_result",
-      "symbol": "B2USDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797509130,
-      "kind": "gap_result",
-      "symbol": "NOTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797509140,
       "kind": "gap_result",
@@ -13663,6 +13639,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797593509,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797593511,
+      "kind": "gap_result",
+      "symbol": "KAVAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797593515,
+      "kind": "gap_result",
+      "symbol": "KAVAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
