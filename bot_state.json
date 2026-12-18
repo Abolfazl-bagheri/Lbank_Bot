@@ -126,24 +126,30 @@
       "symbol": "QNTXUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 60.33,
-      "qty": 3.3151,
-      "margin": 10.0,
+      "entry": 61.8570937545104,
+      "qty": 9.6998,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 58.821749999999994,
+      "tp_price": 60.31066641064764,
       "tf": "15m",
       "opened_at": 1797604381,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        62.81
+      ],
       "steps": [
         {
           "px": 60.33,
           "ts": 1797604381
+        },
+        {
+          "px": 62.65,
+          "ts": 1797604829
         }
       ],
       "entry_candle_ts": 1797604200,
-      "last_leg_candle_ts": 1797604200,
+      "last_leg_candle_ts": 1797604829,
       "dry_run": true,
       "order_id": "PAPER-QNTXUSDT-1797604381"
     },
@@ -6786,16 +6792,6 @@
   ],
   "pending": [
     {
-      "symbol": "MMTUSDT",
-      "tf": "4h",
-      "candle_ts": 1797537600,
-      "side": "SELL",
-      "upper": 0.1264392034848615,
-      "open": 0.1289,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "FETUSDT",
       "tf": "4h",
       "candle_ts": 1797537600,
@@ -9772,6 +9768,16 @@
       "side": "SELL",
       "upper": 43.921710162280036,
       "open": 44.41,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1797604800,
+      "side": "SELL",
+      "upper": 44.24802128200458,
+      "open": 44.47,
       "reported": false
     }
   ],
@@ -10212,15 +10218,6 @@
   "last_trade_report_ts": 1797604462,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797516222,
-      "kind": "gap_result",
-      "symbol": "CARDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797517939,
       "kind": "gap_result",
@@ -13811,6 +13808,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797604828,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
