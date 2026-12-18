@@ -6638,26 +6638,6 @@
   ],
   "pending": [
     {
-      "symbol": "AGPUUSDT",
-      "tf": "4h",
-      "candle_ts": 1797523200,
-      "side": "SELL",
-      "upper": 5.465887861367645,
-      "open": 5.607,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "AKEUSDT",
-      "tf": "4h",
-      "candle_ts": 1797523200,
-      "side": "SELL",
-      "upper": 0.0005130193811368083,
-      "open": 0.0005207,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ASTSUSDT",
       "tf": "4h",
       "candle_ts": 1797523200,
@@ -9599,7 +9579,8 @@
       "side": "SELL",
       "upper": 0.0677998389715103,
       "open": 0.0702,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EDENUSDT",
@@ -9617,7 +9598,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9626,6 +9608,24 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797592500,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "KAVAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797592500,
+      "side": "SELL",
+      "upper": 0.02585240786083335,
+      "open": 0.02618,
       "reported": false
     }
   ],
@@ -10059,29 +10059,12 @@
     "STARUSDT": 1797624147,
     "SKY1USDT": 1797626028,
     "FIGHT1USDT": 1797630408,
-    "METEORAUSDT": 1797635030
+    "METEORAUSDT": 1797635030,
+    "KOPNUSDT": 1797635814
   },
   "last_trade_report_ts": 1797591863,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797507185,
-      "kind": "gap_result",
-      "symbol": "FLRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797508046,
-      "kind": "gap_result",
-      "symbol": "VICRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797508048,
       "kind": "gap_result",
@@ -13659,6 +13642,24 @@
       "ts": 1797591859,
       "kind": "gap_result",
       "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797592629,
+      "kind": "gap_result",
+      "symbol": "EDENUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797592632,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
