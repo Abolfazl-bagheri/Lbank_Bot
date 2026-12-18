@@ -28,11 +28,11 @@
         },
         {
           "px": 0.06977,
-          "ts": 1797568587
+          "ts": 1797568591
         }
       ],
       "entry_candle_ts": 1797564600,
-      "last_leg_candle_ts": 1797568587,
+      "last_leg_candle_ts": 1797568591,
       "dry_run": true,
       "order_id": "PAPER-JELLYJELLYUSDT-1797564774"
     },
@@ -96,18 +96,17 @@
       "symbol": "STRNUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.06265463681948953,
-      "qty": 22344.715,
+      "entry": 0.06276751824599075,
+      "qty": 22304.5301,
       "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.06108827089900229,
+      "tp_price": 0.06119833028984098,
       "tf": "15m",
       "opened_at": 1797567447,
       "adds": 2,
       "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.0624,
-        0.06315
+        0.0624
       ],
       "steps": [
         {
@@ -119,12 +118,12 @@
           "ts": 1797567515
         },
         {
-          "px": 0.063,
-          "ts": 1797567992
+          "px": 0.0632,
+          "ts": 1797568242
         }
       ],
       "entry_candle_ts": 1797567300,
-      "last_leg_candle_ts": 1797567992,
+      "last_leg_candle_ts": 1797568200,
       "dry_run": true,
       "order_id": "PAPER-STRNUSDT-1797567447"
     },
@@ -138,20 +137,20 @@
       "leverage": 20,
       "tp_price": 0.20241,
       "tf": "15m",
-      "opened_at": 1797568225,
+      "opened_at": 1797568223,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.2076,
-          "ts": 1797568225
+          "ts": 1797568223
         }
       ],
       "entry_candle_ts": 1797568200,
       "last_leg_candle_ts": 1797568200,
       "dry_run": true,
-      "order_id": "PAPER-MOVRUSDT-1797568225"
+      "order_id": "PAPER-MOVRUSDT-1797568223"
     }
   ],
   "trade_history": [
@@ -6742,6 +6741,16 @@
   ],
   "pending": [
     {
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797481800,
+      "side": "SELL",
+      "upper": 6.299126187291385e-05,
+      "open": 6.28e-05,
+      "reported": true,
+      "filled": true
+    },
+    {
       "symbol": "TTMIUSDT",
       "tf": "15m",
       "candle_ts": 1797482700,
@@ -9697,16 +9706,6 @@
       "filled": true
     },
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797567900,
-      "side": "LONG",
-      "upper": 3670.3710094598046,
-      "open": 3661.27,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MOVRUSDT",
       "tf": "15m",
       "candle_ts": 1797568200,
@@ -10167,9 +10166,18 @@
     "ARGUSDT": 1797606988,
     "ARGUSUSDT": 1797609890
   },
-  "last_trade_report_ts": 1797568570,
+  "last_trade_report_ts": 1797567669,
   "last_known_version": "2.10.0",
   "lessons": [
+    {
+      "ts": 1797458726,
+      "kind": "gap_result",
+      "symbol": "FNUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
     {
       "ts": 1797458731,
       "kind": "gap_result",
@@ -13726,7 +13734,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568317,
+      "ts": 1797568324,
       "kind": "gap_result",
       "symbol": "CLSKUSDT",
       "tf": "15m",
@@ -13735,7 +13743,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568319,
+      "ts": 1797568327,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
@@ -13744,7 +13752,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797568321,
+      "ts": 1797568330,
       "kind": "gap_result",
       "symbol": "STRNUSDT",
       "tf": "15m",
@@ -13753,19 +13761,10 @@
       "note": "filled"
     },
     {
-      "ts": 1797568323,
+      "ts": 1797568332,
       "kind": "gap_result",
       "symbol": "ONDSUSDT",
       "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797568326,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
