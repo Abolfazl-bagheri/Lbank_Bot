@@ -65,23 +65,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 4.252,
-      "qty": 47.0367,
-      "margin": 10.0,
+      "qty": 141.11010000000002,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 4.1457,
       "tf": "15m",
       "opened_at": 1797597050,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        4.26
+      ],
       "steps": [
         {
           "px": 4.252,
           "ts": 1797597050
+        },
+        {
+          "px": 4.252,
+          "ts": 1797597134
         }
       ],
       "entry_candle_ts": 1797597000,
-      "last_leg_candle_ts": 1797597000,
+      "last_leg_candle_ts": 1797597134,
       "dry_run": true,
       "order_id": "PAPER-ONDSUSDT-1797597050"
     }
@@ -6682,16 +6688,6 @@
   ],
   "pending": [
     {
-      "symbol": "FILUSDT",
-      "tf": "15m",
-      "candle_ts": 1797526800,
-      "side": "SELL",
-      "upper": 0.4521348620227728,
-      "open": 0.4581,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "AKEUSDT",
       "tf": "1h",
       "candle_ts": 1797526800,
@@ -9663,7 +9659,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ICNTUSDT",
@@ -9672,6 +9669,16 @@
       "side": "SELL",
       "upper": 0.5385367840955197,
       "open": 0.5381,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "ONDSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797597000,
+      "side": "SELL",
+      "upper": 4.185552580208262,
+      "open": 4.159,
       "reported": false
     }
   ],
@@ -10116,24 +10123,6 @@
   "last_trade_report_ts": 1797596513,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797510744,
-      "kind": "gap_result",
-      "symbol": "MRNAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797510750,
-      "kind": "gap_result",
-      "symbol": "TEMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797510754,
       "kind": "gap_result",
@@ -13711,6 +13700,24 @@
       "ts": 1797596215,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797597130,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797597132,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
