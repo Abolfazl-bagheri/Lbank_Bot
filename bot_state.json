@@ -71,31 +71,6 @@
       "order_id": "PAPER-CRCLUSDT-1797604506"
     },
     {
-      "symbol": "HEMIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002205,
-      "qty": 90702.9478,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.002149875,
-      "tf": "1h",
-      "opened_at": 1797606106,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002205,
-          "ts": 1797606106
-        }
-      ],
-      "entry_candle_ts": 1797606000,
-      "last_leg_candle_ts": 1797606000,
-      "dry_run": true,
-      "order_id": "PAPER-HEMIUSDT-1797606106"
-    },
-    {
       "symbol": "QNTXUSDT",
       "side": "SELL",
       "status": "open",
@@ -222,44 +197,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FRHCUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 180.51067808192684,
-      "qty": 7.755700000000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 175.99791112987867,
-      "tf": "15m",
-      "opened_at": 1796813115,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 181.4,
-          "ts": 1796813115
-        },
-        {
-          "px": 180.27,
-          "ts": 1796814062
-        },
-        {
-          "px": 180.41,
-          "ts": 1796814940
-        }
-      ],
-      "entry_candle_ts": 1796813100,
-      "last_leg_candle_ts": 1796814900,
-      "dry_run": true,
-      "order_id": "PAPER-FRHCUSDT-1796813115",
-      "closed_at": 1796815538,
-      "close_px": 175.91,
-      "pnl_usdt": 35.6818188438375,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "WOOUSDT",
       "side": "SELL",
@@ -6841,6 +6778,36 @@
       "pnl_usdt": -54.54939130024499,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "HEMIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002205,
+      "qty": 90702.9478,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.002149875,
+      "tf": "1h",
+      "opened_at": 1797606106,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.002205,
+          "ts": 1797606106
+        }
+      ],
+      "entry_candle_ts": 1797606000,
+      "last_leg_candle_ts": 1797606000,
+      "dry_run": true,
+      "order_id": "PAPER-HEMIUSDT-1797606106",
+      "closed_at": 1797608161,
+      "close_px": 0.002146,
+      "pnl_usdt": 5.351473922902496,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10260,7 +10227,7 @@
     "AEHRUSDT": 1797648436,
     "XTENUSDT": 1797651103
   },
-  "last_trade_report_ts": 1797607239,
+  "last_trade_report_ts": 1797608143,
   "last_known_version": "2.10.0",
   "lessons": [
     {
