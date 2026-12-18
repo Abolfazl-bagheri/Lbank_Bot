@@ -1,66 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.012246218303744871,
-      "qty": 48994.717000000004,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01194006284615125,
-      "tf": "15m",
-      "opened_at": 1797554713,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.011889,
-          "ts": 1797554713
-        },
-        {
-          "px": 0.012433,
-          "ts": 1797555629
-        }
-      ],
-      "entry_candle_ts": 1797554700,
-      "last_leg_candle_ts": 1797555600,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1797554713"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "ZETAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08618,
-      "qty": 2320.7241,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0840255,
-      "tf": "1h",
-      "opened_at": 1796716873,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08618,
-          "ts": 1796716873
-        }
-      ],
-      "entry_candle_ts": 1796716800,
-      "last_leg_candle_ts": 1796716800,
-      "dry_run": true,
-      "order_id": "PAPER-ZETAUSDT-1796716873",
-      "closed_at": 1796717438,
-      "close_px": 0.08357,
-      "pnl_usdt": 6.057089812021353,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EDENUSDT",
       "side": "SELL",
@@ -6608,6 +6548,40 @@
       "closed_at": 1797541546,
       "close_px": 0.004099,
       "pnl_usdt": -55.231469791553444,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.012246218303744871,
+      "qty": 48994.717000000004,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.01194006284615125,
+      "tf": "15m",
+      "opened_at": 1797554713,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.011889,
+          "ts": 1797554713
+        },
+        {
+          "px": 0.012433,
+          "ts": 1797555629
+        }
+      ],
+      "entry_candle_ts": 1797554700,
+      "last_leg_candle_ts": 1797555600,
+      "dry_run": true,
+      "order_id": "PAPER-BLESSUSDT-1797554713",
+      "closed_at": 1797555982,
+      "close_px": 0.012775,
+      "pnl_usdt": -25.907509557955297,
       "close_reason": "STOP",
       "why": "STOP"
     }
