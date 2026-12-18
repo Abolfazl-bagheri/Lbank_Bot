@@ -35,24 +35,30 @@
       "symbol": "AXISUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0618,
-      "qty": 3236.246,
-      "margin": 10.0,
+      "entry": 0.061599675852239216,
+      "qty": 9740.311,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.060254999999999996,
+      "tp_price": 0.06005968395593324,
       "tf": "4h",
       "opened_at": 1797566468,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0617
+      ],
       "steps": [
         {
           "px": 0.0618,
           "ts": 1797566468
+        },
+        {
+          "px": 0.0615,
+          "ts": 1797566788
         }
       ],
       "entry_candle_ts": 1797566400,
-      "last_leg_candle_ts": 1797566400,
+      "last_leg_candle_ts": 1797566788,
       "dry_run": true,
       "order_id": "PAPER-AXISUSDT-1797566468"
     },
@@ -6671,36 +6677,6 @@
   "pending": [
     {
       "symbol": "NOTUSDT",
-      "tf": "1h",
-      "candle_ts": 1797480000,
-      "side": "SELL",
-      "upper": 0.0004085119322903689,
-      "open": 0.0004436,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "B2USDT",
-      "tf": "4h",
-      "candle_ts": 1797480000,
-      "side": "SELL",
-      "upper": 0.4336863991901802,
-      "open": 0.45,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "AEONUSDT",
-      "tf": "1h",
-      "candle_ts": 1797480000,
-      "side": "SELL",
-      "upper": 0.01608317805217346,
-      "open": 0.01683,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "NOTUSDT",
       "tf": "4h",
       "candle_ts": 1797480000,
       "side": "SELL",
@@ -9661,6 +9637,33 @@
       "upper": 0.08371824643492186,
       "open": 0.0839,
       "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797566700,
+      "side": "LONG",
+      "upper": 3671.9352389063774,
+      "open": 3662.09,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797566700,
+      "side": "LONG",
+      "upper": 3672.100714635269,
+      "open": 3662.09,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797566700,
+      "side": "LONG",
+      "upper": 3672.0268460568245,
+      "open": 3662.09,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10097,7 +10100,7 @@
     "ARGUSDT": 1797606988,
     "ARGUSUSDT": 1797609890
   },
-  "last_trade_report_ts": 1797565858,
+  "last_trade_report_ts": 1797566768,
   "last_known_version": "2.10.0",
   "lessons": [
     {
