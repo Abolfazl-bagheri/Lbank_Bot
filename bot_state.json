@@ -30,42 +30,6 @@
       "order_id": "PAPER-KIIUSDT-1797566570"
     },
     {
-      "symbol": "TAKEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0643150005466086,
-      "qty": 21767.861100000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06270712553294339,
-      "tf": "4h",
-      "opened_at": 1797580872,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.06404,
-        0.0648
-      ],
-      "steps": [
-        {
-          "px": 0.06408,
-          "ts": 1797580872
-        },
-        {
-          "px": 0.06381,
-          "ts": 1797581460
-        },
-        {
-          "px": 0.06463,
-          "ts": 1797582080
-        }
-      ],
-      "entry_candle_ts": 1797580800,
-      "last_leg_candle_ts": 1797582080,
-      "dry_run": true,
-      "order_id": "PAPER-TAKEUSDT-1797580872"
-    },
-    {
       "symbol": "BANUSDT",
       "side": "SELL",
       "status": "open",
@@ -123,36 +87,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.06904,
-      "qty": 2896.8714,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.067314,
-      "tf": "4h",
-      "opened_at": 1796731293,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06904,
-          "ts": 1796731293
-        }
-      ],
-      "entry_candle_ts": 1796731200,
-      "last_leg_candle_ts": 1796731200,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1796731293",
-      "closed_at": 1796732747,
-      "close_px": 0.06714,
-      "pnl_usdt": 5.5040556199304715,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "INXUSDT",
       "side": "SELL",
@@ -6715,6 +6649,47 @@
       "pnl_usdt": -8.012326656394462,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "TAKEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0643150005466086,
+      "qty": 21767.861100000002,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.06270712553294339,
+      "tf": "4h",
+      "opened_at": 1797580872,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.06404,
+        0.0648
+      ],
+      "steps": [
+        {
+          "px": 0.06408,
+          "ts": 1797580872
+        },
+        {
+          "px": 0.06381,
+          "ts": 1797581460
+        },
+        {
+          "px": 0.06463,
+          "ts": 1797582080
+        }
+      ],
+      "entry_candle_ts": 1797580800,
+      "last_leg_candle_ts": 1797582080,
+      "dry_run": true,
+      "order_id": "PAPER-TAKEUSDT-1797580872",
+      "closed_at": 1797583224,
+      "close_px": 0.06148,
+      "pnl_usdt": 61.711898181136426,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9695,7 +9670,8 @@
       "side": "LONG",
       "upper": 3661.6286499628973,
       "open": 3655.54,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9704,7 +9680,8 @@
       "side": "LONG",
       "upper": 3661.6328038073148,
       "open": 3655.54,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10141,27 +10118,9 @@
     "STARUSDT": 1797624147,
     "SKY1USDT": 1797626028
   },
-  "last_trade_report_ts": 1797582105,
+  "last_trade_report_ts": 1797583010,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797474780,
-      "kind": "gap_result",
-      "symbol": "AMDLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797475711,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797475713,
       "kind": "gap_result",
@@ -13743,6 +13702,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797583219,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797583223,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
