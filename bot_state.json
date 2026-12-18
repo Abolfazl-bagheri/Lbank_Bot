@@ -4,16 +4,18 @@
       "symbol": "KIIUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.08655517940652634,
-      "qty": 6931.994200000001,
-      "margin": 30.0,
+      "entry": 0.08703592304925283,
+      "qty": 16085.312300000001,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.08439129992136317,
+      "tp_price": 0.0848600249730215,
       "tf": "4h",
       "opened_at": 1797566570,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.08775
+      ],
       "steps": [
         {
           "px": 0.08605,
@@ -22,10 +24,14 @@
         {
           "px": 0.08681,
           "ts": 1797580964
+        },
+        {
+          "px": 0.0874,
+          "ts": 1797585617
         }
       ],
       "entry_candle_ts": 1797566400,
-      "last_leg_candle_ts": 1797580800,
+      "last_leg_candle_ts": 1797585617,
       "dry_run": true,
       "order_id": "PAPER-KIIUSDT-1797566570"
     },
@@ -6692,16 +6698,6 @@
   ],
   "pending": [
     {
-      "symbol": "AGPUUSDT",
-      "tf": "15m",
-      "candle_ts": 1797521400,
-      "side": "SELL",
-      "upper": 5.41609954889766,
-      "open": 5.545,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "BOTUSDT",
       "tf": "15m",
       "candle_ts": 1797522300,
@@ -9677,6 +9673,15 @@
       "side": "LONG",
       "upper": 42.91386683016362,
       "open": 42.65,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1797585600,
+      "side": "LONG",
+      "upper": 3668.701492020505,
+      "open": 3637.0,
       "reported": false
     }
   ],
