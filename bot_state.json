@@ -6798,16 +6798,6 @@
   ],
   "pending": [
     {
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "candle_ts": 1797579000,
-      "side": "LONG",
-      "upper": 9.750000086814367,
-      "open": 9.75,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1797579900,
@@ -9776,7 +9766,8 @@
       "side": "SELL",
       "upper": 1.3033524362625772,
       "open": 1.338,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FLRUSDT",
@@ -9785,6 +9776,16 @@
       "side": "SELL",
       "upper": 0.004090662193687456,
       "open": 0.004085,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797647400,
+      "side": "SELL",
+      "upper": 1.365020488324941,
+      "open": 1.407,
       "reported": false
     }
   ],
@@ -10225,24 +10226,6 @@
   "last_trade_report_ts": 1797646817,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797561110,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797561112,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797561114,
       "kind": "gap_result",
@@ -13824,6 +13807,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797647518,
+      "kind": "gap_result",
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797647522,
+      "kind": "gap_result",
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
