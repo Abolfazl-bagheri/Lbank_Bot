@@ -6785,16 +6785,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "15m",
-      "candle_ts": 1797585300,
-      "side": "LONG",
-      "upper": 3687.987292827364,
-      "open": 3662.57,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "15m",
       "candle_ts": 1797585300,
@@ -9661,7 +9651,8 @@
       "side": "SELL",
       "upper": 0.062042145320763326,
       "open": 0.0651,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PONSUSDT",
@@ -9670,7 +9661,8 @@
       "side": "SELL",
       "upper": 0.15771848544625358,
       "open": 0.1603,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MAGICUSDT",
@@ -9679,7 +9671,8 @@
       "side": "SELL",
       "upper": 0.07844041973798181,
       "open": 0.08031,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FFUSDT",
@@ -9778,6 +9771,15 @@
       "side": "SELL",
       "upper": 0.06661079204003319,
       "open": 0.06945,
+      "reported": false
+    },
+    {
+      "symbol": "BIRBUSDT",
+      "tf": "4h",
+      "candle_ts": 1797681600,
+      "side": "SELL",
+      "upper": 0.08294878962232455,
+      "open": 0.08378,
       "reported": false
     }
   ],
@@ -10216,38 +10218,12 @@
     "AEHRUSDT": 1797704218,
     "FLYUSDT": 1797710716,
     "IRENONUSDT": 1797715002,
-    "KOPNUSDT": 1797723093
+    "KOPNUSDT": 1797723093,
+    "KNTQUSDT": 1797724921
   },
   "last_trade_report_ts": 1797681411,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797568330,
-      "kind": "gap_result",
-      "symbol": "STRNUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797568332,
-      "kind": "gap_result",
-      "symbol": "ONDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797569226,
-      "kind": "gap_result",
-      "symbol": "MOVRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797569229,
       "kind": "gap_result",
@@ -13817,6 +13793,33 @@
       "kind": "gap_result",
       "symbol": "KNTQUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797681893,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797681897,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797681903,
+      "kind": "gap_result",
+      "symbol": "MAGICUSDT",
+      "tf": "4h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
