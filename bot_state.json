@@ -6764,16 +6764,6 @@
   "pending": [
     {
       "symbol": "EDENUSDT",
-      "tf": "15m",
-      "candle_ts": 1797591600,
-      "side": "SELL",
-      "upper": 0.0677998389715103,
-      "open": 0.0702,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "EDENUSDT",
       "tf": "1h",
       "candle_ts": 1797591600,
       "side": "SELL",
@@ -9649,7 +9639,8 @@
       "side": "SELL",
       "upper": 0.07048074776514339,
       "open": 0.07129,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MUBARAKUSDT",
@@ -9658,7 +9649,8 @@
       "side": "SELL",
       "upper": 0.029181172648010026,
       "open": 0.02952,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EIGENUSDT",
@@ -9737,7 +9729,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LUNRUSDT",
@@ -9758,6 +9751,15 @@
       "open": 10.85,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "USELESSUSDT",
+      "tf": "4h",
+      "candle_ts": 1797710400,
+      "side": "SELL",
+      "upper": 0.10925580972524414,
+      "open": 0.11045,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10196,36 +10198,9 @@
     "ARGUSUSDT": 1797750270,
     "SKY1USDT": 1797751901
   },
-  "last_trade_report_ts": 1797708925,
+  "last_trade_report_ts": 1797710690,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797574622,
-      "kind": "gap_result",
-      "symbol": "ONDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797575516,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797575528,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797575530,
       "kind": "gap_result",
@@ -13795,6 +13770,33 @@
       "kind": "gap_result",
       "symbol": "LUNRUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797710677,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797710681,
+      "kind": "gap_result",
+      "symbol": "MUBARAKUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797710684,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
