@@ -156,84 +156,9 @@
       "last_leg_candle_ts": 1797644700,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797643902"
-    },
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.628322516090667,
-      "qty": 2228.1549999999997,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.6126144531884004,
-      "tf": "15m",
-      "opened_at": 1797650249,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.6428
-      ],
-      "steps": [
-        {
-          "px": 0.6242,
-          "ts": 1797650249
-        },
-        {
-          "px": 0.6414,
-          "ts": 1797650437
-        },
-        {
-          "px": 0.623,
-          "ts": 1797651140
-        }
-      ],
-      "entry_candle_ts": 1797650100,
-      "last_leg_candle_ts": 1797651000,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1797650249"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 47.6752747290169,
-      "qty": 29.365299999999998,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 46.483392860791476,
-      "tf": "5m",
-      "opened_at": 1796811948,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        47.71
-      ],
-      "steps": [
-        {
-          "px": 47.47,
-          "ts": 1796811948
-        },
-        {
-          "px": 47.53,
-          "ts": 1796816065
-        },
-        {
-          "px": 47.8,
-          "ts": 1796819764
-        }
-      ],
-      "entry_candle_ts": 1796811900,
-      "last_leg_candle_ts": 1796819400,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1796811948",
-      "closed_at": 1796826728,
-      "close_px": 49.76,
-      "pnl_usdt": -61.218637878136114,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ALLOUSDT",
       "side": "SELL",
@@ -6794,6 +6719,46 @@
       "closed_at": 1797651310,
       "close_px": 0.003195,
       "pnl_usdt": 5.0045773573390315,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.628322516090667,
+      "qty": 2228.1549999999997,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.6126144531884004,
+      "tf": "15m",
+      "opened_at": 1797650249,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.6428
+      ],
+      "steps": [
+        {
+          "px": 0.6242,
+          "ts": 1797650249
+        },
+        {
+          "px": 0.6414,
+          "ts": 1797650437
+        },
+        {
+          "px": 0.623,
+          "ts": 1797651140
+        }
+      ],
+      "entry_candle_ts": 1797650100,
+      "last_leg_candle_ts": 1797651000,
+      "dry_run": true,
+      "order_id": "PAPER-EVAAUSDT-1797650249",
+      "closed_at": 1797653451,
+      "close_px": 0.6119,
+      "pnl_usdt": 36.59191249421366,
       "close_reason": "TP50",
       "why": "TP50"
     }
