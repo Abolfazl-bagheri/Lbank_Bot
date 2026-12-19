@@ -158,35 +158,6 @@
       "order_id": "PAPER-BTCUSDT-1797643902"
     },
     {
-      "symbol": "INITUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.32410813647545367,
-      "qty": 1851.234,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.3160054330635673,
-      "tf": "1h",
-      "opened_at": 1797659268,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.32521,
-          "ts": 1797659268
-        },
-        {
-          "px": 0.32356,
-          "ts": 1797660052
-        }
-      ],
-      "entry_candle_ts": 1797659100,
-      "last_leg_candle_ts": 1797660000,
-      "dry_run": true,
-      "order_id": "PAPER-INITUSDT-1797659268"
-    },
-    {
       "symbol": "SKYAIUSDT",
       "side": "SELL",
       "status": "open",
@@ -213,36 +184,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SNXXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 16.55,
-      "qty": 12.0846,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 16.13625,
-      "tf": "15m",
-      "opened_at": 1796826741,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 16.55,
-          "ts": 1796826741
-        }
-      ],
-      "entry_candle_ts": 1796826600,
-      "last_leg_candle_ts": 1796826600,
-      "dry_run": true,
-      "order_id": "PAPER-SNXXUSDT-1796826741",
-      "closed_at": 1796826981,
-      "close_px": 16.13,
-      "pnl_usdt": 5.075528700906365,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SHAZUSDT",
       "side": "SELL",
@@ -6819,6 +6760,40 @@
       "pnl_usdt": -23.451645840522847,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "INITUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.32410813647545367,
+      "qty": 1851.234,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.3160054330635673,
+      "tf": "1h",
+      "opened_at": 1797659268,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.32521,
+          "ts": 1797659268
+        },
+        {
+          "px": 0.32356,
+          "ts": 1797660052
+        }
+      ],
+      "entry_candle_ts": 1797659100,
+      "last_leg_candle_ts": 1797660000,
+      "dry_run": true,
+      "order_id": "PAPER-INITUSDT-1797659268",
+      "closed_at": 1797660397,
+      "close_px": 0.31474,
+      "pnl_usdt": 17.342612704503598,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
