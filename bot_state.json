@@ -127,85 +127,9 @@
       "last_leg_candle_ts": 1797644700,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797643902"
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06697365181758909,
-      "qty": 20903.7429,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06529931052214936,
-      "tf": "4h",
-      "opened_at": 1797667259,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.06706,
-        0.06764
-      ],
-      "steps": [
-        {
-          "px": 0.0652,
-          "ts": 1797667259
-        },
-        {
-          "px": 0.06686,
-          "ts": 1797667846
-        },
-        {
-          "px": 0.06749,
-          "ts": 1797668217
-        }
-      ],
-      "entry_candle_ts": 1797667200,
-      "last_leg_candle_ts": 1797668217,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1797667259"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "USARUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 7.054798935733308,
-      "qty": 198.44650000000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.878428962339974,
-      "tf": "1h",
-      "opened_at": 1796827557,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        7.02
-      ],
-      "steps": [
-        {
-          "px": 7.25,
-          "ts": 1796827557
-        },
-        {
-          "px": 7.05,
-          "ts": 1796828605
-        },
-        {
-          "px": 7.01,
-          "ts": 1796829913
-        }
-      ],
-      "entry_candle_ts": 1796827500,
-      "last_leg_candle_ts": 1796829913,
-      "dry_run": true,
-      "order_id": "PAPER-USARUSDT-1796827557",
-      "closed_at": 1796832390,
-      "close_px": 6.85,
-      "pnl_usdt": 40.64162744233169,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "LAUSDT",
       "side": "SELL",
@@ -6766,19 +6690,50 @@
       "pnl_usdt": 39.80609237629736,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06697365181758909,
+      "qty": 20903.7429,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.06529931052214936,
+      "tf": "4h",
+      "opened_at": 1797667259,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.06706,
+        0.06764
+      ],
+      "steps": [
+        {
+          "px": 0.0652,
+          "ts": 1797667259
+        },
+        {
+          "px": 0.06686,
+          "ts": 1797667846
+        },
+        {
+          "px": 0.06749,
+          "ts": 1797668217
+        }
+      ],
+      "entry_candle_ts": 1797667200,
+      "last_leg_candle_ts": 1797668217,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1797667259",
+      "closed_at": 1797671831,
+      "close_px": 0.0644,
+      "pnl_usdt": 53.798955960147474,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797585000,
-      "side": "LONG",
-      "upper": 3666.2808595988954,
-      "open": 3643.0,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -9765,6 +9720,15 @@
       "open": 0.05305,
       "reported": true,
       "filled": false
+    },
+    {
+      "symbol": "KNTQUSDT",
+      "tf": "15m",
+      "candle_ts": 1797671700,
+      "side": "SELL",
+      "upper": 0.21473373661408424,
+      "open": 0.2137,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10201,7 +10165,8 @@
     "ZCATUSDT": 1797697078,
     "ARGUSUSDT": 1797697920,
     "AEHRUSDT": 1797704218,
-    "FLYUSDT": 1797710716
+    "FLYUSDT": 1797710716,
+    "IRENONUSDT": 1797715002
   },
   "last_trade_report_ts": 1797671445,
   "last_known_version": "2.10.0",
