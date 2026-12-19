@@ -161,30 +161,30 @@
       "symbol": "SKYAIUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.06285331069608512,
-      "qty": 9546.0366,
+      "entry": 0.06289998728539664,
+      "qty": 9538.9527,
       "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.061281977928682986,
+      "tp_price": 0.061327487603261725,
       "tf": "1h",
-      "opened_at": 1797654627,
+      "opened_at": 1797654632,
       "adds": 1,
       "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.0628,
-          "ts": 1797654627
+          "px": 0.06294,
+          "ts": 1797654632
         },
         {
           "px": 0.06288,
-          "ts": 1797656442
+          "ts": 1797656440
         }
       ],
       "entry_candle_ts": 1797654600,
       "last_leg_candle_ts": 1797656400,
       "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1797654627"
+      "order_id": "PAPER-SKYAIUSDT-1797654632"
     }
   ],
   "trade_history": [
@@ -9720,7 +9720,8 @@
       "side": "SELL",
       "upper": 0.6091523327095046,
       "open": 0.6171,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EVAAUSDT",
@@ -9772,18 +9773,18 @@
       "tf": "15m",
       "candle_ts": 1797654600,
       "side": "SELL",
-      "upper": 0.06121854456929675,
+      "upper": 0.061193535006785815,
       "open": 0.06216,
       "reported": true,
       "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797655500,
+      "tf": "1h",
+      "candle_ts": 1797656400,
       "side": "SELL",
-      "upper": 0.06279366458905483,
-      "open": 0.0633,
+      "upper": 0.06093167998637605,
+      "open": 0.06267,
       "reported": false
     }
   ],
@@ -10224,20 +10225,11 @@
     "1000000BABYDOGEUSDT": 1797696267,
     "AI1USDT": 1797697065,
     "ZCATUSDT": 1797697078,
-    "ARGUSUSDT": 1797697920
+    "ARGUSUSDT": 1797697916
   },
-  "last_trade_report_ts": 1797656156,
+  "last_trade_report_ts": 1797655902,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797563811,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797563813,
       "kind": "gap_result",
@@ -13821,10 +13813,19 @@
       "note": "filled"
     },
     {
-      "ts": 1797655620,
+      "ts": 1797655592,
       "kind": "gap_result",
       "symbol": "SKYAIUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797656589,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
