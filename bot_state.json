@@ -6798,26 +6798,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797578400,
-      "side": "LONG",
-      "upper": 3665.9370486127336,
-      "open": 3657.57,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797579000,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "INFQUSDT",
       "tf": "15m",
       "candle_ts": 1797579000,
@@ -9777,7 +9757,8 @@
       "side": "SELL",
       "upper": 6.58469461849207,
       "open": 6.601,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PONSUSDT",
@@ -9786,6 +9767,24 @@
       "side": "SELL",
       "upper": 0.15382258626715223,
       "open": 0.1559,
+      "reported": false
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797646500,
+      "side": "SELL",
+      "upper": 1.3033524362625772,
+      "open": 1.338,
+      "reported": false
+    },
+    {
+      "symbol": "FLRUSDT",
+      "tf": "15m",
+      "candle_ts": 1797646500,
+      "side": "SELL",
+      "upper": 0.004090662193687456,
+      "open": 0.004085,
       "reported": false
     }
   ],
@@ -10226,15 +10225,6 @@
   "last_trade_report_ts": 1797645816,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797561108,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797561110,
       "kind": "gap_result",
@@ -13819,6 +13809,15 @@
     },
     {
       "ts": 1797645810,
+      "kind": "gap_result",
+      "symbol": "RDWUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797646607,
       "kind": "gap_result",
       "symbol": "RDWUSDT",
       "tf": "15m",
