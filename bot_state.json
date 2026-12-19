@@ -6825,26 +6825,6 @@
   ],
   "pending": [
     {
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "candle_ts": 1797579900,
-      "side": "LONG",
-      "upper": 9.780935220675165,
-      "open": 9.69,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797579900,
-      "side": "LONG",
-      "upper": 3668.430784823272,
-      "open": 3656.03,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1797580800,
@@ -9804,7 +9784,8 @@
       "side": "SELL",
       "upper": 0.0032276740781502747,
       "open": 0.003252,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INXUSDT",
@@ -9813,6 +9794,24 @@
       "side": "SELL",
       "upper": 0.003172179009652598,
       "open": 0.003252,
+      "reported": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797650100,
+      "side": "SELL",
+      "upper": 0.6050551106014113,
+      "open": 0.61,
+      "reported": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797650100,
+      "side": "SELL",
+      "upper": 0.05440167221412307,
+      "open": 0.05509,
       "reported": false
     }
   ],
@@ -10252,18 +10251,9 @@
     "BBXUSDT": 1797691739,
     "BIO1USDT": 1797692613
   },
-  "last_trade_report_ts": 1797649000,
+  "last_trade_report_ts": 1797650217,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797561622,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797562009,
       "kind": "gap_result",
@@ -13854,6 +13844,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797650211,
+      "kind": "gap_result",
+      "symbol": "INXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
