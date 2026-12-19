@@ -156,6 +156,31 @@
       "last_leg_candle_ts": 1797644700,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797643902"
+    },
+    {
+      "symbol": "INITUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.32521,
+      "qty": 614.9872,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.31707975,
+      "tf": "15m",
+      "opened_at": 1797659268,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.32521,
+          "ts": 1797659268
+        }
+      ],
+      "entry_candle_ts": 1797659100,
+      "last_leg_candle_ts": 1797659100,
+      "dry_run": true,
+      "order_id": "PAPER-INITUSDT-1797659268"
     }
   ],
   "trade_history": [
@@ -9749,7 +9774,8 @@
       "side": "SELL",
       "upper": 0.3075881536991108,
       "open": 0.31007,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INITUSDT",
@@ -9758,7 +9784,8 @@
       "side": "SELL",
       "upper": 0.30772568767343444,
       "open": 0.31007,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10202,24 +10229,6 @@
   "last_trade_report_ts": 1797658864,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797564725,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797564727,
-      "kind": "gap_result",
-      "symbol": "ONDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797564729,
       "kind": "gap_result",
@@ -13801,6 +13810,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797659221,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797659224,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
