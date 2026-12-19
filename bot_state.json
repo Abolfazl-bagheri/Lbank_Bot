@@ -6800,16 +6800,6 @@
   ],
   "pending": [
     {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797580800,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "TAKEUSDT",
       "tf": "4h",
       "candle_ts": 1797580800,
@@ -9778,7 +9768,8 @@
       "side": "SELL",
       "upper": 0.6247390847221621,
       "open": 0.632,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EVAAUSDT",
@@ -9787,6 +9778,16 @@
       "side": "SELL",
       "upper": 0.6199258623449795,
       "open": 0.632,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797651900,
+      "side": "SELL",
+      "upper": 0.056787623416008404,
+      "open": 0.05823,
       "reported": false
     }
   ],
@@ -10225,27 +10226,9 @@
     "BIO1USDT": 1797692613,
     "XTENUSDT": 1797694393
   },
-  "last_trade_report_ts": 1797651124,
+  "last_trade_report_ts": 1797652047,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797562015,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797562018,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797562020,
       "kind": "gap_result",
@@ -13827,6 +13810,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797652039,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797652042,
+      "kind": "gap_result",
+      "symbol": "EVAAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
