@@ -6819,26 +6819,6 @@
   ],
   "pending": [
     {
-      "symbol": "FLOKIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797579900,
-      "side": "SELL",
-      "upper": 1.6069553685369683e-05,
-      "open": 1.626e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797579900,
-      "side": "SELL",
-      "upper": 0.4690070242597858,
-      "open": 0.4734,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "INFQUSDT",
       "tf": "15m",
       "candle_ts": 1797579900,
@@ -9749,7 +9729,8 @@
       "side": "SELL",
       "upper": 0.07047468988255395,
       "open": 0.0709,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RDWUSDT",
@@ -9768,7 +9749,8 @@
       "side": "SELL",
       "upper": 0.15382258626715223,
       "open": 0.1559,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "RIVERUSDT",
@@ -9807,6 +9789,24 @@
       "side": "SELL",
       "upper": 1.3749703704990817,
       "open": 1.408,
+      "reported": false
+    },
+    {
+      "symbol": "INXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797649200,
+      "side": "SELL",
+      "upper": 0.0032276740781502747,
+      "open": 0.003252,
+      "reported": false
+    },
+    {
+      "symbol": "INXUSDT",
+      "tf": "1h",
+      "candle_ts": 1797649200,
+      "side": "SELL",
+      "upper": 0.003172179009652598,
+      "open": 0.003252,
       "reported": false
     }
   ],
@@ -10243,29 +10243,12 @@
     "B3USDT": 1797687123,
     "STONKBROKERUSDT": 1797691599,
     "RGTIUSDT": 1797691712,
-    "BBXUSDT": 1797691739
+    "BBXUSDT": 1797691739,
+    "BIO1USDT": 1797692613
   },
   "last_trade_report_ts": 1797649000,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797561116,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797561620,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797561622,
       "kind": "gap_result",
@@ -13847,6 +13830,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797649427,
+      "kind": "gap_result",
+      "symbol": "AXISUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797649431,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
