@@ -156,68 +156,9 @@
       "last_leg_candle_ts": 1797644700,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797643902"
-    },
-    {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 1.4032,
-      "qty": 142.5314,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 1.36812,
-      "tf": "15m",
-      "opened_at": 1797647442,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.4032,
-          "ts": 1797647442
-        }
-      ],
-      "entry_candle_ts": 1797647400,
-      "last_leg_candle_ts": 1797647400,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1797647442"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.042511113563104906,
-      "qty": 14113.956300000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.041448335724027285,
-      "tf": "1h",
-      "opened_at": 1796820322,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04208,
-          "ts": 1796820322
-        },
-        {
-          "px": 0.04273,
-          "ts": 1796821274
-        }
-      ],
-      "entry_candle_ts": 1796820300,
-      "last_leg_candle_ts": 1796821200,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1796820322",
-      "closed_at": 1796822254,
-      "close_px": 0.04062,
-      "pnl_usdt": 26.691094228303445,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "PONSUSDT",
       "side": "SELL",
@@ -6794,6 +6735,36 @@
       "pnl_usdt": -8.016720161230138,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 1.4032,
+      "qty": 142.5314,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 1.36812,
+      "tf": "15m",
+      "opened_at": 1797647442,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 1.4032,
+          "ts": 1797647442
+        }
+      ],
+      "entry_candle_ts": 1797647400,
+      "last_leg_candle_ts": 1797647400,
+      "dry_run": true,
+      "order_id": "PAPER-RIVERUSDT-1797647442",
+      "closed_at": 1797647727,
+      "close_px": 1.3643,
+      "pnl_usdt": 5.544469783352328,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10223,7 +10194,7 @@
     "MEMECOINUSDT": 1797682640,
     "B3USDT": 1797687123
   },
-  "last_trade_report_ts": 1797646817,
+  "last_trade_report_ts": 1797647728,
   "last_known_version": "2.10.0",
   "lessons": [
     {
