@@ -141,11 +141,11 @@
       "symbol": "ANUUUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 41.165365515632615,
-      "qty": 14.5753,
+      "entry": 41.226221467932774,
+      "qty": 14.5538,
       "margin": 30.0,
       "leverage": 20,
-      "tp_price": 40.1362313777418,
+      "tp_price": 40.195565931234455,
       "tf": "4h",
       "opened_at": 1797631270,
       "adds": 1,
@@ -157,8 +157,8 @@
           "ts": 1797631270
         },
         {
-          "px": 40.86,
-          "ts": 1797638510
+          "px": 40.95,
+          "ts": 1797638466
         }
       ],
       "entry_candle_ts": 1797631200,
@@ -170,24 +170,28 @@
       "symbol": "RDWUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 6.61,
-      "qty": 30.2572,
-      "margin": 10.0,
+      "entry": 6.633292214281925,
+      "qty": 90.4528,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 6.44475,
-      "tf": "1h",
+      "tp_price": 6.4674599089248765,
+      "tf": "4h",
       "opened_at": 1797631334,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 6.61,
           "ts": 1797631334
+        },
+        {
+          "px": 6.645,
+          "ts": 1797638570
         }
       ],
       "entry_candle_ts": 1797631200,
-      "last_leg_candle_ts": 1797631200,
+      "last_leg_candle_ts": 1797638400,
       "dry_run": true,
       "order_id": "PAPER-RDWUSDT-1797631334"
     }
@@ -6807,26 +6811,6 @@
   ],
   "pending": [
     {
-      "symbol": "ONDSUSDT",
-      "tf": "15m",
-      "candle_ts": 1797573600,
-      "side": "LONG",
-      "upper": 4.217241724847831,
-      "open": 4.179,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "STARUSDT",
-      "tf": "1h",
-      "candle_ts": 1797573600,
-      "side": "SELL",
-      "upper": 0.035391360582035486,
-      "open": 0.03603,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1797574500,
@@ -9754,21 +9738,21 @@
       "reported": false
     },
     {
-      "symbol": "AXISUSDT",
-      "tf": "1h",
-      "candle_ts": 1797638400,
-      "side": "SELL",
-      "upper": 0.0668671802902435,
-      "open": 0.066,
-      "reported": false
-    },
-    {
-      "symbol": "SMRUSDT",
+      "symbol": "ANUUUSDT",
       "tf": "4h",
       "candle_ts": 1797638400,
       "side": "SELL",
-      "upper": 3.011133865094072,
-      "open": 3.08,
+      "upper": 39.6185551609228,
+      "open": 40.68,
+      "reported": false
+    },
+    {
+      "symbol": "VIRTUALUSDT",
+      "tf": "4h",
+      "candle_ts": 1797638400,
+      "side": "SELL",
+      "upper": 0.3093848261894338,
+      "open": 0.3151,
       "reported": false
     },
     {
@@ -9781,12 +9765,30 @@
       "reported": false
     },
     {
-      "symbol": "VIRTUALUSDT",
+      "symbol": "SMRUSDT",
       "tf": "4h",
       "candle_ts": 1797638400,
       "side": "SELL",
-      "upper": 0.3093560578437572,
-      "open": 0.3151,
+      "upper": 3.011133865094072,
+      "open": 3.08,
+      "reported": false
+    },
+    {
+      "symbol": "RDWUSDT",
+      "tf": "15m",
+      "candle_ts": 1797638400,
+      "side": "SELL",
+      "upper": 6.564429142475252,
+      "open": 6.462,
+      "reported": false
+    },
+    {
+      "symbol": "ANTUSDT",
+      "tf": "4h",
+      "candle_ts": 1797638400,
+      "side": "SELL",
+      "upper": 150.93706202222407,
+      "open": 153.12,
       "reported": false
     }
   ],
@@ -10224,9 +10226,10 @@
     "DRVUSDT": 1797666474,
     "KNTQUSDT": 1797667361,
     "IRENONUSDT": 1797671052,
-    "KOPNUSDT": 1797679094
+    "KOPNUSDT": 1797679094,
+    "STARUSDT": 1797681719
   },
-  "last_trade_report_ts": 1797637634,
+  "last_trade_report_ts": 1797637661,
   "last_known_version": "2.10.0",
   "lessons": [
     {
@@ -13803,7 +13806,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797636701,
+      "ts": 1797636711,
       "kind": "gap_result",
       "symbol": "MONTRAUSDT",
       "tf": "15m",
@@ -13812,7 +13815,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797636709,
+      "ts": 1797636715,
       "kind": "gap_result",
       "symbol": "RDWUSDT",
       "tf": "15m",
@@ -13821,7 +13824,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797636712,
+      "ts": 1797636719,
       "kind": "gap_result",
       "symbol": "RDWUSDT",
       "tf": "15m",
