@@ -6767,16 +6767,6 @@
       "tf": "15m",
       "candle_ts": 1797592500,
       "side": "SELL",
-      "upper": 0.02585240786083335,
-      "open": 0.02618,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "KAVAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797592500,
-      "side": "SELL",
       "upper": 0.025837576843090418,
       "open": 0.02618,
       "reported": true,
@@ -9748,7 +9738,8 @@
       "side": "SELL",
       "upper": 0.08503505819465942,
       "open": 0.0853,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CLAUDIAUSDT",
@@ -9757,6 +9748,16 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BARDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797713100,
+      "side": "SELL",
+      "upper": 0.08698893101487253,
+      "open": 0.0881,
       "reported": false
     }
   ],
@@ -10198,24 +10199,6 @@
   "last_trade_report_ts": 1797712511,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797576427,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797576430,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797576433,
       "kind": "gap_result",
@@ -13797,6 +13780,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797713262,
+      "kind": "gap_result",
+      "symbol": "BARDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797713269,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
