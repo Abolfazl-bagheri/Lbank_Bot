@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1797639324,
+  "updated_at": 1797639352,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "CRMLUSDT",
-      "tf": "15m",
-      "gap": 1.52,
-      "ts": 1797630244
-    },
-    {
-      "kind": "SELL",
-      "symbol": "RDWUSDT",
-      "tf": "15m",
-      "gap": 1.4,
-      "ts": 1797630344
-    },
     {
       "kind": "SELL",
       "symbol": "CRMLUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 1.66,
       "ts": 1797639324
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1797639328
+    },
+    {
+      "kind": "SELL",
+      "symbol": "RDWUSDT",
+      "tf": "15m",
+      "gap": 1.37,
+      "ts": 1797639352
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "AXISUSDT",
+      "side": "SELL",
+      "entry": 0.0701,
+      "tp": 0.06834749999999999,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0701,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1797638815,
   "realized": 0,
   "closed_n": 0,
-  "open_upnl": 0,
-  "equity": 1000.0,
+  "open_upnl": -0.24,
+  "equity": 999.76,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
