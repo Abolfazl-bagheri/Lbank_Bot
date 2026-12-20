@@ -6847,16 +6847,6 @@
   ],
   "pending": [
     {
-      "symbol": "CLSKUSDT",
-      "tf": "1h",
-      "candle_ts": 1797627600,
-      "side": "SELL",
-      "upper": 5.446697461898711,
-      "open": 5.551,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CRMLUSDT",
       "tf": "1h",
       "candle_ts": 1797627600,
@@ -9829,12 +9819,22 @@
       "side": "SELL",
       "upper": 6.282,
       "open": 6.282,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SSPCUSDT",
       "tf": "1h",
       "candle_ts": 1797804000,
+      "side": "SELL",
+      "upper": 6.282,
+      "open": 6.282,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797804900,
       "side": "SELL",
       "upper": 6.282,
       "open": 6.282,
@@ -10279,15 +10279,6 @@
   "last_trade_report_ts": 1797804202,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797607958,
-      "kind": "gap_result",
-      "symbol": "AKAMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797608905,
       "kind": "gap_result",
@@ -13874,6 +13865,15 @@
       "ts": 1797804197,
       "kind": "gap_result",
       "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797805012,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
