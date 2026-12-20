@@ -6861,16 +6861,6 @@
   ],
   "pending": [
     {
-      "symbol": "QNTXUSDT",
-      "tf": "4h",
-      "candle_ts": 1797624000,
-      "side": "SELL",
-      "upper": 65.09330414420955,
-      "open": 66.22,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "LUNRUSDT",
       "tf": "1h",
       "candle_ts": 1797624000,
@@ -9821,7 +9811,8 @@
       "side": "SELL",
       "upper": 0.16706240580750129,
       "open": 0.1688,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PURRUSDT",
@@ -9830,7 +9821,8 @@
       "side": "SELL",
       "upper": 8.195000035463385,
       "open": 8.195,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9839,7 +9831,8 @@
       "side": "SELL",
       "upper": 47109.90524501601,
       "open": 47250.9,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PONSUSDT",
@@ -9848,6 +9841,16 @@
       "side": "SELL",
       "upper": 0.16772732861236414,
       "open": 0.1688,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "tf": "15m",
+      "candle_ts": 1797774300,
+      "side": "SELL",
+      "upper": 0.32857930317899753,
+      "open": 0.3383,
       "reported": false
     }
   ],
@@ -10293,42 +10296,6 @@
   "last_trade_report_ts": 1797774077,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797604327,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797604828,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797605255,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797605257,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797605259,
       "kind": "gap_result",
@@ -13892,6 +13859,42 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797774454,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797774465,
+      "kind": "gap_result",
+      "symbol": "PURRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797774468,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797774480,
+      "kind": "gap_result",
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
