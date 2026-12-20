@@ -102,16 +102,18 @@
       "symbol": "PONSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.1685011629444713,
-      "qty": 3560.8063,
-      "margin": 30.0,
+      "entry": 0.16986361427982244,
+      "qty": 8241.9064,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.1642886338708595,
+      "tp_price": 0.16561702392282687,
       "tf": "15m",
       "opened_at": 1797772654,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.1715
+      ],
       "steps": [
         {
           "px": 0.1639,
@@ -120,10 +122,14 @@
         {
           "px": 0.1709,
           "ts": 1797773582
+        },
+        {
+          "px": 0.1709,
+          "ts": 1797773702
         }
       ],
       "entry_candle_ts": 1797772500,
-      "last_leg_candle_ts": 1797773400,
+      "last_leg_candle_ts": 1797773702,
       "dry_run": true,
       "order_id": "PAPER-PONSUSDT-1797772654"
     },
@@ -6830,16 +6836,6 @@
   ],
   "pending": [
     {
-      "symbol": "LUNRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797624000,
-      "side": "SELL",
-      "upper": 10.288557219852299,
-      "open": 10.43,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "QNTXUSDT",
       "tf": "4h",
       "candle_ts": 1797624000,
@@ -9818,6 +9814,15 @@
       "side": "SELL",
       "upper": 47109.90524501601,
       "open": 47250.9,
+      "reported": false
+    },
+    {
+      "symbol": "PONSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797773400,
+      "side": "SELL",
+      "upper": 0.16772732861236414,
+      "open": 0.1688,
       "reported": false
     }
   ],
