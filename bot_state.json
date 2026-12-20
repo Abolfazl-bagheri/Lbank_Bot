@@ -6792,16 +6792,6 @@
   ],
   "pending": [
     {
-      "symbol": "PLTRUSDT",
-      "tf": "1h",
-      "candle_ts": 1797606000,
-      "side": "SELL",
-      "upper": 201.97521384560682,
-      "open": 205.01,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "PANWUSDT",
       "tf": "1h",
       "candle_ts": 1797606000,
@@ -9597,7 +9587,8 @@
       "side": "SELL",
       "upper": 0.011471467647634445,
       "open": 0.01227,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "JCTUSDT",
@@ -9606,7 +9597,8 @@
       "side": "SELL",
       "upper": 0.000886481867691913,
       "open": 0.000896,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BARDUSDT",
@@ -9713,7 +9705,8 @@
       "side": "SELL",
       "upper": 0.04086335061997708,
       "open": 0.0414,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "VISTUSDT",
@@ -9722,7 +9715,8 @@
       "side": "SELL",
       "upper": 49.69,
       "open": 49.69,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYSUSDT",
@@ -9731,7 +9725,8 @@
       "side": "SELL",
       "upper": 0.04095706375788645,
       "open": 0.0415,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "APRUSDT",
@@ -9740,7 +9735,8 @@
       "side": "SELL",
       "upper": 0.02226029004395679,
       "open": 0.02227,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RESOLVUSDT",
@@ -9776,6 +9772,15 @@
       "side": "SELL",
       "upper": 0.005872452794622128,
       "open": 0.00593,
+      "reported": false
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797742800,
+      "side": "SELL",
+      "upper": 49.69,
+      "open": 49.69,
       "reported": false
     }
   ],
@@ -10216,60 +10221,6 @@
   "last_trade_report_ts": 1797742567,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797584622,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797584624,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797585020,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797585023,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797585026,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797585035,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797585037,
       "kind": "gap_result",
@@ -13811,6 +13762,60 @@
       "ts": 1797742050,
       "kind": "gap_result",
       "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797743061,
+      "kind": "gap_result",
+      "symbol": "RESOLVUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797743065,
+      "kind": "gap_result",
+      "symbol": "JCTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797743075,
+      "kind": "gap_result",
+      "symbol": "CYSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797743078,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797743083,
+      "kind": "gap_result",
+      "symbol": "CYSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797743094,
+      "kind": "gap_result",
+      "symbol": "APRUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
