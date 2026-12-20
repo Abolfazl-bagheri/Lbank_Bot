@@ -6788,16 +6788,6 @@
   ],
   "pending": [
     {
-      "symbol": "FLUIDUSDT",
-      "tf": "1h",
-      "candle_ts": 1797609600,
-      "side": "SELL",
-      "upper": 1.1500122561400374,
-      "open": 1.139,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "FTNTUSDT",
       "tf": "4h",
       "candle_ts": 1797609600,
@@ -9672,7 +9662,8 @@
       "side": "SELL",
       "upper": 0.05530777147481655,
       "open": 0.0583,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FORMUSDT",
@@ -9701,7 +9692,8 @@
       "side": "SELL",
       "upper": 0.015401293758758925,
       "open": 0.0154,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
@@ -9778,6 +9770,15 @@
       "side": "SELL",
       "upper": 0.009148690977335078,
       "open": 0.009467,
+      "reported": false
+    },
+    {
+      "symbol": "KWEBUSDT",
+      "tf": "15m",
+      "candle_ts": 1797764400,
+      "side": "SELL",
+      "upper": 21.78,
+      "open": 21.78,
       "reported": false
     }
   ],
@@ -10222,24 +10223,6 @@
   "last_trade_report_ts": 1797764191,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797595592,
-      "kind": "gap_result",
-      "symbol": "KIIUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797595595,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797595597,
       "kind": "gap_result",
@@ -13818,6 +13801,24 @@
       "kind": "gap_result",
       "symbol": "SKYAIUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797764652,
+      "kind": "gap_result",
+      "symbol": "CYSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797764655,
+      "kind": "gap_result",
+      "symbol": "AEONUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
