@@ -9835,7 +9835,8 @@
       "side": "SELL",
       "upper": 6.282,
       "open": 6.282,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10249,7 +10250,6 @@
     "ONSEMIUSDT": 1797787136,
     "XTENUSDT": 1797790625,
     "OFCUSDT": 1797791515,
-    "EDGEXUSDT": 1797794163,
     "AI1USDT": 1797794181,
     "KNTQUSDT": 1797794201,
     "ARGUSUSDT": 1797794221,
@@ -10274,20 +10274,12 @@
     "PORUSDT": 1797824849,
     "DODOUSDT": 1797825860,
     "NIULAIUSDT": 1797825882,
-    "1000LUNCUSDT": 1797826625
+    "1000LUNCUSDT": 1797826625,
+    "EDGEXUSDT": 1797837498
   },
   "last_trade_report_ts": 1797793811,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797607065,
-      "kind": "gap_result",
-      "symbol": "ONDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797607068,
       "kind": "gap_result",
@@ -13872,6 +13864,15 @@
     },
     {
       "ts": 1797784335,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797794198,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
       "tf": "15m",
