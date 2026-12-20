@@ -61,74 +61,9 @@
       "last_leg_candle_ts": 1797764400,
       "dry_run": true,
       "order_id": "PAPER-KWEBUSDT-1797751877"
-    },
-    {
-      "symbol": "GRIFFAINUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.009463,
-      "qty": 21134.9466,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.009226424999999998,
-      "tf": "1h",
-      "opened_at": 1797764485,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.009463,
-          "ts": 1797764485
-        }
-      ],
-      "entry_candle_ts": 1797764400,
-      "last_leg_candle_ts": 1797764400,
-      "dry_run": true,
-      "order_id": "PAPER-GRIFFAINUSDT-1797764485"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MINIMAXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 27.75385917681996,
-      "qty": 50.4434,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 27.06001269739946,
-      "tf": "1h",
-      "opened_at": 1796959817,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        27.99
-      ],
-      "steps": [
-        {
-          "px": 27.88,
-          "ts": 1796959817
-        },
-        {
-          "px": 27.88,
-          "ts": 1796959991
-        },
-        {
-          "px": 27.66,
-          "ts": 1796961684
-        }
-      ],
-      "entry_candle_ts": 1796959800,
-      "last_leg_candle_ts": 1796961600,
-      "dry_run": true,
-      "order_id": "PAPER-MINIMAXUSDT-1796959817",
-      "closed_at": 1796967160,
-      "close_px": 26.94,
-      "pnl_usdt": 41.0538527376969,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EVAAUSDT",
       "side": "SELL",
@@ -6759,19 +6694,39 @@
       "pnl_usdt": 8.88108379327649,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "GRIFFAINUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.009463,
+      "qty": 21134.9466,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.009226424999999998,
+      "tf": "1h",
+      "opened_at": 1797764485,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.009463,
+          "ts": 1797764485
+        }
+      ],
+      "entry_candle_ts": 1797764400,
+      "last_leg_candle_ts": 1797764400,
+      "dry_run": true,
+      "order_id": "PAPER-GRIFFAINUSDT-1797764485",
+      "closed_at": 1797766339,
+      "close_px": 0.008942,
+      "pnl_usdt": 11.011307196449307,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "PANWUSDT",
-      "tf": "4h",
-      "candle_ts": 1797609600,
-      "side": "SELL",
-      "upper": 495.6625912483186,
-      "open": 501.77,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "IONQUSDT",
       "tf": "4h",
@@ -9755,6 +9710,16 @@
       "side": "SELL",
       "upper": 391.6666745856395,
       "open": 391.2,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "USELESSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797766200,
+      "side": "SELL",
+      "upper": 0.12153762002247476,
+      "open": 0.12261,
       "reported": false
     }
   ],
@@ -10196,18 +10161,9 @@
     "POETUSDT": 1797800644,
     "OGFANUSDT": 1797800640
   },
-  "last_trade_report_ts": 1797765092,
+  "last_trade_report_ts": 1797766001,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797597130,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797597132,
       "kind": "gap_result",
@@ -13794,6 +13750,15 @@
       "ts": 1797765441,
       "kind": "gap_result",
       "symbol": "KWEBUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797766338,
+      "kind": "gap_result",
+      "symbol": "FNUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
