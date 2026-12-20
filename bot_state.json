@@ -6764,16 +6764,6 @@
   ],
   "pending": [
     {
-      "symbol": "IONQUSDT",
-      "tf": "15m",
-      "candle_ts": 1797606900,
-      "side": "SELL",
-      "upper": 35.424832424377215,
-      "open": 36.09,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ARXUSDT",
       "tf": "15m",
       "candle_ts": 1797606900,
@@ -9727,7 +9717,8 @@
       "side": "SELL",
       "upper": 0.08655268726488456,
       "open": 0.087,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYSUSDT",
@@ -9745,7 +9736,8 @@
       "side": "LONG",
       "upper": 6.470000059258e-05,
       "open": 6.47e-05,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9753,6 +9745,15 @@
       "candle_ts": 1797746400,
       "side": "LONG",
       "upper": 6.604560329563796e-05,
+      "open": 6.47e-05,
+      "reported": false
+    },
+    {
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797747300,
+      "side": "LONG",
+      "upper": 6.470000035521902e-05,
       "open": 6.47e-05,
       "reported": false
     }
@@ -10166,7 +10167,6 @@
     "B3USDT": 1797731202,
     "RGTIUSDT": 1797735827,
     "FWDIUSDT": 1797737625,
-    "XTENUSDT": 1797738378,
     "MONTRAUSDT": 1797739324,
     "ANSEMUSDT": 1797739567,
     "EDGEXUSDT": 1797750259,
@@ -10190,29 +10190,12 @@
     "FIGUSDT": 1797784323,
     "CAPETHUSDT": 1797785222,
     "XZNUSDT": 1797787012,
-    "ONSEMIUSDT": 1797787136
+    "ONSEMIUSDT": 1797787136,
+    "XTENUSDT": 1797790625
   },
   "last_trade_report_ts": 1797746652,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797585922,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797585924,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797585927,
       "kind": "gap_result",
@@ -13788,6 +13771,24 @@
     },
     {
       "ts": 1797746647,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797747445,
+      "kind": "gap_result",
+      "symbol": "EIGENUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797747448,
       "kind": "gap_result",
       "symbol": "TOSHIUSDT",
       "tf": "15m",
