@@ -105,42 +105,6 @@
       "order_id": "PAPER-BTCUSDT-1797773509"
     },
     {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.13138349277837022,
-      "qty": 10655.8287,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.12809890545891095,
-      "tf": "1h",
-      "opened_at": 1797778878,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.13104,
-        0.13275
-      ],
-      "steps": [
-        {
-          "px": 0.12877,
-          "ts": 1797778878
-        },
-        {
-          "px": 0.13082,
-          "ts": 1797780871
-        },
-        {
-          "px": 0.13234,
-          "ts": 1797780973
-        }
-      ],
-      "entry_candle_ts": 1797778800,
-      "last_leg_candle_ts": 1797780973,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797778878"
-    },
-    {
       "symbol": "SSPCUSDT",
       "side": "SELL",
       "status": "open",
@@ -175,36 +139,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006327,
-      "qty": 31610.5579,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.006168825,
-      "tf": "15m",
-      "opened_at": 1796967075,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006327,
-          "ts": 1796967075
-        }
-      ],
-      "entry_candle_ts": 1796967000,
-      "last_leg_candle_ts": 1796967000,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1796967075",
-      "closed_at": 1796970910,
-      "close_px": 0.006141,
-      "pnl_usdt": 5.879563774300629,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BABYUSDT",
       "side": "SELL",
@@ -6862,39 +6796,50 @@
       "pnl_usdt": 38.402871575408675,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "POWERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.13138349277837022,
+      "qty": 10655.8287,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.12809890545891095,
+      "tf": "1h",
+      "opened_at": 1797778878,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.13104,
+        0.13275
+      ],
+      "steps": [
+        {
+          "px": 0.12877,
+          "ts": 1797778878
+        },
+        {
+          "px": 0.13082,
+          "ts": 1797780871
+        },
+        {
+          "px": 0.13234,
+          "ts": 1797780973
+        }
+      ],
+      "entry_candle_ts": 1797778800,
+      "last_leg_candle_ts": 1797780973,
+      "dry_run": true,
+      "order_id": "PAPER-POWERUSDT-1797778878",
+      "closed_at": 1797783441,
+      "close_px": 0.12578,
+      "pnl_usdt": 59.70985946424629,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "TWSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797624900,
-      "side": "SELL",
-      "upper": 129.13435659757698,
-      "open": 128.46,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRMLUSDT",
-      "tf": "15m",
-      "candle_ts": 1797625800,
-      "side": "SELL",
-      "upper": 2.4785037556894536,
-      "open": 2.466,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "TWSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797625800,
-      "side": "SELL",
-      "upper": 129.0956788029482,
-      "open": 128.46,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CLSKUSDT",
       "tf": "15m",
@@ -9860,6 +9805,34 @@
       "side": "SELL",
       "upper": 6.282,
       "open": 6.282,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "LUNAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797783300,
+      "side": "SELL",
+      "upper": 0.031053229206905765,
+      "open": 0.03203,
+      "reported": false
+    },
+    {
+      "symbol": "USTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797783300,
+      "side": "SELL",
+      "upper": 0.0032669306394668657,
+      "open": 0.003285,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797783300,
+      "side": "SELL",
+      "upper": 6.282000003939697,
+      "open": 6.282,
       "reported": false
     }
   ],
@@ -10300,20 +10273,12 @@
     "ARROWUSDT": 1797823930,
     "PORUSDT": 1797824849,
     "DODOUSDT": 1797825860,
-    "NIULAIUSDT": 1797825882
+    "NIULAIUSDT": 1797825882,
+    "1000LUNCUSDT": 1797826625
   },
   "last_trade_report_ts": 1797782763,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797606329,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797606331,
       "kind": "gap_result",
@@ -13898,6 +13863,15 @@
     },
     {
       "ts": 1797782755,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797783440,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
       "tf": "15m",
