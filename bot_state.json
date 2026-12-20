@@ -6876,16 +6876,6 @@
   ],
   "pending": [
     {
-      "symbol": "ALLOUSDT",
-      "tf": "4h",
-      "candle_ts": 1797624000,
-      "side": "SELL",
-      "upper": 0.16744847185388792,
-      "open": 0.17188,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "STONKUSDT",
       "tf": "1h",
       "candle_ts": 1797624000,
@@ -9851,7 +9841,8 @@
       "side": "SELL",
       "upper": 0.01193437324226955,
       "open": 0.01189,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POWERUSDT",
@@ -9868,6 +9859,16 @@
       "candle_ts": 1797778800,
       "side": "SELL",
       "upper": 6.282000015694927,
+      "open": 6.282,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797779700,
+      "side": "SELL",
+      "upper": 6.282000011378275,
       "open": 6.282,
       "reported": false
     }
@@ -10313,24 +10314,6 @@
   "last_trade_report_ts": 1797779507,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797606306,
-      "kind": "gap_result",
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797606309,
-      "kind": "gap_result",
-      "symbol": "QNTXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797606312,
       "kind": "gap_result",
@@ -13909,6 +13892,24 @@
       "kind": "gap_result",
       "symbol": "SKYAIUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797779845,
+      "kind": "gap_result",
+      "symbol": "RESOLVUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797779856,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
