@@ -68,64 +68,9 @@
       "last_leg_candle_ts": 1797746798,
       "dry_run": true,
       "order_id": "PAPER-EGLDUSDT-1797742873"
-    },
-    {
-      "symbol": "CYSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04882,
-      "qty": 4096.6817,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0475995,
-      "tf": "1h",
-      "opened_at": 1797750066,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04882,
-          "ts": 1797750066
-        }
-      ],
-      "entry_candle_ts": 1797750000,
-      "last_leg_candle_ts": 1797750000,
-      "dry_run": true,
-      "order_id": "PAPER-CYSUSDT-1797750066"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "WOOUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01425,
-      "qty": 14035.0877,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01389375,
-      "tf": "4h",
-      "opened_at": 1796961673,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01425,
-          "ts": 1796961673
-        }
-      ],
-      "entry_candle_ts": 1796961600,
-      "last_leg_candle_ts": 1796961600,
-      "dry_run": true,
-      "order_id": "PAPER-WOOUSDT-1796961673",
-      "closed_at": 1796962217,
-      "close_px": 0.01509,
-      "pnl_usdt": -11.789473684210508,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "TAGUSDT",
       "side": "SELL",
@@ -6758,6 +6703,36 @@
       "closed_at": 1797750309,
       "close_px": 0.02032,
       "pnl_usdt": 5.270723526593181,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "CYSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04882,
+      "qty": 4096.6817,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0475995,
+      "tf": "1h",
+      "opened_at": 1797750066,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04882,
+          "ts": 1797750066
+        }
+      ],
+      "entry_candle_ts": 1797750000,
+      "last_leg_candle_ts": 1797750000,
+      "dry_run": true,
+      "order_id": "PAPER-CYSUSDT-1797750066",
+      "closed_at": 1797750311,
+      "close_px": 0.04707,
+      "pnl_usdt": 7.169192953707503,
       "close_reason": "TP50",
       "why": "TP50"
     }
