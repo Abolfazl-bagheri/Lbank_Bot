@@ -97,24 +97,30 @@
       "symbol": "POWERUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.13104,
-      "qty": 1526.2515,
-      "margin": 10.0,
+      "entry": 0.13103999999999996,
+      "qty": 4578.7546,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.127764,
+      "tp_price": 0.12776399999999996,
       "tf": "15m",
       "opened_at": 1797768917,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.13155
+      ],
       "steps": [
         {
           "px": 0.13104,
           "ts": 1797768917
+        },
+        {
+          "px": 0.13104,
+          "ts": 1797769038
         }
       ],
       "entry_candle_ts": 1797768900,
-      "last_leg_candle_ts": 1797768900,
+      "last_leg_candle_ts": 1797769038,
       "dry_run": true,
       "order_id": "PAPER-POWERUSDT-1797768917"
     }
@@ -6784,16 +6790,6 @@
   ],
   "pending": [
     {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797610500,
-      "side": "SELL",
-      "upper": 0.05375683253507428,
-      "open": 0.0543,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CCLUSDT",
       "tf": "15m",
       "candle_ts": 1797610500,
@@ -9730,7 +9726,8 @@
       "side": "SELL",
       "upper": 0.662241455760826,
       "open": 0.6646,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
@@ -9775,6 +9772,15 @@
       "side": "SELL",
       "upper": 0.09574212728687329,
       "open": 0.0994,
+      "reported": false
+    },
+    {
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797768900,
+      "side": "SELL",
+      "upper": 0.1270374943522043,
+      "open": 0.12938,
       "reported": false
     }
   ],
@@ -10220,15 +10226,6 @@
   "last_trade_report_ts": 1797768418,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797599006,
-      "kind": "gap_result",
-      "symbol": "WCTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797601218,
       "kind": "gap_result",
@@ -13816,6 +13813,15 @@
       "kind": "gap_result",
       "symbol": "GRIFFAINUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797769035,
+      "kind": "gap_result",
+      "symbol": "PROSUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
