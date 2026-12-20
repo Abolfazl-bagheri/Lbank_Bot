@@ -6724,26 +6724,6 @@
   ],
   "pending": [
     {
-      "symbol": "FFUSDT",
-      "tf": "15m",
-      "candle_ts": 1797609600,
-      "side": "SELL",
-      "upper": 0.05282253964608169,
-      "open": 0.05382,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "QNTXUSDT",
-      "tf": "1h",
-      "candle_ts": 1797609600,
-      "side": "SELL",
-      "upper": 63.842328324353865,
-      "open": 65.21,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "EDENUSDT",
       "tf": "1h",
       "candle_ts": 1797609600,
@@ -9686,7 +9666,8 @@
       "side": "SELL",
       "upper": 0.47036237837584616,
       "open": 0.4756,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "KWEBUSDT",
@@ -9695,7 +9676,8 @@
       "side": "SELL",
       "upper": 21.81724696090009,
       "open": 21.78,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9704,7 +9686,8 @@
       "side": "LONG",
       "upper": 6.470000035353941e-05,
       "open": 6.47e-05,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RUNEUSDT",
@@ -9713,6 +9696,25 @@
       "side": "SELL",
       "upper": 0.4694622082222355,
       "open": 0.4756,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "KWEBUSDT",
+      "tf": "15m",
+      "candle_ts": 1797755400,
+      "side": "SELL",
+      "upper": 21.814961705823904,
+      "open": 21.78,
+      "reported": false
+    },
+    {
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797755400,
+      "side": "LONG",
+      "upper": 6.470000025227032e-05,
+      "open": 6.47e-05,
       "reported": false
     }
   ],
@@ -10086,7 +10088,6 @@
     "JUVUSDT": 1797189563,
     "SANTOSUSDT": 1797191256,
     "HAJIMIUSDT": 1797192214,
-    "ATMUSDT": 1797195811,
     "GALUSDT": 1797256008,
     "1000BTTCUSDT": 1797256023,
     "FLOCK1USDT": 1797257041,
@@ -10153,47 +10154,12 @@
     "SKY1USDT": 1797795218,
     "1000000BABYDOGEUSDT": 1797797118,
     "ZILUSDT": 1797797124,
-    "BARUSDT": 1797797815
+    "BARUSDT": 1797797815,
+    "ATMUSDT": 1797798706
   },
   "last_trade_report_ts": 1797754864,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797589028,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797589031,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797591843,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797591845,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797591847,
       "kind": "gap_result",
@@ -13757,6 +13723,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797755521,
+      "kind": "gap_result",
+      "symbol": "RUNEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797755530,
+      "kind": "gap_result",
+      "symbol": "KWEBUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797755534,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797755536,
+      "kind": "gap_result",
+      "symbol": "RUNEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
