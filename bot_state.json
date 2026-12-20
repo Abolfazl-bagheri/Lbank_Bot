@@ -69,42 +69,6 @@
       "order_id": "PAPER-KWEBUSDT-1797751877"
     },
     {
-      "symbol": "PROSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.6842699507438039,
-      "qty": 2045.9760999999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.6671632019752088,
-      "tf": "1h",
-      "opened_at": 1797771657,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.6958,
-        0.6798
-      ],
-      "steps": [
-        {
-          "px": 0.6913,
-          "ts": 1797771657
-        },
-        {
-          "px": 0.6942,
-          "ts": 1797773173
-        },
-        {
-          "px": 0.6777,
-          "ts": 1797773566
-        }
-      ],
-      "entry_candle_ts": 1797771600,
-      "last_leg_candle_ts": 1797773566,
-      "dry_run": true,
-      "order_id": "PAPER-PROSUSDT-1797771657"
-    },
-    {
       "symbol": "BTCUSDT",
       "side": "SELL",
       "status": "open",
@@ -196,36 +160,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IRYSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0128,
-      "qty": 15625.0,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01248,
-      "tf": "15m",
-      "opened_at": 1796969759,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0128,
-          "ts": 1796969759
-        }
-      ],
-      "entry_candle_ts": 1796969700,
-      "last_leg_candle_ts": 1796969700,
-      "dry_run": true,
-      "order_id": "PAPER-IRYSUSDT-1796969759",
-      "closed_at": 1796970086,
-      "close_px": 0.0133,
-      "pnl_usdt": -7.8124999999999805,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BULLAUSDT",
       "side": "SELL",
@@ -6870,6 +6804,47 @@
       "closed_at": 1797775477,
       "close_px": 0.1623,
       "pnl_usdt": 62.3386005098636,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PROSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.6842699507438039,
+      "qty": 2045.9760999999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.6671632019752088,
+      "tf": "1h",
+      "opened_at": 1797771657,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.6958,
+        0.6798
+      ],
+      "steps": [
+        {
+          "px": 0.6913,
+          "ts": 1797771657
+        },
+        {
+          "px": 0.6942,
+          "ts": 1797773173
+        },
+        {
+          "px": 0.6777,
+          "ts": 1797773566
+        }
+      ],
+      "entry_candle_ts": 1797771600,
+      "last_leg_candle_ts": 1797773566,
+      "dry_run": true,
+      "order_id": "PAPER-PROSUSDT-1797771657",
+      "closed_at": 1797780039,
+      "close_px": 0.6655,
+      "pnl_usdt": 38.402871575408675,
       "close_reason": "TP50",
       "why": "TP50"
     }
