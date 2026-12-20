@@ -139,23 +139,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.08657,
-      "qty": 2310.2691,
-      "margin": 10.0,
+      "qty": 6930.8074,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.08440574999999999,
       "tf": "4h",
       "opened_at": 1797724868,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0867
+      ],
       "steps": [
         {
           "px": 0.08657,
           "ts": 1797724868
+        },
+        {
+          "px": 0.08657,
+          "ts": 1797725091
         }
       ],
       "entry_candle_ts": 1797724800,
-      "last_leg_candle_ts": 1797724800,
+      "last_leg_candle_ts": 1797725091,
       "dry_run": true,
       "order_id": "PAPER-BARDUSDT-1797724868"
     },
@@ -6819,16 +6825,6 @@
   ],
   "pending": [
     {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797600600,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1797600900,
@@ -9625,7 +9621,8 @@
       "side": "SELL",
       "upper": 0.10925580972524414,
       "open": 0.11045,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BARDUSDT",
@@ -9794,7 +9791,8 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USELESSUSDT",
@@ -9812,6 +9810,15 @@
       "side": "SELL",
       "upper": 0.08488131723539606,
       "open": 0.0865,
+      "reported": false
+    },
+    {
+      "symbol": "COWUSDT",
+      "tf": "1h",
+      "candle_ts": 1797724800,
+      "side": "SELL",
+      "upper": 0.09589263662052892,
+      "open": 0.0954,
       "reported": false
     }
   ],
@@ -10253,24 +10260,6 @@
   "last_trade_report_ts": 1797724235,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797578239,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797578250,
-      "kind": "gap_result",
-      "symbol": "EGLDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797578253,
       "kind": "gap_result",
@@ -13846,6 +13835,24 @@
     },
     {
       "ts": 1797721391,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797725085,
+      "kind": "gap_result",
+      "symbol": "USELESSUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797725088,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
