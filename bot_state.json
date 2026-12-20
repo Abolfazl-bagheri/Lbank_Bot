@@ -6720,26 +6720,6 @@
   ],
   "pending": [
     {
-      "symbol": "QNTXUSDT",
-      "tf": "15m",
-      "candle_ts": 1797605100,
-      "side": "SELL",
-      "upper": 60.84292173153209,
-      "open": 62.15,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "DDOGUSDT",
-      "tf": "15m",
-      "candle_ts": 1797605100,
-      "side": "SELL",
-      "upper": 205.69413954869762,
-      "open": 207.16,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "COHRUSDT",
       "tf": "15m",
       "candle_ts": 1797605100,
@@ -9446,7 +9426,8 @@
       "side": "SELL",
       "upper": 0.11328698649102587,
       "open": 0.11453,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BARDUSDT",
@@ -9455,7 +9436,8 @@
       "side": "SELL",
       "upper": 0.08488131723539606,
       "open": 0.0865,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "COWUSDT",
@@ -9664,7 +9646,8 @@
       "side": "SELL",
       "upper": 0.0008864361039738251,
       "open": 0.0009,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9673,7 +9656,8 @@
       "side": "LONG",
       "upper": 6.512157481397053e-05,
       "open": 6.47e-05,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RESOLVUSDT",
@@ -9709,6 +9693,24 @@
       "side": "SELL",
       "upper": 0.000886481867691913,
       "open": 0.000896,
+      "reported": false
+    },
+    {
+      "symbol": "BARDUSDT",
+      "tf": "4h",
+      "candle_ts": 1797739200,
+      "side": "SELL",
+      "upper": 0.08982316562198181,
+      "open": 0.0919,
+      "reported": false
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "tf": "4h",
+      "candle_ts": 1797739200,
+      "side": "SELL",
+      "upper": 0.011704923177332903,
+      "open": 0.01227,
       "reported": false
     }
   ],
@@ -10147,45 +10149,9 @@
     "FIGHT1USDT": 1797776210,
     "ARGUSDT": 1797781639
   },
-  "last_trade_report_ts": 1797737759,
+  "last_trade_report_ts": 1797739550,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797581826,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797582718,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797582721,
-      "kind": "gap_result",
-      "symbol": "FLOKIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797582724,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797582727,
       "kind": "gap_result",
@@ -13745,6 +13711,42 @@
       "ts": 1797737514,
       "kind": "gap_result",
       "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797739534,
+      "kind": "gap_result",
+      "symbol": "USELESSUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797739537,
+      "kind": "gap_result",
+      "symbol": "BARDUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797739540,
+      "kind": "gap_result",
+      "symbol": "JCTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797739544,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
