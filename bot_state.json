@@ -6739,16 +6739,6 @@
   ],
   "pending": [
     {
-      "symbol": "TAKEUSDT",
-      "tf": "15m",
-      "candle_ts": 1797606900,
-      "side": "SELL",
-      "upper": 0.06793581872175256,
-      "open": 0.06815,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ONDSUSDT",
       "tf": "15m",
       "candle_ts": 1797606900,
@@ -9720,7 +9710,8 @@
       "side": "LONG",
       "upper": 6.470000035521902e-05,
       "open": 6.47e-05,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "EIGENUSDT",
@@ -9729,6 +9720,16 @@
       "side": "SELL",
       "upper": 0.08763799073872118,
       "open": 0.0877,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797748200,
+      "side": "LONG",
+      "upper": 6.470000034845202e-05,
+      "open": 6.47e-05,
       "reported": false
     }
   ],
@@ -10165,29 +10166,12 @@
     "CAPETHUSDT": 1797785222,
     "XZNUSDT": 1797787012,
     "ONSEMIUSDT": 1797787136,
-    "XTENUSDT": 1797790625
+    "XTENUSDT": 1797790625,
+    "OFCUSDT": 1797791515
   },
   "last_trade_report_ts": 1797747567,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797585927,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797586341,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797586345,
       "kind": "gap_result",
@@ -13765,6 +13749,24 @@
       "ts": 1797747448,
       "kind": "gap_result",
       "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797748328,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797748339,
+      "kind": "gap_result",
+      "symbol": "EIGENUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
