@@ -6866,26 +6866,6 @@
   ],
   "pending": [
     {
-      "symbol": "APPUSDT",
-      "tf": "4h",
-      "candle_ts": 1797624000,
-      "side": "SELL",
-      "upper": 484.4585202173447,
-      "open": 489.9,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "TWSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797624000,
-      "side": "SELL",
-      "upper": 129.3313500771623,
-      "open": 128.46,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CCLUSDT",
       "tf": "4h",
       "candle_ts": 1797624000,
@@ -9850,7 +9830,8 @@
       "side": "SELL",
       "upper": 6.282,
       "open": 6.282,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USTCUSDT",
@@ -9859,6 +9840,25 @@
       "side": "SELL",
       "upper": 0.003194739582472549,
       "open": 0.003262,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "LUNAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797781500,
+      "side": "SELL",
+      "upper": 0.02879993441540753,
+      "open": 0.02966,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797781500,
+      "side": "SELL",
+      "upper": 6.282,
+      "open": 6.282,
       "reported": false
     }
   ],
@@ -10297,29 +10297,12 @@
     "STONKBROKERUSDT": 1797815060,
     "FIGHT1USDT": 1797819532,
     "LIGHT1USDT": 1797819548,
-    "ARROWUSDT": 1797823930
+    "ARROWUSDT": 1797823930,
+    "PORUSDT": 1797824849
   },
-  "last_trade_report_ts": 1797780408,
+  "last_trade_report_ts": 1797781679,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797606315,
-      "kind": "gap_result",
-      "symbol": "COHRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797606318,
-      "kind": "gap_result",
-      "symbol": "FTNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797606320,
       "kind": "gap_result",
@@ -13897,6 +13880,24 @@
       "ts": 1797780749,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797781663,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797781674,
+      "kind": "gap_result",
+      "symbol": "USTCUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
