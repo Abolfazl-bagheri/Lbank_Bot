@@ -6841,16 +6841,6 @@
   ],
   "pending": [
     {
-      "symbol": "CLSKUSDT",
-      "tf": "15m",
-      "candle_ts": 1797625800,
-      "side": "SELL",
-      "upper": 5.3865971796016945,
-      "open": 5.448,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ANUUUSDT",
       "tf": "15m",
       "candle_ts": 1797625800,
@@ -9815,7 +9805,8 @@
       "side": "SELL",
       "upper": 0.031053229206905765,
       "open": 0.03203,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USTCUSDT",
@@ -9824,7 +9815,8 @@
       "side": "SELL",
       "upper": 0.0032669306394668657,
       "open": 0.003285,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SSPCUSDT",
@@ -9832,6 +9824,16 @@
       "candle_ts": 1797783300,
       "side": "SELL",
       "upper": 6.282000003939697,
+      "open": 6.282,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797784200,
+      "side": "SELL",
+      "upper": 6.282,
       "open": 6.282,
       "reported": false
     }
@@ -10279,33 +10281,6 @@
   "last_trade_report_ts": 1797783673,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797606331,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797607061,
-      "kind": "gap_result",
-      "symbol": "QNTXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797607063,
-      "kind": "gap_result",
-      "symbol": "PLTRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797607065,
       "kind": "gap_result",
@@ -13872,6 +13847,33 @@
     },
     {
       "ts": 1797783440,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797784323,
+      "kind": "gap_result",
+      "symbol": "LUNAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797784326,
+      "kind": "gap_result",
+      "symbol": "USTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797784335,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
       "tf": "15m",
