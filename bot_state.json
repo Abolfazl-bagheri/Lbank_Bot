@@ -6644,16 +6644,6 @@
   ],
   "pending": [
     {
-      "symbol": "INFQUSDT",
-      "tf": "15m",
-      "candle_ts": 1797604200,
-      "side": "SELL",
-      "upper": 9.815337532093892,
-      "open": 9.75,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CBRSUSDT",
       "tf": "15m",
       "candle_ts": 1797604200,
@@ -9628,12 +9618,22 @@
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CLAUDIAUSDT",
       "tf": "1h",
       "candle_ts": 1797732000,
+      "side": "LONG",
+      "upper": 0.014347,
+      "open": 0.014347,
+      "reported": false
+    },
+    {
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797732900,
       "side": "LONG",
       "upper": 0.014347,
       "open": 0.014347,
@@ -10073,20 +10073,12 @@
     "CYBERLEEKUSDT": 1797769918,
     "MEMECOINUSDT": 1797770027,
     "PORUSDT": 1797774392,
-    "LIGHT1USDT": 1797775388
+    "LIGHT1USDT": 1797775388,
+    "FIGHT1USDT": 1797776210
   },
-  "last_trade_report_ts": 1797731803,
+  "last_trade_report_ts": 1797733023,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797581174,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797581177,
       "kind": "gap_result",
@@ -13671,6 +13663,15 @@
     },
     {
       "ts": 1797732210,
+      "kind": "gap_result",
+      "symbol": "CLAUDIAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797733022,
       "kind": "gap_result",
       "symbol": "CLAUDIAUSDT",
       "tf": "15m",
