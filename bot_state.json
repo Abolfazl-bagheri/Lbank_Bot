@@ -136,64 +136,9 @@
       "last_leg_candle_ts": 1797780600,
       "dry_run": true,
       "order_id": "PAPER-SSPCUSDT-1797778950"
-    },
-    {
-      "symbol": "LUNAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0308,
-      "qty": 6493.5065,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03003,
-      "tf": "4h",
-      "opened_at": 1797796879,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0308,
-          "ts": 1797796879
-        }
-      ],
-      "entry_candle_ts": 1797796800,
-      "last_leg_candle_ts": 1797796800,
-      "dry_run": true,
-      "order_id": "PAPER-LUNAUSDT-1797796879"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BABYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006392,
-      "qty": 31289.1114,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0062322,
-      "tf": "15m",
-      "opened_at": 1796973335,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006392,
-          "ts": 1796973335
-        }
-      ],
-      "entry_candle_ts": 1796973300,
-      "last_leg_candle_ts": 1796973300,
-      "dry_run": true,
-      "order_id": "PAPER-BABYUSDT-1796973335",
-      "closed_at": 1796973918,
-      "close_px": 0.006656,
-      "pnl_usdt": -8.260325406758431,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "JCTUSDT",
       "side": "SELL",
@@ -6860,6 +6805,36 @@
       "closed_at": 1797798078,
       "close_px": 0.02757,
       "pnl_usdt": 15.11779942775649,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "LUNAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0308,
+      "qty": 6493.5065,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03003,
+      "tf": "4h",
+      "opened_at": 1797796879,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0308,
+          "ts": 1797796879
+        }
+      ],
+      "entry_candle_ts": 1797796800,
+      "last_leg_candle_ts": 1797796800,
+      "dry_run": true,
+      "order_id": "PAPER-LUNAUSDT-1797796879",
+      "closed_at": 1797799224,
+      "close_px": 0.03003,
+      "pnl_usdt": 4.999999999999999,
       "close_reason": "TP50",
       "why": "TP50"
     }
