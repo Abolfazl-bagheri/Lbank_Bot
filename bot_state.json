@@ -1,72 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "BARDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.09392886553730087,
-      "qty": 14904.896400000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.09158064389886834,
-      "tf": "1h",
-      "opened_at": 1797727530,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0951
-      ],
-      "steps": [
-        {
-          "px": 0.09305,
-          "ts": 1797727530
-        },
-        {
-          "px": 0.09274,
-          "ts": 1797728448
-        },
-        {
-          "px": 0.09476,
-          "ts": 1797728724
-        }
-      ],
-      "entry_candle_ts": 1797727500,
-      "last_leg_candle_ts": 1797728724,
-      "dry_run": true,
-      "order_id": "PAPER-BARDUSDT-1797727530"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "NOMUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.001209,
-      "qty": 165425.9719,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.001178775,
-      "tf": "15m",
-      "opened_at": 1796886928,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.001209,
-          "ts": 1796886928
-        }
-      ],
-      "entry_candle_ts": 1796886900,
-      "last_leg_candle_ts": 1796886900,
-      "dry_run": true,
-      "order_id": "PAPER-NOMUSDT-1796886928",
-      "closed_at": 1796887541,
-      "close_px": 0.001172,
-      "pnl_usdt": 6.120760959470624,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "NOMUSDT",
       "side": "SELL",
@@ -6664,6 +6598,46 @@
       "closed_at": 1797732211,
       "close_px": 0.04047,
       "pnl_usdt": 5.712914066250617,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BARDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.09392886553730087,
+      "qty": 14904.896400000001,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.09158064389886834,
+      "tf": "1h",
+      "opened_at": 1797727530,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.0951
+      ],
+      "steps": [
+        {
+          "px": 0.09305,
+          "ts": 1797727530
+        },
+        {
+          "px": 0.09274,
+          "ts": 1797728448
+        },
+        {
+          "px": 0.09476,
+          "ts": 1797728724
+        }
+      ],
+      "entry_candle_ts": 1797727500,
+      "last_leg_candle_ts": 1797728724,
+      "dry_run": true,
+      "order_id": "PAPER-BARDUSDT-1797727530",
+      "closed_at": 1797732317,
+      "close_px": 0.091,
+      "pnl_usdt": 43.65443709732524,
       "close_reason": "TP50",
       "why": "TP50"
     }
