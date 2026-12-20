@@ -141,30 +141,24 @@
       "symbol": "RAREUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.009899675456365756,
-      "qty": 60608.0475,
-      "margin": 30.0,
+      "entry": 0.00982,
+      "qty": 20366.5988,
+      "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.009652183569956611,
+      "tp_price": 0.0095745,
       "tf": "1h",
       "opened_at": 1797807657,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00996
-      ],
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
       "steps": [
         {
           "px": 0.00982,
           "ts": 1797807657
-        },
-        {
-          "px": 0.00994,
-          "ts": 1797808231
         }
       ],
       "entry_candle_ts": 1797807600,
-      "last_leg_candle_ts": 1797808231,
+      "last_leg_candle_ts": 1797807600,
       "dry_run": true,
       "order_id": "PAPER-RAREUSDT-1797807657"
     },
@@ -189,11 +183,11 @@
         },
         {
           "px": 43.34,
-          "ts": 1797808205
+          "ts": 1797808214
         },
         {
           "px": 43.42,
-          "ts": 1797808608
+          "ts": 1797808613
         }
       ],
       "entry_candle_ts": 1797807900,
@@ -6917,6 +6911,16 @@
   ],
   "pending": [
     {
+      "symbol": "AXISUSDT",
+      "tf": "1h",
+      "candle_ts": 1797638400,
+      "side": "SELL",
+      "upper": 0.0668671802902435,
+      "open": 0.066,
+      "reported": true,
+      "filled": true
+    },
+    {
       "symbol": "SMRUSDT",
       "tf": "4h",
       "candle_ts": 1797638400,
@@ -9834,17 +9838,7 @@
       "tf": "5m",
       "candle_ts": 1797808200,
       "side": "SELL",
-      "upper": 3670.7720102941216,
-      "open": 3671.3,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1797808200,
-      "side": "SELL",
-      "upper": 3670.556203734064,
+      "upper": 3670.749464751991,
       "open": 3671.3,
       "reported": true,
       "filled": true
@@ -9860,12 +9854,12 @@
       "filled": true
     },
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
+      "symbol": "FNUSDT",
+      "tf": "15m",
       "candle_ts": 1797808500,
-      "side": "SELL",
-      "upper": 43.358477920053524,
-      "open": 43.41,
+      "side": "LONG",
+      "upper": 392.9000026022771,
+      "open": 392.9,
       "reported": false
     },
     {
@@ -9891,7 +9885,7 @@
       "tf": "15m",
       "candle_ts": 1797808500,
       "side": "SELL",
-      "upper": 3671.1020859176156,
+      "upper": 3670.9956507669312,
       "open": 3674.62,
       "reported": false
     },
@@ -9900,7 +9894,7 @@
       "tf": "15m",
       "candle_ts": 1797808500,
       "side": "SELL",
-      "upper": 3651.258182310852,
+      "upper": 3650.9305030333817,
       "open": 3654.45,
       "reported": false
     }
@@ -10341,6 +10335,15 @@
   "last_trade_report_ts": 1797807920,
   "last_known_version": "2.10.0",
   "lessons": [
+    {
+      "ts": 1797610021,
+      "kind": "gap_result",
+      "symbol": "NETUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
     {
       "ts": 1797610023,
       "kind": "gap_result",
@@ -13879,7 +13882,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797808228,
+      "ts": 1797808236,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -13888,7 +13891,7 @@
       "note": "miss"
     },
     {
-      "ts": 1797808230,
+      "ts": 1797808238,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -13897,7 +13900,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797808637,
+      "ts": 1797808659,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
       "tf": "15m",
@@ -13906,7 +13909,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797808639,
+      "ts": 1797808662,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -13915,7 +13918,7 @@
       "note": "miss"
     },
     {
-      "ts": 1797808641,
+      "ts": 1797808670,
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
       "tf": "5m",
@@ -13924,16 +13927,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797808643,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797808645,
+      "ts": 1797808674,
       "kind": "gap_result",
       "symbol": "GOLDUSDT",
       "tf": "5m",
