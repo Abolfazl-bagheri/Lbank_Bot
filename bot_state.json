@@ -38,23 +38,27 @@
       "side": "SELL",
       "status": "open",
       "entry": 22.16,
-      "qty": 9.0253,
-      "margin": 10.0,
+      "qty": 27.0758,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 21.605999999999998,
       "tf": "15m",
       "opened_at": 1797751877,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 22.16,
           "ts": 1797751877
+        },
+        {
+          "px": 22.16,
+          "ts": 1797764565
         }
       ],
       "entry_candle_ts": 1797751800,
-      "last_leg_candle_ts": 1797751800,
+      "last_leg_candle_ts": 1797764400,
       "dry_run": true,
       "order_id": "PAPER-KWEBUSDT-1797751877"
     },
@@ -6784,16 +6788,6 @@
   ],
   "pending": [
     {
-      "symbol": "CCLUSDT",
-      "tf": "1h",
-      "candle_ts": 1797609600,
-      "side": "SELL",
-      "upper": 30.381240842847625,
-      "open": 30.465,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "FLUIDUSDT",
       "tf": "1h",
       "candle_ts": 1797609600,
@@ -9774,6 +9768,15 @@
       "candle_ts": 1797764400,
       "side": "SELL",
       "upper": 0.009344333030306469,
+      "open": 0.009467,
+      "reported": false
+    },
+    {
+      "symbol": "GRIFFAINUSDT",
+      "tf": "1h",
+      "candle_ts": 1797764400,
+      "side": "SELL",
+      "upper": 0.009148690977335078,
       "open": 0.009467,
       "reported": false
     }
