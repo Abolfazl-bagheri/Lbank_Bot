@@ -63,35 +63,6 @@
       "order_id": "PAPER-KWEBUSDT-1797751877"
     },
     {
-      "symbol": "USELESSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.12818889231613764,
-      "qty": 4680.5927,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.1249841700082342,
-      "tf": "1h",
-      "opened_at": 1797770734,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.13106,
-          "ts": 1797770734
-        },
-        {
-          "px": 0.1268,
-          "ts": 1797771644
-        }
-      ],
-      "entry_candle_ts": 1797770700,
-      "last_leg_candle_ts": 1797771600,
-      "dry_run": true,
-      "order_id": "PAPER-USELESSUSDT-1797770734"
-    },
-    {
       "symbol": "PROSUSDT",
       "side": "SELL",
       "status": "open",
@@ -143,40 +114,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ACTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.013425444582016964,
-      "qty": 44691.2575,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.013089808467466539,
-      "tf": "1h",
-      "opened_at": 1796967025,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.013503,
-          "ts": 1796967025
-        },
-        {
-          "px": 0.013387,
-          "ts": 1796968905
-        }
-      ],
-      "entry_candle_ts": 1796967000,
-      "last_leg_candle_ts": 1796968800,
-      "dry_run": true,
-      "order_id": "PAPER-ACTUSDT-1796967025",
-      "closed_at": 1796969142,
-      "close_px": 0.01286,
-      "pnl_usdt": 25.270429380388457,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EVAAUSDT",
       "side": "SELL",
@@ -6807,6 +6744,40 @@
       "closed_at": 1797770411,
       "close_px": 0.7052,
       "pnl_usdt": -69.40172959309362,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "USELESSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.12818889231613764,
+      "qty": 4680.5927,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.1249841700082342,
+      "tf": "1h",
+      "opened_at": 1797770734,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.13106,
+          "ts": 1797770734
+        },
+        {
+          "px": 0.1268,
+          "ts": 1797771644
+        }
+      ],
+      "entry_candle_ts": 1797770700,
+      "last_leg_candle_ts": 1797771600,
+      "dry_run": true,
+      "order_id": "PAPER-USELESSUSDT-1797770734",
+      "closed_at": 1797772810,
+      "close_px": 0.13342,
+      "pnl_usdt": -24.484684699333307,
       "close_reason": "STOP",
       "why": "STOP"
     }
