@@ -4,24 +4,30 @@
       "symbol": "JCTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.000902,
-      "qty": 221729.49,
-      "margin": 10.0,
+      "entry": 0.0009126039676712326,
+      "qty": 657459.3374999999,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.00087945,
+      "tp_price": 0.0008897888684794518,
       "tf": "15m",
       "opened_at": 1797738365,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.000921
+      ],
       "steps": [
         {
           "px": 0.000902,
           "ts": 1797738365
+        },
+        {
+          "px": 0.000918,
+          "ts": 1797742052
         }
       ],
       "entry_candle_ts": 1797738300,
-      "last_leg_candle_ts": 1797738300,
+      "last_leg_candle_ts": 1797742052,
       "dry_run": true,
       "order_id": "PAPER-JCTUSDT-1797738365"
     },
@@ -6749,16 +6755,6 @@
   ],
   "pending": [
     {
-      "symbol": "EDENUSDT",
-      "tf": "1h",
-      "candle_ts": 1797606000,
-      "side": "SELL",
-      "upper": 0.07988158959333765,
-      "open": 0.08367,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "QNTXUSDT",
       "tf": "1h",
       "candle_ts": 1797606000,
@@ -9710,7 +9706,8 @@
       "side": "SELL",
       "upper": 0.021956887007170613,
       "open": 0.02217,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "VISTUSDT",
@@ -9719,7 +9716,8 @@
       "side": "SELL",
       "upper": 49.69,
       "open": 49.69,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9728,7 +9726,8 @@
       "side": "LONG",
       "upper": 6.504155699499222e-05,
       "open": 6.47e-05,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYSUSDT",
@@ -9737,6 +9736,15 @@
       "side": "SELL",
       "upper": 0.04086335061997708,
       "open": 0.0414,
+      "reported": false
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797741900,
+      "side": "SELL",
+      "upper": 49.69,
+      "open": 49.69,
       "reported": false
     }
   ],
@@ -10171,38 +10179,12 @@
     "LIGHT1USDT": 1797775388,
     "FIGHT1USDT": 1797776210,
     "ARGUSDT": 1797781639,
-    "FIGUSDT": 1797784323
+    "FIGUSDT": 1797784323,
+    "CAPETHUSDT": 1797785222
   },
   "last_trade_report_ts": 1797741365,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797584613,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797584617,
-      "kind": "gap_result",
-      "symbol": "FLOKIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797584619,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797584622,
       "kind": "gap_result",
@@ -13775,6 +13757,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797742035,
+      "kind": "gap_result",
+      "symbol": "APRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797742046,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797742050,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
