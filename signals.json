@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1797738364,
+  "updated_at": 1797738424,
   "signals": [
-    {
-      "kind": "POS",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1797728151
-    },
-    {
-      "kind": "HEARTBEAT",
-      "symbol": "—",
-      "tf": "—",
-      "gap": 0.0,
-      "ts": 1797728153
-    },
     {
       "kind": "GAP",
       "symbol": "BARDUSDT",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 1.73,
       "ts": 1797738364
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1797738368
+    },
+    {
+      "kind": "SELL",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 1.13,
+      "ts": 1797738424
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "JCTUSDT",
+      "side": "SELL",
+      "entry": 0.000902,
+      "tp": 0.00087945,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.000902,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1797725098,
   "realized": 49.3674,
   "closed_n": 2,
-  "open_upnl": 0,
-  "equity": 1049.3674,
+  "open_upnl": -0.24,
+  "equity": 1049.1274,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
