@@ -141,24 +141,30 @@
       "symbol": "RAREUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.00982,
-      "qty": 20366.5988,
-      "margin": 10.0,
+      "entry": 0.009899675456365756,
+      "qty": 60608.0475,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0095745,
+      "tp_price": 0.009652183569956611,
       "tf": "1h",
       "opened_at": 1797807657,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00996
+      ],
       "steps": [
         {
           "px": 0.00982,
           "ts": 1797807657
+        },
+        {
+          "px": 0.00994,
+          "ts": 1797808231
         }
       ],
       "entry_candle_ts": 1797807600,
-      "last_leg_candle_ts": 1797807600,
+      "last_leg_candle_ts": 1797808231,
       "dry_run": true,
       "order_id": "PAPER-RAREUSDT-1797807657"
     },
@@ -166,15 +172,15 @@
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 43.29992581259743,
-      "qty": 13.8568,
-      "margin": 30.0,
+      "entry": 43.368458281058814,
+      "qty": 32.2815,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 42.21742766728249,
-      "tf": "5m",
+      "tp_price": 42.284246824032344,
+      "tf": "15m",
       "opened_at": 1797807930,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [],
       "steps": [
         {
@@ -183,11 +189,15 @@
         },
         {
           "px": 43.34,
-          "ts": 1797808214
+          "ts": 1797808205
+        },
+        {
+          "px": 43.42,
+          "ts": 1797808608
         }
       ],
       "entry_candle_ts": 1797807900,
-      "last_leg_candle_ts": 1797807600,
+      "last_leg_candle_ts": 1797808500,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1797807930"
     }
@@ -6907,36 +6917,6 @@
   ],
   "pending": [
     {
-      "symbol": "BWETUSDT",
-      "tf": "1h",
-      "candle_ts": 1797634800,
-      "side": "SELL",
-      "upper": 669.4050303604374,
-      "open": 669.54,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MONTRAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797635700,
-      "side": "SELL",
-      "upper": 0.017817304618092823,
-      "open": 0.01774,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RDWUSDT",
-      "tf": "15m",
-      "candle_ts": 1797635700,
-      "side": "SELL",
-      "upper": 6.565738960026773,
-      "open": 6.462,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "RDWUSDT",
       "tf": "15m",
       "candle_ts": 1797635700,
@@ -9882,7 +9862,16 @@
       "tf": "5m",
       "candle_ts": 1797808200,
       "side": "SELL",
-      "upper": 3670.749464751991,
+      "upper": 3670.7720102941216,
+      "open": 3671.3,
+      "reported": false
+    },
+    {
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "candle_ts": 1797808200,
+      "side": "SELL",
+      "upper": 3670.556203734064,
       "open": 3671.3,
       "reported": false
     },
@@ -9893,6 +9882,24 @@
       "side": "SELL",
       "upper": 3670.515828335228,
       "open": 3671.3,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1797808500,
+      "side": "SELL",
+      "upper": 43.358477920053524,
+      "open": 43.41,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797808500,
+      "side": "SELL",
+      "upper": 6.282,
+      "open": 6.282,
       "reported": false
     }
   ],
@@ -13915,7 +13922,7 @@
       "note": "filled"
     },
     {
-      "ts": 1797808236,
+      "ts": 1797808228,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -13924,7 +13931,7 @@
       "note": "miss"
     },
     {
-      "ts": 1797808238,
+      "ts": 1797808230,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
