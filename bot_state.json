@@ -57,75 +57,9 @@
       "last_leg_candle_ts": 1797751800,
       "dry_run": true,
       "order_id": "PAPER-KWEBUSDT-1797751877"
-    },
-    {
-      "symbol": "CYSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.05114,
-      "qty": 3910.833,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.049861499999999996,
-      "tf": "1h",
-      "opened_at": 1797753658,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.05114,
-          "ts": 1797753658
-        }
-      ],
-      "entry_candle_ts": 1797753600,
-      "last_leg_candle_ts": 1797753600,
-      "dry_run": true,
-      "order_id": "PAPER-CYSUSDT-1797753658"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TAGUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0007304136154074794,
-      "qty": 1916722.2111999998,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0007121532750222924,
-      "tf": "15m",
-      "opened_at": 1796962518,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0007268,
-        0.0007419
-      ],
-      "steps": [
-        {
-          "px": 0.0007083,
-          "ts": 1796962518
-        },
-        {
-          "px": 0.0007245,
-          "ts": 1796962818
-        },
-        {
-          "px": 0.0007392,
-          "ts": 1796963785
-        }
-      ],
-      "entry_candle_ts": 1796962500,
-      "last_leg_candle_ts": 1796963785,
-      "dry_run": true,
-      "order_id": "PAPER-TAGUSDT-1796962518",
-      "closed_at": 1796964086,
-      "close_px": 0.0007632,
-      "pnl_usdt": -62.8423915727829,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "EVAAUSDT",
       "side": "SELL",
@@ -6756,39 +6690,39 @@
       "pnl_usdt": 7.371794871794877,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CYSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.05114,
+      "qty": 3910.833,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.049861499999999996,
+      "tf": "1h",
+      "opened_at": 1797753658,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.05114,
+          "ts": 1797753658
+        }
+      ],
+      "entry_candle_ts": 1797753600,
+      "last_leg_candle_ts": 1797753600,
+      "dry_run": true,
+      "order_id": "PAPER-CYSUSDT-1797753658",
+      "closed_at": 1797754625,
+      "close_px": 0.05515,
+      "pnl_usdt": -15.682440359796635,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "CCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1797608700,
-      "side": "SELL",
-      "upper": 30.780254958676313,
-      "open": 30.465,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ZSUSDT",
-      "tf": "15m",
-      "candle_ts": 1797608700,
-      "side": "SELL",
-      "upper": 287.6083362422302,
-      "open": 283.68,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "AGPUUSDT",
-      "tf": "15m",
-      "candle_ts": 1797608700,
-      "side": "SELL",
-      "upper": 5.844432353844033,
-      "open": 5.838,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "AKAMUSDT",
       "tf": "15m",
@@ -9754,6 +9688,33 @@
       "upper": 0.04975262672918885,
       "open": 0.05036,
       "reported": false
+    },
+    {
+      "symbol": "RUNEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797754500,
+      "side": "SELL",
+      "upper": 0.47036237837584616,
+      "open": 0.4756,
+      "reported": false
+    },
+    {
+      "symbol": "KWEBUSDT",
+      "tf": "15m",
+      "candle_ts": 1797754500,
+      "side": "SELL",
+      "upper": 21.81724696090009,
+      "open": 21.78,
+      "reported": false
+    },
+    {
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "candle_ts": 1797754500,
+      "side": "LONG",
+      "upper": 6.470000035353941e-05,
+      "open": 6.47e-05,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10130,7 +10091,6 @@
     "GALUSDT": 1797256008,
     "1000BTTCUSDT": 1797256023,
     "FLOCK1USDT": 1797257041,
-    "BARUSDT": 1797329167,
     "CZUSDT": 1797329205,
     "HK1810USDT": 1797336281,
     "BASUSDT": 1797408227,
@@ -10193,7 +10153,8 @@
     "ARGUSUSDT": 1797794221,
     "SKY1USDT": 1797795218,
     "1000000BABYDOGEUSDT": 1797797118,
-    "ZILUSDT": 1797797124
+    "ZILUSDT": 1797797124,
+    "BARUSDT": 1797797815
   },
   "last_trade_report_ts": 1797753959,
   "last_known_version": "2.10.0",
