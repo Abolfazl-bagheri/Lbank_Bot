@@ -138,35 +138,6 @@
       "order_id": "PAPER-SSPCUSDT-1797778950"
     },
     {
-      "symbol": "PHAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.028282618249991974,
-      "qty": 21214.4433,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.027575552793742172,
-      "tf": "15m",
-      "opened_at": 1797796866,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02752,
-          "ts": 1797796866
-        },
-        {
-          "px": 0.02868,
-          "ts": 1797797850
-        }
-      ],
-      "entry_candle_ts": 1797796800,
-      "last_leg_candle_ts": 1797797700,
-      "dry_run": true,
-      "order_id": "PAPER-PHAUSDT-1797796866"
-    },
-    {
       "symbol": "LUNAUSDT",
       "side": "SELL",
       "status": "open",
@@ -193,40 +164,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BABYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.005724796576852162,
-      "qty": 104807.2175,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.005581676662430858,
-      "tf": "1h",
-      "opened_at": 1796971531,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005804,
-          "ts": 1796971531
-        },
-        {
-          "px": 0.005686,
-          "ts": 1796972477
-        }
-      ],
-      "entry_candle_ts": 1796971500,
-      "last_leg_candle_ts": 1796972400,
-      "dry_run": true,
-      "order_id": "PAPER-BABYUSDT-1796971531",
-      "closed_at": 1796973017,
-      "close_px": 0.006139,
-      "pnl_usdt": -43.41150826102457,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BABYUSDT",
       "side": "SELL",
@@ -6889,6 +6826,40 @@
       "closed_at": 1797783441,
       "close_px": 0.12578,
       "pnl_usdt": 59.70985946424629,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PHAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.028282618249991974,
+      "qty": 21214.4433,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.027575552793742172,
+      "tf": "15m",
+      "opened_at": 1797796866,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02752,
+          "ts": 1797796866
+        },
+        {
+          "px": 0.02868,
+          "ts": 1797797850
+        }
+      ],
+      "entry_candle_ts": 1797796800,
+      "last_leg_candle_ts": 1797797700,
+      "dry_run": true,
+      "order_id": "PAPER-PHAUSDT-1797796866",
+      "closed_at": 1797798078,
+      "close_px": 0.02757,
+      "pnl_usdt": 15.11779942775649,
       "close_reason": "TP50",
       "why": "TP50"
     }
