@@ -29,24 +29,28 @@
       "symbol": "VISTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 51.64,
-      "qty": 3.873,
-      "margin": 10.0,
+      "entry": 51.67332242451385,
+      "qty": 11.6114,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 50.349,
+      "tp_price": 50.381489363901004,
       "tf": "15m",
       "opened_at": 1797741064,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 51.64,
           "ts": 1797741064
+        },
+        {
+          "px": 51.69,
+          "ts": 1797741972
         }
       ],
       "entry_candle_ts": 1797741000,
-      "last_leg_candle_ts": 1797741000,
+      "last_leg_candle_ts": 1797741900,
       "dry_run": true,
       "order_id": "PAPER-VISTUSDT-1797741064"
     },
@@ -6714,16 +6718,6 @@
   ],
   "pending": [
     {
-      "symbol": "PLTRUSDT",
-      "tf": "15m",
-      "candle_ts": 1797606000,
-      "side": "SELL",
-      "upper": 202.76133076283566,
-      "open": 205.01,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "HEMIUSDT",
       "tf": "1h",
       "candle_ts": 1797606000,
@@ -9700,6 +9694,15 @@
       "side": "SELL",
       "upper": 0.021907501721664772,
       "open": 0.02217,
+      "reported": false
+    },
+    {
+      "symbol": "CYSUSDT",
+      "tf": "15m",
+      "candle_ts": 1797741900,
+      "side": "SELL",
+      "upper": 0.04086335061997708,
+      "open": 0.0414,
       "reported": false
     }
   ],
