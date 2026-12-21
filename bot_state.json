@@ -158,24 +158,28 @@
       "symbol": "TSMCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 66.28,
-      "qty": 3.0175,
-      "margin": 10.0,
+      "entry": 66.44645717513123,
+      "qty": 9.0298,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 64.623,
+      "tp_price": 64.78529574575295,
       "tf": "15m",
       "opened_at": 1797819386,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 66.28,
           "ts": 1797819386
+        },
+        {
+          "px": 66.53,
+          "ts": 1797820295
         }
       ],
       "entry_candle_ts": 1797819300,
-      "last_leg_candle_ts": 1797819300,
+      "last_leg_candle_ts": 1797820200,
       "dry_run": true,
       "order_id": "PAPER-TSMCUSDT-1797819386"
     }
@@ -6899,16 +6903,6 @@
   ],
   "pending": [
     {
-      "symbol": "INXUSDT",
-      "tf": "1h",
-      "candle_ts": 1797649200,
-      "side": "SELL",
-      "upper": 0.003172179009652598,
-      "open": 0.003252,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EVAAUSDT",
       "tf": "15m",
       "candle_ts": 1797650100,
@@ -9882,6 +9876,15 @@
       "side": "LONG",
       "upper": 0.11725363427319878,
       "open": 0.09884,
+      "reported": false
+    },
+    {
+      "symbol": "TWSTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797820200,
+      "side": "SELL",
+      "upper": 135.2249770999331,
+      "open": 134.63,
       "reported": false
     }
   ],
