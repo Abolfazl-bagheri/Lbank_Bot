@@ -166,23 +166,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 46.77,
-      "qty": 4.2762,
-      "margin": 10.0,
+      "qty": 12.828700000000001,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 45.600750000000005,
       "tf": "15m",
       "opened_at": 1797868048,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        46.84
+      ],
       "steps": [
         {
           "px": 46.77,
           "ts": 1797868048
+        },
+        {
+          "px": 46.77,
+          "ts": 1797868084
         }
       ],
       "entry_candle_ts": 1797867900,
-      "last_leg_candle_ts": 1797867900,
+      "last_leg_candle_ts": 1797868084,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1797868048"
     }
@@ -6952,16 +6958,6 @@
   ],
   "pending": [
     {
-      "symbol": "POWERUSDT",
-      "tf": "1h",
-      "candle_ts": 1797778800,
-      "side": "SELL",
-      "upper": 0.12786302592977097,
-      "open": 0.12984,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SSPCUSDT",
       "tf": "15m",
       "candle_ts": 1797778800,
@@ -9886,7 +9882,8 @@
       "side": "SELL",
       "upper": 0.038654277552125846,
       "open": 0.039118,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "RIVNUSDT",
@@ -9895,7 +9892,8 @@
       "side": "SELL",
       "upper": 13.108154739723544,
       "open": 13.029,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CSOPSAMSUNG2LUSDT",
@@ -9904,7 +9902,8 @@
       "side": "LONG",
       "upper": 4.008579983836772,
       "open": 3.932,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "OUSTUSDT",
@@ -9913,7 +9912,8 @@
       "side": "SELL",
       "upper": 30.11,
       "open": 30.11,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "OUSTUSDT",
@@ -9931,6 +9931,15 @@
       "side": "LONG",
       "upper": 4.0084688885223905,
       "open": 3.932,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1797867900,
+      "side": "SELL",
+      "upper": 46.73880508153665,
+      "open": 46.84,
       "reported": false
     }
   ],
@@ -10373,42 +10382,6 @@
   "last_trade_report_ts": 1797866504,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797730302,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797730305,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797731215,
-      "kind": "gap_result",
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797732201,
-      "kind": "gap_result",
-      "symbol": "BARDUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797732204,
       "kind": "gap_result",
@@ -13968,6 +13941,42 @@
       "ts": 1797867150,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797868071,
+      "kind": "gap_result",
+      "symbol": "AGTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797868077,
+      "kind": "gap_result",
+      "symbol": "RIVNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797868079,
+      "kind": "gap_result",
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797868082,
+      "kind": "gap_result",
+      "symbol": "OUSTUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
