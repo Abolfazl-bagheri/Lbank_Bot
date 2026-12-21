@@ -143,84 +143,35 @@
       "symbol": "ASTSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 31.11,
-      "qty": 6.4288,
-      "margin": 10.0,
+      "entry": 31.57975957262033,
+      "qty": 18.9995,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 30.33225,
+      "tp_price": 30.79026558330482,
       "tf": "15m",
       "opened_at": 1797861645,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        31.9
+      ],
       "steps": [
         {
           "px": 31.11,
           "ts": 1797861645
+        },
+        {
+          "px": 31.82,
+          "ts": 1797862000
         }
       ],
       "entry_candle_ts": 1797861600,
-      "last_leg_candle_ts": 1797861600,
+      "last_leg_candle_ts": 1797862000,
       "dry_run": true,
       "order_id": "PAPER-ASTSUSDT-1797861645"
-    },
-    {
-      "symbol": "KATUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002898,
-      "qty": 69013.1125,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00282555,
-      "tf": "1h",
-      "opened_at": 1797861681,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002898,
-          "ts": 1797861681
-        }
-      ],
-      "entry_candle_ts": 1797861600,
-      "last_leg_candle_ts": 1797861600,
-      "dry_run": true,
-      "order_id": "PAPER-KATUSDT-1797861681"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BARDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.06357,
-      "qty": 3146.1381,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.06198075,
-      "tf": "15m",
-      "opened_at": 1796979680,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06357,
-          "ts": 1796979680
-        }
-      ],
-      "entry_candle_ts": 1796979600,
-      "last_leg_candle_ts": 1796979600,
-      "dry_run": true,
-      "order_id": "PAPER-BARDUSDT-1796979680",
-      "closed_at": 1796979918,
-      "close_px": 0.06672,
-      "pnl_usdt": -9.910335063709297,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "RIVERUSDT",
       "side": "SELL",
@@ -6934,6 +6885,36 @@
       "pnl_usdt": 10.433648516465603,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "KATUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002898,
+      "qty": 69013.1125,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00282555,
+      "tf": "1h",
+      "opened_at": 1797861681,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.002898,
+          "ts": 1797861681
+        }
+      ],
+      "entry_candle_ts": 1797861600,
+      "last_leg_candle_ts": 1797861600,
+      "dry_run": true,
+      "order_id": "PAPER-KATUSDT-1797861681",
+      "closed_at": 1797861979,
+      "close_px": 0.003061,
+      "pnl_usdt": -11.249137336093852,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
