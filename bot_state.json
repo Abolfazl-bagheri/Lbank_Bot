@@ -163,64 +163,9 @@
       "last_leg_candle_ts": 1797863400,
       "dry_run": true,
       "order_id": "PAPER-MPUSDT-1797863461"
-    },
-    {
-      "symbol": "RDWUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 7.168,
-      "qty": 27.9018,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 6.9888,
-      "tf": "15m",
-      "opened_at": 1797863577,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 7.168,
-          "ts": 1797863577
-        }
-      ],
-      "entry_candle_ts": 1797863400,
-      "last_leg_candle_ts": 1797863400,
-      "dry_run": true,
-      "order_id": "PAPER-RDWUSDT-1797863577"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLUAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006692,
-      "qty": 29886.4316,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0065247,
-      "tf": "1h",
-      "opened_at": 1796979661,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006692,
-          "ts": 1796979661
-        }
-      ],
-      "entry_candle_ts": 1796979600,
-      "last_leg_candle_ts": 1796979600,
-      "dry_run": true,
-      "order_id": "PAPER-BLUAIUSDT-1796979661",
-      "closed_at": 1797025731,
-      "close_px": 0.006021,
-      "pnl_usdt": 20.053795576808117,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MAVUSDT",
       "side": "SELL",
@@ -6934,19 +6879,39 @@
       "pnl_usdt": -57.18647168982774,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "RDWUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 7.168,
+      "qty": 27.9018,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 6.9888,
+      "tf": "15m",
+      "opened_at": 1797863577,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 7.168,
+          "ts": 1797863577
+        }
+      ],
+      "entry_candle_ts": 1797863400,
+      "last_leg_candle_ts": 1797863400,
+      "dry_run": true,
+      "order_id": "PAPER-RDWUSDT-1797863577",
+      "closed_at": 1797864023,
+      "close_px": 6.917,
+      "pnl_usdt": 7.003348214285724,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797758100,
-      "side": "SELL",
-      "upper": 0.08031659034697375,
-      "open": 0.08176,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "TOSHIUSDT",
       "tf": "15m",
@@ -9914,6 +9879,16 @@
       "upper": 7.041041712619964,
       "open": 7.022,
       "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1797863700,
+      "side": "SELL",
+      "upper": 45.90035623602299,
+      "open": 45.7,
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10354,15 +10329,6 @@
   "last_trade_report_ts": 1797863562,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797692655,
-      "kind": "gap_result",
-      "symbol": "MONTRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797694324,
       "kind": "gap_result",
@@ -13950,6 +13916,15 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797864022,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
