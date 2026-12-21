@@ -6914,16 +6914,6 @@
   "pending": [
     {
       "symbol": "CLAUDIAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797732000,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CLAUDIAUSDT",
       "tf": "15m",
       "candle_ts": 1797732900,
       "side": "LONG",
@@ -9864,7 +9854,8 @@
       "side": "SELL",
       "upper": 0.004049716092557207,
       "open": 0.004398,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POWERUSDT",
@@ -9873,7 +9864,8 @@
       "side": "LONG",
       "upper": 0.14568675163549924,
       "open": 0.13106,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SIRENUSDT",
@@ -9900,6 +9892,15 @@
       "side": "SELL",
       "upper": 0.004039704801579723,
       "open": 0.004398,
+      "reported": false
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797848100,
+      "side": "SELL",
+      "upper": 0.0043333260179587866,
+      "open": 0.004586,
       "reported": false
     }
   ],
@@ -10342,24 +10343,6 @@
   "last_trade_report_ts": 1797847906,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797649431,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797650211,
-      "kind": "gap_result",
-      "symbol": "INXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797651111,
       "kind": "gap_result",
@@ -13938,6 +13921,24 @@
       "kind": "gap_result",
       "symbol": "MPUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797848242,
+      "kind": "gap_result",
+      "symbol": "HOMEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797848245,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
