@@ -9928,7 +9928,8 @@
       "side": "SELL",
       "upper": 64.2,
       "open": 64.2,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10319,7 +10320,6 @@
     "BBXUSDT": 1797691739,
     "AEHRUSDT": 1797704218,
     "FLYUSDT": 1797710716,
-    "B3USDT": 1797731202,
     "FWDIUSDT": 1797737625,
     "BIO1USDT": 1797760996,
     "METEORAUSDT": 1797769909,
@@ -10363,20 +10363,12 @@
     "PORUSDT": 1797871616,
     "ARROWUSDT": 1797873558,
     "FIGHT1USDT": 1797879862,
-    "IRENONUSDT": 1797880629
+    "IRENONUSDT": 1797880629,
+    "B3USDT": 1797881522
   },
   "last_trade_report_ts": 1797837591,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797636712,
-      "kind": "gap_result",
-      "symbol": "RDWUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797638759,
       "kind": "gap_result",
@@ -13961,6 +13953,15 @@
     },
     {
       "ts": 1797837458,
+      "kind": "gap_result",
+      "symbol": "HUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797838339,
       "kind": "gap_result",
       "symbol": "HUTUSDT",
       "tf": "15m",
