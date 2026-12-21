@@ -6940,16 +6940,6 @@
   ],
   "pending": [
     {
-      "symbol": "FHEUSDT",
-      "tf": "15m",
-      "candle_ts": 1797696900,
-      "side": "SELL",
-      "upper": 0.0198725175897039,
-      "open": 0.02011,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "COREUSDT",
       "tf": "15m",
       "candle_ts": 1797696900,
@@ -9900,7 +9890,8 @@
       "side": "SELL",
       "upper": 0.4178740397515598,
       "open": 0.4133,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FRAXUSDT",
@@ -9918,7 +9909,8 @@
       "side": "SELL",
       "upper": 64.38669038988502,
       "open": 64.2,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HUTUSDT",
@@ -9926,6 +9918,15 @@
       "candle_ts": 1797836400,
       "side": "SELL",
       "upper": 64.61114652806101,
+      "open": 64.2,
+      "reported": false
+    },
+    {
+      "symbol": "HUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797837300,
+      "side": "SELL",
+      "upper": 64.2,
       "open": 64.2,
       "reported": false
     }
@@ -10361,29 +10362,12 @@
     "LIGHT1USDT": 1797863521,
     "PORUSDT": 1797871616,
     "ARROWUSDT": 1797873558,
-    "FIGHT1USDT": 1797879862
+    "FIGHT1USDT": 1797879862,
+    "IRENONUSDT": 1797880629
   },
   "last_trade_report_ts": 1797836685,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797636701,
-      "kind": "gap_result",
-      "symbol": "MONTRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797636709,
-      "kind": "gap_result",
-      "symbol": "RDWUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797636712,
       "kind": "gap_result",
@@ -13961,6 +13945,24 @@
       "ts": 1797836679,
       "kind": "gap_result",
       "symbol": "MPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797837455,
+      "kind": "gap_result",
+      "symbol": "FRAXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797837458,
+      "kind": "gap_result",
+      "symbol": "HUTUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
