@@ -1,41 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "LGELECTRONICSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 129.11252939603258,
-      "qty": 10.8433,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 125.88471616113176,
-      "tf": "1h",
-      "opened_at": 1797812121,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        129.66
-      ],
-      "steps": [
-        {
-          "px": 131.32,
-          "ts": 1797812121
-        },
-        {
-          "px": 129.38,
-          "ts": 1797813396
-        },
-        {
-          "px": 128.44,
-          "ts": 1797814849
-        }
-      ],
-      "entry_candle_ts": 1797812100,
-      "last_leg_candle_ts": 1797814800,
-      "dry_run": true,
-      "order_id": "PAPER-LGELECTRONICSUSDT-1797812121"
-    },
-    {
       "symbol": "HYUNDAIUSDT",
       "side": "SELL",
       "status": "open",
@@ -199,42 +164,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TAGUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0008759595320026542,
-      "qty": 684963.1496,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0008540605437025879,
-      "tf": "1h",
-      "opened_at": 1796972468,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.0008816
-      ],
-      "steps": [
-        {
-          "px": 0.0008676,
-          "ts": 1796972468
-        },
-        {
-          "px": 0.0008802,
-          "ts": 1796973699
-        }
-      ],
-      "entry_candle_ts": 1796972400,
-      "last_leg_candle_ts": 1796973699,
-      "dry_run": true,
-      "order_id": "PAPER-TAGUSDT-1796972468",
-      "closed_at": 1796975282,
-      "close_px": 0.0008076,
-      "pnl_usdt": 46.823760348632455,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BLURUSDT",
       "side": "SELL",
@@ -6913,19 +6842,49 @@
       "pnl_usdt": 15.859040211453939,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "LGELECTRONICSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 129.11252939603258,
+      "qty": 10.8433,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 125.88471616113176,
+      "tf": "1h",
+      "opened_at": 1797812121,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        129.66
+      ],
+      "steps": [
+        {
+          "px": 131.32,
+          "ts": 1797812121
+        },
+        {
+          "px": 129.38,
+          "ts": 1797813396
+        },
+        {
+          "px": 128.44,
+          "ts": 1797814849
+        }
+      ],
+      "entry_candle_ts": 1797812100,
+      "last_leg_candle_ts": 1797814800,
+      "dry_run": true,
+      "order_id": "PAPER-LGELECTRONICSUSDT-1797812121",
+      "closed_at": 1797821274,
+      "close_px": 125.85,
+      "pnl_usdt": 35.376436166279454,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797651900,
-      "side": "SELL",
-      "upper": 0.056787623416008404,
-      "open": 0.05823,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "EVAAUSDT",
       "tf": "1h",
@@ -9843,7 +9802,8 @@
       "side": "LONG",
       "upper": 0.11725363427319878,
       "open": 0.09884,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TWSTUSDT",
@@ -9852,7 +9812,8 @@
       "side": "SELL",
       "upper": 135.2249770999331,
       "open": 134.63,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TSMCUSDT",
@@ -9861,7 +9822,8 @@
       "side": "SELL",
       "upper": 65.20000006472031,
       "open": 65.2,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9899,6 +9861,15 @@
       "side": "SELL",
       "upper": 135.4160855749801,
       "open": 134.63,
+      "reported": false
+    },
+    {
+      "symbol": "TSMCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797821100,
+      "side": "SELL",
+      "upper": 65.20000006472031,
+      "open": 65.2,
       "reported": false
     }
   ],
@@ -10342,33 +10313,6 @@
   "last_trade_report_ts": 1797820374,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797624434,
-      "kind": "gap_result",
-      "symbol": "IONQUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797624438,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797624445,
-      "kind": "gap_result",
-      "symbol": "ZSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797624448,
       "kind": "gap_result",
@@ -13938,6 +13882,33 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797821268,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797821271,
+      "kind": "gap_result",
+      "symbol": "TWSTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797821273,
+      "kind": "gap_result",
+      "symbol": "TSMCUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
