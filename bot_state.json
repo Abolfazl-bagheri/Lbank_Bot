@@ -6747,26 +6747,6 @@
   ],
   "pending": [
     {
-      "symbol": "PEPEUSDT",
-      "tf": "15m",
-      "candle_ts": 1797641100,
-      "side": "SELL",
-      "upper": 4.153541218368523e-06,
-      "open": 4.201e-06,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1797641100,
-      "side": "SELL",
-      "upper": 46139.79773590913,
-      "open": 46189.1,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AXISUSDT",
       "tf": "1h",
       "candle_ts": 1797642000,
@@ -9719,7 +9699,8 @@
       "side": "SELL",
       "upper": 3687.9233102684348,
       "open": 3690.88,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9728,7 +9709,8 @@
       "side": "SELL",
       "upper": 3666.8582505650616,
       "open": 3669.84,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HYUNDAIUSDT",
@@ -9737,6 +9719,25 @@
       "side": "SELL",
       "upper": 215.11295428307477,
       "open": 216.5,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "NAVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797813900,
+      "side": "SELL",
+      "upper": 114.41644261688666,
+      "open": 114.11,
+      "reported": false
+    },
+    {
+      "symbol": "FNUSDT",
+      "tf": "15m",
+      "candle_ts": 1797813900,
+      "side": "LONG",
+      "upper": 392.9000026022771,
+      "open": 392.9,
       "reported": false
     }
   ],
@@ -10134,7 +10135,6 @@
     "FLYUSDT": 1797710716,
     "IRENONUSDT": 1797715002,
     "B3USDT": 1797731202,
-    "RGTIUSDT": 1797735827,
     "FWDIUSDT": 1797737625,
     "ANSEMUSDT": 1797739567,
     "BIO1USDT": 1797760996,
@@ -10169,38 +10169,17 @@
     "PUNDIXUSDT": 1797854577,
     "FOXCONNUSDT": 1797854711,
     "1000000BABYDOGEUSDT": 1797854703,
-    "ZILUSDT": 1797854705
+    "ZILUSDT": 1797854705,
+    "ASEUSDT": 1797857170,
+    "PIPEDOGUSDT": 1797857207,
+    "1000WOJAKUSDT": 1797857210,
+    "1000SATSUSDT": 1797857215,
+    "NEIRO1USDT": 1797857217,
+    "CYBERLEEKUSDT": 1797857219
   },
   "last_trade_report_ts": 1797813356,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797611563,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797611567,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797612439,
-      "kind": "gap_result",
-      "symbol": "RIVERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797612441,
       "kind": "gap_result",
@@ -13767,6 +13746,33 @@
     },
     {
       "ts": 1797813125,
+      "kind": "gap_result",
+      "symbol": "HYUNDAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797814031,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797814033,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797814035,
       "kind": "gap_result",
       "symbol": "HYUNDAIUSDT",
       "tf": "15m",
