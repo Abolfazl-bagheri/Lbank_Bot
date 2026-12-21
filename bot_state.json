@@ -138,72 +138,9 @@
       "last_leg_candle_ts": 1797830716,
       "dry_run": true,
       "order_id": "PAPER-MINIMAXUSDT-1797829255"
-    },
-    {
-      "symbol": "HUTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 65.86270122269634,
-      "qty": 21.2563,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 64.21613369212893,
-      "tf": "15m",
-      "opened_at": 1797835571,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 65.72,
-          "ts": 1797835571
-        },
-        {
-          "px": 65.76,
-          "ts": 1797836559
-        },
-        {
-          "px": 65.95,
-          "ts": 1797837370
-        }
-      ],
-      "entry_candle_ts": 1797835500,
-      "last_leg_candle_ts": 1797837300,
-      "dry_run": true,
-      "order_id": "PAPER-HUTUSDT-1797835571"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BABYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006665,
-      "qty": 30007.5019,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.006498375,
-      "tf": "1h",
-      "opened_at": 1796976046,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006665,
-          "ts": 1796976046
-        }
-      ],
-      "entry_candle_ts": 1796976000,
-      "last_leg_candle_ts": 1796976000,
-      "dry_run": true,
-      "order_id": "PAPER-BABYUSDT-1796976046",
-      "closed_at": 1796979881,
-      "close_px": 0.006447,
-      "pnl_usdt": 6.541635408852223,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "PRLUSDT",
       "side": "SELL",
@@ -6907,6 +6844,44 @@
       "closed_at": 1797842074,
       "close_px": 0.409,
       "pnl_usdt": 19.76652840976434,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "HUTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 65.86270122269634,
+      "qty": 21.2563,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 64.21613369212893,
+      "tf": "15m",
+      "opened_at": 1797835571,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 65.72,
+          "ts": 1797835571
+        },
+        {
+          "px": 65.76,
+          "ts": 1797836559
+        },
+        {
+          "px": 65.95,
+          "ts": 1797837370
+        }
+      ],
+      "entry_candle_ts": 1797835500,
+      "last_leg_candle_ts": 1797837300,
+      "dry_run": true,
+      "order_id": "PAPER-HUTUSDT-1797835571",
+      "closed_at": 1797860440,
+      "close_px": 64.17,
+      "pnl_usdt": 35.980633466005656,
       "close_reason": "TP50",
       "why": "TP50"
     }
