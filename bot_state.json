@@ -6828,16 +6828,6 @@
     {
       "symbol": "RDWUSDT",
       "tf": "15m",
-      "candle_ts": 1797642900,
-      "side": "SELL",
-      "upper": 6.462000069704279,
-      "open": 6.462,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RDWUSDT",
-      "tf": "15m",
       "candle_ts": 1797643800,
       "side": "SELL",
       "upper": 6.462000069704279,
@@ -9671,7 +9661,8 @@
       "side": "SELL",
       "upper": 0.0655314847811142,
       "open": 0.06288,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LGELECTRONICSUSDT",
@@ -9680,7 +9671,8 @@
       "side": "SELL",
       "upper": 122.32953149677593,
       "open": 123.37,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LGELECTRONICSUSDT",
@@ -9768,7 +9760,8 @@
       "side": "SELL",
       "upper": 114.41644261688666,
       "open": 114.11,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FNUSDT",
@@ -9777,7 +9770,8 @@
       "side": "LONG",
       "upper": 392.9000026022771,
       "open": 392.9,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "NAVERUSDT",
@@ -9786,7 +9780,8 @@
       "side": "SELL",
       "upper": 114.41644261688666,
       "open": 114.11,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LGELECTRONICSUSDT",
@@ -9813,6 +9808,15 @@
       "side": "SELL",
       "upper": 113.337784944131,
       "open": 114.11,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "1h",
+      "candle_ts": 1797814800,
+      "side": "SELL",
+      "upper": 43.490531809792046,
+      "open": 43.55,
       "reported": false
     }
   ],
@@ -10250,56 +10254,12 @@
     "1000SATSUSDT": 1797857215,
     "NEIRO1USDT": 1797857217,
     "CYBERLEEKUSDT": 1797857219,
-    "MEMECOINUSDT": 1797857337
+    "MEMECOINUSDT": 1797857337,
+    "RGTIUSDT": 1797858220
   },
   "last_trade_report_ts": 1797814540,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797612441,
-      "kind": "gap_result",
-      "symbol": "BEATUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797623294,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797623297,
-      "kind": "gap_result",
-      "symbol": "FLUIDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797623300,
-      "kind": "gap_result",
-      "symbol": "MONTRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797623303,
-      "kind": "gap_result",
-      "symbol": "CYPHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797623306,
       "kind": "gap_result",
@@ -13854,6 +13814,51 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797815032,
+      "kind": "gap_result",
+      "symbol": "PUNDIXUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797815034,
+      "kind": "gap_result",
+      "symbol": "LGELECTRONICSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797815036,
+      "kind": "gap_result",
+      "symbol": "NAVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797815038,
+      "kind": "gap_result",
+      "symbol": "FNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797815040,
+      "kind": "gap_result",
+      "symbol": "NAVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
