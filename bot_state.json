@@ -104,24 +104,30 @@
       "symbol": "WUXIBIOUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 6.436,
-      "qty": 31.0752,
-      "margin": 10.0,
+      "entry": 6.360897688131517,
+      "qty": 94.3263,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 6.2751,
+      "tp_price": 6.201875245928228,
       "tf": "15m",
       "opened_at": 1797818542,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        6.347
+      ],
       "steps": [
         {
           "px": 6.436,
           "ts": 1797818542
+        },
+        {
+          "px": 6.324,
+          "ts": 1797820369
         }
       ],
       "entry_candle_ts": 1797818400,
-      "last_leg_candle_ts": 1797818400,
+      "last_leg_candle_ts": 1797820369,
       "dry_run": true,
       "order_id": "PAPER-WUXIBIOUSDT-1797818542"
     },
@@ -6903,16 +6909,6 @@
   ],
   "pending": [
     {
-      "symbol": "EVAAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797650100,
-      "side": "SELL",
-      "upper": 0.6050551106014113,
-      "open": 0.61,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
       "candle_ts": 1797650100,
@@ -9849,7 +9845,8 @@
       "side": "LONG",
       "upper": 0.11570045903297597,
       "open": 0.10104,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TWSTUSDT",
@@ -9858,7 +9855,8 @@
       "side": "SELL",
       "upper": 135.00378044079707,
       "open": 134.63,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TSMCUSDT",
@@ -9867,7 +9865,8 @@
       "side": "SELL",
       "upper": 65.20000006472031,
       "open": 65.2,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
@@ -9885,6 +9884,15 @@
       "side": "SELL",
       "upper": 135.2249770999331,
       "open": 134.63,
+      "reported": false
+    },
+    {
+      "symbol": "TSMCUSDT",
+      "tf": "15m",
+      "candle_ts": 1797820200,
+      "side": "SELL",
+      "upper": 65.20000006472031,
+      "open": 65.2,
       "reported": false
     }
   ],
@@ -10322,38 +10330,12 @@
     "RGTIUSDT": 1797858263,
     "CRWDUSDT": 1797859930,
     "MEDIATEKUSDT": 1797860071,
-    "FIGUSDT": 1797860072
+    "FIGUSDT": 1797860072,
+    "LIGHT1USDT": 1797863521
   },
   "last_trade_report_ts": 1797819466,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797624420,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797624423,
-      "kind": "gap_result",
-      "symbol": "EDENUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797624426,
-      "kind": "gap_result",
-      "symbol": "ONDSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797624429,
       "kind": "gap_result",
@@ -13926,6 +13908,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797820361,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797820363,
+      "kind": "gap_result",
+      "symbol": "TWSTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797820366,
+      "kind": "gap_result",
+      "symbol": "TSMCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
