@@ -6809,16 +6809,6 @@
     {
       "symbol": "RDWUSDT",
       "tf": "15m",
-      "candle_ts": 1797642900,
-      "side": "SELL",
-      "upper": 6.462000069704279,
-      "open": 6.462,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RDWUSDT",
-      "tf": "15m",
       "candle_ts": 1797643800,
       "side": "SELL",
       "upper": 6.462000069704279,
@@ -9777,7 +9767,8 @@
       "side": "SELL",
       "upper": 114.99560895140695,
       "open": 114.11,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9786,7 +9777,8 @@
       "side": "LONG",
       "upper": 46.96159695122285,
       "open": 45.8,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "NAVERUSDT",
@@ -9795,6 +9787,16 @@
       "side": "SELL",
       "upper": 114.99560895140695,
       "open": 114.11,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TACUSDT",
+      "tf": "15m",
+      "candle_ts": 1797816600,
+      "side": "LONG",
+      "upper": 0.0010678505034417045,
+      "open": 0.000528,
       "reported": false
     }
   ],
@@ -10182,7 +10184,6 @@
     "BNCSTOCKUSDT": 1797638635,
     "OROCHIUSDT": 1797639390,
     "OSCRUSDT": 1797642303,
-    "CRWDUSDT": 1797648418,
     "O1USDT": 1797653176,
     "DRVUSDT": 1797666474,
     "BBXUSDT": 1797691739,
@@ -10231,38 +10232,12 @@
     "CYBERLEEKUSDT": 1797857258,
     "NEIRO1USDT": 1797857262,
     "MEMECOINUSDT": 1797857406,
-    "RGTIUSDT": 1797858263
+    "RGTIUSDT": 1797858263,
+    "CRWDUSDT": 1797859930
   },
   "last_trade_report_ts": 1797816018,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797623294,
-      "kind": "gap_result",
-      "symbol": "KNTQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797623297,
-      "kind": "gap_result",
-      "symbol": "FLUIDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797623300,
-      "kind": "gap_result",
-      "symbol": "MONTRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797623303,
       "kind": "gap_result",
@@ -13832,6 +13807,33 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797816747,
+      "kind": "gap_result",
+      "symbol": "NAVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797816749,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797816751,
+      "kind": "gap_result",
+      "symbol": "NAVERUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
