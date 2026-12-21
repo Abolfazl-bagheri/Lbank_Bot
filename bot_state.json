@@ -71,39 +71,6 @@
       "order_id": "PAPER-WUXIBIOUSDT-1797818542"
     },
     {
-      "symbol": "TWSTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 139.12820394331487,
-      "qty": 10.0626,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 135.649998844732,
-      "tf": "15m",
-      "opened_at": 1797819345,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 137.58,
-          "ts": 1797819345
-        },
-        {
-          "px": 139.07,
-          "ts": 1797820243
-        },
-        {
-          "px": 139.55,
-          "ts": 1797821153
-        }
-      ],
-      "entry_candle_ts": 1797819300,
-      "last_leg_candle_ts": 1797821100,
-      "dry_run": true,
-      "order_id": "PAPER-TWSTUSDT-1797819345"
-    },
-    {
       "symbol": "TSMCUSDT",
       "side": "SELL",
       "status": "open",
@@ -174,36 +141,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.6277,
-      "qty": 318.6235,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.6120075,
-      "tf": "4h",
-      "opened_at": 1796976081,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.6277,
-          "ts": 1796976081
-        }
-      ],
-      "entry_candle_ts": 1796976000,
-      "last_leg_candle_ts": 1796976000,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1796976081",
-      "closed_at": 1796979021,
-      "close_px": 0.606,
-      "pnl_usdt": 6.914130954277537,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "OPNUSDT",
       "side": "SELL",
@@ -6903,6 +6840,44 @@
       "pnl_usdt": 6.854949273375382,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "TWSTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 139.12820394331487,
+      "qty": 10.0626,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 135.649998844732,
+      "tf": "15m",
+      "opened_at": 1797819345,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 137.58,
+          "ts": 1797819345
+        },
+        {
+          "px": 139.07,
+          "ts": 1797820243
+        },
+        {
+          "px": 139.55,
+          "ts": 1797821153
+        }
+      ],
+      "entry_candle_ts": 1797819300,
+      "last_leg_candle_ts": 1797821100,
+      "dry_run": true,
+      "order_id": "PAPER-TWSTUSDT-1797819345",
+      "closed_at": 1797833416,
+      "close_px": 144.88,
+      "pnl_usdt": -57.878375851383915,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
