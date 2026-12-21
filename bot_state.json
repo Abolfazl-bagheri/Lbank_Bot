@@ -171,74 +171,9 @@
       "last_leg_candle_ts": 1797837300,
       "dry_run": true,
       "order_id": "PAPER-HUTUSDT-1797835571"
-    },
-    {
-      "symbol": "FRAXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.4229332019185941,
-      "qty": 1418.6638,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.4123598718706293,
-      "tf": "1h",
-      "opened_at": 1797836469,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.4226,
-          "ts": 1797836469
-        },
-        {
-          "px": 0.4231,
-          "ts": 1797840067
-        }
-      ],
-      "entry_candle_ts": 1797836400,
-      "last_leg_candle_ts": 1797840000,
-      "dry_run": true,
-      "order_id": "PAPER-FRAXUSDT-1797836469"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "OPNUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.027859999999999996,
-      "qty": 21536.2527,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.027163499999999997,
-      "tf": "15m",
-      "opened_at": 1796978770,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.02796
-      ],
-      "steps": [
-        {
-          "px": 0.02786,
-          "ts": 1796978770
-        },
-        {
-          "px": 0.02786,
-          "ts": 1796978898
-        }
-      ],
-      "entry_candle_ts": 1796978700,
-      "last_leg_candle_ts": 1796978898,
-      "dry_run": true,
-      "order_id": "PAPER-OPNUSDT-1796978770",
-      "closed_at": 1796979391,
-      "close_px": 0.02712,
-      "pnl_usdt": 15.936826992103324,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BABYUSDT",
       "side": "SELL",
@@ -6940,19 +6875,43 @@
       "pnl_usdt": -57.878375851383915,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.4229332019185941,
+      "qty": 1418.6638,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.4123598718706293,
+      "tf": "1h",
+      "opened_at": 1797836469,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.4226,
+          "ts": 1797836469
+        },
+        {
+          "px": 0.4231,
+          "ts": 1797840067
+        }
+      ],
+      "entry_candle_ts": 1797836400,
+      "last_leg_candle_ts": 1797840000,
+      "dry_run": true,
+      "order_id": "PAPER-FRAXUSDT-1797836469",
+      "closed_at": 1797842074,
+      "close_px": 0.409,
+      "pnl_usdt": 19.76652840976434,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CLAUDIAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797723900,
-      "side": "LONG",
-      "upper": 0.014347,
-      "open": 0.014347,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "USELESSUSDT",
       "tf": "4h",
@@ -9931,6 +9890,15 @@
       "side": "LONG",
       "upper": 6.5728179422555915,
       "open": 6.496,
+      "reported": false
+    },
+    {
+      "symbol": "DRIFTUSDT",
+      "tf": "15m",
+      "candle_ts": 1797841800,
+      "side": "SELL",
+      "upper": 0.006362678688695331,
+      "open": 0.0065,
       "reported": false
     }
   ],
