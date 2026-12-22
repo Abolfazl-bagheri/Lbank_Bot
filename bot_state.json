@@ -6909,26 +6909,6 @@
   ],
   "pending": [
     {
-      "symbol": "RIVNUSDT",
-      "tf": "15m",
-      "candle_ts": 1797864300,
-      "side": "SELL",
-      "upper": 12.99803302452343,
-      "open": 13.135,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1797864300,
-      "side": "LONG",
-      "upper": 4.003392715099436,
-      "open": 3.932,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PAYPUSDT",
       "tf": "15m",
       "candle_ts": 1797864300,
@@ -9872,7 +9852,8 @@
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SSPCUSDT",
@@ -9881,12 +9862,31 @@
       "side": "SELL",
       "upper": 6.525,
       "open": 6.525,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FOXAUSDT",
       "tf": "1h",
       "candle_ts": 1797930000,
+      "side": "SELL",
+      "upper": 68.92,
+      "open": 68.92,
+      "reported": false
+    },
+    {
+      "symbol": "WLDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797930900,
+      "side": "SELL",
+      "upper": 0.25043411482076133,
+      "open": 0.2525,
+      "reported": false
+    },
+    {
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797930900,
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
@@ -10339,24 +10339,6 @@
   "last_trade_report_ts": 1797930700,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797841049,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797841051,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797841519,
       "kind": "gap_result",
@@ -13938,6 +13920,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797931017,
+      "kind": "gap_result",
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797931020,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
