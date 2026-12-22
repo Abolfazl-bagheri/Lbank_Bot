@@ -131,74 +131,9 @@
       "last_leg_candle_ts": 1797921000,
       "dry_run": true,
       "order_id": "PAPER-NVDUSDT-1797919250"
-    },
-    {
-      "symbol": "ZESTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.10846,
-      "qty": 1843.9978,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1057485,
-      "tf": "1h",
-      "opened_at": 1797922873,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.10846,
-          "ts": 1797922873
-        }
-      ],
-      "entry_candle_ts": 1797922800,
-      "last_leg_candle_ts": 1797922800,
-      "dry_run": true,
-      "order_id": "PAPER-ZESTUSDT-1797922873"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DGAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.8398734369401157,
-      "qty": 1666.9179,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.8188766010166129,
-      "tf": "4h",
-      "opened_at": 1797087670,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.855
-      ],
-      "steps": [
-        {
-          "px": 0.8472,
-          "ts": 1797087670
-        },
-        {
-          "px": 0.8519,
-          "ts": 1797088886
-        },
-        {
-          "px": 0.8322,
-          "ts": 1797091334
-        }
-      ],
-      "entry_candle_ts": 1797087600,
-      "last_leg_candle_ts": 1797091200,
-      "dry_run": true,
-      "order_id": "PAPER-DGAIUSDT-1797087670",
-      "closed_at": 1797092322,
-      "close_px": 0.8188,
-      "pnl_usdt": 35.12768759975161,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "DYMUSDT",
       "side": "SELL",
@@ -6905,6 +6840,36 @@
       "pnl_usdt": 15.395256041013411,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ZESTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.10846,
+      "qty": 1843.9978,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.1057485,
+      "tf": "1h",
+      "opened_at": 1797922873,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.10846,
+          "ts": 1797922873
+        }
+      ],
+      "entry_candle_ts": 1797922800,
+      "last_leg_candle_ts": 1797922800,
+      "dry_run": true,
+      "order_id": "PAPER-ZESTUSDT-1797922873",
+      "closed_at": 1797923424,
+      "close_px": 0.11441,
+      "pnl_usdt": -10.971786833855795,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
