@@ -6909,16 +6909,6 @@
   ],
   "pending": [
     {
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "candle_ts": 1797865200,
-      "side": "SELL",
-      "upper": 0.22415672557817518,
-      "open": 0.2282,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "RIVNUSDT",
       "tf": "1h",
       "candle_ts": 1797865200,
@@ -9883,7 +9873,8 @@
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ACUUSDT",
@@ -9892,6 +9883,16 @@
       "side": "SELL",
       "upper": 0.08167842345481414,
       "open": 0.08159,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797936300,
+      "side": "SELL",
+      "upper": 68.92,
+      "open": 68.92,
       "reported": false
     }
   ],
@@ -10340,24 +10341,6 @@
   "last_trade_report_ts": 1797935755,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797842841,
-      "kind": "gap_result",
-      "symbol": "DRIFTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797843851,
-      "kind": "gap_result",
-      "symbol": "GRIFFAINUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797843854,
       "kind": "gap_result",
@@ -13935,6 +13918,24 @@
       "ts": 1797935513,
       "kind": "gap_result",
       "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797936426,
+      "kind": "gap_result",
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797936445,
+      "kind": "gap_result",
+      "symbol": "ACUUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
