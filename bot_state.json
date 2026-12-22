@@ -90,70 +90,9 @@
       "last_leg_candle_ts": 1797902100,
       "dry_run": true,
       "order_id": "PAPER-DOSUSDT-1797902119"
-    },
-    {
-      "symbol": "BANKUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01256,
-      "qty": 47770.7007,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.012246,
-      "tf": "15m",
-      "opened_at": 1797906610,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.01261
-      ],
-      "steps": [
-        {
-          "px": 0.01256,
-          "ts": 1797906610
-        },
-        {
-          "px": 0.01256,
-          "ts": 1797906697
-        }
-      ],
-      "entry_candle_ts": 1797906600,
-      "last_leg_candle_ts": 1797906697,
-      "dry_run": true,
-      "order_id": "PAPER-BANKUSDT-1797906610"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DYMUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01291,
-      "qty": 15491.8668,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01258725,
-      "tf": "15m",
-      "opened_at": 1797084024,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01291,
-          "ts": 1797084024
-        }
-      ],
-      "entry_candle_ts": 1797084000,
-      "last_leg_candle_ts": 1797084000,
-      "dry_run": true,
-      "order_id": "PAPER-DYMUSDT-1797084024",
-      "closed_at": 1797084342,
-      "close_px": 0.01219,
-      "pnl_usdt": 11.154144074360964,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MONTRAUSDT",
       "side": "SELL",
@@ -6875,6 +6814,42 @@
       "closed_at": 1797903996,
       "close_px": 0.000577,
       "pnl_usdt": 5.0675675675675445,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01256,
+      "qty": 47770.7007,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.012246,
+      "tf": "15m",
+      "opened_at": 1797906610,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01261
+      ],
+      "steps": [
+        {
+          "px": 0.01256,
+          "ts": 1797906610
+        },
+        {
+          "px": 0.01256,
+          "ts": 1797906697
+        }
+      ],
+      "entry_candle_ts": 1797906600,
+      "last_leg_candle_ts": 1797906697,
+      "dry_run": true,
+      "order_id": "PAPER-BANKUSDT-1797906610",
+      "closed_at": 1797906777,
+      "close_px": 0.0122,
+      "pnl_usdt": 17.197452229299326,
       "close_reason": "TP50",
       "why": "TP50"
     }
