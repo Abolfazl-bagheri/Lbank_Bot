@@ -9793,7 +9793,8 @@
       "side": "SELL",
       "upper": 0.008148982454857711,
       "open": 0.00818,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10186,7 +10187,6 @@
     "ASEUSDT": 1797857227,
     "RGTIUSDT": 1797858263,
     "CRWDUSDT": 1797859930,
-    "PORUSDT": 1797871616,
     "ARROWUSDT": 1797873558,
     "FIGHT1USDT": 1797879862,
     "IRENONUSDT": 1797880629,
@@ -10233,20 +10233,12 @@
     "PIPEDOGUSDT": 1798003973,
     "CYBERLEEKUSDT": 1798003980,
     "ARGUSDT": 1798008399,
-    "AI1USDT": 1798009439
+    "AI1USDT": 1798009439,
+    "PORUSDT": 1798010359
   },
   "last_trade_report_ts": 1797966704,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797858299,
-      "kind": "gap_result",
-      "symbol": "HOMEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797858302,
       "kind": "gap_result",
@@ -13834,6 +13826,15 @@
       "kind": "gap_result",
       "symbol": "BWETUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797967045,
+      "kind": "gap_result",
+      "symbol": "SIGNUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
