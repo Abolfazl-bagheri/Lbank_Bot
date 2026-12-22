@@ -9824,7 +9824,8 @@
       "side": "SELL",
       "upper": 0.014971561265948386,
       "open": 0.0152,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10266,18 +10267,9 @@
     "AI1USDT": 1798009439,
     "PORUSDT": 1798010359
   },
-  "last_trade_report_ts": 1797967619,
+  "last_trade_report_ts": 1797968867,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797858302,
-      "kind": "gap_result",
-      "symbol": "BIDUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797858305,
       "kind": "gap_result",
@@ -13864,6 +13856,15 @@
       "ts": 1797967045,
       "kind": "gap_result",
       "symbol": "SIGNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797968863,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
