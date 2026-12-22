@@ -70,24 +70,28 @@
       "symbol": "DAMDUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 7.11,
-      "qty": 28.1294,
-      "margin": 10.0,
+      "entry": 7.182957102205048,
+      "qty": 83.5311,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 6.93225,
+      "tp_price": 7.0033831746499215,
       "tf": "15m",
       "opened_at": 1797912916,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 7.11,
           "ts": 1797912916
+        },
+        {
+          "px": 7.22,
+          "ts": 1797919260
         }
       ],
       "entry_candle_ts": 1797912900,
-      "last_leg_candle_ts": 1797912900,
+      "last_leg_candle_ts": 1797919200,
       "dry_run": true,
       "order_id": "PAPER-DAMDUSDT-1797912916"
     },
@@ -6872,16 +6876,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797841500,
-      "side": "LONG",
-      "upper": 3642.5232140503617,
-      "open": 3628.5,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MPUSDT",
       "tf": "15m",
       "candle_ts": 1797841800,
@@ -9855,6 +9849,15 @@
       "side": "SELL",
       "upper": 0.31687062790828757,
       "open": 0.3162,
+      "reported": false
+    },
+    {
+      "symbol": "NVDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797919200,
+      "side": "SELL",
+      "upper": 4.920002138544544,
+      "open": 4.867,
       "reported": false
     }
   ],
