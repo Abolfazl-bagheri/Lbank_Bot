@@ -123,35 +123,6 @@
       "order_id": "PAPER-BWETUSDT-1797969714"
     },
     {
-      "symbol": "CYPHUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 10.176158391761389,
-      "qty": 58.9614,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 9.921754431967354,
-      "tf": "15m",
-      "opened_at": 1797970523,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 9.969,
-          "ts": 1797970523
-        },
-        {
-          "px": 10.283,
-          "ts": 1797971426
-        }
-      ],
-      "entry_candle_ts": 1797970500,
-      "last_leg_candle_ts": 1797971400,
-      "dry_run": true,
-      "order_id": "PAPER-CYPHUSDT-1797970523"
-    },
-    {
       "symbol": "FORMUSDT",
       "side": "SELL",
       "status": "open",
@@ -205,59 +176,35 @@
       "symbol": "BTCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 46577.0,
-      "qty": 0.00429396,
-      "margin": 10.0,
+      "entry": 46511.01995169052,
+      "qty": 0.01290016,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 45412.575,
+      "tp_price": 45348.24445289825,
       "tf": "15m",
       "opened_at": 1797971545,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        46636.7
+      ],
       "steps": [
         {
           "px": 46577.0,
           "ts": 1797971545
+        },
+        {
+          "px": 46478.1,
+          "ts": 1797972021
         }
       ],
       "entry_candle_ts": 1797971400,
-      "last_leg_candle_ts": 1797971400,
+      "last_leg_candle_ts": 1797972021,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797971545"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ARKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1287,
-      "qty": 1554.0016,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1254825,
-      "tf": "15m",
-      "opened_at": 1797151524,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1287,
-          "ts": 1797151524
-        }
-      ],
-      "entry_candle_ts": 1797151500,
-      "last_leg_candle_ts": 1797151500,
-      "dry_run": true,
-      "order_id": "PAPER-ARKUSDT-1797151524",
-      "closed_at": 1797151812,
-      "close_px": 0.1352,
-      "pnl_usdt": -10.101010101010067,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ARKUSDT",
       "side": "SELL",
@@ -6967,6 +6914,40 @@
       "pnl_usdt": 5.59440559440559,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CYPHUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 10.176158391761389,
+      "qty": 58.9614,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 9.921754431967354,
+      "tf": "15m",
+      "opened_at": 1797970523,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 9.969,
+          "ts": 1797970523
+        },
+        {
+          "px": 10.283,
+          "ts": 1797971426
+        }
+      ],
+      "entry_candle_ts": 1797970500,
+      "last_leg_candle_ts": 1797971400,
+      "dry_run": true,
+      "order_id": "PAPER-CYPHUSDT-1797970523",
+      "closed_at": 1797971794,
+      "close_px": 10.579,
+      "pnl_usdt": -23.7520836093561,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
