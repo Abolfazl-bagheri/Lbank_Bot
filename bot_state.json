@@ -133,31 +133,6 @@
       "order_id": "PAPER-NVDUSDT-1797919250"
     },
     {
-      "symbol": "STOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01646,
-      "qty": 12150.6683,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0160485,
-      "tf": "15m",
-      "opened_at": 1797924647,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01646,
-          "ts": 1797924647
-        }
-      ],
-      "entry_candle_ts": 1797924600,
-      "last_leg_candle_ts": 1797924600,
-      "dry_run": true,
-      "order_id": "PAPER-STOUSDT-1797924647"
-    },
-    {
       "symbol": "SSPCUSDT",
       "side": "SELL",
       "status": "open",
@@ -184,36 +159,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DYMUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01062,
-      "qty": 18832.3917,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.010354499999999999,
-      "tf": "4h",
-      "opened_at": 1797091256,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01062,
-          "ts": 1797091256
-        }
-      ],
-      "entry_candle_ts": 1797091200,
-      "last_leg_candle_ts": 1797091200,
-      "dry_run": true,
-      "order_id": "PAPER-DYMUSDT-1797091256",
-      "closed_at": 1797092408,
-      "close_px": 0.01035,
-      "pnl_usdt": 5.084745762711854,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "COREUSDT",
       "side": "SELL",
@@ -6920,6 +6865,36 @@
       "pnl_usdt": -10.971786833855795,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "STOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01646,
+      "qty": 12150.6683,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0160485,
+      "tf": "15m",
+      "opened_at": 1797924647,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01646,
+          "ts": 1797924647
+        }
+      ],
+      "entry_candle_ts": 1797924600,
+      "last_leg_candle_ts": 1797924600,
+      "dry_run": true,
+      "order_id": "PAPER-STOUSDT-1797924647",
+      "closed_at": 1797924896,
+      "close_px": 0.01589,
+      "pnl_usdt": 6.9258809234507615,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
