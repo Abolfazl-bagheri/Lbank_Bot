@@ -206,86 +206,9 @@
       "last_leg_candle_ts": 1797972300,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1797971545"
-    },
-    {
-      "symbol": "ZCSHUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 19.51216996213246,
-      "qty": 71.7501,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 19.02436571307915,
-      "tf": "1h",
-      "opened_at": 1797973283,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        19.32,
-        19.72
-      ],
-      "steps": [
-        {
-          "px": 19.28,
-          "ts": 1797973283
-        },
-        {
-          "px": 19.28,
-          "ts": 1797973546
-        },
-        {
-          "px": 19.69,
-          "ts": 1797973871
-        }
-      ],
-      "entry_candle_ts": 1797973200,
-      "last_leg_candle_ts": 1797973871,
-      "dry_run": true,
-      "order_id": "PAPER-ZCSHUSDT-1797973283"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TAIKOUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04415591289364353,
-      "qty": 31705.8331,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.04305201507130244,
-      "tf": "1h",
-      "opened_at": 1797141739,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0451,
-        0.0438
-      ],
-      "steps": [
-        {
-          "px": 0.04436,
-          "ts": 1797141739
-        },
-        {
-          "px": 0.04497,
-          "ts": 1797142859
-        },
-        {
-          "px": 0.04371,
-          "ts": 1797149472
-        }
-      ],
-      "entry_candle_ts": 1797141600,
-      "last_leg_candle_ts": 1797149472,
-      "dry_run": true,
-      "order_id": "PAPER-TAIKOUSDT-1797141739",
-      "closed_at": 1797156610,
-      "close_px": 0.04302,
-      "pnl_usdt": 36.01506450407621,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AGTUSDT",
       "side": "SELL",
@@ -6986,6 +6909,47 @@
       "closed_at": 1797972962,
       "close_px": 10.98,
       "pnl_usdt": -8.7055692834062,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "ZCSHUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 19.51216996213246,
+      "qty": 71.7501,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 19.02436571307915,
+      "tf": "1h",
+      "opened_at": 1797973283,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        19.32,
+        19.72
+      ],
+      "steps": [
+        {
+          "px": 19.28,
+          "ts": 1797973283
+        },
+        {
+          "px": 19.28,
+          "ts": 1797973546
+        },
+        {
+          "px": 19.69,
+          "ts": 1797973871
+        }
+      ],
+      "entry_candle_ts": 1797973200,
+      "last_leg_candle_ts": 1797973871,
+      "dry_run": true,
+      "order_id": "PAPER-ZCSHUSDT-1797973283",
+      "closed_at": 1797975622,
+      "close_px": 20.32,
+      "pnl_usdt": -57.961879955403674,
       "close_reason": "STOP",
       "why": "STOP"
     }
