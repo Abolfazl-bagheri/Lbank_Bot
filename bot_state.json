@@ -196,70 +196,9 @@
       "last_leg_candle_ts": 1797970500,
       "dry_run": true,
       "order_id": "PAPER-ZECUSDT-1797970546"
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.12842,
-      "qty": 1557.3898,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1252095,
-      "tf": "15m",
-      "opened_at": 1797970565,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.12842,
-          "ts": 1797970565
-        }
-      ],
-      "entry_candle_ts": 1797970500,
-      "last_leg_candle_ts": 1797970500,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1797970565"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.28802104597147127,
-      "qty": 2083.1811,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.2808205198221845,
-      "tf": "15m",
-      "opened_at": 1797144319,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.2874
-      ],
-      "steps": [
-        {
-          "px": 0.2907,
-          "ts": 1797144319
-        },
-        {
-          "px": 0.2867,
-          "ts": 1797145498
-        }
-      ],
-      "entry_candle_ts": 1797144300,
-      "last_leg_candle_ts": 1797145498,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797144319",
-      "closed_at": 1797145515,
-      "close_px": 0.3021,
-      "pnl_usdt": -29.329010970795327,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MONTRAUSDT",
       "side": "SELL",
@@ -6969,6 +6908,36 @@
       "pnl_usdt": -9.112586779354041,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.12842,
+      "qty": 1557.3898,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.1252095,
+      "tf": "15m",
+      "opened_at": 1797970565,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.12842,
+          "ts": 1797970565
+        }
+      ],
+      "entry_candle_ts": 1797970500,
+      "last_leg_candle_ts": 1797970500,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1797970565",
+      "closed_at": 1797970825,
+      "close_px": 0.12213,
+      "pnl_usdt": 9.795981934278156,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
