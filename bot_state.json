@@ -100,39 +100,6 @@
       "order_id": "PAPER-DAMDUSDT-1797912916"
     },
     {
-      "symbol": "NVDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 5.018993056222763,
-      "qty": 278.9404,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 4.893518229817194,
-      "tf": "15m",
-      "opened_at": 1797919250,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 5.023,
-          "ts": 1797919250
-        },
-        {
-          "px": 5.027,
-          "ts": 1797920118
-        },
-        {
-          "px": 5.014,
-          "ts": 1797921160
-        }
-      ],
-      "entry_candle_ts": 1797919200,
-      "last_leg_candle_ts": 1797921000,
-      "dry_run": true,
-      "order_id": "PAPER-NVDUSDT-1797919250"
-    },
-    {
       "symbol": "SSPCUSDT",
       "side": "SELL",
       "status": "open",
@@ -169,36 +136,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006064,
-      "qty": 32981.5303,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0059124,
-      "tf": "15m",
-      "opened_at": 1797092147,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006064,
-          "ts": 1797092147
-        }
-      ],
-      "entry_candle_ts": 1797092100,
-      "last_leg_candle_ts": 1797092100,
-      "dry_run": true,
-      "order_id": "PAPER-COREUSDT-1797092147",
-      "closed_at": 1797092775,
-      "close_px": 0.006314,
-      "pnl_usdt": -8.245382585751987,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "COREUSDT",
       "side": "SELL",
@@ -6905,6 +6842,44 @@
       "pnl_usdt": 6.9258809234507615,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "NVDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 5.018993056222763,
+      "qty": 278.9404,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 4.893518229817194,
+      "tf": "15m",
+      "opened_at": 1797919250,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 5.023,
+          "ts": 1797919250
+        },
+        {
+          "px": 5.027,
+          "ts": 1797920118
+        },
+        {
+          "px": 5.014,
+          "ts": 1797921160
+        }
+      ],
+      "entry_candle_ts": 1797919200,
+      "last_leg_candle_ts": 1797921000,
+      "dry_run": true,
+      "order_id": "PAPER-NVDUSDT-1797919250",
+      "closed_at": 1797938440,
+      "close_px": 5.225,
+      "pnl_usdt": -57.46366214445107,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
