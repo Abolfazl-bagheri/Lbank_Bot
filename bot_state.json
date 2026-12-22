@@ -90,75 +90,9 @@
       "last_leg_candle_ts": 1797912900,
       "dry_run": true,
       "order_id": "PAPER-DAMDUSDT-1797912916"
-    },
-    {
-      "symbol": "GRASSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.3246,
-      "qty": 616.1429,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.316485,
-      "tf": "15m",
-      "opened_at": 1797913042,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.3246,
-          "ts": 1797913042
-        }
-      ],
-      "entry_candle_ts": 1797912900,
-      "last_leg_candle_ts": 1797912900,
-      "dry_run": true,
-      "order_id": "PAPER-GRASSUSDT-1797913042"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STRNUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08730708661708018,
-      "qty": 16035.353500000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.08512440945165317,
-      "tf": "15m",
-      "opened_at": 1797088640,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.08674,
-        0.0883
-      ],
-      "steps": [
-        {
-          "px": 0.0864,
-          "ts": 1797088640
-        },
-        {
-          "px": 0.0864,
-          "ts": 1797088735
-        },
-        {
-          "px": 0.088,
-          "ts": 1797088846
-        }
-      ],
-      "entry_candle_ts": 1797088500,
-      "last_leg_candle_ts": 1797088846,
-      "dry_run": true,
-      "order_id": "PAPER-STRNUSDT-1797088640",
-      "closed_at": 1797089171,
-      "close_px": 0.0908,
-      "pnl_usdt": -56.01010096162213,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "STRNUSDT",
       "side": "SELL",
@@ -6877,6 +6811,36 @@
       "closed_at": 1797912248,
       "close_px": 0.01229,
       "pnl_usdt": 18.011508135889,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "GRASSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.3246,
+      "qty": 616.1429,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.316485,
+      "tf": "15m",
+      "opened_at": 1797913042,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.3246,
+          "ts": 1797913042
+        }
+      ],
+      "entry_candle_ts": 1797912900,
+      "last_leg_candle_ts": 1797912900,
+      "dry_run": true,
+      "order_id": "PAPER-GRASSUSDT-1797913042",
+      "closed_at": 1797918998,
+      "close_px": 0.3131,
+      "pnl_usdt": 7.085643869377702,
       "close_reason": "TP50",
       "why": "TP50"
     }
