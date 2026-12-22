@@ -96,23 +96,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.01256,
-      "qty": 15923.5669,
-      "margin": 10.0,
+      "qty": 47770.7007,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.012246,
       "tf": "15m",
       "opened_at": 1797906610,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01261
+      ],
       "steps": [
         {
           "px": 0.01256,
           "ts": 1797906610
+        },
+        {
+          "px": 0.01256,
+          "ts": 1797906697
         }
       ],
       "entry_candle_ts": 1797906600,
-      "last_leg_candle_ts": 1797906600,
+      "last_leg_candle_ts": 1797906697,
       "dry_run": true,
       "order_id": "PAPER-BANKUSDT-1797906610"
     }
@@ -6875,36 +6881,6 @@
   ],
   "pending": [
     {
-      "symbol": "MPUSDT",
-      "tf": "15m",
-      "candle_ts": 1797831000,
-      "side": "SELL",
-      "upper": 35.407095285383456,
-      "open": 35.26,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MPUSDT",
-      "tf": "15m",
-      "candle_ts": 1797831900,
-      "side": "SELL",
-      "upper": 35.338682419387375,
-      "open": 35.26,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MPUSDT",
-      "tf": "15m",
-      "candle_ts": 1797833700,
-      "side": "SELL",
-      "upper": 35.343242209955626,
-      "open": 35.26,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1797834900,
@@ -9856,12 +9832,41 @@
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GTLBUSDT",
       "tf": "15m",
       "candle_ts": 1797905700,
+      "side": "SELL",
+      "upper": 52.39000070697293,
+      "open": 52.39,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "candle_ts": 1797906600,
+      "side": "SELL",
+      "upper": 0.01236068685907829,
+      "open": 0.01254,
+      "reported": false
+    },
+    {
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797906600,
+      "side": "SELL",
+      "upper": 68.92,
+      "open": 68.92,
+      "reported": false
+    },
+    {
+      "symbol": "GTLBUSDT",
+      "tf": "15m",
+      "candle_ts": 1797906600,
       "side": "SELL",
       "upper": 52.39000070697293,
       "open": 52.39,
@@ -10312,24 +10317,6 @@
   "last_trade_report_ts": 1797906333,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797806825,
-      "kind": "gap_result",
-      "symbol": "LUNRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797806827,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797807827,
       "kind": "gap_result",
@@ -13905,6 +13892,24 @@
     },
     {
       "ts": 1797905785,
+      "kind": "gap_result",
+      "symbol": "GTLBUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797906694,
+      "kind": "gap_result",
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797906695,
       "kind": "gap_result",
       "symbol": "GTLBUSDT",
       "tf": "15m",
