@@ -179,41 +179,6 @@
       "order_id": "PAPER-SKYAIUSDT-1797971450"
     },
     {
-      "symbol": "BTCUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 46637.49426499609,
-      "qty": 0.03001916,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 45471.55690837118,
-      "tf": "15m",
-      "opened_at": 1797971545,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        46636.7
-      ],
-      "steps": [
-        {
-          "px": 46577.0,
-          "ts": 1797971545
-        },
-        {
-          "px": 46478.1,
-          "ts": 1797972021
-        },
-        {
-          "px": 46732.8,
-          "ts": 1797972414
-        }
-      ],
-      "entry_candle_ts": 1797971400,
-      "last_leg_candle_ts": 1797972300,
-      "dry_run": true,
-      "order_id": "PAPER-BTCUSDT-1797971545"
-    },
-    {
       "symbol": "BULLAUSDT",
       "side": "SELL",
       "status": "open",
@@ -240,36 +205,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EULUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.8347,
-      "qty": 239.607,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.8138325,
-      "tf": "15m",
-      "opened_at": 1797158725,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.8347,
-          "ts": 1797158725
-        }
-      ],
-      "entry_candle_ts": 1797158700,
-      "last_leg_candle_ts": 1797158700,
-      "dry_run": true,
-      "order_id": "PAPER-EULUSDT-1797158725",
-      "closed_at": 1797159022,
-      "close_px": 0.8129,
-      "pnl_usdt": 5.223433568946937,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ICNTUSDT",
       "side": "SELL",
@@ -6983,19 +6918,49 @@
       "pnl_usdt": 6.255798542080829,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 46637.49426499609,
+      "qty": 0.03001916,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 45471.55690837118,
+      "tf": "15m",
+      "opened_at": 1797971545,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        46636.7
+      ],
+      "steps": [
+        {
+          "px": 46577.0,
+          "ts": 1797971545
+        },
+        {
+          "px": 46478.1,
+          "ts": 1797972021
+        },
+        {
+          "px": 46732.8,
+          "ts": 1797972414
+        }
+      ],
+      "entry_candle_ts": 1797971400,
+      "last_leg_candle_ts": 1797972300,
+      "dry_run": true,
+      "order_id": "PAPER-BTCUSDT-1797971545",
+      "closed_at": 1797977842,
+      "close_px": 48611.9,
+      "pnl_usdt": -59.26922259801028,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "FOXAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797894000,
-      "side": "SELL",
-      "upper": 69.18824895956345,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "LONGXIAUSDT",
       "tf": "15m",
@@ -9780,7 +9745,8 @@
       "side": "SELL",
       "upper": 0.0006998545630816839,
       "open": 0.000704,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BULLAUSDT",
@@ -9960,6 +9926,15 @@
       "side": "SELL",
       "upper": 0.037260277306462,
       "open": 0.03794,
+      "reported": false
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797977700,
+      "side": "SELL",
+      "upper": 1.1272556418104052,
+      "open": 1.14,
       "reported": false
     }
   ],
@@ -10407,15 +10382,6 @@
   "last_trade_report_ts": 1797977163,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797865517,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797865520,
       "kind": "gap_result",
@@ -14000,6 +13966,15 @@
     },
     {
       "ts": 1797977155,
+      "kind": "gap_result",
+      "symbol": "TOWNSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797977838,
       "kind": "gap_result",
       "symbol": "TOWNSUSDT",
       "tf": "15m",
