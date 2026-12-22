@@ -6820,26 +6820,6 @@
   ],
   "pending": [
     {
-      "symbol": "KUAISHOUUSDT",
-      "tf": "1h",
-      "candle_ts": 1797822000,
-      "side": "SELL",
-      "upper": 2.9398291448725136,
-      "open": 2.989,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CYSUSDT",
-      "tf": "15m",
-      "candle_ts": 1797822000,
-      "side": "SELL",
-      "upper": 0.04681782418747435,
-      "open": 0.0471,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "HYUNDAIUSDT",
       "tf": "1h",
       "candle_ts": 1797822000,
@@ -9704,7 +9684,8 @@
       "side": "SELL",
       "upper": 52.39000070697293,
       "open": 52.39,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GTLBUSDT",
@@ -9722,7 +9703,8 @@
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SONYUSDT",
@@ -9731,7 +9713,8 @@
       "side": "SELL",
       "upper": 26.57746181976434,
       "open": 26.582,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GTLBUSDT",
@@ -9749,7 +9732,8 @@
       "side": "SELL",
       "upper": 0.006933839942320939,
       "open": 0.006986,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FOXAUSDT",
@@ -9803,6 +9787,24 @@
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
+      "reported": false
+    },
+    {
+      "symbol": "GTLBUSDT",
+      "tf": "15m",
+      "candle_ts": 1797898500,
+      "side": "SELL",
+      "upper": 52.39000070697293,
+      "open": 52.39,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1797898500,
+      "side": "LONG",
+      "upper": 46.975143711103215,
+      "open": 46.62,
       "reported": false
     }
   ],
@@ -10252,42 +10254,6 @@
   "last_trade_report_ts": 1797897895,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797773562,
-      "kind": "gap_result",
-      "symbol": "MAGICUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797773565,
-      "kind": "gap_result",
-      "symbol": "COWUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797774454,
-      "kind": "gap_result",
-      "symbol": "PONSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797774465,
-      "kind": "gap_result",
-      "symbol": "PURRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797774468,
       "kind": "gap_result",
@@ -13851,6 +13817,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797898598,
+      "kind": "gap_result",
+      "symbol": "GTLBUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797898600,
+      "kind": "gap_result",
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797898602,
+      "kind": "gap_result",
+      "symbol": "SONYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797898604,
+      "kind": "gap_result",
+      "symbol": "GPSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
