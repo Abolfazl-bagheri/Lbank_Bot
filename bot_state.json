@@ -65,74 +65,9 @@
       "last_leg_candle_ts": 1797900300,
       "dry_run": true,
       "order_id": "PAPER-GTLBUSDT-1797898532"
-    },
-    {
-      "symbol": "SSPCUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 6.662850736388028,
-      "qty": 210.1202,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.496279467978327,
-      "tf": "15m",
-      "opened_at": 1797924666,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        6.695
-      ],
-      "steps": [
-        {
-          "px": 6.652,
-          "ts": 1797924666
-        },
-        {
-          "px": 6.672,
-          "ts": 1797924993
-        },
-        {
-          "px": 6.661,
-          "ts": 1797925569
-        }
-      ],
-      "entry_candle_ts": 1797924600,
-      "last_leg_candle_ts": 1797925500,
-      "dry_run": true,
-      "order_id": "PAPER-SSPCUSDT-1797924666"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006123,
-      "qty": 32663.7269,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.005969925,
-      "tf": "1h",
-      "opened_at": 1797094854,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006123,
-          "ts": 1797094854
-        }
-      ],
-      "entry_candle_ts": 1797094800,
-      "last_leg_candle_ts": 1797094800,
-      "dry_run": true,
-      "order_id": "PAPER-COREUSDT-1797094854",
-      "closed_at": 1797095921,
-      "close_px": 0.005951,
-      "pnl_usdt": 5.618161032173781,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ARIAUSDT",
       "side": "SELL",
@@ -6851,29 +6786,49 @@
       "pnl_usdt": -54.52717880827545,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 6.662850736388028,
+      "qty": 210.1202,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 6.496279467978327,
+      "tf": "15m",
+      "opened_at": 1797924666,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        6.695
+      ],
+      "steps": [
+        {
+          "px": 6.652,
+          "ts": 1797924666
+        },
+        {
+          "px": 6.672,
+          "ts": 1797924993
+        },
+        {
+          "px": 6.661,
+          "ts": 1797925569
+        }
+      ],
+      "entry_candle_ts": 1797924600,
+      "last_leg_candle_ts": 1797925500,
+      "dry_run": true,
+      "order_id": "PAPER-SSPCUSDT-1797924666",
+      "closed_at": 1797960801,
+      "close_px": 7.044,
+      "pnl_usdt": -80.08718642645648,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "RIVNUSDT",
-      "tf": "15m",
-      "candle_ts": 1797866100,
-      "side": "SELL",
-      "upper": 13.066660103068717,
-      "open": 13.029,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PAYPUSDT",
-      "tf": "15m",
-      "candle_ts": 1797866100,
-      "side": "SELL",
-      "upper": 14.994834496955407,
-      "open": 15.12,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "MPUSDT",
       "tf": "15m",
@@ -9830,7 +9785,8 @@
       "side": "SELL",
       "upper": 0.0009513579923911565,
       "open": 0.000961,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FOXAUSDT",
@@ -9839,6 +9795,25 @@
       "side": "SELL",
       "upper": 68.92,
       "open": 68.92,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "WOTAMALAILEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797960600,
+      "side": "SELL",
+      "upper": 0.006325958441286221,
+      "open": 0.00643,
+      "reported": false
+    },
+    {
+      "symbol": "AKEUSDT",
+      "tf": "15m",
+      "candle_ts": 1797960600,
+      "side": "LONG",
+      "upper": 0.00039669376486256553,
+      "open": 0.0003679,
       "reported": false
     }
   ],
@@ -10193,8 +10168,6 @@
     "FRONGUSDT": 1796159960,
     "BEMUSDT": 1796433399,
     "MASTOCKUSDT": 1796472295,
-    "XBRUSDT": 1796523424,
-    "XTIUSDT": 1796523432,
     "JPYUSDT": 1796529843,
     "BTCDOMUSDT": 1796540598,
     "HOTUSDT": 1796717197,
@@ -10213,8 +10186,6 @@
     "PNUTUSDT": 1797494829,
     "SIMOUSDT": 1797550308,
     "STXSTOCKUSDT": 1797552239,
-    "SPACE1USDT": 1797619610,
-    "BNCSTOCKUSDT": 1797638635,
     "O1USDT": 1797653176,
     "DRVUSDT": 1797666474,
     "AEHRUSDT": 1797704218,
@@ -10242,7 +10213,6 @@
     "ARROWUSDT": 1797873558,
     "FIGHT1USDT": 1797879862,
     "IRENONUSDT": 1797880629,
-    "ARGUSUSDT": 1797881666,
     "NIULAIUSDT": 1797883445,
     "ZKSYNCUSDT": 1797883465,
     "FOXCONNUSDT": 1797900402,
@@ -10254,22 +10224,13 @@
     "GALUSDT": 1797935465,
     "BBXUSDT": 1797935466,
     "SPORTFUNUSDT": 1797940894,
-    "LONGXIAUSDT": 1797940910,
-    "WOTAMALAILEUSDT": 1797941014,
     "APEXUSDT": 1797942777,
     "KOPNUSDT": 1797943657,
     "1000BTTCUSDT": 1797943675,
-    "1000WOJAKUSDT": 1797944558,
-    "1000SATSUSDT": 1797944561,
-    "PIPEDOGUSDT": 1797944564,
-    "CYBERLEEKUSDT": 1797944563,
     "EDGEXUSDT": 1797945363,
-    "NEIRO1USDT": 1797945406,
-    "MEMECOINUSDT": 1797945411,
     "FLYUSDT": 1797949145,
     "LIGHT1USDT": 1797950776,
     "XTENUSDT": 1797951771,
-    "UP2USDT": 1797952668,
     "OROCHIUSDT": 1797952759,
     "DODOUSDT": 1797955300,
     "BIANRENSHENGUSDT": 1797955502,
@@ -10281,29 +10242,23 @@
     "OFCUSDT": 1797978700,
     "CANTONUSDT": 1797978768,
     "B3USDT": 1797978804,
-    "OSCRUSDT": 1797981523
+    "OSCRUSDT": 1797981523,
+    "ARGUSUSDT": 1798003883,
+    "UP2USDT": 1798003884,
+    "MEMECOINUSDT": 1798003885,
+    "CAPETHUSDT": 1798003923,
+    "SPACE1USDT": 1798003948,
+    "XBRUSDT": 1798003952,
+    "XTIUSDT": 1798003956,
+    "NEIRO1USDT": 1798003969,
+    "1000SATSUSDT": 1798003970,
+    "1000WOJAKUSDT": 1798003972,
+    "PIPEDOGUSDT": 1798003973,
+    "CYBERLEEKUSDT": 1798003980
   },
   "last_trade_report_ts": 1797940059,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797846440,
-      "kind": "gap_result",
-      "symbol": "AGTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797846443,
-      "kind": "gap_result",
-      "symbol": "MPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797847463,
       "kind": "gap_result",
@@ -13879,6 +13834,24 @@
     },
     {
       "ts": 1797940056,
+      "kind": "gap_result",
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797960797,
+      "kind": "gap_result",
+      "symbol": "NOMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797960800,
       "kind": "gap_result",
       "symbol": "FOXAUSDT",
       "tf": "15m",
