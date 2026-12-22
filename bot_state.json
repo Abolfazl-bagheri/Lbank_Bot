@@ -129,31 +129,6 @@
       "order_id": "PAPER-FORMUSDT-1797971438"
     },
     {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005232,
-      "qty": 38226.2997,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.005101199999999999,
-      "tf": "1h",
-      "opened_at": 1797976838,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005232,
-          "ts": 1797976838
-        }
-      ],
-      "entry_candle_ts": 1797976800,
-      "last_leg_candle_ts": 1797976800,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1797976838"
-    },
-    {
       "symbol": "SOMIUSDT",
       "side": "SELL",
       "status": "open",
@@ -205,36 +180,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.3324,
-      "qty": 601.6847,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.32409,
-      "tf": "15m",
-      "opened_at": 1797160677,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.3324,
-          "ts": 1797160677
-        }
-      ],
-      "entry_candle_ts": 1797160500,
-      "last_leg_candle_ts": 1797160500,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797160677",
-      "closed_at": 1797162621,
-      "close_px": 0.3474,
-      "pnl_usdt": -9.025270758122751,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "GMTUSDT",
       "side": "SELL",
@@ -6948,6 +6893,36 @@
       "closed_at": 1797981434,
       "close_px": 40.37,
       "pnl_usdt": 5.820105820105824,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005232,
+      "qty": 38226.2997,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.005101199999999999,
+      "tf": "1h",
+      "opened_at": 1797976838,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.005232,
+          "ts": 1797976838
+        }
+      ],
+      "entry_candle_ts": 1797976800,
+      "last_leg_candle_ts": 1797976800,
+      "dry_run": true,
+      "order_id": "PAPER-BULLAUSDT-1797976838",
+      "closed_at": 1797981920,
+      "close_px": 0.0051,
+      "pnl_usdt": 5.045871559633,
       "close_reason": "TP50",
       "why": "TP50"
     }
