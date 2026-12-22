@@ -154,31 +154,6 @@
       "order_id": "PAPER-FORMUSDT-1797971438"
     },
     {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.1336,
-      "qty": 1497.006,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.13026,
-      "tf": "15m",
-      "opened_at": 1797971450,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1336,
-          "ts": 1797971450
-        }
-      ],
-      "entry_candle_ts": 1797971400,
-      "last_leg_candle_ts": 1797971400,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1797971450"
-    },
-    {
       "symbol": "BULLAUSDT",
       "side": "SELL",
       "status": "open",
@@ -205,44 +180,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.3111048872711434,
-      "qty": 4500.09,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.3033272650893648,
-      "tf": "1h",
-      "opened_at": 1797146135,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.3058,
-          "ts": 1797146135
-        },
-        {
-          "px": 0.3182,
-          "ts": 1797147030
-        },
-        {
-          "px": 0.309,
-          "ts": 1797148860
-        }
-      ],
-      "entry_candle_ts": 1797146100,
-      "last_leg_candle_ts": 1797148800,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797146135",
-      "closed_at": 1797160210,
-      "close_px": 0.3264,
-      "pnl_usdt": -68.82938422544505,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "EULUSDT",
       "side": "SELL",
@@ -6958,6 +6895,36 @@
       "pnl_usdt": -59.26922259801028,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.1336,
+      "qty": 1497.006,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.13026,
+      "tf": "15m",
+      "opened_at": 1797971450,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1336,
+          "ts": 1797971450
+        }
+      ],
+      "entry_candle_ts": 1797971400,
+      "last_leg_candle_ts": 1797971400,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1797971450",
+      "closed_at": 1797979298,
+      "close_px": 0.12975,
+      "pnl_usdt": 5.763473053892204,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9925,7 +9892,8 @@
       "side": "SELL",
       "upper": 0.156146348018814,
       "open": 0.1577,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SOMIUSDT",
@@ -9934,7 +9902,8 @@
       "side": "SELL",
       "upper": 0.15661739126128735,
       "open": 0.1577,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10374,29 +10343,12 @@
     "ACUUSDT": 1798013022,
     "ZCATUSDT": 1798013830,
     "ARROWUSDT": 1798016673,
-    "ANSEMUSDT": 1798016691
+    "ANSEMUSDT": 1798016691,
+    "B3USDT": 1798022830
   },
   "last_trade_report_ts": 1797978976,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797865524,
-      "kind": "gap_result",
-      "symbol": "OKLOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797865535,
-      "kind": "gap_result",
-      "symbol": "CFGUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797865546,
       "kind": "gap_result",
@@ -13974,6 +13926,24 @@
       "ts": 1797978735,
       "kind": "gap_result",
       "symbol": "RIVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797979644,
+      "kind": "gap_result",
+      "symbol": "SOMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797979646,
+      "kind": "gap_result",
+      "symbol": "SOMIUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
