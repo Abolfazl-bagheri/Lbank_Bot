@@ -6909,16 +6909,6 @@
   ],
   "pending": [
     {
-      "symbol": "PAYPUSDT",
-      "tf": "15m",
-      "candle_ts": 1797864300,
-      "side": "SELL",
-      "upper": 14.700458099605504,
-      "open": 14.83,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "15m",
       "candle_ts": 1797864300,
@@ -9881,7 +9871,8 @@
       "side": "SELL",
       "upper": 0.25043411482076133,
       "open": 0.2525,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "FOXAUSDT",
@@ -9889,6 +9880,16 @@
       "candle_ts": 1797930900,
       "side": "SELL",
       "upper": 68.92,
+      "open": 68.92,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "candle_ts": 1797931800,
+      "side": "SELL",
+      "upper": 68.92000017073993,
       "open": 68.92,
       "reported": false
     }
@@ -10339,24 +10340,6 @@
   "last_trade_report_ts": 1797931616,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797841519,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797841521,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797841524,
       "kind": "gap_result",
@@ -13938,6 +13921,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1797931911,
+      "kind": "gap_result",
+      "symbol": "WLDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1797931913,
+      "kind": "gap_result",
+      "symbol": "FOXAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
