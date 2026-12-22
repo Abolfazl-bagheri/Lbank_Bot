@@ -6807,26 +6807,6 @@
   ],
   "pending": [
     {
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797867000,
-      "side": "SELL",
-      "upper": 30.11,
-      "open": 30.11,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "OUSTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797867900,
-      "side": "SELL",
-      "upper": 30.11000005054675,
-      "open": 30.11,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CSOPSAMSUNG2LUSDT",
       "tf": "15m",
       "candle_ts": 1797867900,
@@ -9744,7 +9724,8 @@
       "side": "SELL",
       "upper": 705.2757268124218,
       "open": 720.13,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POWERUSDT",
@@ -9795,6 +9776,24 @@
       "open": 0.00782,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "BWETUSDT",
+      "tf": "1h",
+      "candle_ts": 1797966000,
+      "side": "SELL",
+      "upper": 712.4025620051443,
+      "open": 715.21,
+      "reported": false
+    },
+    {
+      "symbol": "SIGNUSDT",
+      "tf": "15m",
+      "candle_ts": 1797966000,
+      "side": "SELL",
+      "upper": 0.008148982454857711,
+      "open": 0.00818,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10233,20 +10232,12 @@
     "1000WOJAKUSDT": 1798003972,
     "PIPEDOGUSDT": 1798003973,
     "CYBERLEEKUSDT": 1798003980,
-    "ARGUSDT": 1798008399
+    "ARGUSDT": 1798008399,
+    "AI1USDT": 1798009439
   },
   "last_trade_report_ts": 1797965791,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797858290,
-      "kind": "gap_result",
-      "symbol": "GRIFFAINUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797858299,
       "kind": "gap_result",
@@ -13837,6 +13828,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1797966260,
+      "kind": "gap_result",
+      "symbol": "BWETUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
