@@ -6838,26 +6838,6 @@
   ],
   "pending": [
     {
-      "symbol": "RIVNUSDT",
-      "tf": "15m",
-      "candle_ts": 1797867000,
-      "side": "SELL",
-      "upper": 13.108154739723544,
-      "open": 13.029,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1797867000,
-      "side": "LONG",
-      "upper": 4.008579983836772,
-      "open": 3.932,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "OUSTUSDT",
       "tf": "15m",
       "candle_ts": 1797867000,
@@ -9804,7 +9784,8 @@
       "side": "SELL",
       "upper": 0.16794771113242446,
       "open": 0.17478,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9813,7 +9794,8 @@
       "side": "SELL",
       "upper": 0.0141744425640269,
       "open": 0.01432,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9822,6 +9804,25 @@
       "side": "SELL",
       "upper": 0.01413998659967653,
       "open": 0.01432,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "candle_ts": 1797964200,
+      "side": "SELL",
+      "upper": 0.17223323890034786,
+      "open": 0.17366,
+      "reported": false
+    },
+    {
+      "symbol": "MONUSDT",
+      "tf": "15m",
+      "candle_ts": 1797964200,
+      "side": "SELL",
+      "upper": 0.0077092410200083495,
+      "open": 0.00782,
       "reported": false
     }
   ],
@@ -10267,33 +10268,6 @@
   "last_trade_report_ts": 1797963624,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797848242,
-      "kind": "gap_result",
-      "symbol": "HOMEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797848245,
-      "kind": "gap_result",
-      "symbol": "POWERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797857245,
-      "kind": "gap_result",
-      "symbol": "HOMEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797857248,
       "kind": "gap_result",
@@ -13862,6 +13836,33 @@
       "ts": 1797962643,
       "kind": "gap_result",
       "symbol": "POWERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797964358,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797964361,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797964372,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
