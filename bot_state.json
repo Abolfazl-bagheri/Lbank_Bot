@@ -120,24 +120,28 @@
       "symbol": "CRMLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 3.178,
-      "qty": 62.9327,
-      "margin": 10.0,
+      "entry": 3.1626295892377856,
+      "qty": 189.7156,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 3.09855,
-      "tf": "15m",
+      "tp_price": 3.0835638495068407,
+      "tf": "1h",
       "opened_at": 1798037279,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 3.178,
           "ts": 1798037279
+        },
+        {
+          "px": 3.155,
+          "ts": 1798038084
         }
       ],
       "entry_candle_ts": 1798037100,
-      "last_leg_candle_ts": 1798037100,
+      "last_leg_candle_ts": 1798038000,
       "dry_run": true,
       "order_id": "PAPER-CRMLUSDT-1798037279"
     }
@@ -6891,16 +6895,6 @@
   ],
   "pending": [
     {
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "candle_ts": 1797921000,
-      "side": "SELL",
-      "upper": 4.932875608164709,
-      "open": 4.867,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "DAMDUSDT",
       "tf": "15m",
       "candle_ts": 1797921000,
@@ -9877,6 +9871,15 @@
       "side": "SELL",
       "upper": 3.115495803446314,
       "open": 3.119,
+      "reported": false
+    },
+    {
+      "symbol": "USARUSDT",
+      "tf": "15m",
+      "candle_ts": 1798038000,
+      "side": "SELL",
+      "upper": 6.548518974088524,
+      "open": 6.64,
       "reported": false
     }
   ],
