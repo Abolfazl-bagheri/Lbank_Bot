@@ -111,6 +111,31 @@
       "last_leg_candle_ts": 1798037100,
       "dry_run": true,
       "order_id": "PAPER-ETHWUSDT-1798037176"
+    },
+    {
+      "symbol": "CRMLUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 3.178,
+      "qty": 62.9327,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 3.09855,
+      "tf": "15m",
+      "opened_at": 1798037279,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 3.178,
+          "ts": 1798037279
+        }
+      ],
+      "entry_candle_ts": 1798037100,
+      "last_leg_candle_ts": 1798037100,
+      "dry_run": true,
+      "order_id": "PAPER-CRMLUSDT-1798037279"
     }
   ],
   "trade_history": [
@@ -6862,36 +6887,6 @@
   ],
   "pending": [
     {
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "candle_ts": 1797920100,
-      "side": "SELL",
-      "upper": 4.927079556912347,
-      "open": 4.867,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "candle_ts": 1797920100,
-      "side": "SELL",
-      "upper": 6.859,
-      "open": 6.859,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797920100,
-      "side": "SELL",
-      "upper": 68.92,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GTLBUSDT",
       "tf": "15m",
       "candle_ts": 1797920100,
@@ -9813,7 +9808,8 @@
       "side": "SELL",
       "upper": 6.131953868433518,
       "open": 6.01,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
@@ -9822,7 +9818,8 @@
       "side": "SELL",
       "upper": 0.12271781059642928,
       "open": 0.12428,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9831,7 +9828,8 @@
       "side": "LONG",
       "upper": 3603.5486881139914,
       "open": 3567.56,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9850,6 +9848,33 @@
       "side": "SELL",
       "upper": 6.351467124555642,
       "open": 6.46,
+      "reported": false
+    },
+    {
+      "symbol": "ETHWUSDT",
+      "tf": "15m",
+      "candle_ts": 1798037100,
+      "side": "SELL",
+      "upper": 0.13226905274946793,
+      "open": 0.1317,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798037100,
+      "side": "LONG",
+      "upper": 47606.918569797,
+      "open": 46597.3,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798037100,
+      "side": "LONG",
+      "upper": 47.358364740068275,
+      "open": 46.17,
       "reported": false
     }
   ],
@@ -10301,33 +10326,6 @@
   "last_trade_report_ts": 1798036545,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797897864,
-      "kind": "gap_result",
-      "symbol": "KATUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797897866,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797897868,
-      "kind": "gap_result",
-      "symbol": "ASTSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797897870,
       "kind": "gap_result",
@@ -13897,6 +13895,33 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798037257,
+      "kind": "gap_result",
+      "symbol": "USARUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798037260,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798037262,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
