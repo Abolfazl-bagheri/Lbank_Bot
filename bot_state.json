@@ -143,17 +143,18 @@
       "symbol": "USARUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 6.53291940776938,
-      "qty": 91.8426,
-      "margin": 30.0,
+      "entry": 6.599312653610719,
+      "qty": 212.14339999999999,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 6.369596422575145,
+      "tp_price": 6.43432983727045,
       "tf": "4h",
       "opened_at": 1798041697,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        6.59
+        6.59,
+        6.66
       ],
       "steps": [
         {
@@ -163,10 +164,14 @@
         {
           "px": 6.57,
           "ts": 1798043119
+        },
+        {
+          "px": 6.65,
+          "ts": 1798043557
         }
       ],
       "entry_candle_ts": 1798041600,
-      "last_leg_candle_ts": 1798043119,
+      "last_leg_candle_ts": 1798043557,
       "dry_run": true,
       "order_id": "PAPER-USARUSDT-1798041697"
     },
@@ -6960,16 +6965,6 @@
   ],
   "pending": [
     {
-      "symbol": "GEUSDT",
-      "tf": "15m",
-      "candle_ts": 1797923700,
-      "side": "SELL",
-      "upper": 346.02000142854536,
-      "open": 346.02,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EWZSUSDT",
       "tf": "15m",
       "candle_ts": 1797923700,
@@ -9939,7 +9934,8 @@
       "side": "SELL",
       "upper": 3.3103272123117566,
       "open": 3.326,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TACUSDT",
@@ -9948,6 +9944,16 @@
       "side": "SELL",
       "upper": 0.0005987927582590152,
       "open": 0.000614,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798043400,
+      "side": "SELL",
+      "upper": 3.4152736057229807,
+      "open": 3.447,
       "reported": false
     }
   ],
@@ -10399,24 +10405,6 @@
   "last_trade_report_ts": 1798043127,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797900407,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797901375,
-      "kind": "gap_result",
-      "symbol": "LONGXIAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797901377,
       "kind": "gap_result",
@@ -13992,6 +13980,24 @@
     },
     {
       "ts": 1798042018,
+      "kind": "gap_result",
+      "symbol": "TACUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798043551,
+      "kind": "gap_result",
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798043554,
       "kind": "gap_result",
       "symbol": "TACUSDT",
       "tf": "15m",
