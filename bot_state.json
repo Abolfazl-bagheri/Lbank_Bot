@@ -6776,16 +6776,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1797901500,
-      "side": "LONG",
-      "upper": 42.57189849474006,
-      "open": 41.85,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1797901500,
@@ -9739,7 +9729,8 @@
       "side": "SELL",
       "upper": 0.48146581719109066,
       "open": 0.4859,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "B2USDT",
@@ -9767,6 +9758,15 @@
       "side": "SELL",
       "upper": 5.187676704840243,
       "open": 5.185,
+      "reported": false
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797992100,
+      "side": "SELL",
+      "upper": 7.556145503139705,
+      "open": 7.511,
       "reported": false
     }
   ],
@@ -10212,15 +10212,6 @@
   "last_trade_report_ts": 1797991821,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797870719,
-      "kind": "gap_result",
-      "symbol": "MANTRAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797871621,
       "kind": "gap_result",
@@ -13808,6 +13799,15 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1797992234,
+      "kind": "gap_result",
+      "symbol": "B2USDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
