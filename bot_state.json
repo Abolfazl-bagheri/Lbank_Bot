@@ -76,17 +76,18 @@
       "symbol": "ETHWUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.13332035748787913,
-      "qty": 4500.4379,
-      "margin": 30.0,
+      "entry": 0.13181029044925036,
+      "qty": 10621.3254,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.12998734855068214,
+      "tp_price": 0.1285150331880191,
       "tf": "15m",
       "opened_at": 1798037176,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.1327
+        0.1327,
+        0.1309
       ],
       "steps": [
         {
@@ -96,10 +97,14 @@
         {
           "px": 0.1324,
           "ts": 1798038411
+        },
+        {
+          "px": 0.1307,
+          "ts": 1798045455
         }
       ],
       "entry_candle_ts": 1798037100,
-      "last_leg_candle_ts": 1798038411,
+      "last_leg_candle_ts": 1798045455,
       "dry_run": true,
       "order_id": "PAPER-ETHWUSDT-1798037176"
     },
@@ -6919,16 +6924,6 @@
   ],
   "pending": [
     {
-      "symbol": "BANKUSDT",
-      "tf": "15m",
-      "candle_ts": 1797923700,
-      "side": "SELL",
-      "upper": 0.012970083393365467,
-      "open": 0.01305,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "STOUSDT",
       "tf": "15m",
       "candle_ts": 1797924600,
@@ -9795,7 +9790,8 @@
       "side": "SELL",
       "upper": 37.6454881603368,
       "open": 38.19,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "USARUSDT",
@@ -9822,7 +9818,8 @@
       "side": "SELL",
       "upper": 0.008289850438833082,
       "open": 0.008443,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRMLUSDT",
@@ -9840,7 +9837,8 @@
       "side": "SELL",
       "upper": 148.25732304784833,
       "open": 149.45,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TACUSDT",
@@ -9849,7 +9847,8 @@
       "side": "SELL",
       "upper": 0.0005616153259732278,
       "open": 0.000576,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRMLUSDT",
@@ -9908,6 +9907,15 @@
       "side": "SELL",
       "upper": 0.0005801719536742147,
       "open": 0.000593,
+      "reported": false
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "tf": "1h",
+      "candle_ts": 1798045200,
+      "side": "SELL",
+      "upper": 0.013772954760466078,
+      "open": 0.014118,
       "reported": false
     }
   ],
@@ -10359,42 +10367,6 @@
   "last_trade_report_ts": 1798044989,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797901383,
-      "kind": "gap_result",
-      "symbol": "MOGUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797901385,
-      "kind": "gap_result",
-      "symbol": "BLENDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797901387,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797901389,
-      "kind": "gap_result",
-      "symbol": "GTLBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797901817,
       "kind": "gap_result",
@@ -13955,6 +13927,42 @@
       "kind": "gap_result",
       "symbol": "CRMLUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798045445,
+      "kind": "gap_result",
+      "symbol": "ANUUUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798045448,
+      "kind": "gap_result",
+      "symbol": "HOMEUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798045451,
+      "kind": "gap_result",
+      "symbol": "ANTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798045454,
+      "kind": "gap_result",
+      "symbol": "TACUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
