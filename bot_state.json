@@ -37,17 +37,18 @@
       "symbol": "NVDUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 5.290993957687943,
-      "qty": 113.40030000000002,
-      "margin": 30.0,
+      "entry": 5.2600047433963475,
+      "qty": 266.1595,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 5.158719108745744,
+      "tp_price": 5.1285046248114385,
       "tf": "15m",
       "opened_at": 1797993039,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        5.301
+        5.301,
+        5.244
       ],
       "steps": [
         {
@@ -57,10 +58,14 @@
         {
           "px": 5.287,
           "ts": 1797998758
+        },
+        {
+          "px": 5.237,
+          "ts": 1798001226
         }
       ],
       "entry_candle_ts": 1797993000,
-      "last_leg_candle_ts": 1797998758,
+      "last_leg_candle_ts": 1798001226,
       "dry_run": true,
       "order_id": "PAPER-NVDUSDT-1797993039"
     }
@@ -6809,16 +6814,6 @@
   ],
   "pending": [
     {
-      "symbol": "GTLBUSDT",
-      "tf": "15m",
-      "candle_ts": 1797904800,
-      "side": "SELL",
-      "upper": 52.39000070697293,
-      "open": 52.39,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "FOXAUSDT",
       "tf": "15m",
       "candle_ts": 1797905700,
@@ -9794,7 +9789,8 @@
       "side": "SELL",
       "upper": 7.549307241981706,
       "open": 7.511,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "WETUSDT",
@@ -9803,6 +9799,16 @@
       "side": "SELL",
       "upper": 0.03545701675456805,
       "open": 0.03588,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798001100,
+      "side": "SELL",
+      "upper": 7.5513404555937,
+      "open": 7.511,
       "reported": false
     }
   ],
@@ -10251,24 +10257,6 @@
   "last_trade_report_ts": 1798000579,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797876262,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797876264,
-      "kind": "gap_result",
-      "symbol": "GTLBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797876267,
       "kind": "gap_result",
@@ -13846,6 +13834,24 @@
       "ts": 1798000358,
       "kind": "gap_result",
       "symbol": "ARKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798001222,
+      "kind": "gap_result",
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798001225,
+      "kind": "gap_result",
+      "symbol": "WETUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
