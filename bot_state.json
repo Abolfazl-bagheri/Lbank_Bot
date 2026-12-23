@@ -117,91 +117,38 @@
       "order_id": "PAPER-ETHWUSDT-1798037176"
     },
     {
-      "symbol": "CRMLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 3.1626295892377856,
-      "qty": 189.7156,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 3.0835638495068407,
-      "tf": "1h",
-      "opened_at": 1798037279,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 3.178,
-          "ts": 1798037279
-        },
-        {
-          "px": 3.155,
-          "ts": 1798038084
-        }
-      ],
-      "entry_candle_ts": 1798037100,
-      "last_leg_candle_ts": 1798038000,
-      "dry_run": true,
-      "order_id": "PAPER-CRMLUSDT-1798037279"
-    },
-    {
       "symbol": "ANUUUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 38.04,
-      "qty": 5.2576,
-      "margin": 10.0,
+      "entry": 38.13986873470425,
+      "qty": 15.7315,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 37.089,
+      "tp_price": 37.18637201633664,
       "tf": "15m",
       "opened_at": 1798038160,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        38.33
+      ],
       "steps": [
         {
           "px": 38.04,
           "ts": 1798038160
+        },
+        {
+          "px": 38.19,
+          "ts": 1798038362
         }
       ],
       "entry_candle_ts": 1798038000,
-      "last_leg_candle_ts": 1798038000,
+      "last_leg_candle_ts": 1798038362,
       "dry_run": true,
       "order_id": "PAPER-ANUUUSDT-1798038160"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KOMAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.010114,
-      "qty": 19774.5699,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.009861149999999999,
-      "tf": "15m",
-      "opened_at": 1797225439,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.010114,
-          "ts": 1797225439
-        }
-      ],
-      "entry_candle_ts": 1797225300,
-      "last_leg_candle_ts": 1797225300,
-      "dry_run": true,
-      "order_id": "PAPER-KOMAUSDT-1797225439",
-      "closed_at": 1797226521,
-      "close_px": 0.009858,
-      "pnl_usdt": 5.062289895194766,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "KOMAUSDT",
       "side": "SELL",
@@ -6914,6 +6861,40 @@
       "closed_at": 1798036874,
       "close_px": 7.56,
       "pnl_usdt": 38.811414055444935,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "CRMLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 3.1626295892377856,
+      "qty": 189.7156,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 3.0835638495068407,
+      "tf": "1h",
+      "opened_at": 1798037279,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 3.178,
+          "ts": 1798037279
+        },
+        {
+          "px": 3.155,
+          "ts": 1798038084
+        }
+      ],
+      "entry_candle_ts": 1798037100,
+      "last_leg_candle_ts": 1798038000,
+      "dry_run": true,
+      "order_id": "PAPER-CRMLUSDT-1798037279",
+      "closed_at": 1798038362,
+      "close_px": 3.061,
+      "pnl_usdt": 19.280713033917902,
       "close_reason": "TP50",
       "why": "TP50"
     }
