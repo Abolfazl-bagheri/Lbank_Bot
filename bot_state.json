@@ -174,24 +174,30 @@
       "symbol": "4USDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.007821,
-      "qty": 25572.1775,
-      "margin": 10.0,
+      "entry": 0.007940086410323368,
+      "qty": 75565.9283,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.007625475,
+      "tp_price": 0.007741584250065284,
       "tf": "1h",
       "opened_at": 1798063255,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.008015
+      ],
       "steps": [
         {
           "px": 0.007821,
           "ts": 1798063255
+        },
+        {
+          "px": 0.008001,
+          "ts": 1798063524
         }
       ],
       "entry_candle_ts": 1798063200,
-      "last_leg_candle_ts": 1798063200,
+      "last_leg_candle_ts": 1798063524,
       "dry_run": true,
       "order_id": "PAPER-4USDT-1798063255"
     }
@@ -6948,16 +6954,6 @@
   ],
   "pending": [
     {
-      "symbol": "FOXAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797926400,
-      "side": "SELL",
-      "upper": 69.12257893370496,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EWZSUSDT",
       "tf": "15m",
       "candle_ts": 1797926400,
@@ -9937,6 +9933,15 @@
       "side": "SELL",
       "upper": 3.8051204095606246,
       "open": 3.773,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1798063500,
+      "side": "SELL",
+      "upper": 47.07781070968439,
+      "open": 47.13,
       "reported": false
     }
   ],
