@@ -138,86 +138,9 @@
       "last_leg_candle_ts": 1798038621,
       "dry_run": true,
       "order_id": "PAPER-ANUUUSDT-1798038160"
-    },
-    {
-      "symbol": "USARUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 6.599312653610719,
-      "qty": 212.14339999999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.43432983727045,
-      "tf": "4h",
-      "opened_at": 1798041697,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        6.59,
-        6.66
-      ],
-      "steps": [
-        {
-          "px": 6.46,
-          "ts": 1798041697
-        },
-        {
-          "px": 6.57,
-          "ts": 1798043119
-        },
-        {
-          "px": 6.65,
-          "ts": 1798043557
-        }
-      ],
-      "entry_candle_ts": 1798041600,
-      "last_leg_candle_ts": 1798043557,
-      "dry_run": true,
-      "order_id": "PAPER-USARUSDT-1798041697"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BIRBUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.06812409702475258,
-      "qty": 20550.731099999997,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06642099459913377,
-      "tf": "15m",
-      "opened_at": 1797222737,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.06742,
-        0.0688
-      ],
-      "steps": [
-        {
-          "px": 0.06818,
-          "ts": 1797222737
-        },
-        {
-          "px": 0.06728,
-          "ts": 1797223006
-        },
-        {
-          "px": 0.06854,
-          "ts": 1797229273
-        }
-      ],
-      "entry_candle_ts": 1797222600,
-      "last_leg_candle_ts": 1797229273,
-      "dry_run": true,
-      "order_id": "PAPER-BIRBUSDT-1797222737",
-      "closed_at": 1797286093,
-      "close_px": 0.06504,
-      "pnl_usdt": 63.380448669797204,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZHIPUUSDT",
       "side": "SELL",
@@ -6926,6 +6849,47 @@
       "pnl_usdt": -63.553554361178406,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "USARUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 6.599312653610719,
+      "qty": 212.14339999999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 6.43432983727045,
+      "tf": "4h",
+      "opened_at": 1798041697,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        6.59,
+        6.66
+      ],
+      "steps": [
+        {
+          "px": 6.46,
+          "ts": 1798041697
+        },
+        {
+          "px": 6.57,
+          "ts": 1798043119
+        },
+        {
+          "px": 6.65,
+          "ts": 1798043557
+        }
+      ],
+      "entry_candle_ts": 1798041600,
+      "last_leg_candle_ts": 1798043557,
+      "dry_run": true,
+      "order_id": "PAPER-USARUSDT-1798041697",
+      "closed_at": 1798044563,
+      "close_px": 6.87,
+      "pnl_usdt": -57.42450840507612,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9899,7 +9863,8 @@
       "side": "SELL",
       "upper": 3.4152736057229807,
       "open": 3.447,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRMLUSDT",
@@ -9908,7 +9873,8 @@
       "side": "SELL",
       "upper": 3.4152736057229807,
       "open": 3.447,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SILVERUSDT",
@@ -10369,24 +10335,6 @@
   "last_trade_report_ts": 1798044062,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797901379,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797901381,
-      "kind": "gap_result",
-      "symbol": "SONYUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797901383,
       "kind": "gap_result",
@@ -13968,6 +13916,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798044439,
+      "kind": "gap_result",
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798044441,
+      "kind": "gap_result",
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
