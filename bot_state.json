@@ -143,68 +143,9 @@
       "last_leg_candle_ts": 1798038621,
       "dry_run": true,
       "order_id": "PAPER-ANUUUSDT-1798038160"
-    },
-    {
-      "symbol": "KOMAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.014281237740764171,
-      "qty": 42013.1652,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.013924206797245067,
-      "tf": "1h",
-      "opened_at": 1798045263,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.013785,
-          "ts": 1798045263
-        },
-        {
-          "px": 0.014543,
-          "ts": 1798048845
-        }
-      ],
-      "entry_candle_ts": 1798045200,
-      "last_leg_candle_ts": 1798048800,
-      "dry_run": true,
-      "order_id": "PAPER-KOMAUSDT-1798045263"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ZHIPUUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 58.16,
-      "qty": 3.4388,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 56.705999999999996,
-      "tf": "15m",
-      "opened_at": 1797228943,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 58.16,
-          "ts": 1797228943
-        }
-      ],
-      "entry_candle_ts": 1797228900,
-      "last_leg_candle_ts": 1797228900,
-      "dry_run": true,
-      "order_id": "PAPER-ZHIPUUSDT-1797228943",
-      "closed_at": 1797286093,
-      "close_px": 55.6,
-      "pnl_usdt": 8.80330123796422,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MONUSDT",
       "side": "SELL",
@@ -6924,6 +6865,40 @@
       "pnl_usdt": -57.42450840507612,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.014281237740764171,
+      "qty": 42013.1652,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.013924206797245067,
+      "tf": "1h",
+      "opened_at": 1798045263,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.013785,
+          "ts": 1798045263
+        },
+        {
+          "px": 0.014543,
+          "ts": 1798048845
+        }
+      ],
+      "entry_candle_ts": 1798045200,
+      "last_leg_candle_ts": 1798048800,
+      "dry_run": true,
+      "order_id": "PAPER-KOMAUSDT-1798045263",
+      "closed_at": 1798057943,
+      "close_px": 0.013609,
+      "pnl_usdt": 28.24283523459644,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10295,7 +10270,6 @@
     "METEORAUSDT": 1797769909,
     "ONSEMIUSDT": 1797787136,
     "KNTQUSDT": 1797794201,
-    "BARUSDT": 1797797815,
     "ATMUSDT": 1797798706,
     "STARUSDT": 1797811444,
     "STONKBROKERUSDT": 1797815060,
@@ -10313,7 +10287,6 @@
     "FOXCONNUSDT": 1797900402,
     "XPSTOCKUSDT": 1797902207,
     "MEDIATEKUSDT": 1797904007,
-    "SKY1USDT": 1797921110,
     "GALUSDT": 1797935465,
     "BBXUSDT": 1797935466,
     "SPORTFUNUSDT": 1797940894,
@@ -10338,7 +10311,6 @@
     "ARROWUSDT": 1798016673,
     "MONTRAUSDT": 1798041724,
     "SXTUSDT": 1798041853,
-    "ARGUSUSDT": 1798047200,
     "UP2USDT": 1798047221,
     "TRUMPSOLUSDT": 1798048019,
     "OFCUSDT": 1798048038,
@@ -10364,7 +10336,10 @@
     "1000WOJAKUSDT": 1798091376,
     "NEIRO1USDT": 1798091378,
     "PIPEDOGUSDT": 1798091379,
-    "CYBERLEEKUSDT": 1798091381
+    "CYBERLEEKUSDT": 1798091381,
+    "BARUSDT": 1798101074,
+    "SKY1USDT": 1798101109,
+    "ARGUSUSDT": 1798101133
   },
   "last_trade_report_ts": 1798048049,
   "last_known_version": "2.10.0",
