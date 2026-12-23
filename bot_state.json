@@ -9796,7 +9796,8 @@
       "side": "SELL",
       "upper": 0.010637307910660256,
       "open": 0.01061,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10246,15 +10247,6 @@
   "last_trade_report_ts": 1798031446,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797894191,
-      "kind": "gap_result",
-      "symbol": "MANTRAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797894193,
       "kind": "gap_result",
@@ -13842,6 +13834,15 @@
       "kind": "gap_result",
       "symbol": "CRMLUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798031831,
+      "kind": "gap_result",
+      "symbol": "AIXBTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
