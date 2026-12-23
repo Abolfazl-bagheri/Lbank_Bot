@@ -173,70 +173,9 @@
       "last_leg_candle_ts": 1798064100,
       "dry_run": true,
       "order_id": "PAPER-POLYMARKETUSDT-1798062389"
-    },
-    {
-      "symbol": "4USDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.007940086410323368,
-      "qty": 75565.9283,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.007741584250065284,
-      "tf": "1h",
-      "opened_at": 1798063255,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.008015
-      ],
-      "steps": [
-        {
-          "px": 0.007821,
-          "ts": 1798063255
-        },
-        {
-          "px": 0.008001,
-          "ts": 1798063524
-        }
-      ],
-      "entry_candle_ts": 1798063200,
-      "last_leg_candle_ts": 1798063524,
-      "dry_run": true,
-      "order_id": "PAPER-4USDT-1798063255"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.18923,
-      "qty": 1056.9149,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.18449925,
-      "tf": "15m",
-      "opened_at": 1797286524,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.18923,
-          "ts": 1797286524
-        }
-      ],
-      "entry_candle_ts": 1797286500,
-      "last_leg_candle_ts": 1797286500,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1797286524",
-      "closed_at": 1797286826,
-      "close_px": 0.18062,
-      "pnl_usdt": 9.1000369920203,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CFGUSDT",
       "side": "SELL",
@@ -6954,19 +6893,45 @@
       "pnl_usdt": -61.2594999201946,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "4USDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.007940086410323368,
+      "qty": 75565.9283,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.007741584250065284,
+      "tf": "1h",
+      "opened_at": 1798063255,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.008015
+      ],
+      "steps": [
+        {
+          "px": 0.007821,
+          "ts": 1798063255
+        },
+        {
+          "px": 0.008001,
+          "ts": 1798063524
+        }
+      ],
+      "entry_candle_ts": 1798063200,
+      "last_leg_candle_ts": 1798063524,
+      "dry_run": true,
+      "order_id": "PAPER-4USDT-1798063255",
+      "closed_at": 1798065267,
+      "close_px": 0.008333,
+      "pnl_usdt": -29.690880126879904,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "BMTUSDT",
-      "tf": "15m",
-      "candle_ts": 1797927300,
-      "side": "SELL",
-      "upper": 0.017839240289723203,
-      "open": 0.0184,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "FOXAUSDT",
       "tf": "15m",
@@ -9946,6 +9911,15 @@
       "side": "SELL",
       "upper": 22.840909871660664,
       "open": 22.69,
+      "reported": false
+    },
+    {
+      "symbol": "4USDT",
+      "tf": "15m",
+      "candle_ts": 1798065000,
+      "side": "SELL",
+      "upper": 0.008230279474726121,
+      "open": 0.008213,
       "reported": false
     }
   ],
