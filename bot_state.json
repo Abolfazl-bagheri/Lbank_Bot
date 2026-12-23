@@ -34,42 +34,6 @@
       "order_id": "PAPER-DAMDUSDT-1797992135"
     },
     {
-      "symbol": "NVDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 5.2600047433963475,
-      "qty": 266.1595,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 5.1285046248114385,
-      "tf": "15m",
-      "opened_at": 1797993039,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        5.301,
-        5.244
-      ],
-      "steps": [
-        {
-          "px": 5.299,
-          "ts": 1797993039
-        },
-        {
-          "px": 5.287,
-          "ts": 1797998758
-        },
-        {
-          "px": 5.237,
-          "ts": 1798001226
-        }
-      ],
-      "entry_candle_ts": 1797993000,
-      "last_leg_candle_ts": 1798001226,
-      "dry_run": true,
-      "order_id": "PAPER-NVDUSDT-1797993039"
-    },
-    {
       "symbol": "CRMLUSDT",
       "side": "SELL",
       "status": "open",
@@ -102,42 +66,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SAPIENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03848357012130746,
-      "qty": 15591.0691,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.037521480868274774,
-      "tf": "1h",
-      "opened_at": 1797213656,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03884
-      ],
-      "steps": [
-        {
-          "px": 0.038,
-          "ts": 1797213656
-        },
-        {
-          "px": 0.03873,
-          "ts": 1797214816
-        }
-      ],
-      "entry_candle_ts": 1797213600,
-      "last_leg_candle_ts": 1797214816,
-      "dry_run": true,
-      "order_id": "PAPER-SAPIENUSDT-1797213656",
-      "closed_at": 1797214890,
-      "close_px": 0.0409,
-      "pnl_usdt": -37.67472515271579,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "STRKUSDT",
       "side": "SELL",
@@ -6841,6 +6769,47 @@
       "pnl_usdt": -7.966151152611633,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "NVDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 5.2600047433963475,
+      "qty": 266.1595,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 5.1285046248114385,
+      "tf": "15m",
+      "opened_at": 1797993039,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        5.301,
+        5.244
+      ],
+      "steps": [
+        {
+          "px": 5.299,
+          "ts": 1797993039
+        },
+        {
+          "px": 5.287,
+          "ts": 1797998758
+        },
+        {
+          "px": 5.237,
+          "ts": 1798001226
+        }
+      ],
+      "entry_candle_ts": 1797993000,
+      "last_leg_candle_ts": 1798001226,
+      "dry_run": true,
+      "order_id": "PAPER-NVDUSDT-1797993039",
+      "closed_at": 1798029229,
+      "close_px": 5.121,
+      "pnl_usdt": 36.997426855784504,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9837,7 +9806,8 @@
       "side": "SELL",
       "upper": 47.092433682456694,
       "open": 47.14,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10286,15 +10256,6 @@
   "last_trade_report_ts": 1798028721,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797892316,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797893205,
       "kind": "gap_result",
@@ -13882,6 +13843,15 @@
       "kind": "gap_result",
       "symbol": "KATUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798029121,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
