@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "DAMDUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 7.77,
+      "qty": 25.74,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 7.575749999999999,
+      "tf": "15m",
+      "opened_at": 1797992135,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 7.77,
+          "ts": 1797992135
+        }
+      ],
+      "entry_candle_ts": 1797992100,
+      "last_leg_candle_ts": 1797992100,
+      "dry_run": true,
+      "order_id": "PAPER-DAMDUSDT-1797992135"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "GMTUSDT",
@@ -6750,16 +6776,6 @@
   ],
   "pending": [
     {
-      "symbol": "FOXAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797901200,
-      "side": "SELL",
-      "upper": 69.22867718374906,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "5m",
       "candle_ts": 1797901500,
@@ -9743,6 +9759,15 @@
       "open": 46.6,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "NVDUSDT",
+      "tf": "15m",
+      "candle_ts": 1797992100,
+      "side": "SELL",
+      "upper": 5.187676704840243,
+      "open": 5.185,
+      "reported": false
     }
   ],
   "paper_days": [
