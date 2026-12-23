@@ -6890,16 +6890,6 @@
   ],
   "pending": [
     {
-      "symbol": "DAMDUSDT",
-      "tf": "4h",
-      "candle_ts": 1797926400,
-      "side": "SELL",
-      "upper": 7.275085917231921,
-      "open": 7.392,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ZESTUSDT",
       "tf": "4h",
       "candle_ts": 1797926400,
@@ -9849,7 +9839,8 @@
       "side": "LONG",
       "upper": 3.7551512578904584,
       "open": 2.808,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CSOPSAMSUNG2LUSDT",
@@ -9858,7 +9849,8 @@
       "side": "SELL",
       "upper": 3.773,
       "open": 3.773,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRMLUSDT",
@@ -9876,6 +9868,15 @@
       "side": "LONG",
       "upper": 0.1985703368136889,
       "open": 0.18736,
+      "reported": false
+    },
+    {
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1798061400,
+      "side": "SELL",
+      "upper": 3.773,
+      "open": 3.773,
       "reported": false
     }
   ],
@@ -10326,24 +10327,6 @@
   "last_trade_report_ts": 1798060784,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797902225,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797902227,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797903088,
       "kind": "gap_result",
@@ -13925,6 +13908,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798061555,
+      "kind": "gap_result",
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798061558,
+      "kind": "gap_result",
+      "symbol": "CSOPSAMSUNG2LUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
