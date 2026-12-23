@@ -174,85 +174,9 @@
       "last_leg_candle_ts": 1798043557,
       "dry_run": true,
       "order_id": "PAPER-USARUSDT-1798041697"
-    },
-    {
-      "symbol": "KOMAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.013256228268646012,
-      "qty": 105610.7342,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.012924822561929861,
-      "tf": "4h",
-      "opened_at": 1798041710,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01312,
-        0.013478
-      ],
-      "steps": [
-        {
-          "px": 0.012932,
-          "ts": 1798041710
-        },
-        {
-          "px": 0.013076,
-          "ts": 1798042222
-        },
-        {
-          "px": 0.013433,
-          "ts": 1798043204
-        }
-      ],
-      "entry_candle_ts": 1798041600,
-      "last_leg_candle_ts": 1798043204,
-      "dry_run": true,
-      "order_id": "PAPER-KOMAUSDT-1798041710"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ANDDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 7.01211859393031,
-      "qty": 199.6544,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.836815629082053,
-      "tf": "1h",
-      "opened_at": 1797212792,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        7.065
-      ],
-      "steps": [
-        {
-          "px": 6.979,
-          "ts": 1797212792
-        },
-        {
-          "px": 6.95,
-          "ts": 1797213772
-        },
-        {
-          "px": 7.052,
-          "ts": 1797214213
-        }
-      ],
-      "entry_candle_ts": 1797212700,
-      "last_leg_candle_ts": 1797214213,
-      "dry_run": true,
-      "order_id": "PAPER-ANDDUSDT-1797212792",
-      "closed_at": 1797286089,
-      "close_px": 6.248,
-      "pnl_usdt": 152.55960337413913,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BIRBUSDT",
       "side": "SELL",
@@ -6961,6 +6885,47 @@
       "pnl_usdt": 6.2397372742200075,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.013256228268646012,
+      "qty": 105610.7342,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.012924822561929861,
+      "tf": "4h",
+      "opened_at": 1798041710,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.01312,
+        0.013478
+      ],
+      "steps": [
+        {
+          "px": 0.012932,
+          "ts": 1798041710
+        },
+        {
+          "px": 0.013076,
+          "ts": 1798042222
+        },
+        {
+          "px": 0.013433,
+          "ts": 1798043204
+        }
+      ],
+      "entry_candle_ts": 1798041600,
+      "last_leg_candle_ts": 1798043204,
+      "dry_run": true,
+      "order_id": "PAPER-KOMAUSDT-1798041710",
+      "closed_at": 1798043718,
+      "close_px": 0.013858,
+      "pnl_usdt": -63.553554361178406,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
