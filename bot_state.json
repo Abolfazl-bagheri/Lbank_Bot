@@ -1,39 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "DAMDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 7.775557413049829,
-      "qty": 180.0514,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 7.581168477723583,
-      "tf": "15m",
-      "opened_at": 1797992135,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 7.77,
-          "ts": 1797992135
-        },
-        {
-          "px": 7.83,
-          "ts": 1797993029
-        },
-        {
-          "px": 7.75,
-          "ts": 1797993936
-        }
-      ],
-      "entry_candle_ts": 1797992100,
-      "last_leg_candle_ts": 1797993900,
-      "dry_run": true,
-      "order_id": "PAPER-DAMDUSDT-1797992135"
-    },
-    {
       "symbol": "RONUSDT",
       "side": "SELL",
       "status": "open",
@@ -97,36 +64,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MIRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02862,
-      "qty": 6988.1202,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0279045,
-      "tf": "15m",
-      "opened_at": 1797226217,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02862,
-          "ts": 1797226217
-        }
-      ],
-      "entry_candle_ts": 1797226200,
-      "last_leg_candle_ts": 1797226200,
-      "dry_run": true,
-      "order_id": "PAPER-MIRAUSDT-1797226217",
-      "closed_at": 1797226452,
-      "close_px": 0.02779,
-      "pnl_usdt": 5.800139762403919,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "KOMAUSDT",
       "side": "SELL",
@@ -6833,6 +6770,44 @@
       "pnl_usdt": 7.704654895666138,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 7.775557413049829,
+      "qty": 180.0514,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 7.581168477723583,
+      "tf": "15m",
+      "opened_at": 1797992135,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 7.77,
+          "ts": 1797992135
+        },
+        {
+          "px": 7.83,
+          "ts": 1797993029
+        },
+        {
+          "px": 7.75,
+          "ts": 1797993936
+        }
+      ],
+      "entry_candle_ts": 1797992100,
+      "last_leg_candle_ts": 1797993900,
+      "dry_run": true,
+      "order_id": "PAPER-DAMDUSDT-1797992135",
+      "closed_at": 1798036874,
+      "close_px": 7.56,
+      "pnl_usdt": 38.811414055444935,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9825,7 +9800,8 @@
       "side": "LONG",
       "upper": 47.334474767078795,
       "open": 45.43,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10276,15 +10252,6 @@
   "last_trade_report_ts": 1798036545,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797897862,
-      "kind": "gap_result",
-      "symbol": "AGTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797897864,
       "kind": "gap_result",
@@ -13872,6 +13839,15 @@
       "kind": "gap_result",
       "symbol": "BWETUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798036821,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
