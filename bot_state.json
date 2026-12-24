@@ -6833,16 +6833,6 @@
   "pending": [
     {
       "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797933600,
-      "side": "SELL",
-      "upper": 68.92,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FOXAUSDT",
       "tf": "1h",
       "candle_ts": 1797933600,
       "side": "SELL",
@@ -9794,7 +9784,8 @@
       "side": "SELL",
       "upper": 126.4938930340629,
       "open": 126.61,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POLYMARKETUSDT",
@@ -9803,7 +9794,8 @@
       "side": "SELL",
       "upper": 22.86317058632463,
       "open": 22.803,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HYUNDAIUSDT",
@@ -9812,7 +9804,8 @@
       "side": "SELL",
       "upper": 248.75059515884752,
       "open": 252.1,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LGELECTRONICSUSDT",
@@ -9821,6 +9814,15 @@
       "side": "SELL",
       "upper": 129.70050358163962,
       "open": 131.25,
+      "reported": false
+    },
+    {
+      "symbol": "POLYMARKETUSDT",
+      "tf": "15m",
+      "candle_ts": 1798073100,
+      "side": "SELL",
+      "upper": 22.865312316535952,
+      "open": 22.803,
       "reported": false
     }
   ],
@@ -10272,33 +10274,6 @@
   "last_trade_report_ts": 1798072906,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797920239,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797920250,
-      "kind": "gap_result",
-      "symbol": "GTLBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797920253,
-      "kind": "gap_result",
-      "symbol": "GEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797921129,
       "kind": "gap_result",
@@ -13867,6 +13842,33 @@
       "ts": 1798072348,
       "kind": "gap_result",
       "symbol": "POLYMARKETUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798073246,
+      "kind": "gap_result",
+      "symbol": "LGELECTRONICSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798073249,
+      "kind": "gap_result",
+      "symbol": "POLYMARKETUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798073252,
+      "kind": "gap_result",
+      "symbol": "HYUNDAIUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
