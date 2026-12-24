@@ -142,24 +142,28 @@
       "symbol": "REDUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.07951,
-      "qty": 2515.4069,
-      "margin": 10.0,
+      "entry": 0.07928300978377448,
+      "qty": 7567.8257,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.07752225,
+      "tp_price": 0.07730093453918012,
       "tf": "15m",
       "opened_at": 1798067774,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.07951,
           "ts": 1798067774
+        },
+        {
+          "px": 0.07917,
+          "ts": 1798070564
         }
       ],
       "entry_candle_ts": 1798067700,
-      "last_leg_candle_ts": 1798067700,
+      "last_leg_candle_ts": 1798070400,
       "dry_run": true,
       "order_id": "PAPER-REDUSDT-1798067774"
     },
@@ -6958,36 +6962,6 @@
   ],
   "pending": [
     {
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "candle_ts": 1797930000,
-      "side": "SELL",
-      "upper": 68.92,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "candle_ts": 1797930000,
-      "side": "SELL",
-      "upper": 6.525,
-      "open": 6.525,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "FOXAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797930000,
-      "side": "SELL",
-      "upper": 68.92,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "WLDUSDT",
       "tf": "15m",
       "candle_ts": 1797930900,
@@ -9945,6 +9919,33 @@
       "upper": 0.07788462967275607,
       "open": 0.0778,
       "reported": false
+    },
+    {
+      "symbol": "GPROUSDT",
+      "tf": "4h",
+      "candle_ts": 1798070400,
+      "side": "SELL",
+      "upper": 0.6501055371813643,
+      "open": 0.6853,
+      "reported": false
+    },
+    {
+      "symbol": "4USDT",
+      "tf": "4h",
+      "candle_ts": 1798070400,
+      "side": "SELL",
+      "upper": 0.007984699129843134,
+      "open": 0.008287,
+      "reported": false
+    },
+    {
+      "symbol": "PLUMEUSDT",
+      "tf": "4h",
+      "candle_ts": 1798070400,
+      "side": "SELL",
+      "upper": 0.008314856412560492,
+      "open": 0.008411,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10388,7 +10389,8 @@
     "BARUSDT": 1798101074,
     "SKY1USDT": 1798101109,
     "ARGUSUSDT": 1798101133,
-    "GALUSDT": 1798101988
+    "GALUSDT": 1798101988,
+    "ZILUSDT": 1798113729
   },
   "last_trade_report_ts": 1798070156,
   "last_known_version": "2.10.0",
