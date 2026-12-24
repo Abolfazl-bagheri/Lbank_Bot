@@ -160,64 +160,9 @@
       "last_leg_candle_ts": 1798094977,
       "dry_run": true,
       "order_id": "PAPER-ANUUUSDT-1798093968"
-    },
-    {
-      "symbol": "COOKIEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.006459,
-      "qty": 30964.5456,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.006297525,
-      "tf": "15m",
-      "opened_at": 1798096581,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.006459,
-          "ts": 1798096581
-        }
-      ],
-      "entry_candle_ts": 1798096500,
-      "last_leg_candle_ts": 1798096500,
-      "dry_run": true,
-      "order_id": "PAPER-COOKIEUSDT-1798096581"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CFGUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05599,
-      "qty": 3572.0664,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.05459025,
-      "tf": "1h",
-      "opened_at": 1797296457,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.05599,
-          "ts": 1797296457
-        }
-      ],
-      "entry_candle_ts": 1797296400,
-      "last_leg_candle_ts": 1797296400,
-      "dry_run": true,
-      "order_id": "PAPER-CFGUSDT-1797296457",
-      "closed_at": 1797299776,
-      "close_px": 0.0514,
-      "pnl_usdt": 16.395784961600274,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MANTRAUSDT",
       "side": "SELL",
@@ -6941,19 +6886,39 @@
       "pnl_usdt": 6.4516129032258105,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "COOKIEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.006459,
+      "qty": 30964.5456,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.006297525,
+      "tf": "15m",
+      "opened_at": 1798096581,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.006459,
+          "ts": 1798096581
+        }
+      ],
+      "entry_candle_ts": 1798096500,
+      "last_leg_candle_ts": 1798096500,
+      "dry_run": true,
+      "order_id": "PAPER-COOKIEUSDT-1798096581",
+      "closed_at": 1798096786,
+      "close_px": 0.006297,
+      "pnl_usdt": 5.01625638643755,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "ZECUSDT",
-      "tf": "15m",
-      "candle_ts": 1797970500,
-      "side": "SELL",
-      "upper": 678.0851938653207,
-      "open": 700.83,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
@@ -9937,6 +9902,15 @@
       "upper": 0.006353181964951357,
       "open": 0.00647,
       "reported": false
+    },
+    {
+      "symbol": "BMTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798096500,
+      "side": "SELL",
+      "upper": 0.015984688008299486,
+      "open": 0.01617,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10355,7 +10329,6 @@
     "OFCUSDT": 1798048038,
     "AI1USDT": 1798070770,
     "ZCATUSDT": 1798070793,
-    "BNCSTOCKUSDT": 1798070637,
     "LONGXIAUSDT": 1798070644,
     "HAJIMIUSDT": 1798070721,
     "XVGUSDT": 1798070757,
