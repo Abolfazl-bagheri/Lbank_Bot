@@ -167,31 +167,6 @@
       "order_id": "PAPER-ANUUUSDT-1798093968"
     },
     {
-      "symbol": "BMTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01662,
-      "qty": 12033.6943,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0162045,
-      "tf": "1h",
-      "opened_at": 1798099268,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01662,
-          "ts": 1798099268
-        }
-      ],
-      "entry_candle_ts": 1798099200,
-      "last_leg_candle_ts": 1798099200,
-      "dry_run": true,
-      "order_id": "PAPER-BMTUSDT-1798099268"
-    },
-    {
       "symbol": "BIRBUSDT",
       "side": "SELL",
       "status": "open",
@@ -249,42 +224,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MANTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.001688,
-      "qty": 355450.2369,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0016458,
-      "tf": "1h",
-      "opened_at": 1797303692,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00169
-      ],
-      "steps": [
-        {
-          "px": 0.001688,
-          "ts": 1797303692
-        },
-        {
-          "px": 0.001688,
-          "ts": 1797303974
-        }
-      ],
-      "entry_candle_ts": 1797303600,
-      "last_leg_candle_ts": 1797303974,
-      "dry_run": true,
-      "order_id": "PAPER-MANTRAUSDT-1797303692",
-      "closed_at": 1797303996,
-      "close_px": 0.001634,
-      "pnl_usdt": 19.194312796208532,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BANKUSDT",
       "side": "SELL",
@@ -7002,6 +6941,36 @@
       "pnl_usdt": 5.2083333333333215,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BMTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01662,
+      "qty": 12033.6943,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0162045,
+      "tf": "1h",
+      "opened_at": 1798099268,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01662,
+          "ts": 1798099268
+        }
+      ],
+      "entry_candle_ts": 1798099200,
+      "last_leg_candle_ts": 1798099200,
+      "dry_run": true,
+      "order_id": "PAPER-BMTUSDT-1798099268",
+      "closed_at": 1798099821,
+      "close_px": 0.01773,
+      "pnl_usdt": -13.357400722021657,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10445,7 +10414,7 @@
     "CYBERLEEKUSDT": 1798135493,
     "BNCSTOCKUSDT": 1798142736
   },
-  "last_trade_report_ts": 1798098490,
+  "last_trade_report_ts": 1798099600,
   "last_known_version": "2.10.0",
   "lessons": [
     {
