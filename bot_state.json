@@ -139,70 +139,9 @@
       "last_leg_candle_ts": 1798098626,
       "dry_run": true,
       "order_id": "PAPER-ANUUUSDT-1798093968"
-    },
-    {
-      "symbol": "BRUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.3548,
-      "qty": 1691.0936000000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.34593,
-      "tf": "4h",
-      "opened_at": 1798099304,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.35568
-      ],
-      "steps": [
-        {
-          "px": 0.3548,
-          "ts": 1798099304
-        },
-        {
-          "px": 0.3548,
-          "ts": 1798099594
-        }
-      ],
-      "entry_candle_ts": 1798099200,
-      "last_leg_candle_ts": 1798099594,
-      "dry_run": true,
-      "order_id": "PAPER-BRUSDT-1798099304"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MONTRAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01189,
-      "qty": 16820.8579,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.011592749999999999,
-      "tf": "15m",
-      "opened_at": 1797361233,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01189,
-          "ts": 1797361233
-        }
-      ],
-      "entry_candle_ts": 1797361200,
-      "last_leg_candle_ts": 1797361200,
-      "dry_run": true,
-      "order_id": "PAPER-MONTRAUSDT-1797361233",
-      "closed_at": 1797362718,
-      "close_px": 0.01236,
-      "pnl_usdt": -7.905803195962992,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "KNTQUSDT",
       "side": "SELL",
@@ -6918,19 +6857,45 @@
       "pnl_usdt": 18.080913408013945,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BRUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.3548,
+      "qty": 1691.0936000000002,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.34593,
+      "tf": "4h",
+      "opened_at": 1798099304,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.35568
+      ],
+      "steps": [
+        {
+          "px": 0.3548,
+          "ts": 1798099304
+        },
+        {
+          "px": 0.3548,
+          "ts": 1798099594
+        }
+      ],
+      "entry_candle_ts": 1798099200,
+      "last_leg_candle_ts": 1798099594,
+      "dry_run": true,
+      "order_id": "PAPER-BRUSDT-1798099304",
+      "closed_at": 1798103494,
+      "close_px": 0.3458,
+      "pnl_usdt": 15.219842164599786,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CATIUSDT",
-      "tf": "15m",
-      "candle_ts": 1797972300,
-      "side": "SELL",
-      "upper": 0.037589384267165994,
-      "open": 0.03829,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "CYPHUSDT",
       "tf": "15m",
@@ -9895,7 +9860,8 @@
       "side": "SELL",
       "upper": 0.008253694999956348,
       "open": 0.008349,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BMTUSDT",
@@ -9913,6 +9879,15 @@
       "side": "SELL",
       "upper": 0.10423336631039054,
       "open": 0.1056,
+      "reported": false
+    },
+    {
+      "symbol": "GPROUSDT",
+      "tf": "15m",
+      "candle_ts": 1798103700,
+      "side": "SELL",
+      "upper": 0.6889372469454957,
+      "open": 0.6958,
       "reported": false
     }
   ],
@@ -10360,18 +10335,9 @@
     "ARGUSUSDT": 1798144426,
     "BARUSDT": 1798144460
   },
-  "last_trade_report_ts": 1798102609,
+  "last_trade_report_ts": 1798103857,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797926795,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797926798,
       "kind": "gap_result",
@@ -13958,6 +13924,15 @@
       "ts": 1798103061,
       "kind": "gap_result",
       "symbol": "MAVUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798103852,
+      "kind": "gap_result",
+      "symbol": "4USDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
