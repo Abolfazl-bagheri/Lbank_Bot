@@ -6797,16 +6797,6 @@
     {
       "symbol": "FOXAUSDT",
       "tf": "15m",
-      "candle_ts": 1797931800,
-      "side": "SELL",
-      "upper": 68.92000017073993,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
       "candle_ts": 1797932700,
       "side": "SELL",
       "upper": 68.92,
@@ -9778,7 +9768,8 @@
       "side": "SELL",
       "upper": 0.0778828720969849,
       "open": 0.0778,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "POLYMARKETUSDT",
@@ -9786,6 +9777,15 @@
       "candle_ts": 1798070400,
       "side": "SELL",
       "upper": 23.171276297850802,
+      "open": 22.803,
+      "reported": false
+    },
+    {
+      "symbol": "POLYMARKETUSDT",
+      "tf": "15m",
+      "candle_ts": 1798071300,
+      "side": "SELL",
+      "upper": 22.86096652572822,
       "open": 22.803,
       "reported": false
     }
@@ -10239,15 +10239,6 @@
   "last_trade_report_ts": 1798071074,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797920233,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797920235,
       "kind": "gap_result",
@@ -13838,6 +13829,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798071432,
+      "kind": "gap_result",
+      "symbol": "REDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
