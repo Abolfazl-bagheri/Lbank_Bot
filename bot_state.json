@@ -105,37 +105,6 @@
       "order_id": "PAPER-CRCLUSDT-1798091229"
     },
     {
-      "symbol": "FOLKSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 2.797291195711566,
-      "qty": 214.4932,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 2.727358915818777,
-      "tf": "1h",
-      "opened_at": 1798135362,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        2.815
-      ],
-      "steps": [
-        {
-          "px": 2.782,
-          "ts": 1798135362
-        },
-        {
-          "px": 2.805,
-          "ts": 1798139445
-        }
-      ],
-      "entry_candle_ts": 1798135200,
-      "last_leg_candle_ts": 1798139445,
-      "dry_run": true,
-      "order_id": "PAPER-FOLKSUSDT-1798135362"
-    },
-    {
       "symbol": "GALAUSDT",
       "side": "SELL",
       "status": "open",
@@ -162,36 +131,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FRAXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2352,
-      "qty": 850.3401,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.22932,
-      "tf": "4h",
-      "opened_at": 1797364885,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.2352,
-          "ts": 1797364885
-        }
-      ],
-      "entry_candle_ts": 1797364800,
-      "last_leg_candle_ts": 1797364800,
-      "dry_run": true,
-      "order_id": "PAPER-FRAXUSDT-1797364885",
-      "closed_at": 1797365420,
-      "close_px": 0.2446,
-      "pnl_usdt": -7.993197278911581,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "DODOUSDT",
       "side": "SELL",
@@ -6924,6 +6863,42 @@
       "pnl_usdt": -8.77758492437392,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FOLKSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 2.797291195711566,
+      "qty": 214.4932,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 2.727358915818777,
+      "tf": "1h",
+      "opened_at": 1798135362,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        2.815
+      ],
+      "steps": [
+        {
+          "px": 2.782,
+          "ts": 1798135362
+        },
+        {
+          "px": 2.805,
+          "ts": 1798139445
+        }
+      ],
+      "entry_candle_ts": 1798135200,
+      "last_leg_candle_ts": 1798139445,
+      "dry_run": true,
+      "order_id": "PAPER-FOLKSUSDT-1798135362",
+      "closed_at": 1798140019,
+      "close_px": 2.702,
+      "pnl_usdt": 20.439315547338193,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
