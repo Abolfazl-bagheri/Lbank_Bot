@@ -9864,7 +9864,8 @@
       "side": "SELL",
       "upper": 5.199150902945156,
       "open": 5.137,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10307,20 +10308,12 @@
     "UP2USDT": 1798153440,
     "ANSEMUSDT": 1798175764,
     "IRENONUSDT": 1798175783,
-    "ZCATUSDT": 1798175952
+    "ZCATUSDT": 1798175952,
+    "XTENUSDT": 1798176708
   },
   "last_trade_report_ts": 1798132866,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797929269,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797929272,
       "kind": "gap_result",
@@ -13911,6 +13904,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798133535,
+      "kind": "gap_result",
+      "symbol": "CLSKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
