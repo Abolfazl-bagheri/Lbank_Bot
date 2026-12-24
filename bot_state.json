@@ -6863,16 +6863,6 @@
   ],
   "pending": [
     {
-      "symbol": "WOTAMALAILEUSDT",
-      "tf": "15m",
-      "candle_ts": 1797960600,
-      "side": "SELL",
-      "upper": 0.006325958441286221,
-      "open": 0.00643,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AKEUSDT",
       "tf": "15m",
       "candle_ts": 1797960600,
@@ -9842,7 +9832,8 @@
       "side": "SELL",
       "upper": 0.003206473515009595,
       "open": 0.003199,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOSHIUSDT",
@@ -9851,6 +9842,16 @@
       "side": "SELL",
       "upper": 6.562047811520075e-05,
       "open": 6.63e-05,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "TRIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798089300,
+      "side": "SELL",
+      "upper": 0.0023976978650464167,
+      "open": 0.002422,
       "reported": false
     }
   ],
@@ -10295,29 +10296,12 @@
     "GMESTOCKUSDT": 1798113917,
     "1000000BABYDOGEUSDT": 1798113959,
     "ANSEMUSDT": 1798119122,
-    "QUACKAIUSDT": 1798119976
+    "QUACKAIUSDT": 1798119976,
+    "GOATSEUSUSDT": 1798132706
   },
-  "last_trade_report_ts": 1798078821,
+  "last_trade_report_ts": 1798089537,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797922048,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797923038,
-      "kind": "gap_result",
-      "symbol": "ZESTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797923049,
       "kind": "gap_result",
@@ -13899,6 +13883,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798089531,
+      "kind": "gap_result",
+      "symbol": "USTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798089534,
+      "kind": "gap_result",
+      "symbol": "TOSHIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
