@@ -6897,16 +6897,6 @@
   ],
   "pending": [
     {
-      "symbol": "MSTUUSDT",
-      "tf": "15m",
-      "candle_ts": 1797973200,
-      "side": "SELL",
-      "upper": 4.866187237994292,
-      "open": 4.93,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CATIUSDT",
       "tf": "1h",
       "candle_ts": 1797973200,
@@ -9847,7 +9837,8 @@
       "side": "SELL",
       "upper": 754.0973561933912,
       "open": 763.35,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZCSHUSDT",
@@ -9856,7 +9847,8 @@
       "side": "SELL",
       "upper": 20.052435696978616,
       "open": 20.31,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GRASSUSDT",
@@ -9883,6 +9875,15 @@
       "side": "SELL",
       "upper": 20.03715004927332,
       "open": 20.31,
+      "reported": false
+    },
+    {
+      "symbol": "GPROUSDT",
+      "tf": "15m",
+      "candle_ts": 1798107300,
+      "side": "SELL",
+      "upper": 0.7066968204668536,
+      "open": 0.7129,
       "reported": false
     }
   ],
@@ -10254,7 +10255,6 @@
     "STXSTOCKUSDT": 1797552239,
     "AEHRUSDT": 1797704218,
     "FWDIUSDT": 1797737625,
-    "METEORAUSDT": 1797769909,
     "ONSEMIUSDT": 1797787136,
     "KNTQUSDT": 1797794201,
     "ATMUSDT": 1797798706,
@@ -10329,29 +10329,12 @@
     "ARGUSUSDT": 1798144426,
     "BARUSDT": 1798144460,
     "OROCHIUSDT": 1798148021,
-    "O1USDT": 1798149837
+    "O1USDT": 1798149837,
+    "METEORAUSDT": 1798150633
   },
   "last_trade_report_ts": 1798106718,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797927435,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797927438,
-      "kind": "gap_result",
-      "symbol": "EWZSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797927446,
       "kind": "gap_result",
@@ -13933,6 +13916,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798107448,
+      "kind": "gap_result",
+      "symbol": "ZECUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798107450,
+      "kind": "gap_result",
+      "symbol": "ZCSHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
