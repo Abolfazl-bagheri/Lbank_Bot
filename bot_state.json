@@ -6894,16 +6894,6 @@
   ],
   "pending": [
     {
-      "symbol": "MPUSDT",
-      "tf": "4h",
-      "candle_ts": 1797969600,
-      "side": "SELL",
-      "upper": 40.573086274031,
-      "open": 41.44,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
       "candle_ts": 1797969600,
@@ -9856,7 +9846,8 @@
       "side": "SELL",
       "upper": 0.34300884259092934,
       "open": 0.34617,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BRUSDT",
@@ -9874,7 +9865,8 @@
       "side": "SELL",
       "upper": 0.0031816425218653666,
       "open": 0.00323,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLURUSDT",
@@ -9883,6 +9875,15 @@
       "side": "SELL",
       "upper": 0.0031309494431343374,
       "open": 0.00323,
+      "reported": false
+    },
+    {
+      "symbol": "ANUUUSDT",
+      "tf": "15m",
+      "candle_ts": 1798092900,
+      "side": "SELL",
+      "upper": 40.486980130846234,
+      "open": 40.47,
       "reported": false
     }
   ],
@@ -10330,27 +10331,9 @@
     "NEIRO1USDT": 1798135496,
     "CYBERLEEKUSDT": 1798135493
   },
-  "last_trade_report_ts": 1798091817,
+  "last_trade_report_ts": 1798093056,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797923841,
-      "kind": "gap_result",
-      "symbol": "EWZSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797924746,
-      "kind": "gap_result",
-      "symbol": "ZESTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797924758,
       "kind": "gap_result",
@@ -13932,6 +13915,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798093040,
+      "kind": "gap_result",
+      "symbol": "BRUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798093051,
+      "kind": "gap_result",
+      "symbol": "BLURUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
