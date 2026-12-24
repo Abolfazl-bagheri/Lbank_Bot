@@ -160,75 +160,9 @@
       "last_leg_candle_ts": 1798094977,
       "dry_run": true,
       "order_id": "PAPER-ANUUUSDT-1798093968"
-    },
-    {
-      "symbol": "CYBERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.1705,
-      "qty": 1173.0205,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1662375,
-      "tf": "15m",
-      "opened_at": 1798095638,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1705,
-          "ts": 1798095638
-        }
-      ],
-      "entry_candle_ts": 1798095600,
-      "last_leg_candle_ts": 1798095600,
-      "dry_run": true,
-      "order_id": "PAPER-CYBERUSDT-1798095638"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ARTYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 59.71806355706272,
-      "qty": 23.4435,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 58.225111968136154,
-      "tf": "15m",
-      "opened_at": 1797294678,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        60.54,
-        59.21
-      ],
-      "steps": [
-        {
-          "px": 60.58,
-          "ts": 1797294678
-        },
-        {
-          "px": 60.47,
-          "ts": 1797294993
-        },
-        {
-          "px": 59.14,
-          "ts": 1797296172
-        }
-      ],
-      "entry_candle_ts": 1797294600,
-      "last_leg_candle_ts": 1797296172,
-      "dry_run": true,
-      "order_id": "PAPER-ARTYUSDT-1797294678",
-      "closed_at": 1797296650,
-      "close_px": 54.19,
-      "pnl_usdt": 129.59711884315618,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CFGUSDT",
       "side": "SELL",
@@ -6952,29 +6886,39 @@
       "pnl_usdt": 6.584615384615376,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CYBERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.1705,
+      "qty": 1173.0205,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.1662375,
+      "tf": "15m",
+      "opened_at": 1798095638,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1705,
+          "ts": 1798095638
+        }
+      ],
+      "entry_candle_ts": 1798095600,
+      "last_leg_candle_ts": 1798095600,
+      "dry_run": true,
+      "order_id": "PAPER-CYBERUSDT-1798095638",
+      "closed_at": 1798095918,
+      "close_px": 0.165,
+      "pnl_usdt": 6.4516129032258105,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "ZECUSDT",
-      "tf": "1h",
-      "candle_ts": 1797969600,
-      "side": "SELL",
-      "upper": 654.9604879963297,
-      "open": 657.73,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CYPHUSDT",
-      "tf": "15m",
-      "candle_ts": 1797970500,
-      "side": "SELL",
-      "upper": 9.484864796028752,
-      "open": 9.738,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "ZCSHUSDT",
       "tf": "15m",
@@ -9878,7 +9822,8 @@
       "side": "SELL",
       "upper": 0.3435763877753585,
       "open": 0.34617,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLURUSDT",
@@ -9897,7 +9842,8 @@
       "side": "SELL",
       "upper": 0.0031309494431343374,
       "open": 0.00323,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ANUUUSDT",
@@ -9946,6 +9892,25 @@
       "side": "LONG",
       "upper": 0.2027736068356902,
       "open": 0.18876,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CYBERUSDT",
+      "tf": "15m",
+      "candle_ts": 1798095600,
+      "side": "SELL",
+      "upper": 0.1663306266736251,
+      "open": 0.1613,
+      "reported": false
+    },
+    {
+      "symbol": "BRUSDT",
+      "tf": "1h",
+      "candle_ts": 1798095600,
+      "side": "SELL",
+      "upper": 0.3520848295261676,
+      "open": 0.35568,
       "reported": false
     }
   ],
@@ -10396,33 +10361,6 @@
   "last_trade_report_ts": 1798095396,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797924783,
-      "kind": "gap_result",
-      "symbol": "GTLBUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797924785,
-      "kind": "gap_result",
-      "symbol": "ZESTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797924788,
-      "kind": "gap_result",
-      "symbol": "BANKUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797925661,
       "kind": "gap_result",
@@ -13995,6 +13933,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798095869,
+      "kind": "gap_result",
+      "symbol": "BRUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798095872,
+      "kind": "gap_result",
+      "symbol": "BLURUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798095875,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
