@@ -6897,16 +6897,6 @@
   ],
   "pending": [
     {
-      "symbol": "MINAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797973200,
-      "side": "SELL",
-      "upper": 0.03717667893003447,
-      "open": 0.03765,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1797973500,
@@ -9844,7 +9834,8 @@
       "side": "LONG",
       "upper": 3644.239049059422,
       "open": 3631.78,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9885,6 +9876,15 @@
       "open": 3628.62,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798109100,
+      "side": "LONG",
+      "upper": 3644.0809688131794,
+      "open": 3631.19,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10335,15 +10335,6 @@
   "last_trade_report_ts": 1798108553,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797928378,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797928822,
       "kind": "gap_result",
@@ -13931,6 +13922,15 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798109235,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
