@@ -103,17 +103,18 @@
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 47.579894927995944,
-      "qty": 12.610399999999998,
-      "margin": 30.0,
+      "entry": 47.807705060784045,
+      "qty": 29.284,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 46.390397554796046,
+      "tp_price": 46.612512434264445,
       "tf": "15m",
       "opened_at": 1798091229,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        47.75
+        47.75,
+        48.12
       ],
       "steps": [
         {
@@ -123,10 +124,14 @@
         {
           "px": 47.63,
           "ts": 1798091813
+        },
+        {
+          "px": 47.98,
+          "ts": 1798101146
         }
       ],
       "entry_candle_ts": 1798091100,
-      "last_leg_candle_ts": 1798091813,
+      "last_leg_candle_ts": 1798101146,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1798091229"
     },
@@ -9924,7 +9929,8 @@
       "side": "LONG",
       "upper": 0.008179614923090732,
       "open": 0.007363,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BMTUSDT",
@@ -9933,7 +9939,8 @@
       "side": "SELL",
       "upper": 0.017591849362687127,
       "open": 0.0176,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10383,24 +10390,6 @@
   "last_trade_report_ts": 1798100521,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797926777,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797926784,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797926787,
       "kind": "gap_result",
@@ -13978,6 +13967,24 @@
       "ts": 1798100241,
       "kind": "gap_result",
       "symbol": "KOMAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798101141,
+      "kind": "gap_result",
+      "symbol": "HOMEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798101144,
+      "kind": "gap_result",
+      "symbol": "BMTUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
