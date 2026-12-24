@@ -37,16 +37,18 @@
       "symbol": "LGELECTRONICSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 131.88333069568083,
-      "qty": 4.5495,
-      "margin": 30.0,
+      "entry": 131.37711731916968,
+      "qty": 10.656400000000001,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 128.5862474282888,
+      "tp_price": 128.09268938619044,
       "tf": "15m",
       "opened_at": 1798072272,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        131.3
+      ],
       "steps": [
         {
           "px": 131.91,
@@ -55,10 +57,14 @@
         {
           "px": 131.87,
           "ts": 1798073183
+        },
+        {
+          "px": 131.0,
+          "ts": 1798073365
         }
       ],
       "entry_candle_ts": 1798072200,
-      "last_leg_candle_ts": 1798073100,
+      "last_leg_candle_ts": 1798073365,
       "dry_run": true,
       "order_id": "PAPER-LGELECTRONICSUSDT-1798072272"
     }
@@ -6833,16 +6839,6 @@
   "pending": [
     {
       "symbol": "FOXAUSDT",
-      "tf": "1h",
-      "candle_ts": 1797933600,
-      "side": "SELL",
-      "upper": 68.92,
-      "open": 68.92,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "FOXAUSDT",
       "tf": "15m",
       "candle_ts": 1797934500,
       "side": "SELL",
@@ -9823,6 +9819,15 @@
       "side": "SELL",
       "upper": 22.865312316535952,
       "open": 22.803,
+      "reported": false
+    },
+    {
+      "symbol": "AXISUSDT",
+      "tf": "15m",
+      "candle_ts": 1798073100,
+      "side": "SELL",
+      "upper": 0.06707445100846629,
+      "open": 0.0672,
       "reported": false
     }
   ],
