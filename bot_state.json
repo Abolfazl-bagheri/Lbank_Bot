@@ -221,23 +221,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.3548,
-      "qty": 563.6979,
-      "margin": 10.0,
+      "qty": 1691.0936000000002,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.34593,
       "tf": "4h",
       "opened_at": 1798099304,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.35568
+      ],
       "steps": [
         {
           "px": 0.3548,
           "ts": 1798099304
+        },
+        {
+          "px": 0.3548,
+          "ts": 1798099594
         }
       ],
       "entry_candle_ts": 1798099200,
-      "last_leg_candle_ts": 1798099200,
+      "last_leg_candle_ts": 1798099594,
       "dry_run": true,
       "order_id": "PAPER-BRUSDT-1798099304"
     }
@@ -7000,26 +7006,6 @@
   ],
   "pending": [
     {
-      "symbol": "CYPHUSDT",
-      "tf": "15m",
-      "candle_ts": 1797971400,
-      "side": "SELL",
-      "upper": 9.970013695665033,
-      "open": 10.275,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "FORMUSDT",
-      "tf": "15m",
-      "candle_ts": 1797971400,
-      "side": "SELL",
-      "upper": 0.11906715470647272,
-      "open": 0.1209,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
       "candle_ts": 1797971400,
@@ -9496,7 +9482,8 @@
       "side": "SELL",
       "upper": 0.6501055371813643,
       "open": 0.6853,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "4USDT",
@@ -9505,7 +9492,8 @@
       "side": "SELL",
       "upper": 0.007984699129843134,
       "open": 0.008287,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PLUMEUSDT",
@@ -9514,7 +9502,8 @@
       "side": "SELL",
       "upper": 0.008314856412560492,
       "open": 0.008411,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "REDUSDT",
@@ -9533,7 +9522,8 @@
       "side": "SELL",
       "upper": 23.171276297850802,
       "open": 22.803,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POLYMARKETUSDT",
@@ -9922,7 +9912,8 @@
       "side": "SELL",
       "upper": 0.3520848295261676,
       "open": 0.35568,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COOKIEUSDT",
@@ -9989,6 +9980,24 @@
       "side": "SELL",
       "upper": 0.0979704187640387,
       "open": 0.09995,
+      "reported": false
+    },
+    {
+      "symbol": "BRUSDT",
+      "tf": "4h",
+      "candle_ts": 1798099200,
+      "side": "SELL",
+      "upper": 0.3477920648952563,
+      "open": 0.35372,
+      "reported": false
+    },
+    {
+      "symbol": "SENTUSDT",
+      "tf": "4h",
+      "candle_ts": 1798099200,
+      "side": "SELL",
+      "upper": 0.02811804466831287,
+      "open": 0.02836,
       "reported": false
     }
   ],
@@ -10433,56 +10442,12 @@
     "PIPEDOGUSDT": 1798135487,
     "1000SATSUSDT": 1798135489,
     "NEIRO1USDT": 1798135496,
-    "CYBERLEEKUSDT": 1798135493
+    "CYBERLEEKUSDT": 1798135493,
+    "BNCSTOCKUSDT": 1798142736
   },
   "last_trade_report_ts": 1798098490,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797925689,
-      "kind": "gap_result",
-      "symbol": "EWZSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797926762,
-      "kind": "gap_result",
-      "symbol": "SKDDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797926765,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797926768,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797926771,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797926774,
       "kind": "gap_result",
@@ -14034,6 +13999,51 @@
       "kind": "gap_result",
       "symbol": "BMTUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798099577,
+      "kind": "gap_result",
+      "symbol": "GPROUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798099580,
+      "kind": "gap_result",
+      "symbol": "4USDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798099583,
+      "kind": "gap_result",
+      "symbol": "PLUMEUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798099586,
+      "kind": "gap_result",
+      "symbol": "POLYMARKETUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798099588,
+      "kind": "gap_result",
+      "symbol": "BRUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
