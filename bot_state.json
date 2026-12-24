@@ -6897,16 +6897,6 @@
   ],
   "pending": [
     {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1797974100,
-      "side": "SELL",
-      "upper": 47321.64942728886,
-      "open": 47446.5,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "15m",
       "candle_ts": 1797974100,
@@ -9850,7 +9840,8 @@
       "side": "SELL",
       "upper": 0.03949566014440167,
       "open": 0.0401,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9879,7 +9870,8 @@
       "side": "LONG",
       "upper": 3622.404657735275,
       "open": 3614.89,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "4USDT",
@@ -9888,6 +9880,15 @@
       "side": "SELL",
       "upper": 0.010039515820079737,
       "open": 0.010112,
+      "reported": false
+    },
+    {
+      "symbol": "FOLKSUSDT",
+      "tf": "1h",
+      "candle_ts": 1798135200,
+      "side": "SELL",
+      "upper": 2.7259682152490172,
+      "open": 2.777,
       "reported": false
     }
   ],
@@ -10331,29 +10332,12 @@
     "ANSEMUSDT": 1798175764,
     "IRENONUSDT": 1798175783,
     "ZCATUSDT": 1798175952,
-    "XTENUSDT": 1798176708
+    "XTENUSDT": 1798176708,
+    "MEMECOINUSDT": 1798178648
   },
   "last_trade_report_ts": 1798135008,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797929272,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797929274,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797929278,
       "kind": "gap_result",
@@ -13935,6 +13919,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798135470,
+      "kind": "gap_result",
+      "symbol": "CATIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798135475,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
