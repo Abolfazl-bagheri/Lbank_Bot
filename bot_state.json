@@ -6920,16 +6920,6 @@
   "pending": [
     {
       "symbol": "ZECUSDT",
-      "tf": "15m",
-      "candle_ts": 1797969600,
-      "side": "SELL",
-      "upper": 648.8039432878086,
-      "open": 657.73,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ZECUSDT",
       "tf": "1h",
       "candle_ts": 1797969600,
       "side": "SELL",
@@ -9899,7 +9889,8 @@
       "side": "SELL",
       "upper": 40.61460123123446,
       "open": 40.61,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ANUUUSDT",
@@ -9908,6 +9899,16 @@
       "side": "SELL",
       "upper": 40.65646815815608,
       "open": 40.8,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798094700,
+      "side": "LONG",
+      "upper": 0.2027736068356902,
+      "open": 0.18876,
       "reported": false
     }
   ],
@@ -10358,24 +10359,6 @@
   "last_trade_report_ts": 1798094084,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797924774,
-      "kind": "gap_result",
-      "symbol": "GEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797924780,
-      "kind": "gap_result",
-      "symbol": "EWZSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797924783,
       "kind": "gap_result",
@@ -13957,6 +13940,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798094841,
+      "kind": "gap_result",
+      "symbol": "ANUUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798094843,
+      "kind": "gap_result",
+      "symbol": "ANUUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
