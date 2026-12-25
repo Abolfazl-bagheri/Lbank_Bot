@@ -6854,16 +6854,6 @@
   ],
   "pending": [
     {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "1h",
-      "candle_ts": 1798063200,
-      "side": "SELL",
-      "upper": 3.8051204095606246,
-      "open": 3.773,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1798063500,
@@ -9822,7 +9812,8 @@
       "side": "LONG",
       "upper": 0.22481433160241596,
       "open": 0.223,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TOWNSUSDT",
@@ -9831,7 +9822,8 @@
       "side": "SELL",
       "upper": 0.0006760007518712865,
       "open": 0.000675,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AXISUSDT",
@@ -9840,6 +9832,16 @@
       "side": "SELL",
       "upper": 0.0714932194693026,
       "open": 0.0715,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798219800,
+      "side": "LONG",
+      "upper": 0.22564668710149938,
+      "open": 0.22307,
       "reported": false
     }
   ],
@@ -10291,33 +10293,6 @@
   "last_trade_report_ts": 1798219522,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797997634,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797997636,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797998742,
-      "kind": "gap_result",
-      "symbol": "MPUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797998746,
       "kind": "gap_result",
@@ -13890,6 +13865,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798219910,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798219913,
+      "kind": "gap_result",
+      "symbol": "TOWNSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798219918,
+      "kind": "gap_result",
+      "symbol": "AXISUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
