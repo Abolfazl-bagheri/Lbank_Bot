@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0382794774855411,
-      "qty": 36573.1219,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.03732249054840257,
-      "tf": "15m",
-      "opened_at": 1798188478,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.03827,
-        0.03852
-      ],
-      "steps": [
-        {
-          "px": 0.03806,
-          "ts": 1798188478
-        },
-        {
-          "px": 0.03815,
-          "ts": 1798192125
-        },
-        {
-          "px": 0.0384,
-          "ts": 1798194038
-        }
-      ],
-      "entry_candle_ts": 1798188300,
-      "last_leg_candle_ts": 1798194038,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1798188478"
-    },
-    {
       "symbol": "GUNUSDT",
       "side": "SELL",
       "status": "open",
@@ -69,36 +33,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NOTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0004151,
-      "qty": 481811.6117,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0004047225,
-      "tf": "15m",
-      "opened_at": 1797476441,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0004151,
-          "ts": 1797476441
-        }
-      ],
-      "entry_candle_ts": 1797476400,
-      "last_leg_candle_ts": 1797476400,
-      "dry_run": true,
-      "order_id": "PAPER-NOTUSDT-1797476441",
-      "closed_at": 1797477647,
-      "close_px": 0.0004353,
-      "pnl_usdt": -9.732594555528792,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "AEONUSDT",
       "side": "SELL",
@@ -6860,29 +6794,50 @@
       "pnl_usdt": 5.295471987720616,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "WETUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0382794774855411,
+      "qty": 36573.1219,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.03732249054840257,
+      "tf": "15m",
+      "opened_at": 1798188478,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.03827,
+        0.03852
+      ],
+      "steps": [
+        {
+          "px": 0.03806,
+          "ts": 1798188478
+        },
+        {
+          "px": 0.03815,
+          "ts": 1798192125
+        },
+        {
+          "px": 0.0384,
+          "ts": 1798194038
+        }
+      ],
+      "entry_candle_ts": 1798188300,
+      "last_leg_candle_ts": 1798194038,
+      "dry_run": true,
+      "order_id": "PAPER-WETUSDT-1798188478",
+      "closed_at": 1798226227,
+      "close_px": 0.03728,
+      "pnl_usdt": 36.554012010379964,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1798066800,
-      "side": "SELL",
-      "upper": 3.773,
-      "open": 3.773,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "REDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798066800,
-      "side": "SELL",
-      "upper": 0.07806904164018626,
-      "open": 0.0778,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "POLYMARKETUSDT",
       "tf": "1h",
@@ -9803,7 +9758,8 @@
       "side": "SELL",
       "upper": 0.12244133472875333,
       "open": 0.12417,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PIXELUSDT",
@@ -9812,7 +9768,8 @@
       "side": "SELL",
       "upper": 0.002547157858987404,
       "open": 0.002634,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PIXELUSDT",
@@ -9830,7 +9787,8 @@
       "side": "LONG",
       "upper": 0.22545650996401156,
       "open": 0.21461,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9848,6 +9806,25 @@
       "side": "SELL",
       "upper": 0.0010928494323982209,
       "open": 0.001087,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798226100,
+      "side": "LONG",
+      "upper": 0.22538520595685096,
+      "open": 0.21578,
+      "reported": false
+    },
+    {
+      "symbol": "GUNUSDT",
+      "tf": "15m",
+      "candle_ts": 1798226100,
+      "side": "SELL",
+      "upper": 0.0010956284858354263,
+      "open": 0.001106,
       "reported": false
     }
   ],
@@ -10298,42 +10275,6 @@
   "last_trade_report_ts": 1798225820,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798003926,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798004851,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798004855,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798005828,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798027749,
       "kind": "gap_result",
@@ -13893,6 +13834,42 @@
       "ts": 1798225514,
       "kind": "gap_result",
       "symbol": "PIXELUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798226218,
+      "kind": "gap_result",
+      "symbol": "USELESSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798226221,
+      "kind": "gap_result",
+      "symbol": "PIXELUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798226224,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798226226,
+      "kind": "gap_result",
+      "symbol": "GUNUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
