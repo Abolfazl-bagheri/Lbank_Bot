@@ -6915,16 +6915,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798075800,
-      "side": "LONG",
-      "upper": 3616.424351971754,
-      "open": 3593.94,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "15m",
       "candle_ts": 1798075800,
@@ -9826,7 +9816,8 @@
       "side": "LONG",
       "upper": 0.2266224214673819,
       "open": 0.21431,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9895,7 +9886,8 @@
       "side": "SELL",
       "upper": 0.03684273515319822,
       "open": 0.03665,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9904,6 +9896,16 @@
       "side": "SELL",
       "upper": 49697.24761569322,
       "open": 49773.5,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798236000,
+      "side": "SELL",
+      "upper": 0.03681825476711075,
+      "open": 0.03665,
       "reported": false
     }
   ],
@@ -10326,9 +10328,7 @@
     "UP2USDT": 1798200320,
     "FLOCK1USDT": 1798201910,
     "IRENONUSDT": 1798219134,
-    "ZCATUSDT": 1798219898,
     "CARDSUSDT": 1798231594,
-    "OFCUSDT": 1798235315,
     "AI1USDT": 1798237004,
     "O1USDT": 1798237112,
     "STONKBROKERUSDT": 1798239972,
@@ -10352,38 +10352,12 @@
     "ARGUSUSDT": 1798275771,
     "ARGUSDT": 1798276578,
     "PORUSDT": 1798276768,
-    "COREUSDT": 1798278487
+    "COREUSDT": 1798278487,
+    "OFCUSDT": 1798279349
   },
-  "last_trade_report_ts": 1798234824,
+  "last_trade_report_ts": 1798235759,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798037257,
-      "kind": "gap_result",
-      "symbol": "USARUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798037260,
-      "kind": "gap_result",
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798037262,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798038300,
       "kind": "gap_result",
@@ -13950,6 +13924,33 @@
     },
     {
       "ts": 1798235214,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798236164,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798236173,
+      "kind": "gap_result",
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798236176,
       "kind": "gap_result",
       "symbol": "BTCUSDT",
       "tf": "15m",
