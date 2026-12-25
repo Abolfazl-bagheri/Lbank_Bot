@@ -6907,36 +6907,6 @@
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
-      "candle_ts": 1798032900,
-      "side": "LONG",
-      "upper": 41.5652431049195,
-      "open": 41.25,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798032900,
-      "side": "LONG",
-      "upper": 41.579275272918466,
-      "open": 41.25,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798033200,
-      "side": "LONG",
-      "upper": 41.596510203816024,
-      "open": 41.17,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
       "candle_ts": 1798033200,
       "side": "LONG",
       "upper": 41.61513451838989,
@@ -9870,7 +9840,8 @@
       "side": "SELL",
       "upper": 0.10094739784668966,
       "open": 0.1051,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SUPERUSDT",
@@ -9888,7 +9859,8 @@
       "side": "LONG",
       "upper": 0.2058400093452114,
       "open": 0.20083,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9897,6 +9869,33 @@
       "side": "LONG",
       "upper": 0.21023395665429245,
       "open": 0.20083,
+      "reported": false
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "tf": "15m",
+      "candle_ts": 1798179300,
+      "side": "SELL",
+      "upper": 0.10958472320986994,
+      "open": 0.1143,
+      "reported": false
+    },
+    {
+      "symbol": "TUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798179300,
+      "side": "SELL",
+      "upper": 0.01086502517987627,
+      "open": 0.011047,
+      "reported": false
+    },
+    {
+      "symbol": "TACUSDT",
+      "tf": "15m",
+      "candle_ts": 1798179300,
+      "side": "LONG",
+      "upper": 0.0005775871287505258,
+      "open": 0.000547,
       "reported": false
     }
   ],
@@ -10344,29 +10343,12 @@
     "CANTONUSDT": 1798202816,
     "B3USDT": 1798205495,
     "IRENONUSDT": 1798219134,
-    "ZCATUSDT": 1798219898
+    "ZCATUSDT": 1798219898,
+    "MEMECOINUSDT": 1798222620
   },
   "last_trade_report_ts": 1798178632,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797979644,
-      "kind": "gap_result",
-      "symbol": "SOMIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797979646,
-      "kind": "gap_result",
-      "symbol": "SOMIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797980679,
       "kind": "gap_result",
@@ -13948,6 +13930,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798179431,
+      "kind": "gap_result",
+      "symbol": "SUPERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798179433,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
