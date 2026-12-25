@@ -6856,16 +6856,6 @@
   ],
   "pending": [
     {
-      "symbol": "TACUSDT",
-      "tf": "1h",
-      "candle_ts": 1798041600,
-      "side": "SELL",
-      "upper": 0.0005616153259732278,
-      "open": 0.000576,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "CRMLUSDT",
       "tf": "15m",
       "candle_ts": 1798042500,
@@ -9831,7 +9821,8 @@
       "side": "SELL",
       "upper": 0.0063659516900496285,
       "open": 0.0063,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9840,6 +9831,16 @@
       "side": "LONG",
       "upper": 0.20629985264504075,
       "open": 0.19432,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "candle_ts": 1798188300,
+      "side": "SELL",
+      "upper": 0.006399787123783669,
+      "open": 0.0063,
       "reported": false
     }
   ],
@@ -10283,29 +10284,12 @@
     "PIPEDOGUSDT": 1798222750,
     "NEIRO1USDT": 1798222751,
     "CYBERLEEKUSDT": 1798223523,
-    "CAPETHUSDT": 1798223645
+    "CAPETHUSDT": 1798223645,
+    "CARDSUSDT": 1798231594
   },
   "last_trade_report_ts": 1798187736,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797987860,
-      "kind": "gap_result",
-      "symbol": "OPUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797987864,
-      "kind": "gap_result",
-      "symbol": "STONKUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797987866,
       "kind": "gap_result",
@@ -13883,6 +13867,24 @@
       "ts": 1798187525,
       "kind": "gap_result",
       "symbol": "AKEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798188409,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798188413,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
