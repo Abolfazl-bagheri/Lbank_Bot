@@ -70,24 +70,30 @@
       "symbol": "BLENDUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03742,
-      "qty": 5344.7354,
-      "margin": 10.0,
+      "entry": 0.03737330421593732,
+      "qty": 16054.240099999999,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0364845,
+      "tp_price": 0.036438971610538884,
       "tf": "15m",
       "opened_at": 1798234348,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03745
+      ],
       "steps": [
         {
           "px": 0.03742,
           "ts": 1798234348
+        },
+        {
+          "px": 0.03735,
+          "ts": 1798234472
         }
       ],
       "entry_candle_ts": 1798234200,
-      "last_leg_candle_ts": 1798234200,
+      "last_leg_candle_ts": 1798234472,
       "dry_run": true,
       "order_id": "PAPER-BLENDUSDT-1798234348"
     }
@@ -6905,26 +6911,6 @@
   ],
   "pending": [
     {
-      "symbol": "AXISUSDT",
-      "tf": "15m",
-      "candle_ts": 1798073100,
-      "side": "SELL",
-      "upper": 0.06707445100846629,
-      "open": 0.0672,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798075500,
-      "side": "LONG",
-      "upper": 42.16830402896018,
-      "open": 41.91,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1798075500,
@@ -9892,6 +9878,24 @@
       "candle_ts": 1798234200,
       "side": "SELL",
       "upper": 49629.750475526555,
+      "open": 49707.5,
+      "reported": false
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798234200,
+      "side": "SELL",
+      "upper": 0.036843042302186116,
+      "open": 0.03665,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798234200,
+      "side": "SELL",
+      "upper": 49661.11335988409,
       "open": 49707.5,
       "reported": false
     }
