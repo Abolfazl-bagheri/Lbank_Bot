@@ -106,24 +106,30 @@
       "symbol": "CVCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.01038,
-      "qty": 19267.8227,
-      "margin": 10.0,
+      "entry": 0.01041327989741392,
+      "qty": 57618.7335,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0101205,
+      "tp_price": 0.010152947899978572,
       "tf": "15m",
       "opened_at": 1798172164,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01046
+      ],
       "steps": [
         {
           "px": 0.01038,
           "ts": 1798172164
+        },
+        {
+          "px": 0.01043,
+          "ts": 1798173352
         }
       ],
       "entry_candle_ts": 1798172100,
-      "last_leg_candle_ts": 1798172100,
+      "last_leg_candle_ts": 1798173352,
       "dry_run": true,
       "order_id": "PAPER-CVCUSDT-1798172164"
     }
@@ -6903,26 +6909,6 @@
   ],
   "pending": [
     {
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798002900,
-      "side": "SELL",
-      "upper": 7.5501093089450535,
-      "open": 7.511,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798003800,
-      "side": "SELL",
-      "upper": 7.547709791115062,
-      "open": 7.511,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "INITUSDT",
       "tf": "15m",
       "candle_ts": 1798003800,
@@ -9898,6 +9884,24 @@
       "open": 3622.18,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798173300,
+      "side": "LONG",
+      "upper": 3622.868149012904,
+      "open": 3622.68,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798173300,
+      "side": "LONG",
+      "upper": 3622.8600546255298,
+      "open": 3622.68,
+      "reported": false
     }
   ],
   "paper_days": [
