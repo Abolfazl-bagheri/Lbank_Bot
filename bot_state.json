@@ -71,70 +71,9 @@
       "last_leg_candle_ts": 1798194038,
       "dry_run": true,
       "order_id": "PAPER-WETUSDT-1798188478"
-    },
-    {
-      "symbol": "MONUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.009589,
-      "qty": 20857.2322,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.009349275,
-      "tf": "1h",
-      "opened_at": 1798192826,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.009589,
-          "ts": 1798192826
-        }
-      ],
-      "entry_candle_ts": 1798192800,
-      "last_leg_candle_ts": 1798192800,
-      "dry_run": true,
-      "order_id": "PAPER-MONUSDT-1798192826"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.06389,
-      "qty": 9391.141,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06229275,
-      "tf": "15m",
-      "opened_at": 1797474623,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.06404
-      ],
-      "steps": [
-        {
-          "px": 0.06389,
-          "ts": 1797474623
-        },
-        {
-          "px": 0.06389,
-          "ts": 1797474790
-        }
-      ],
-      "entry_candle_ts": 1797474600,
-      "last_leg_candle_ts": 1797474790,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1797474623",
-      "closed_at": 1797474980,
-      "close_px": 0.06183,
-      "pnl_usdt": 19.345750508686802,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AEONUSDT",
       "side": "SELL",
@@ -6881,6 +6820,36 @@
       "pnl_usdt": 19.412702277387655,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MONUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.009589,
+      "qty": 20857.2322,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.009349275,
+      "tf": "1h",
+      "opened_at": 1798192826,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.009589,
+          "ts": 1798192826
+        }
+      ],
+      "entry_candle_ts": 1798192800,
+      "last_leg_candle_ts": 1798192800,
+      "dry_run": true,
+      "order_id": "PAPER-MONUSDT-1798192826",
+      "closed_at": 1798194411,
+      "close_px": 0.009342,
+      "pnl_usdt": 5.151736364584433,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9873,7 +9842,8 @@
       "side": "LONG",
       "upper": 0.20955128939523007,
       "open": 0.20795,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10322,15 +10292,6 @@
   "last_trade_report_ts": 1798193931,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797996730,
-      "kind": "gap_result",
-      "symbol": "TOWNSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797996733,
       "kind": "gap_result",
@@ -13918,6 +13879,15 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798194714,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
