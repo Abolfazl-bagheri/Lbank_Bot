@@ -100,6 +100,31 @@
       "last_leg_candle_ts": 1798235100,
       "dry_run": true,
       "order_id": "PAPER-BLENDUSDT-1798234348"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 50159.5,
+      "qty": 0.00398728,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 48905.5125,
+      "tf": "15m",
+      "opened_at": 1798237070,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 50159.5,
+          "ts": 1798237070
+        }
+      ],
+      "entry_candle_ts": 1798236900,
+      "last_leg_candle_ts": 1798236900,
+      "dry_run": true,
+      "order_id": "PAPER-BTCUSDT-1798237070"
     }
   ],
   "trade_history": [
@@ -6915,36 +6940,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "15m",
-      "candle_ts": 1798075800,
-      "side": "LONG",
-      "upper": 42.307796613022454,
-      "open": 41.84,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "NOTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798076700,
-      "side": "SELL",
-      "upper": 0.00028415359684999455,
-      "open": 0.0002889,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "TOSHIUSDT",
-      "tf": "15m",
-      "candle_ts": 1798076700,
-      "side": "SELL",
-      "upper": 6.397113237029464e-05,
-      "open": 6.4e-05,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "NOTUSDT",
       "tf": "1h",
       "candle_ts": 1798077600,
@@ -9906,6 +9901,34 @@
       "side": "SELL",
       "upper": 0.03681825476711075,
       "open": 0.03665,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798236900,
+      "side": "LONG",
+      "upper": 0.22128807286251975,
+      "open": 0.21079,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798236900,
+      "side": "SELL",
+      "upper": 50017.3322728255,
+      "open": 50096.1,
+      "reported": false
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798236900,
+      "side": "SELL",
+      "upper": 0.03678921980673991,
+      "open": 0.03665,
       "reported": false
     }
   ],
@@ -10358,15 +10381,6 @@
   "last_trade_report_ts": 1798236661,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798038300,
-      "kind": "gap_result",
-      "symbol": "NESUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798038304,
       "kind": "gap_result",
@@ -13953,6 +13967,15 @@
       "ts": 1798236176,
       "kind": "gap_result",
       "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798236990,
+      "kind": "gap_result",
+      "symbol": "BLENDUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
