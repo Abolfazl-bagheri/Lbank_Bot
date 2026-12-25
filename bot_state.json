@@ -1,41 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "XDPUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.013312737761466818,
-      "qty": 105162.4411,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.012979919317430148,
-      "tf": "15m",
-      "opened_at": 1798166745,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.013303
-      ],
-      "steps": [
-        {
-          "px": 0.01333,
-          "ts": 1798166745
-        },
-        {
-          "px": 0.01337,
-          "ts": 1798167674
-        },
-        {
-          "px": 0.01328,
-          "ts": 1798167947
-        }
-      ],
-      "entry_candle_ts": 1798166700,
-      "last_leg_candle_ts": 1798167947,
-      "dry_run": true,
-      "order_id": "PAPER-XDPUSDT-1798166745"
-    },
-    {
       "symbol": "PLAYUSDT",
       "side": "SELL",
       "status": "open",
@@ -126,42 +91,6 @@
       "order_id": "PAPER-TUTUSDT-1798182069"
     },
     {
-      "symbol": "EVAAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.5114623597784828,
-      "qty": 2737.2493,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.4986758007840207,
-      "tf": "1h",
-      "opened_at": 1798182077,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.5065,
-        0.519
-      ],
-      "steps": [
-        {
-          "px": 0.4983,
-          "ts": 1798182077
-        },
-        {
-          "px": 0.505,
-          "ts": 1798183031
-        },
-        {
-          "px": 0.5182,
-          "ts": 1798183273
-        }
-      ],
-      "entry_candle_ts": 1798182000,
-      "last_leg_candle_ts": 1798183273,
-      "dry_run": true,
-      "order_id": "PAPER-EVAAUSDT-1798182077"
-    },
-    {
       "symbol": "COREUSDT",
       "side": "SELL",
       "status": "open",
@@ -198,72 +127,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TRIAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.002401,
-      "qty": 83298.6256,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.002340975,
-      "tf": "15m",
-      "opened_at": 1797425142,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002401,
-          "ts": 1797425142
-        }
-      ],
-      "entry_candle_ts": 1797425100,
-      "last_leg_candle_ts": 1797425100,
-      "dry_run": true,
-      "order_id": "PAPER-TRIAUSDT-1797425142",
-      "closed_at": 1797431118,
-      "close_px": 0.002336,
-      "pnl_usdt": 5.4144106622240695,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
-    {
-      "symbol": "BLUAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006181936733381568,
-      "qty": 97056.9623,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.006027388315047028,
-      "tf": "1h",
-      "opened_at": 1797426070,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.006186
-      ],
-      "steps": [
-        {
-          "px": 0.00621,
-          "ts": 1797426070
-        },
-        {
-          "px": 0.006168,
-          "ts": 1797426717
-        }
-      ],
-      "entry_candle_ts": 1797426000,
-      "last_leg_candle_ts": 1797426717,
-      "dry_run": true,
-      "order_id": "PAPER-BLUAIUSDT-1797426070",
-      "closed_at": 1797451744,
-      "close_px": 0.00584,
-      "pnl_usdt": 33.1873406146484,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AEVOUSDT",
       "side": "SELL",
@@ -6970,6 +6833,87 @@
       "pnl_usdt": -57.36923601967873,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "XDPUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.013312737761466818,
+      "qty": 105162.4411,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.012979919317430148,
+      "tf": "15m",
+      "opened_at": 1798166745,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.013303
+      ],
+      "steps": [
+        {
+          "px": 0.01333,
+          "ts": 1798166745
+        },
+        {
+          "px": 0.01337,
+          "ts": 1798167674
+        },
+        {
+          "px": 0.01328,
+          "ts": 1798167947
+        }
+      ],
+      "entry_candle_ts": 1798166700,
+      "last_leg_candle_ts": 1798167947,
+      "dry_run": true,
+      "order_id": "PAPER-XDPUSDT-1798166745",
+      "closed_at": 1798185938,
+      "close_px": 0.01295,
+      "pnl_usdt": 38.14638845538201,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.5114623597784828,
+      "qty": 2737.2493,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.4986758007840207,
+      "tf": "1h",
+      "opened_at": 1798182077,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.5065,
+        0.519
+      ],
+      "steps": [
+        {
+          "px": 0.4983,
+          "ts": 1798182077
+        },
+        {
+          "px": 0.505,
+          "ts": 1798183031
+        },
+        {
+          "px": 0.5182,
+          "ts": 1798183273
+        }
+      ],
+      "entry_candle_ts": 1798182000,
+      "last_leg_candle_ts": 1798183273,
+      "dry_run": true,
+      "order_id": "PAPER-EVAAUSDT-1798182077",
+      "closed_at": 1798185939,
+      "close_px": 0.5417,
+      "pnl_usdt": -82.76796034112581,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10382,8 +10326,6 @@
     "ANSEMUSDT": 1798175764,
     "XTENUSDT": 1798176708,
     "GOATSEUSUSDT": 1798179425,
-    "ZILUSDT": 1798185749,
-    "BASUSDT": 1798185797,
     "WOTAMALAILEUSDT": 1798185869,
     "1000000BABYDOGEUSDT": 1798185950,
     "ARGUSUSDT": 1798188389,
