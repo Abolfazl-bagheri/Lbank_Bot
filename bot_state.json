@@ -6887,26 +6887,6 @@
   ],
   "pending": [
     {
-      "symbol": "CRMLUSDT",
-      "tf": "4h",
-      "candle_ts": 1798041600,
-      "side": "SELL",
-      "upper": 3.06339232163199,
-      "open": 3.187,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ANTUSDT",
-      "tf": "1h",
-      "candle_ts": 1798041600,
-      "side": "SELL",
-      "upper": 148.25732304784833,
-      "open": 149.45,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "TACUSDT",
       "tf": "1h",
       "candle_ts": 1798041600,
@@ -9832,7 +9812,8 @@
       "side": "SELL",
       "upper": 0.006323160952615406,
       "open": 0.0063,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9841,7 +9822,8 @@
       "side": "LONG",
       "upper": 0.20633956521359242,
       "open": 0.19524,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "0GUSDT",
@@ -9850,7 +9832,8 @@
       "side": "SELL",
       "upper": 0.07332604060142532,
       "open": 0.0735,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "COREUSDT",
@@ -9859,7 +9842,8 @@
       "side": "SELL",
       "upper": 0.006323160952615406,
       "open": 0.0063,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AKEUSDT",
@@ -9868,6 +9852,25 @@
       "side": "SELL",
       "upper": 0.00041072225716526286,
       "open": 0.0004121,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "candle_ts": 1798187400,
+      "side": "SELL",
+      "upper": 0.0063659516900496285,
+      "open": 0.0063,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798187400,
+      "side": "LONG",
+      "upper": 0.20629985264504075,
+      "open": 0.19432,
       "reported": false
     }
   ],
@@ -10317,51 +10320,6 @@
   "last_trade_report_ts": 1798186818,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797987835,
-      "kind": "gap_result",
-      "symbol": "GPSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797987838,
-      "kind": "gap_result",
-      "symbol": "SECZUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797987843,
-      "kind": "gap_result",
-      "symbol": "MSTUUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797987846,
-      "kind": "gap_result",
-      "symbol": "NIULAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797987849,
-      "kind": "gap_result",
-      "symbol": "MONTRAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797987860,
       "kind": "gap_result",
@@ -13912,6 +13870,51 @@
       "ts": 1798186618,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798187514,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798187516,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798187519,
+      "kind": "gap_result",
+      "symbol": "0GUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798187522,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798187525,
+      "kind": "gap_result",
+      "symbol": "AKEUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
