@@ -40,24 +40,30 @@
       "symbol": "WETUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03806,
-      "qty": 5254.8607,
-      "margin": 10.0,
+      "entry": 0.0381199527436474,
+      "qty": 15739.7886,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.037108499999999996,
+      "tp_price": 0.037166953925056215,
       "tf": "15m",
       "opened_at": 1798188478,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03827
+      ],
       "steps": [
         {
           "px": 0.03806,
           "ts": 1798188478
+        },
+        {
+          "px": 0.03815,
+          "ts": 1798192125
         }
       ],
       "entry_candle_ts": 1798188300,
-      "last_leg_candle_ts": 1798188300,
+      "last_leg_candle_ts": 1798192125,
       "dry_run": true,
       "order_id": "PAPER-WETUSDT-1798188478"
     }
@@ -6849,16 +6855,6 @@
   ],
   "pending": [
     {
-      "symbol": "CYPHUSDT",
-      "tf": "1h",
-      "candle_ts": 1798059600,
-      "side": "SELL",
-      "upper": 11.885636841441503,
-      "open": 12.038,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MAVUSDT",
       "tf": "1h",
       "candle_ts": 1798059600,
@@ -9835,6 +9831,15 @@
       "upper": 0.20606073566188762,
       "open": 0.20569,
       "reported": false
+    },
+    {
+      "symbol": "MONUSDT",
+      "tf": "15m",
+      "candle_ts": 1798191900,
+      "side": "SELL",
+      "upper": 0.009418973669916232,
+      "open": 0.00951,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10278,7 +10283,8 @@
     "CAPETHUSDT": 1798223645,
     "CARDSUSDT": 1798231594,
     "ARGUSUSDT": 1798231675,
-    "COREUSDT": 1798235167
+    "COREUSDT": 1798235167,
+    "OFCUSDT": 1798235315
   },
   "last_trade_report_ts": 1798191651,
   "last_known_version": "2.10.0",
