@@ -24,72 +24,9 @@
       "last_leg_candle_ts": 1798162200,
       "dry_run": true,
       "order_id": "PAPER-NESUSDT-1798162231"
-    },
-    {
-      "symbol": "BATUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06831,
-      "qty": 2927.829,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.06660224999999999,
-      "tf": "15m",
-      "opened_at": 1798163180,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06831,
-          "ts": 1798163180
-        }
-      ],
-      "entry_candle_ts": 1798163100,
-      "last_leg_candle_ts": 1798163100,
-      "dry_run": true,
-      "order_id": "PAPER-BATUSDT-1798163180"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RAREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.009678893276578561,
-      "qty": 144644.6365,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.009436920944664097,
-      "tf": "1h",
-      "opened_at": 1797369336,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00956,
-          "ts": 1797369336
-        },
-        {
-          "px": 0.00984,
-          "ts": 1797370244
-        },
-        {
-          "px": 0.00963,
-          "ts": 1797372051
-        }
-      ],
-      "entry_candle_ts": 1797369300,
-      "last_leg_candle_ts": 1797372000,
-      "dry_run": true,
-      "order_id": "PAPER-RAREUSDT-1797369336",
-      "closed_at": 1797379634,
-      "close_px": 0.00936,
-      "pnl_usdt": 46.126202082455805,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "IMXUSDT",
       "side": "SELL",
@@ -6820,19 +6757,39 @@
       "pnl_usdt": 8.460724930295186,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BATUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06831,
+      "qty": 2927.829,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.06660224999999999,
+      "tf": "15m",
+      "opened_at": 1798163180,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.06831,
+          "ts": 1798163180
+        }
+      ],
+      "entry_candle_ts": 1798163100,
+      "last_leg_candle_ts": 1798163100,
+      "dry_run": true,
+      "order_id": "PAPER-BATUSDT-1798163180",
+      "closed_at": 1798163381,
+      "close_px": 0.06508,
+      "pnl_usdt": 9.456887717757274,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1797990000,
-      "side": "LONG",
-      "upper": 3597.4362960815747,
-      "open": 3583.82,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "NVDUSDT",
       "tf": "15m",
@@ -9816,6 +9773,15 @@
       "side": "SELL",
       "upper": 0.06772779594766826,
       "open": 0.07025,
+      "reported": false
+    },
+    {
+      "symbol": "NESUSDT",
+      "tf": "15m",
+      "candle_ts": 1798163100,
+      "side": "SELL",
+      "upper": 0.06795895500068878,
+      "open": 0.0684,
       "reported": false
     }
   ],
