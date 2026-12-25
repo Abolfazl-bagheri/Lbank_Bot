@@ -1,35 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "NESUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06862389813294732,
-      "qty": 8743.3098,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06690830067962364,
-      "tf": "1h",
-      "opened_at": 1798162231,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0675,
-          "ts": 1798162231
-        },
-        {
-          "px": 0.0692,
-          "ts": 1798164081
-        }
-      ],
-      "entry_candle_ts": 1798162200,
-      "last_leg_candle_ts": 1798164000,
-      "dry_run": true,
-      "order_id": "PAPER-NESUSDT-1798162231"
-    },
-    {
       "symbol": "COREUSDT",
       "side": "SELL",
       "status": "open",
@@ -62,36 +33,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "IMXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0739,
-      "qty": 2706.3599,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.07205249999999999,
-      "tf": "15m",
-      "opened_at": 1797380138,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0739,
-          "ts": 1797380138
-        }
-      ],
-      "entry_candle_ts": 1797380100,
-      "last_leg_candle_ts": 1797380100,
-      "dry_run": true,
-      "order_id": "PAPER-IMXUSDT-1797380138",
-      "closed_at": 1797380715,
-      "close_px": 0.0771,
-      "pnl_usdt": -8.660351826792986,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "POWERUSDT",
       "side": "SELL",
@@ -6820,6 +6761,40 @@
       "closed_at": 1798163381,
       "close_px": 0.06508,
       "pnl_usdt": 9.456887717757274,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "NESUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06862389813294732,
+      "qty": 8743.3098,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.06690830067962364,
+      "tf": "1h",
+      "opened_at": 1798162231,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0675,
+          "ts": 1798162231
+        },
+        {
+          "px": 0.0692,
+          "ts": 1798164081
+        }
+      ],
+      "entry_candle_ts": 1798162200,
+      "last_leg_candle_ts": 1798164000,
+      "dry_run": true,
+      "order_id": "PAPER-NESUSDT-1798162231",
+      "closed_at": 1798166443,
+      "close_px": 0.0669,
+      "pnl_usdt": 15.072575413371803,
       "close_reason": "TP50",
       "why": "TP50"
     }
