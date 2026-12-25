@@ -6893,16 +6893,6 @@
   ],
   "pending": [
     {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1798069500,
-      "side": "SELL",
-      "upper": 3.773,
-      "open": 3.773,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "POLYMARKETUSDT",
       "tf": "15m",
       "candle_ts": 1798069500,
@@ -9873,7 +9863,8 @@
       "side": "LONG",
       "upper": 0.2260874555405129,
       "open": 0.21172,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9882,6 +9873,15 @@
       "side": "LONG",
       "upper": 0.22630642805452122,
       "open": 0.21102,
+      "reported": false
+    },
+    {
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798230600,
+      "side": "SELL",
+      "upper": 0.03504435413137702,
+      "open": 0.0352,
       "reported": false
     }
   ],
@@ -10328,20 +10328,12 @@
     "CAPETHUSDT": 1798267547,
     "ARCSOLUSDT": 1798272219,
     "ZILUSDT": 1798272270,
-    "1000000BABYDOGEUSDT": 1798272282
+    "1000000BABYDOGEUSDT": 1798272282,
+    "AINBSCUSDT": 1798273894
   },
   "last_trade_report_ts": 1798230037,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798033256,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798033643,
       "kind": "gap_result",
@@ -13926,6 +13918,15 @@
     },
     {
       "ts": 1798229809,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798230708,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
