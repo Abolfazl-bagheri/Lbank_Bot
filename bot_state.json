@@ -101,64 +101,9 @@
       "last_leg_candle_ts": 1798171858,
       "dry_run": true,
       "order_id": "PAPER-PLAYUSDT-1798171293"
-    },
-    {
-      "symbol": "SUPERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.10514,
-      "qty": 1902.2256,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.10251149999999999,
-      "tf": "15m",
-      "opened_at": 1798178414,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.10514,
-          "ts": 1798178414
-        }
-      ],
-      "entry_candle_ts": 1798178400,
-      "last_leg_candle_ts": 1798178400,
-      "dry_run": true,
-      "order_id": "PAPER-SUPERUSDT-1798178414"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.16903,
-      "qty": 1183.2219,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.16480425,
-      "tf": "4h",
-      "opened_at": 1797422444,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.16903,
-          "ts": 1797422444
-        }
-      ],
-      "entry_candle_ts": 1797422400,
-      "last_leg_candle_ts": 1797422400,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797422444",
-      "closed_at": 1797423621,
-      "close_px": 0.16158,
-      "pnl_usdt": 8.815003253860274,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BLUAIUSDT",
       "side": "SELL",
@@ -6899,6 +6844,36 @@
       "closed_at": 1798178126,
       "close_px": 0.10398,
       "pnl_usdt": -15.480261112838056,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.10514,
+      "qty": 1902.2256,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.10251149999999999,
+      "tf": "15m",
+      "opened_at": 1798178414,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.10514,
+          "ts": 1798178414
+        }
+      ],
+      "entry_candle_ts": 1798178400,
+      "last_leg_candle_ts": 1798178400,
+      "dry_run": true,
+      "order_id": "PAPER-SUPERUSDT-1798178414",
+      "closed_at": 1798179014,
+      "close_px": 0.11032,
+      "pnl_usdt": -9.853528628495347,
       "close_reason": "STOP",
       "why": "STOP"
     }
