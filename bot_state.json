@@ -65,78 +65,9 @@
       "last_leg_candle_ts": 1798167947,
       "dry_run": true,
       "order_id": "PAPER-XDPUSDT-1798166745"
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.09776515230941296,
-      "qty": 14320.030900000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.09532102350167763,
-      "tf": "15m",
-      "opened_at": 1798166795,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.09546
-      ],
-      "steps": [
-        {
-          "px": 0.09609,
-          "ts": 1798166795
-        },
-        {
-          "px": 0.09531,
-          "ts": 1798167116
-        },
-        {
-          "px": 0.09948,
-          "ts": 1798167689
-        }
-      ],
-      "entry_candle_ts": 1798166700,
-      "last_leg_candle_ts": 1798167600,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1798166795"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.18296578391521584,
-      "qty": 3279.3017,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.17839163931733545,
-      "tf": "1h",
-      "opened_at": 1797414328,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.18173,
-          "ts": 1797414328
-        },
-        {
-          "px": 0.18359,
-          "ts": 1797415265
-        }
-      ],
-      "entry_candle_ts": 1797414300,
-      "last_leg_candle_ts": 1797415200,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797414328",
-      "closed_at": 1797415615,
-      "close_px": 0.19952,
-      "pnl_usdt": -54.28626838487525,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "FRAXUSDT",
       "side": "SELL",
@@ -6865,6 +6796,46 @@
       "closed_at": 1798166443,
       "close_px": 0.0669,
       "pnl_usdt": 15.072575413371803,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.09776515230941296,
+      "qty": 14320.030900000002,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.09532102350167763,
+      "tf": "15m",
+      "opened_at": 1798166795,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.09546
+      ],
+      "steps": [
+        {
+          "px": 0.09609,
+          "ts": 1798166795
+        },
+        {
+          "px": 0.09531,
+          "ts": 1798167116
+        },
+        {
+          "px": 0.09948,
+          "ts": 1798167689
+        }
+      ],
+      "entry_candle_ts": 1798166700,
+      "last_leg_candle_ts": 1798167600,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1798166795",
+      "closed_at": 1798170667,
+      "close_px": 0.092,
+      "pnl_usdt": 82.55715909523562,
       "close_reason": "TP50",
       "why": "TP50"
     }
