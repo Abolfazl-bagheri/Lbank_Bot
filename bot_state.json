@@ -9809,7 +9809,8 @@
       "side": "SELL",
       "upper": 0.005860019591520868,
       "open": 0.00593,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COREUSDT",
@@ -10271,15 +10272,6 @@
   "last_trade_report_ts": 1798164249,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797971597,
-      "kind": "gap_result",
-      "symbol": "STBLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797972451,
       "kind": "gap_result",
@@ -13866,6 +13858,15 @@
       "ts": 1798164246,
       "kind": "gap_result",
       "symbol": "NESUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798165018,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
