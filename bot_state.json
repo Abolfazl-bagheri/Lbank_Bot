@@ -1,41 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "GUNUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.001119154495817478,
-      "qty": 1250944.3560000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.001091175633422041,
-      "tf": "15m",
-      "opened_at": 1798225380,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.001098
-      ],
-      "steps": [
-        {
-          "px": 0.00111,
-          "ts": 1798225380
-        },
-        {
-          "px": 0.001095,
-          "ts": 1798225815
-        },
-        {
-          "px": 0.001134,
-          "ts": 1798227029
-        }
-      ],
-      "entry_candle_ts": 1798225200,
-      "last_leg_candle_ts": 1798227000,
-      "dry_run": true,
-      "order_id": "PAPER-GUNUSDT-1798225380"
-    },
-    {
       "symbol": "LITUSDT",
       "side": "SELL",
       "status": "open",
@@ -139,36 +104,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DOGSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 2.208e-05,
-      "qty": 9057971.0145,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 2.1527999999999998e-05,
-      "tf": "1h",
-      "opened_at": 1797483676,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 2.208e-05,
-          "ts": 1797483676
-        }
-      ],
-      "entry_candle_ts": 1797483600,
-      "last_leg_candle_ts": 1797483600,
-      "dry_run": true,
-      "order_id": "PAPER-DOGSUSDT-1797483676",
-      "closed_at": 1797486020,
-      "close_px": 2.309e-05,
-      "pnl_usdt": -9.148550724637701,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "NOTUSDT",
       "side": "SELL",
@@ -6945,6 +6880,46 @@
       "closed_at": 1798233925,
       "close_px": 0.0348,
       "pnl_usdt": 40.08290731787566,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "GUNUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.001119154495817478,
+      "qty": 1250944.3560000001,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.001091175633422041,
+      "tf": "15m",
+      "opened_at": 1798225380,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.001098
+      ],
+      "steps": [
+        {
+          "px": 0.00111,
+          "ts": 1798225380
+        },
+        {
+          "px": 0.001095,
+          "ts": 1798225815
+        },
+        {
+          "px": 0.001134,
+          "ts": 1798227029
+        }
+      ],
+      "entry_candle_ts": 1798225200,
+      "last_leg_candle_ts": 1798227000,
+      "dry_run": true,
+      "order_id": "PAPER-GUNUSDT-1798225380",
+      "closed_at": 1798239382,
+      "close_px": 0.001091,
+      "pnl_usdt": 35.21970763802183,
       "close_reason": "TP50",
       "why": "TP50"
     }
