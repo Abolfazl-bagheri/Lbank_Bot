@@ -36,87 +36,38 @@
       "order_id": "PAPER-GUNUSDT-1798225380"
     },
     {
-      "symbol": "PLAYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.008451,
-      "qty": 23665.8384,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.008239725,
-      "tf": "4h",
-      "opened_at": 1798228849,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.008451,
-          "ts": 1798228849
-        }
-      ],
-      "entry_candle_ts": 1798228800,
-      "last_leg_candle_ts": 1798228800,
-      "dry_run": true,
-      "order_id": "PAPER-PLAYUSDT-1798228849"
-    },
-    {
       "symbol": "CNPYUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0356,
-      "qty": 5617.9775,
-      "margin": 10.0,
+      "entry": 0.03546641651020805,
+      "qty": 16917.4125,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.03471,
+      "tp_price": 0.03457975609745285,
       "tf": "15m",
       "opened_at": 1798230624,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.0355
+      ],
       "steps": [
         {
           "px": 0.0356,
           "ts": 1798230624
+        },
+        {
+          "px": 0.0354,
+          "ts": 1798230981
         }
       ],
       "entry_candle_ts": 1798230600,
-      "last_leg_candle_ts": 1798230600,
+      "last_leg_candle_ts": 1798230981,
       "dry_run": true,
       "order_id": "PAPER-CNPYUSDT-1798230624"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NOTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0004395,
-      "qty": 455062.5711,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0004285125,
-      "tf": "1h",
-      "opened_at": 1797480042,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0004395,
-          "ts": 1797480042
-        }
-      ],
-      "entry_candle_ts": 1797480000,
-      "last_leg_candle_ts": 1797480000,
-      "dry_run": true,
-      "order_id": "PAPER-NOTUSDT-1797480042",
-      "closed_at": 1797480620,
-      "close_px": 0.0004276,
-      "pnl_usdt": 5.415244596131977,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "AEONUSDT",
       "side": "SELL",
@@ -6889,6 +6840,36 @@
       "pnl_usdt": 5.885085953229051,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.008451,
+      "qty": 23665.8384,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.008239725,
+      "tf": "4h",
+      "opened_at": 1798228849,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.008451,
+          "ts": 1798228849
+        }
+      ],
+      "entry_candle_ts": 1798228800,
+      "last_leg_candle_ts": 1798228800,
+      "dry_run": true,
+      "order_id": "PAPER-PLAYUSDT-1798228849",
+      "closed_at": 1798230938,
+      "close_px": 0.008205,
+      "pnl_usdt": 5.821796237131693,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10330,7 +10311,7 @@
     "1000000BABYDOGEUSDT": 1798272282,
     "AINBSCUSDT": 1798273894
   },
-  "last_trade_report_ts": 1798230037,
+  "last_trade_report_ts": 1798230940,
   "last_known_version": "2.10.0",
   "lessons": [
     {
