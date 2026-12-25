@@ -6844,16 +6844,6 @@
   "pending": [
     {
       "symbol": "REDUSDT",
-      "tf": "1h",
-      "candle_ts": 1798066800,
-      "side": "SELL",
-      "upper": 0.07839189299038937,
-      "open": 0.0778,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "REDUSDT",
       "tf": "15m",
       "candle_ts": 1798067700,
       "side": "SELL",
@@ -9820,7 +9810,8 @@
       "side": "SELL",
       "upper": 0.0011116808613006331,
       "open": 0.001133,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9829,6 +9820,16 @@
       "side": "LONG",
       "upper": 0.2256344889133201,
       "open": 0.21284,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798227900,
+      "side": "LONG",
+      "upper": 0.2259168139377995,
+      "open": 0.21319,
       "reported": false
     }
   ],
@@ -10276,27 +10277,9 @@
     "CYBERLEEKUSDT": 1798266841,
     "CAPETHUSDT": 1798267547
   },
-  "last_trade_report_ts": 1798226739,
+  "last_trade_report_ts": 1798228052,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798027763,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798027766,
-      "kind": "gap_result",
-      "symbol": "VELVETUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798027769,
       "kind": "gap_result",
@@ -13878,6 +13861,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798228048,
+      "kind": "gap_result",
+      "symbol": "GUNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798228051,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
