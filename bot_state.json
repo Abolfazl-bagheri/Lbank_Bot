@@ -106,23 +106,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 50159.5,
-      "qty": 0.00398728,
-      "margin": 10.0,
+      "qty": 0.011961840000000001,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 48905.5125,
       "tf": "15m",
       "opened_at": 1798237070,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        50228.5
+      ],
       "steps": [
         {
           "px": 50159.5,
           "ts": 1798237070
+        },
+        {
+          "px": 50159.5,
+          "ts": 1798237089
         }
       ],
       "entry_candle_ts": 1798236900,
-      "last_leg_candle_ts": 1798236900,
+      "last_leg_candle_ts": 1798237089,
       "dry_run": true,
       "order_id": "PAPER-BTCUSDT-1798237070"
     }
@@ -6940,16 +6946,6 @@
   ],
   "pending": [
     {
-      "symbol": "NOTUSDT",
-      "tf": "1h",
-      "candle_ts": 1798077600,
-      "side": "SELL",
-      "upper": 0.00028296359625036994,
-      "open": 0.0002856,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "HYUNDAIUSDT",
       "tf": "1h",
       "candle_ts": 1798077600,
@@ -9930,6 +9926,15 @@
       "upper": 0.03678921980673991,
       "open": 0.03665,
       "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798236900,
+      "side": "SELL",
+      "upper": 50014.1276128896,
+      "open": 50096.1,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10376,7 +10381,8 @@
     "ARGUSDT": 1798276578,
     "PORUSDT": 1798276768,
     "COREUSDT": 1798278487,
-    "OFCUSDT": 1798279349
+    "OFCUSDT": 1798279349,
+    "ZCATUSDT": 1798280280
   },
   "last_trade_report_ts": 1798236661,
   "last_known_version": "2.10.0",
