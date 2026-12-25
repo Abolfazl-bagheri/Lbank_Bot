@@ -65,6 +65,31 @@
       "last_leg_candle_ts": 1798231709,
       "dry_run": true,
       "order_id": "PAPER-LITUSDT-1798231507"
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.03742,
+      "qty": 5344.7354,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0364845,
+      "tf": "15m",
+      "opened_at": 1798234348,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03742,
+          "ts": 1798234348
+        }
+      ],
+      "entry_candle_ts": 1798234200,
+      "last_leg_candle_ts": 1798234200,
+      "dry_run": true,
+      "order_id": "PAPER-BLENDUSDT-1798234348"
     }
   ],
   "trade_history": [
@@ -6880,36 +6905,6 @@
   ],
   "pending": [
     {
-      "symbol": "HYUNDAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1798072200,
-      "side": "SELL",
-      "upper": 248.75059515884752,
-      "open": 252.1,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "15m",
-      "candle_ts": 1798073100,
-      "side": "SELL",
-      "upper": 129.70050358163962,
-      "open": 131.25,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "POLYMARKETUSDT",
-      "tf": "15m",
-      "candle_ts": 1798073100,
-      "side": "SELL",
-      "upper": 22.865312316535952,
-      "open": 22.803,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AXISUSDT",
       "tf": "15m",
       "candle_ts": 1798073100,
@@ -9870,6 +9865,34 @@
       "side": "LONG",
       "upper": 0.22490006259526668,
       "open": 0.21165,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798234200,
+      "side": "LONG",
+      "upper": 0.2245870821051489,
+      "open": 0.21184,
+      "reported": false
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798234200,
+      "side": "SELL",
+      "upper": 0.036843042302186116,
+      "open": 0.03665,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798234200,
+      "side": "SELL",
+      "upper": 49629.750475526555,
+      "open": 49707.5,
       "reported": false
     }
   ],
@@ -10323,15 +10346,6 @@
   "last_trade_report_ts": 1798233913,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798034693,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798034695,
       "kind": "gap_result",
@@ -13916,6 +13930,15 @@
     },
     {
       "ts": 1798233401,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798234293,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
