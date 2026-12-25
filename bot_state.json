@@ -9907,7 +9907,8 @@
       "side": "LONG",
       "upper": 0.21917062703138818,
       "open": 0.20598,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLENDUSDT",
@@ -9916,7 +9917,8 @@
       "side": "SELL",
       "upper": 0.03665,
       "open": 0.03665,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10366,27 +10368,9 @@
     "ZCATUSDT": 1798280280,
     "FIGHT1USDT": 1798281090
   },
-  "last_trade_report_ts": 1798238475,
+  "last_trade_report_ts": 1798239388,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798039030,
-      "kind": "gap_result",
-      "symbol": "USARUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798039032,
-      "kind": "gap_result",
-      "symbol": "MINIMAXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798039036,
       "kind": "gap_result",
@@ -13968,6 +13952,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798239766,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798239769,
+      "kind": "gap_result",
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
