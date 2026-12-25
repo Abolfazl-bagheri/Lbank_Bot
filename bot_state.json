@@ -9894,7 +9894,8 @@
       "side": "LONG",
       "upper": 3622.90478861548,
       "open": 3622.18,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10347,15 +10348,6 @@
   "last_trade_report_ts": 1798172462,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797975129,
-      "kind": "gap_result",
-      "symbol": "MSTUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797975132,
       "kind": "gap_result",
@@ -13943,6 +13935,15 @@
       "kind": "gap_result",
       "symbol": "XDPUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798172729,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
