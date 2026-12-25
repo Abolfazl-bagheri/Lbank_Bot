@@ -105,31 +105,6 @@
       "order_id": "PAPER-CRCLUSDT-1798091229"
     },
     {
-      "symbol": "4USDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.010401,
-      "qty": 19228.9203,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.010140975,
-      "tf": "4h",
-      "opened_at": 1798142476,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.010401,
-          "ts": 1798142476
-        }
-      ],
-      "entry_candle_ts": 1798142400,
-      "last_leg_candle_ts": 1798142400,
-      "dry_run": true,
-      "order_id": "PAPER-4USDT-1798142476"
-    },
-    {
       "symbol": "CARDSUSDT",
       "side": "SELL",
       "status": "open",
@@ -212,36 +187,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ARKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1451,
-      "qty": 1378.3598,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1414725,
-      "tf": "4h",
-      "opened_at": 1797364864,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1451,
-          "ts": 1797364864
-        }
-      ],
-      "entry_candle_ts": 1797364800,
-      "last_leg_candle_ts": 1797364800,
-      "dry_run": true,
-      "order_id": "PAPER-ARKUSDT-1797364864",
-      "closed_at": 1797378922,
-      "close_px": 0.1396,
-      "pnl_usdt": 7.580978635423853,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "RAREUSDT",
       "side": "SELL",
@@ -6980,29 +6925,39 @@
       "pnl_usdt": -8.750000000000009,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "4USDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.010401,
+      "qty": 19228.9203,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.010140975,
+      "tf": "4h",
+      "opened_at": 1798142476,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.010401,
+          "ts": 1798142476
+        }
+      ],
+      "entry_candle_ts": 1798142400,
+      "last_leg_candle_ts": 1798142400,
+      "dry_run": true,
+      "order_id": "PAPER-4USDT-1798142476",
+      "closed_at": 1798157190,
+      "close_px": 0.009961,
+      "pnl_usdt": 8.460724930295186,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "SOMIUSDT",
-      "tf": "1h",
-      "candle_ts": 1797980400,
-      "side": "SELL",
-      "upper": 0.1560738090881846,
-      "open": 0.159,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "CYPHUSDT",
-      "tf": "1h",
-      "candle_ts": 1797980400,
-      "side": "SELL",
-      "upper": 11.933529290802074,
-      "open": 12.126,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "ZECUSDT",
       "tf": "1h",
@@ -9700,7 +9655,8 @@
       "side": "SELL",
       "upper": 0.0009362981055698993,
       "open": 0.000946,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLOWUSDT",
@@ -9709,7 +9665,8 @@
       "side": "SELL",
       "upper": 0.0130500668219101,
       "open": 0.01329,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "4USDT",
@@ -9718,7 +9675,8 @@
       "side": "SELL",
       "upper": 0.009859796997511933,
       "open": 0.010233,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CARDSUSDT",
@@ -9979,6 +9937,24 @@
       "open": 5.49e-08,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "GALAUSDT",
+      "tf": "4h",
+      "candle_ts": 1798156800,
+      "side": "SELL",
+      "upper": 0.0009573114784702276,
+      "open": 0.000983,
+      "reported": false
+    },
+    {
+      "symbol": "STRNUSDT",
+      "tf": "1h",
+      "candle_ts": 1798156800,
+      "side": "SELL",
+      "upper": 0.048840890422147405,
+      "open": 0.0492,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10425,38 +10401,12 @@
     "AI1USDT": 1798192011,
     "O1USDT": 1798193775,
     "METEORAUSDT": 1798193936,
-    "ARROWUSDT": 1798194872
+    "ARROWUSDT": 1798194872,
+    "UP2USDT": 1798200320
   },
   "last_trade_report_ts": 1798153427,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797960797,
-      "kind": "gap_result",
-      "symbol": "NOMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797960800,
-      "kind": "gap_result",
-      "symbol": "FOXAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797961669,
-      "kind": "gap_result",
-      "symbol": "WOTAMALAILEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797961671,
       "kind": "gap_result",
@@ -14029,6 +13979,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798157174,
+      "kind": "gap_result",
+      "symbol": "GALAUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798157185,
+      "kind": "gap_result",
+      "symbol": "FLOWUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798157189,
+      "kind": "gap_result",
+      "symbol": "4USDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
