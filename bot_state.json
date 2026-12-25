@@ -6773,16 +6773,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1797985200,
-      "side": "LONG",
-      "upper": 3615.205855930378,
-      "open": 3609.64,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1797985200,
@@ -9608,7 +9598,8 @@
       "side": "SELL",
       "upper": 0.048840890422147405,
       "open": 0.0492,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9767,6 +9758,16 @@
       "side": "SELL",
       "upper": 0.014987617191130358,
       "open": 0.0148,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "AEVOUSDT",
+      "tf": "1h",
+      "candle_ts": 1798160400,
+      "side": "SELL",
+      "upper": 0.015065626546429824,
+      "open": 0.01524,
       "reported": false
     }
   ],
@@ -10217,27 +10218,9 @@
     "FLOCK1USDT": 1798201910,
     "CANTONUSDT": 1798202816
   },
-  "last_trade_report_ts": 1798159231,
+  "last_trade_report_ts": 1798160131,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797970018,
-      "kind": "gap_result",
-      "symbol": "ZESTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797970021,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797970047,
       "kind": "gap_result",
@@ -13819,6 +13802,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798160601,
+      "kind": "gap_result",
+      "symbol": "STRNUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798160604,
+      "kind": "gap_result",
+      "symbol": "AEVOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
