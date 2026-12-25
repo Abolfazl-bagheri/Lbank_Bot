@@ -161,24 +161,30 @@
       "symbol": "COREUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.006355,
-      "qty": 31471.2825,
-      "margin": 10.0,
+      "entry": 0.006372974544300323,
+      "qty": 94147.5595,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.006196125,
+      "tp_price": 0.006213650180692814,
       "tf": "15m",
       "opened_at": 1798182929,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00639
+      ],
       "steps": [
         {
           "px": 0.006355,
           "ts": 1798182929
+        },
+        {
+          "px": 0.006382,
+          "ts": 1798183542
         }
       ],
       "entry_candle_ts": 1798182900,
-      "last_leg_candle_ts": 1798182900,
+      "last_leg_candle_ts": 1798183542,
       "dry_run": true,
       "order_id": "PAPER-COREUSDT-1798182929"
     }
@@ -6960,16 +6966,6 @@
   ],
   "pending": [
     {
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "candle_ts": 1798036200,
-      "side": "SELL",
-      "upper": 0.12271781059642928,
-      "open": 0.12428,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "15m",
       "candle_ts": 1798036200,
@@ -9947,6 +9943,15 @@
       "side": "LONG",
       "upper": 0.20727394970738555,
       "open": 0.19869,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798183500,
+      "side": "LONG",
+      "upper": 3622.856487738963,
+      "open": 3621.01,
       "reported": false
     }
   ],
