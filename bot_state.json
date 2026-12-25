@@ -6871,16 +6871,6 @@
   ],
   "pending": [
     {
-      "symbol": "NVDUSDT",
-      "tf": "15m",
-      "candle_ts": 1797997500,
-      "side": "SELL",
-      "upper": 5.2390061369683645,
-      "open": 5.185,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "DAMDUSDT",
       "tf": "15m",
       "candle_ts": 1797998400,
@@ -9844,7 +9834,8 @@
       "side": "SELL",
       "upper": 0.01318007667800766,
       "open": 0.013122,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PLAYUSDT",
@@ -9853,7 +9844,8 @@
       "side": "SELL",
       "upper": 0.00662953711790577,
       "open": 0.00663,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XDPUSDT",
@@ -9861,6 +9853,16 @@
       "candle_ts": 1798168500,
       "side": "SELL",
       "upper": 0.01318007667800766,
+      "open": 0.013122,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XDPUSDT",
+      "tf": "15m",
+      "candle_ts": 1798169400,
+      "side": "SELL",
+      "upper": 0.013191395106419633,
       "open": 0.013122,
       "reported": false
     }
@@ -10315,33 +10317,6 @@
   "last_trade_report_ts": 1798169139,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797973529,
-      "kind": "gap_result",
-      "symbol": "CYPHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797973532,
-      "kind": "gap_result",
-      "symbol": "TOSHIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1797973534,
-      "kind": "gap_result",
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797973537,
       "kind": "gap_result",
@@ -13910,6 +13885,33 @@
       "ts": 1798168640,
       "kind": "gap_result",
       "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798169530,
+      "kind": "gap_result",
+      "symbol": "XDPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798169541,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798169546,
+      "kind": "gap_result",
+      "symbol": "XDPUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
