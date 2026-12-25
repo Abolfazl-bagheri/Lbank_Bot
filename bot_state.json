@@ -125,24 +125,30 @@
       "symbol": "EVAAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.4983,
-      "qty": 401.3646,
-      "margin": 10.0,
+      "entry": 0.5027467369473116,
+      "qty": 1193.4438,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.4858425,
+      "tp_price": 0.49017806852362883,
       "tf": "1h",
       "opened_at": 1798182077,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.5065
+      ],
       "steps": [
         {
           "px": 0.4983,
           "ts": 1798182077
+        },
+        {
+          "px": 0.505,
+          "ts": 1798183031
         }
       ],
       "entry_candle_ts": 1798182000,
-      "last_leg_candle_ts": 1798182000,
+      "last_leg_candle_ts": 1798183031,
       "dry_run": true,
       "order_id": "PAPER-EVAAUSDT-1798182077"
     },
@@ -6949,26 +6955,6 @@
   ],
   "pending": [
     {
-      "symbol": "BWETUSDT",
-      "tf": "15m",
-      "candle_ts": 1798035300,
-      "side": "SELL",
-      "upper": 725.3336545622801,
-      "open": 716.74,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "USARUSDT",
-      "tf": "15m",
-      "candle_ts": 1798036200,
-      "side": "SELL",
-      "upper": 6.131953868433518,
-      "open": 6.01,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
       "candle_ts": 1798036200,
@@ -9910,7 +9896,8 @@
       "side": "SELL",
       "upper": 0.006084025123923188,
       "open": 0.00613,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "REDUSDT",
@@ -9937,6 +9924,24 @@
       "side": "SELL",
       "upper": 0.00604349839292396,
       "open": 0.00613,
+      "reported": false
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "candle_ts": 1798182900,
+      "side": "SELL",
+      "upper": 0.006163099655690536,
+      "open": 0.00613,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798182900,
+      "side": "LONG",
+      "upper": 0.20727394970738555,
+      "open": 0.19869,
       "reported": false
     }
   ],
@@ -10390,15 +10395,6 @@
   "last_trade_report_ts": 1798182652,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797980713,
-      "kind": "gap_result",
-      "symbol": "GPSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797980715,
       "kind": "gap_result",
@@ -13983,6 +13979,15 @@
     },
     {
       "ts": 1798182257,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798183028,
       "kind": "gap_result",
       "symbol": "COREUSDT",
       "tf": "15m",
