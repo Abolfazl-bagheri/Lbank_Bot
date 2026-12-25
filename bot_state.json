@@ -6951,26 +6951,6 @@
   ],
   "pending": [
     {
-      "symbol": "HYUNDAIUSDT",
-      "tf": "1h",
-      "candle_ts": 1798077600,
-      "side": "SELL",
-      "upper": 246.61209636309923,
-      "open": 249.4,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "1h",
-      "candle_ts": 1798077600,
-      "side": "SELL",
-      "upper": 130.04186856840542,
-      "open": 130.23,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "USTCUSDT",
       "tf": "15m",
       "candle_ts": 1798078500,
@@ -9912,7 +9892,8 @@
       "side": "LONG",
       "upper": 0.22128807286251975,
       "open": 0.21079,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9921,7 +9902,8 @@
       "side": "SELL",
       "upper": 50017.3322728255,
       "open": 50096.1,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLENDUSDT",
@@ -9930,7 +9912,8 @@
       "side": "SELL",
       "upper": 0.03678921980673991,
       "open": 0.03665,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BTCUSDT",
@@ -9939,6 +9922,25 @@
       "side": "SELL",
       "upper": 50014.1276128896,
       "open": 50096.1,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798237800,
+      "side": "LONG",
+      "upper": 0.22007381317948393,
+      "open": 0.20512,
+      "reported": false
+    },
+    {
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798237800,
+      "side": "SELL",
+      "upper": 0.03665,
+      "open": 0.03665,
       "reported": false
     }
   ],
@@ -10320,7 +10322,6 @@
     "ASEUSDT": 1797857227,
     "RGTIUSDT": 1797858263,
     "CRWDUSDT": 1797859930,
-    "FIGHT1USDT": 1797879862,
     "FOXCONNUSDT": 1797900402,
     "XPSTOCKUSDT": 1797902207,
     "MEDIATEKUSDT": 1797904007,
@@ -10387,47 +10388,12 @@
     "PORUSDT": 1798276768,
     "COREUSDT": 1798278487,
     "OFCUSDT": 1798279349,
-    "ZCATUSDT": 1798280280
+    "ZCATUSDT": 1798280280,
+    "FIGHT1USDT": 1798281090
   },
   "last_trade_report_ts": 1798237562,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798038304,
-      "kind": "gap_result",
-      "symbol": "RVNUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798038306,
-      "kind": "gap_result",
-      "symbol": "USARUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798038312,
-      "kind": "gap_result",
-      "symbol": "ETHWUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798038315,
-      "kind": "gap_result",
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798038318,
       "kind": "gap_result",
@@ -13987,6 +13953,42 @@
       "ts": 1798236990,
       "kind": "gap_result",
       "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798237905,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798237908,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798237911,
+      "kind": "gap_result",
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798237913,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
