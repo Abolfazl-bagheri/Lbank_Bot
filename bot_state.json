@@ -6970,16 +6970,6 @@
   ],
   "pending": [
     {
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1798037100,
-      "side": "LONG",
-      "upper": 47.358364740068275,
-      "open": 46.17,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRMLUSDT",
       "tf": "15m",
       "candle_ts": 1798037100,
@@ -9938,7 +9928,8 @@
       "side": "SELL",
       "upper": 0.0062238750839221655,
       "open": 0.00625,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9947,7 +9938,8 @@
       "side": "LONG",
       "upper": 0.20683234103455178,
       "open": 0.19742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9956,6 +9948,16 @@
       "side": "LONG",
       "upper": 3623.367915658933,
       "open": 3621.26,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "candle_ts": 1798184700,
+      "side": "SELL",
+      "upper": 0.006230662535874176,
+      "open": 0.00612,
       "reported": false
     }
   ],
@@ -10405,36 +10407,9 @@
     "CYBERLEEKUSDT": 1798223523,
     "CAPETHUSDT": 1798223645
   },
-  "last_trade_report_ts": 1798183566,
+  "last_trade_report_ts": 1798184825,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797980729,
-      "kind": "gap_result",
-      "symbol": "NOMUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797980741,
-      "kind": "gap_result",
-      "symbol": "DASHUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1797980744,
-      "kind": "gap_result",
-      "symbol": "QNTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1797980746,
       "kind": "gap_result",
@@ -14004,6 +13979,33 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798184815,
+      "kind": "gap_result",
+      "symbol": "COREUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798184817,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798184820,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
