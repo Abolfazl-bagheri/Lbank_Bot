@@ -6843,26 +6843,6 @@
   ],
   "pending": [
     {
-      "symbol": "POLYMARKETUSDT",
-      "tf": "1h",
-      "candle_ts": 1798066800,
-      "side": "SELL",
-      "upper": 23.243031476424758,
-      "open": 22.803,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "1h",
-      "candle_ts": 1798066800,
-      "side": "SELL",
-      "upper": 3.8048788396685858,
-      "open": 3.773,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "REDUSDT",
       "tf": "1h",
       "candle_ts": 1798066800,
@@ -9820,7 +9800,8 @@
       "side": "LONG",
       "upper": 0.22538520595685096,
       "open": 0.21578,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GUNUSDT",
@@ -9829,6 +9810,25 @@
       "side": "SELL",
       "upper": 0.0010956284858354263,
       "open": 0.001106,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "GUNUSDT",
+      "tf": "15m",
+      "candle_ts": 1798227000,
+      "side": "SELL",
+      "upper": 0.0011116808613006331,
+      "open": 0.001133,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798227000,
+      "side": "LONG",
+      "upper": 0.2256344889133201,
+      "open": 0.21284,
       "reported": false
     }
   ],
@@ -10279,24 +10279,6 @@
   "last_trade_report_ts": 1798226739,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798027749,
-      "kind": "gap_result",
-      "symbol": "TOWNSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798027760,
-      "kind": "gap_result",
-      "symbol": "AEONUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798027763,
       "kind": "gap_result",
@@ -13878,6 +13860,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798227120,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798227124,
+      "kind": "gap_result",
+      "symbol": "GUNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
