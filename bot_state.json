@@ -9906,7 +9906,8 @@
       "side": "SELL",
       "upper": 0.035006529778532434,
       "open": 0.035,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PIUSDT",
@@ -10347,7 +10348,6 @@
     "BNCSTOCKUSDT": 1798142736,
     "BARUSDT": 1798144460,
     "ANSEMUSDT": 1798175764,
-    "IRENONUSDT": 1798175783,
     "ZCATUSDT": 1798175952,
     "XTENUSDT": 1798176708,
     "MEMECOINUSDT": 1798178648,
@@ -10372,20 +10372,12 @@
     "UP2USDT": 1798200320,
     "FLOCK1USDT": 1798201910,
     "CANTONUSDT": 1798202816,
-    "B3USDT": 1798205495
+    "B3USDT": 1798205495,
+    "IRENONUSDT": 1798219134
   },
   "last_trade_report_ts": 1798175442,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1797977120,
-      "kind": "gap_result",
-      "symbol": "ZECUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1797977130,
       "kind": "gap_result",
@@ -13972,6 +13964,15 @@
       "ts": 1798175053,
       "kind": "gap_result",
       "symbol": "BMTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798175827,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
