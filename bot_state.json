@@ -6866,16 +6866,6 @@
   ],
   "pending": [
     {
-      "symbol": "AXISUSDT",
-      "tf": "1h",
-      "candle_ts": 1798164000,
-      "side": "SELL",
-      "upper": 0.07106478415110533,
-      "open": 0.0715,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "COREUSDT",
       "tf": "15m",
       "candle_ts": 1798164000,
@@ -9842,7 +9832,8 @@
       "side": "SELL",
       "upper": 0.0040245337388395445,
       "open": 0.00407,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SAHARAUSDT",
@@ -9851,6 +9842,16 @@
       "side": "SELL",
       "upper": 0.004015732564285534,
       "open": 0.00407,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "IDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798285500,
+      "side": "SELL",
+      "upper": 0.02187874235867712,
+      "open": 0.02262,
       "reported": false
     }
   ],
@@ -10303,24 +10304,6 @@
   "last_trade_report_ts": 1798284911,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798094841,
-      "kind": "gap_result",
-      "symbol": "ANUUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798094843,
-      "kind": "gap_result",
-      "symbol": "ANUUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798095869,
       "kind": "gap_result",
@@ -13896,6 +13879,24 @@
     },
     {
       "ts": 1798282002,
+      "kind": "gap_result",
+      "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798285632,
+      "kind": "gap_result",
+      "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798285639,
       "kind": "gap_result",
       "symbol": "SAHARAUSDT",
       "tf": "15m",
