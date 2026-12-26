@@ -6891,16 +6891,6 @@
       "tf": "5m",
       "candle_ts": 1798150200,
       "side": "LONG",
-      "upper": 3623.3327520740186,
-      "open": 3620.39,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798150200,
-      "side": "LONG",
       "upper": 3623.2856377003586,
       "open": 3620.4,
       "reported": true,
@@ -9852,7 +9842,8 @@
       "side": "LONG",
       "upper": 0.22102727289510937,
       "open": 0.21053,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FOGOUSDT",
@@ -9861,7 +9852,8 @@
       "side": "SELL",
       "upper": 0.0015267454240323422,
       "open": 0.001549,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MEUSDT",
@@ -9870,6 +9862,16 @@
       "side": "SELL",
       "upper": 0.035654605235329484,
       "open": 0.0359,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798266600,
+      "side": "LONG",
+      "upper": 0.22171344559763476,
+      "open": 0.21386,
       "reported": false
     }
   ],
@@ -10323,33 +10325,6 @@
   "last_trade_report_ts": 1798266336,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798070781,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798070783,
-      "kind": "gap_result",
-      "symbol": "CRMLUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798070790,
-      "kind": "gap_result",
-      "symbol": "SOMIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798070793,
       "kind": "gap_result",
@@ -13922,6 +13897,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798266700,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798266702,
+      "kind": "gap_result",
+      "symbol": "FOGOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798266705,
+      "kind": "gap_result",
+      "symbol": "MEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
