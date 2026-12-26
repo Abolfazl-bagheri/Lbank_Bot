@@ -6931,16 +6931,6 @@
       "tf": "5m",
       "candle_ts": 1798143900,
       "side": "LONG",
-      "upper": 3624.252176444706,
-      "open": 3620.43,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798143900,
-      "side": "LONG",
       "upper": 3624.267767419039,
       "open": 3620.66,
       "reported": true,
@@ -9884,7 +9874,8 @@
       "side": "LONG",
       "upper": 0.21693008343653972,
       "open": 0.21635,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MOVEUSDT",
@@ -9911,6 +9902,16 @@
       "side": "SELL",
       "upper": 0.0015380097730716188,
       "open": 0.001556,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798262100,
+      "side": "LONG",
+      "upper": 0.21865730983036602,
+      "open": 0.21838,
       "reported": false
     }
   ],
@@ -10285,7 +10286,6 @@
     "KNTQUSDT": 1797794201,
     "ATMUSDT": 1797798706,
     "1000LUNCUSDT": 1797826625,
-    "XZNUSDT": 1797843898,
     "OGFANUSDT": 1797844605,
     "POETUSDT": 1797846403,
     "PUNDIXUSDT": 1797854612,
@@ -10359,29 +10359,12 @@
     "STONKBROKERUSDT": 1798285704,
     "LIGHT1USDT": 1798293792,
     "SPORTFUNUSDT": 1798300910,
-    "LONGXIAUSDT": 1798300940
+    "LONGXIAUSDT": 1798300940,
+    "XZNUSDT": 1798305397
   },
   "last_trade_report_ts": 1798261416,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798067862,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798067870,
-      "kind": "gap_result",
-      "symbol": "REDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798068752,
       "kind": "gap_result",
@@ -13963,6 +13946,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798262209,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798262211,
+      "kind": "gap_result",
+      "symbol": "XVGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
