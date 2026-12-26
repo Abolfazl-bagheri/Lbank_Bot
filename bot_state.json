@@ -6899,36 +6899,6 @@
   ],
   "pending": [
     {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798091100,
-      "side": "SELL",
-      "upper": 47484.69660472864,
-      "open": 47553.9,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "candle_ts": 1798091100,
-      "side": "SELL",
-      "upper": 47.38535527115981,
-      "open": 47.47,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "BRUSDT",
-      "tf": "15m",
-      "candle_ts": 1798092000,
-      "side": "SELL",
-      "upper": 0.34300884259092934,
-      "open": 0.34617,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BRUSDT",
       "tf": "1h",
       "candle_ts": 1798092000,
@@ -9852,7 +9822,8 @@
       "side": "SELL",
       "upper": 0.042169668433292756,
       "open": 0.04416,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AUCTIONUSDT",
@@ -9861,7 +9832,8 @@
       "side": "SELL",
       "upper": 2.1629161508782135,
       "open": 2.203,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9870,7 +9842,8 @@
       "side": "LONG",
       "upper": 0.2160618091364349,
       "open": 0.20488,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLENDUSDT",
@@ -9879,7 +9852,8 @@
       "side": "SELL",
       "upper": 0.03708847792005353,
       "open": 0.03698,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MOVEUSDT",
@@ -9888,6 +9862,34 @@
       "side": "SELL",
       "upper": 0.0037163310594903135,
       "open": 0.0037,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "WETUSDT",
+      "tf": "15m",
+      "candle_ts": 1798245000,
+      "side": "SELL",
+      "upper": 0.04308111693219175,
+      "open": 0.04372,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798245000,
+      "side": "LONG",
+      "upper": 0.2156336404894872,
+      "open": 0.20456,
+      "reported": false
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798245000,
+      "side": "SELL",
+      "upper": 0.0037832422099552216,
+      "open": 0.00383,
       "reported": false
     }
   ],
@@ -10341,51 +10343,6 @@
   "last_trade_report_ts": 1798244412,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798039945,
-      "kind": "gap_result",
-      "symbol": "AGTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798040885,
-      "kind": "gap_result",
-      "symbol": "GPROUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798040889,
-      "kind": "gap_result",
-      "symbol": "TACUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798041984,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798041995,
-      "kind": "gap_result",
-      "symbol": "CRMLUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798041999,
       "kind": "gap_result",
@@ -13937,6 +13894,51 @@
       "kind": "gap_result",
       "symbol": "IDOLUSDT",
       "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798245107,
+      "kind": "gap_result",
+      "symbol": "WETUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798245110,
+      "kind": "gap_result",
+      "symbol": "AUCTIONUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798245112,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798245115,
+      "kind": "gap_result",
+      "symbol": "BLENDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798245118,
+      "kind": "gap_result",
+      "symbol": "MOVEUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
