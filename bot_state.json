@@ -9875,7 +9875,8 @@
       "side": "SELL",
       "upper": 0.07576568928239097,
       "open": 0.07648,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BELUSDT",
@@ -10337,15 +10338,6 @@
   "last_trade_report_ts": 1798290612,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798099583,
-      "kind": "gap_result",
-      "symbol": "PLUMEUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798099586,
       "kind": "gap_result",
@@ -13933,6 +13925,15 @@
       "kind": "gap_result",
       "symbol": "IDUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798291014,
+      "kind": "gap_result",
+      "symbol": "BELUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
