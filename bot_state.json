@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03576042859918414,
-      "qty": 39149.4189,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.03486641788420453,
-      "tf": "15m",
-      "opened_at": 1798254917,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.03574,
-        0.03605
-      ],
-      "steps": [
-        {
-          "px": 0.03545,
-          "ts": 1798254917
-        },
-        {
-          "px": 0.0356,
-          "ts": 1798255210
-        },
-        {
-          "px": 0.03592,
-          "ts": 1798255279
-        }
-      ],
-      "entry_candle_ts": 1798254900,
-      "last_leg_candle_ts": 1798255279,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798254917"
-    },
-    {
       "symbol": "FOGOUSDT",
       "side": "SELL",
       "status": "open",
@@ -138,47 +102,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TAKEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0643150005466086,
-      "qty": 21767.861100000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06270712553294339,
-      "tf": "4h",
-      "opened_at": 1797580872,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.06404,
-        0.0648
-      ],
-      "steps": [
-        {
-          "px": 0.06408,
-          "ts": 1797580872
-        },
-        {
-          "px": 0.06381,
-          "ts": 1797581460
-        },
-        {
-          "px": 0.06463,
-          "ts": 1797582080
-        }
-      ],
-      "entry_candle_ts": 1797580800,
-      "last_leg_candle_ts": 1797582080,
-      "dry_run": true,
-      "order_id": "PAPER-TAKEUSDT-1797580872",
-      "closed_at": 1797583224,
-      "close_px": 0.06148,
-      "pnl_usdt": 61.711898181136426,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BANUSDT",
       "side": "SELL",
@@ -6923,6 +6846,47 @@
       "pnl_usdt": 15.225951813957142,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03576042859918414,
+      "qty": 39149.4189,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.03486641788420453,
+      "tf": "15m",
+      "opened_at": 1798254917,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.03574,
+        0.03605
+      ],
+      "steps": [
+        {
+          "px": 0.03545,
+          "ts": 1798254917
+        },
+        {
+          "px": 0.0356,
+          "ts": 1798255210
+        },
+        {
+          "px": 0.03592,
+          "ts": 1798255279
+        }
+      ],
+      "entry_candle_ts": 1798254900,
+      "last_leg_candle_ts": 1798255279,
+      "dry_run": true,
+      "order_id": "PAPER-COLLECTUSDT-1798254917",
+      "closed_at": 1798279567,
+      "close_px": 0.03726,
+      "pnl_usdt": -58.70734897148598,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
