@@ -34,87 +34,38 @@
       "order_id": "PAPER-WETUSDT-1798244119"
     },
     {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.003802,
-      "qty": 52603.8927,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0037069499999999997,
-      "tf": "15m",
-      "opened_at": 1798244277,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.003802,
-          "ts": 1798244277
-        }
-      ],
-      "entry_candle_ts": 1798244100,
-      "last_leg_candle_ts": 1798244100,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798244277"
-    },
-    {
       "symbol": "RONUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03274,
-      "qty": 6108.7355,
-      "margin": 10.0,
+      "entry": 0.0323982253608567,
+      "qty": 18519.5329,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0319215,
+      "tp_price": 0.03158826972683528,
       "tf": "15m",
       "opened_at": 1798246818,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03235
+      ],
       "steps": [
         {
           "px": 0.03274,
           "ts": 1798246818
+        },
+        {
+          "px": 0.03223,
+          "ts": 1798247193
         }
       ],
       "entry_candle_ts": 1798246800,
-      "last_leg_candle_ts": 1798246800,
+      "last_leg_candle_ts": 1798247193,
       "dry_run": true,
       "order_id": "PAPER-RONUSDT-1798246818"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MPWRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 1390.2,
-      "qty": 0.143864,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 1355.445,
-      "tf": "15m",
-      "opened_at": 1797468389,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1390.2,
-          "ts": 1797468389
-        }
-      ],
-      "entry_candle_ts": 1797468300,
-      "last_leg_candle_ts": 1797468300,
-      "dry_run": true,
-      "order_id": "PAPER-MPWRUSDT-1797468389",
-      "closed_at": 1797518076,
-      "close_px": 1449.7,
-      "pnl_usdt": -8.559919436052365,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CRCLUSDT",
       "side": "SELL",
@@ -6892,6 +6843,36 @@
       "pnl_usdt": 6.052393857271923,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.003802,
+      "qty": 52603.8927,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0037069499999999997,
+      "tf": "15m",
+      "opened_at": 1798244277,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.003802,
+          "ts": 1798244277
+        }
+      ],
+      "entry_candle_ts": 1798244100,
+      "last_leg_candle_ts": 1798244100,
+      "dry_run": true,
+      "order_id": "PAPER-MOVEUSDT-1798244277",
+      "closed_at": 1798247181,
+      "close_px": 0.004104,
+      "pnl_usdt": -15.886375591793803,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10271,7 +10252,6 @@
     "XPSTOCKUSDT": 1797902207,
     "MEDIATEKUSDT": 1797904007,
     "BBXUSDT": 1797935466,
-    "SPORTFUNUSDT": 1797940894,
     "APEXUSDT": 1797942777,
     "KOPNUSDT": 1797943657,
     "1000BTTCUSDT": 1797943675,
