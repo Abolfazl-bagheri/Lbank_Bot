@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "RONUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0323982253608567,
-      "qty": 18519.5329,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.03158826972683528,
-      "tf": "15m",
-      "opened_at": 1798246818,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03235
-      ],
-      "steps": [
-        {
-          "px": 0.03274,
-          "ts": 1798246818
-        },
-        {
-          "px": 0.03223,
-          "ts": 1798247193
-        }
-      ],
-      "entry_candle_ts": 1798246800,
-      "last_leg_candle_ts": 1798247193,
-      "dry_run": true,
-      "order_id": "PAPER-RONUSDT-1798246818"
-    },
-    {
       "symbol": "MOVEUSDT",
       "side": "SELL",
       "status": "open",
@@ -112,46 +81,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FILUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.46477607990058567,
-      "qty": 3012.2032,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.453156677903071,
-      "tf": "15m",
-      "opened_at": 1797526073,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.4717
-      ],
-      "steps": [
-        {
-          "px": 0.4508,
-          "ts": 1797526073
-        },
-        {
-          "px": 0.4609,
-          "ts": 1797526872
-        },
-        {
-          "px": 0.4704,
-          "ts": 1797527158
-        }
-      ],
-      "entry_candle_ts": 1797525900,
-      "last_leg_candle_ts": 1797527158,
-      "dry_run": true,
-      "order_id": "PAPER-FILUSDT-1797526073",
-      "closed_at": 1797536114,
-      "close_px": 0.4456,
-      "pnl_usdt": 57.762249439692205,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "FLRUSDT",
       "side": "SELL",
@@ -6903,6 +6832,42 @@
       "closed_at": 1798248910,
       "close_px": 0.004954,
       "pnl_usdt": 8.873456790123463,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "RONUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0323982253608567,
+      "qty": 18519.5329,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.03158826972683528,
+      "tf": "15m",
+      "opened_at": 1798246818,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03235
+      ],
+      "steps": [
+        {
+          "px": 0.03274,
+          "ts": 1798246818
+        },
+        {
+          "px": 0.03223,
+          "ts": 1798247193
+        }
+      ],
+      "entry_candle_ts": 1798246800,
+      "last_leg_candle_ts": 1798247193,
+      "dry_run": true,
+      "order_id": "PAPER-RONUSDT-1798246818",
+      "closed_at": 1798249000,
+      "close_px": 0.03148,
+      "pnl_usdt": 17.005104766622683,
       "close_reason": "TP50",
       "why": "TP50"
     }
