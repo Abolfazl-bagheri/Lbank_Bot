@@ -1,39 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "MEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03154097972271415,
-      "qty": 44386.6998,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.030752455229646293,
-      "tf": "1h",
-      "opened_at": 1798247864,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03077,
-          "ts": 1798247864
-        },
-        {
-          "px": 0.0316,
-          "ts": 1798248643
-        },
-        {
-          "px": 0.03171,
-          "ts": 1798250441
-        }
-      ],
-      "entry_candle_ts": 1798247700,
-      "last_leg_candle_ts": 1798250400,
-      "dry_run": true,
-      "order_id": "PAPER-MEUSDT-1798247864"
-    },
-    {
       "symbol": "MOVEUSDT",
       "side": "SELL",
       "status": "open",
@@ -85,36 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2076,
-      "qty": 963.3911,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.20241,
-      "tf": "15m",
-      "opened_at": 1797568223,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.2076,
-          "ts": 1797568223
-        }
-      ],
-      "entry_candle_ts": 1797568200,
-      "last_leg_candle_ts": 1797568200,
-      "dry_run": true,
-      "order_id": "PAPER-MOVRUSDT-1797568223",
-      "closed_at": 1797568614,
-      "close_px": 0.2178,
-      "pnl_usdt": -9.82658959537571,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "JELLYJELLYUSDT",
       "side": "SELL",
@@ -6862,6 +6799,44 @@
       "pnl_usdt": 6.379383185466839,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03154097972271415,
+      "qty": 44386.6998,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.030752455229646293,
+      "tf": "1h",
+      "opened_at": 1798247864,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03077,
+          "ts": 1798247864
+        },
+        {
+          "px": 0.0316,
+          "ts": 1798248643
+        },
+        {
+          "px": 0.03171,
+          "ts": 1798250441
+        }
+      ],
+      "entry_candle_ts": 1798247700,
+      "last_leg_candle_ts": 1798250400,
+      "dry_run": true,
+      "order_id": "PAPER-MEUSDT-1798247864",
+      "closed_at": 1798250804,
+      "close_px": 0.0329,
+      "pnl_usdt": -60.32242514109403,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
