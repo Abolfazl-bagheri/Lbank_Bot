@@ -6810,16 +6810,6 @@
   ],
   "pending": [
     {
-      "symbol": "XDPUSDT",
-      "tf": "1h",
-      "candle_ts": 1798171200,
-      "side": "SELL",
-      "upper": 0.013336799583124987,
-      "open": 0.013346,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CVCUSDT",
       "tf": "15m",
       "candle_ts": 1798172100,
@@ -9782,7 +9772,8 @@
       "side": "SELL",
       "upper": 0.1214037137538436,
       "open": 0.1232,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COWUSDT",
@@ -9800,6 +9791,15 @@
       "side": "SELL",
       "upper": 0.07689848014171134,
       "open": 0.07778,
+      "reported": false
+    },
+    {
+      "symbol": "MONUSDT",
+      "tf": "15m",
+      "candle_ts": 1798298100,
+      "side": "SELL",
+      "upper": 0.009135148124358096,
+      "open": 0.00922,
       "reported": false
     }
   ],
@@ -10246,20 +10246,12 @@
     "FIGHT1USDT": 1798324373,
     "PUNDIXUSDT": 1798329847,
     "DODOUSDT": 1798329855,
-    "ANSEMUSDT": 1798335107
+    "ANSEMUSDT": 1798335107,
+    "SYNUSDT": 1798341384
   },
   "last_trade_report_ts": 1798297477,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798108822,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798108825,
       "kind": "gap_result",
@@ -13844,6 +13836,15 @@
     },
     {
       "ts": 1798297473,
+      "kind": "gap_result",
+      "symbol": "COWUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798298217,
       "kind": "gap_result",
       "symbol": "COWUSDT",
       "tf": "15m",
