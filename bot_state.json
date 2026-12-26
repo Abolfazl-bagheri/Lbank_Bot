@@ -1,39 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04400044465941036,
-      "qty": 31817.8603,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0429004335429251,
-      "tf": "1h",
-      "opened_at": 1798244119,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04432,
-          "ts": 1798244119
-        },
-        {
-          "px": 0.04307,
-          "ts": 1798245143
-        },
-        {
-          "px": 0.0444,
-          "ts": 1798246840
-        }
-      ],
-      "entry_candle_ts": 1798244100,
-      "last_leg_candle_ts": 1798246800,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1798244119"
-    },
-    {
       "symbol": "RONUSDT",
       "side": "SELL",
       "status": "open",
@@ -66,47 +33,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 41.71264816210756,
-      "qty": 33.5629,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 40.66983195805487,
-      "tf": "5m",
-      "opened_at": 1797467760,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        41.68,
-        41.9
-      ],
-      "steps": [
-        {
-          "px": 41.67,
-          "ts": 1797467760
-        },
-        {
-          "px": 41.58,
-          "ts": 1797468040
-        },
-        {
-          "px": 41.79,
-          "ts": 1797469907
-        }
-      ],
-      "entry_candle_ts": 1797467700,
-      "last_leg_candle_ts": 1797469907,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1797467760",
-      "closed_at": 1797518981,
-      "close_px": 43.35,
-      "pnl_usdt": -54.95437652725606,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CSOPSKHYNIX2LUSDT",
       "side": "SELL",
@@ -6873,6 +6799,44 @@
       "pnl_usdt": -15.886375591793803,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "WETUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04400044465941036,
+      "qty": 31817.8603,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0429004335429251,
+      "tf": "1h",
+      "opened_at": 1798244119,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04432,
+          "ts": 1798244119
+        },
+        {
+          "px": 0.04307,
+          "ts": 1798245143
+        },
+        {
+          "px": 0.0444,
+          "ts": 1798246840
+        }
+      ],
+      "entry_candle_ts": 1798244100,
+      "last_leg_candle_ts": 1798246800,
+      "dry_run": true,
+      "order_id": "PAPER-WETUSDT-1798244119",
+      "closed_at": 1798247449,
+      "close_px": 0.04288,
+      "pnl_usdt": 35.65015161361603,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10316,7 +10280,7 @@
     "FIGHT1USDT": 1798281090,
     "STONKBROKERUSDT": 1798285704
   },
-  "last_trade_report_ts": 1798246514,
+  "last_trade_report_ts": 1798247424,
   "last_known_version": "2.10.0",
   "lessons": [
     {
