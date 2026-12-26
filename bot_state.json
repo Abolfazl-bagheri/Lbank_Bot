@@ -37,37 +37,6 @@
       "order_id": "PAPER-COLLECTUSDT-1798254917"
     },
     {
-      "symbol": "BLUAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.006993544884314056,
-      "qty": 85793.40090000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0068187062622062046,
-      "tf": "4h",
-      "opened_at": 1798257658,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.006994
-      ],
-      "steps": [
-        {
-          "px": 0.007035,
-          "ts": 1798257658
-        },
-        {
-          "px": 0.006973,
-          "ts": 1798259778
-        }
-      ],
-      "entry_candle_ts": 1798257600,
-      "last_leg_candle_ts": 1798259778,
-      "dry_run": true,
-      "order_id": "PAPER-BLUAIUSDT-1798257658"
-    },
-    {
       "symbol": "PLAYUSDT",
       "side": "SELL",
       "status": "open",
@@ -100,47 +69,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BANUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.051322569637001075,
-      "qty": 27278.4471,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.050039505396076045,
-      "tf": "1h",
-      "opened_at": 1797573654,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.05189,
-        0.05126
-      ],
-      "steps": [
-        {
-          "px": 0.05137,
-          "ts": 1797573654
-        },
-        {
-          "px": 0.05177,
-          "ts": 1797574003
-        },
-        {
-          "px": 0.05109,
-          "ts": 1797574884
-        }
-      ],
-      "entry_candle_ts": 1797573600,
-      "last_leg_candle_ts": 1797574884,
-      "dry_run": true,
-      "order_id": "PAPER-BANUSDT-1797573654",
-      "closed_at": 1797579128,
-      "close_px": 0.05394,
-      "pnl_usdt": -71.39943565017137,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "FLOKIUSDT",
       "side": "SELL",
@@ -6887,6 +6815,42 @@
       "closed_at": 1798268585,
       "close_px": 0.04012,
       "pnl_usdt": 5.478787878787874,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BLUAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.006993544884314056,
+      "qty": 85793.40090000001,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0068187062622062046,
+      "tf": "4h",
+      "opened_at": 1798257658,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.006994
+      ],
+      "steps": [
+        {
+          "px": 0.007035,
+          "ts": 1798257658
+        },
+        {
+          "px": 0.006973,
+          "ts": 1798259778
+        }
+      ],
+      "entry_candle_ts": 1798257600,
+      "last_leg_candle_ts": 1798259778,
+      "dry_run": true,
+      "order_id": "PAPER-BLUAIUSDT-1798257658",
+      "closed_at": 1798271792,
+      "close_px": 0.006714,
+      "pnl_usdt": 23.98310633061511,
       "close_reason": "TP50",
       "why": "TP50"
     }
