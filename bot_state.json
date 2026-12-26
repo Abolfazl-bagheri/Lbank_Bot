@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "SPORTFUNUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.009468,
-      "qty": 21123.7854,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.009231300000000001,
-      "tf": "15m",
-      "opened_at": 1798247839,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.009468,
-          "ts": 1798247839
-        }
-      ],
-      "entry_candle_ts": 1798247700,
-      "last_leg_candle_ts": 1798247700,
-      "dry_run": true,
-      "order_id": "PAPER-SPORTFUNUSDT-1798247839"
-    },
-    {
       "symbol": "MEUSDT",
       "side": "SELL",
       "status": "open",
@@ -56,40 +31,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01223474448923709,
-      "qty": 49040.6645,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.011928875877006162,
-      "tf": "15m",
-      "opened_at": 1797554721,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.011895,
-          "ts": 1797554721
-        },
-        {
-          "px": 0.012412,
-          "ts": 1797555630
-        }
-      ],
-      "entry_candle_ts": 1797554700,
-      "last_leg_candle_ts": 1797555600,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1797554721",
-      "closed_at": 1797555973,
-      "close_px": 0.012757,
-      "pnl_usdt": -25.611757297702642,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MOVRUSDT",
       "side": "SELL",
@@ -6837,29 +6778,39 @@
       "pnl_usdt": -8.883553421368518,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SPORTFUNUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.009468,
+      "qty": 21123.7854,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.009231300000000001,
+      "tf": "15m",
+      "opened_at": 1798247839,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.009468,
+          "ts": 1798247839
+        }
+      ],
+      "entry_candle_ts": 1798247700,
+      "last_leg_candle_ts": 1798247700,
+      "dry_run": true,
+      "order_id": "PAPER-SPORTFUNUSDT-1798247839",
+      "closed_at": 1798249643,
+      "close_px": 0.009166,
+      "pnl_usdt": 6.379383185466839,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "SENTUSDT",
-      "tf": "4h",
-      "candle_ts": 1798099200,
-      "side": "SELL",
-      "upper": 0.02811804466831287,
-      "open": 0.02836,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "tf": "15m",
-      "candle_ts": 1798100100,
-      "side": "LONG",
-      "upper": 0.008179614923090732,
-      "open": 0.007363,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "BMTUSDT",
       "tf": "15m",
@@ -9829,6 +9780,24 @@
       "candle_ts": 1798249500,
       "side": "SELL",
       "upper": 0.0043079689933159535,
+      "open": 0.00436,
+      "reported": false
+    },
+    {
+      "symbol": "ORCAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798249500,
+      "side": "SELL",
+      "upper": 1.0305699968304896,
+      "open": 1.042,
+      "reported": false
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798249500,
+      "side": "SELL",
+      "upper": 0.00429508009835032,
       "open": 0.00436,
       "reported": false
     }
