@@ -1,73 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "COWUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.1239,
-      "qty": 1614.205,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1208025,
-      "tf": "15m",
-      "opened_at": 1798296426,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1239,
-          "ts": 1798296426
-        }
-      ],
-      "entry_candle_ts": 1798296300,
-      "last_leg_candle_ts": 1798296300,
-      "dry_run": true,
-      "order_id": "PAPER-COWUSDT-1798296426"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "ONDSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 4.22155162971453,
-      "qty": 331.6317,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 4.116012838971667,
-      "tf": "15m",
-      "opened_at": 1797597050,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        4.26,
-        4.206
-      ],
-      "steps": [
-        {
-          "px": 4.252,
-          "ts": 1797597050
-        },
-        {
-          "px": 4.252,
-          "ts": 1797597134
-        },
-        {
-          "px": 4.199,
-          "ts": 1797598517
-        }
-      ],
-      "entry_candle_ts": 1797597000,
-      "last_leg_candle_ts": 1797598517,
-      "dry_run": true,
-      "order_id": "PAPER-ONDSUSDT-1797597050",
-      "closed_at": 1797604579,
-      "close_px": 4.389,
-      "pnl_usdt": -55.53117407106321,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CBRSUSDT",
       "side": "SELL",
@@ -6843,39 +6776,39 @@
       "pnl_usdt": 15.7139971722884,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "COWUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.1239,
+      "qty": 1614.205,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.1208025,
+      "tf": "15m",
+      "opened_at": 1798296426,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1239,
+          "ts": 1798296426
+        }
+      ],
+      "entry_candle_ts": 1798296300,
+      "last_leg_candle_ts": 1798296300,
+      "dry_run": true,
+      "order_id": "PAPER-COWUSDT-1798296426",
+      "closed_at": 1798296934,
+      "close_px": 0.1291,
+      "pnl_usdt": -8.39386602098466,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "PLAYUSDT",
-      "tf": "1h",
-      "candle_ts": 1798171200,
-      "side": "SELL",
-      "upper": 0.0066215554356543645,
-      "open": 0.00663,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "XDPUSDT",
-      "tf": "15m",
-      "candle_ts": 1798171200,
-      "side": "SELL",
-      "upper": 0.01331578696303827,
-      "open": 0.013346,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PLAYUSDT",
-      "tf": "4h",
-      "candle_ts": 1798171200,
-      "side": "SELL",
-      "upper": 0.00653760147259165,
-      "open": 0.00663,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "XDPUSDT",
       "tf": "1h",
@@ -9779,7 +9712,8 @@
       "side": "SELL",
       "upper": 0.020729527148388844,
       "open": 0.02097,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLESSUSDT",
@@ -9788,7 +9722,8 @@
       "side": "SELL",
       "upper": 0.009960989020720172,
       "open": 0.010159,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PIEVERSEUSDT",
@@ -9797,7 +9732,8 @@
       "side": "SELL",
       "upper": 4.336201243641164,
       "open": 4.3642,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BEAMXUSDT",
@@ -9806,7 +9742,8 @@
       "side": "SELL",
       "upper": 0.0034248810260864926,
       "open": 0.003465,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "AZTECUSDT",
@@ -9815,7 +9752,8 @@
       "side": "SELL",
       "upper": 0.008248448174004795,
       "open": 0.00828,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COWUSDT",
@@ -9824,7 +9762,8 @@
       "side": "SELL",
       "upper": 0.12029348423139874,
       "open": 0.1215,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COWUSDT",
@@ -9833,6 +9772,34 @@
       "side": "SELL",
       "upper": 0.12067760879920818,
       "open": 0.1215,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "COWUSDT",
+      "tf": "15m",
+      "candle_ts": 1798297200,
+      "side": "SELL",
+      "upper": 0.1214037137538436,
+      "open": 0.1232,
+      "reported": false
+    },
+    {
+      "symbol": "COWUSDT",
+      "tf": "1h",
+      "candle_ts": 1798297200,
+      "side": "SELL",
+      "upper": 0.11992583647953857,
+      "open": 0.1232,
+      "reported": false
+    },
+    {
+      "symbol": "BELUSDT",
+      "tf": "1h",
+      "candle_ts": 1798297200,
+      "side": "SELL",
+      "upper": 0.07689848014171134,
+      "open": 0.07778,
       "reported": false
     }
   ],
@@ -10282,72 +10249,9 @@
     "DODOUSDT": 1798329855,
     "ANSEMUSDT": 1798335107
   },
-  "last_trade_report_ts": 1798296075,
+  "last_trade_report_ts": 1798297477,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798105650,
-      "kind": "gap_result",
-      "symbol": "BANUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798105654,
-      "kind": "gap_result",
-      "symbol": "INUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798106670,
-      "kind": "gap_result",
-      "symbol": "BMTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798106677,
-      "kind": "gap_result",
-      "symbol": "PROVEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798107448,
-      "kind": "gap_result",
-      "symbol": "ZECUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798107450,
-      "kind": "gap_result",
-      "symbol": "ZCSHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798108351,
-      "kind": "gap_result",
-      "symbol": "GPROUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798108822,
       "kind": "gap_result",
@@ -13880,6 +13784,69 @@
       "ts": 1798294618,
       "kind": "gap_result",
       "symbol": "PIEVERSEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798297421,
+      "kind": "gap_result",
+      "symbol": "CHIPUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798297424,
+      "kind": "gap_result",
+      "symbol": "BLESSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798297444,
+      "kind": "gap_result",
+      "symbol": "PIEVERSEUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798297455,
+      "kind": "gap_result",
+      "symbol": "BEAMXUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798297458,
+      "kind": "gap_result",
+      "symbol": "AZTECUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798297462,
+      "kind": "gap_result",
+      "symbol": "COWUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798297473,
+      "kind": "gap_result",
+      "symbol": "COWUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
