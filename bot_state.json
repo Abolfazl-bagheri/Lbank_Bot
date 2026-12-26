@@ -91,31 +91,6 @@
       "last_leg_candle_ts": 1798257600,
       "dry_run": true,
       "order_id": "PAPER-WETUSDT-1798257672"
-    },
-    {
-      "symbol": "XVGUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.001563,
-      "qty": 127959.0531,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.001523925,
-      "tf": "15m",
-      "opened_at": 1798261301,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.001563,
-          "ts": 1798261301
-        }
-      ],
-      "entry_candle_ts": 1798261200,
-      "last_leg_candle_ts": 1798261200,
-      "dry_run": true,
-      "order_id": "PAPER-XVGUSDT-1798261301"
     }
   ],
   "trade_history": [
@@ -6837,29 +6812,35 @@
       "symbol": "MOVEUSDT",
       "side": "SELL",
       "status": "closed",
-      "entry": 0.005237,
-      "qty": 38189.8033,
-      "margin": 10.0,
+      "entry": 0.0052545648106956415,
+      "qty": 114186.43059999999,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.005106075,
+      "tp_price": 0.005123200690428251,
       "tf": "1h",
-      "opened_at": 1798261260,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "opened_at": 1798261267,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00529
+      ],
       "steps": [
         {
-          "px": 0.005237,
-          "ts": 1798261260
+          "px": 0.005222,
+          "ts": 1798261267
+        },
+        {
+          "px": 0.005271,
+          "ts": 1798261518
         }
       ],
       "entry_candle_ts": 1798261200,
-      "last_leg_candle_ts": 1798261200,
+      "last_leg_candle_ts": 1798261518,
       "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798261260",
-      "closed_at": 1798262336,
-      "close_px": 0.00506,
-      "pnl_usdt": 6.759595188084785,
+      "order_id": "PAPER-MOVEUSDT-1798261267",
+      "closed_at": 1798262325,
+      "close_px": 0.005089,
+      "pnl_usdt": 18.90525476347369,
       "close_reason": "TP50",
       "why": "TP50"
     },
@@ -6887,14 +6868,24 @@
       "last_leg_candle_ts": 1798250400,
       "dry_run": true,
       "order_id": "PAPER-MOCAUSDT-1798250466",
-      "closed_at": 1798262727,
-      "close_px": 0.005129,
-      "pnl_usdt": -7.946482870464219,
+      "closed_at": 1798262737,
+      "close_px": 0.005142,
+      "pnl_usdt": -8.473545509831744,
       "close_reason": "STOP",
       "why": "STOP"
     }
   ],
   "pending": [
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1798143900,
+      "side": "LONG",
+      "upper": 42.75602152688772,
+      "open": 42.65,
+      "reported": true,
+      "filled": true
+    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9821,7 +9812,7 @@
       "tf": "15m",
       "candle_ts": 1798261200,
       "side": "LONG",
-      "upper": 0.21689652477617624,
+      "upper": 0.21693008343653972,
       "open": 0.21635,
       "reported": true,
       "filled": true
@@ -9831,7 +9822,7 @@
       "tf": "1h",
       "candle_ts": 1798261200,
       "side": "SELL",
-      "upper": 0.005072724751540278,
+      "upper": 0.005078481486788742,
       "open": 0.00514,
       "reported": false
     },
@@ -9840,7 +9831,7 @@
       "tf": "1h",
       "candle_ts": 1798261200,
       "side": "LONG",
-      "upper": 0.22503415022008222,
+      "upper": 0.22487639304074997,
       "open": 0.21635,
       "reported": false
     },
@@ -9849,26 +9840,17 @@
       "tf": "15m",
       "candle_ts": 1798261200,
       "side": "SELL",
-      "upper": 0.001539040330027371,
+      "upper": 0.0015380097730716188,
       "open": 0.001556,
       "reported": true,
       "filled": false
-    },
-    {
-      "symbol": "XVGUSDT",
-      "tf": "1h",
-      "candle_ts": 1798261200,
-      "side": "SELL",
-      "upper": 0.00154243584666856,
-      "open": 0.001556,
-      "reported": false
     },
     {
       "symbol": "INITUSDT",
       "tf": "15m",
       "candle_ts": 1798262100,
       "side": "LONG",
-      "upper": 0.218696212580984,
+      "upper": 0.21865730983036602,
       "open": 0.21838,
       "reported": true,
       "filled": true
@@ -9878,7 +9860,7 @@
       "tf": "15m",
       "candle_ts": 1798263000,
       "side": "LONG",
-      "upper": 0.22059794374121308,
+      "upper": 0.22053628799674924,
       "open": 0.21773,
       "reported": false
     }
@@ -10324,13 +10306,13 @@
     "LIGHT1USDT": 1798293792,
     "SPORTFUNUSDT": 1798300910,
     "LONGXIAUSDT": 1798300940,
-    "XZNUSDT": 1798305401,
-    "APROUSDT": 1798305487,
-    "EDGEXUSDT": 1798305505,
-    "CANTONUSDT": 1798305508,
-    "B3USDT": 1798305525
+    "XZNUSDT": 1798305397,
+    "APROUSDT": 1798305471,
+    "EDGEXUSDT": 1798305496,
+    "CANTONUSDT": 1798305501,
+    "B3USDT": 1798305515
   },
-  "last_trade_report_ts": 1798262731,
+  "last_trade_report_ts": 1798262331,
   "last_known_version": "2.10.0",
   "lessons": [
     {
@@ -13880,7 +13862,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798261445,
+      "ts": 1798261406,
       "kind": "gap_result",
       "symbol": "COLLECTUSDT",
       "tf": "1h",
@@ -13889,7 +13871,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798261448,
+      "ts": 1798261408,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "1h",
@@ -13898,7 +13880,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798261450,
+      "ts": 1798261410,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
@@ -13907,7 +13889,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798262215,
+      "ts": 1798262209,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
@@ -13916,7 +13898,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798262219,
+      "ts": 1798262211,
       "kind": "gap_result",
       "symbol": "XVGUSDT",
       "tf": "15m",
@@ -13925,7 +13907,7 @@
       "note": "miss"
     },
     {
-      "ts": 1798263110,
+      "ts": 1798263101,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
