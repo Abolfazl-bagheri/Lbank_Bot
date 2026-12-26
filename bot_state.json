@@ -91,74 +91,9 @@
       "last_leg_candle_ts": 1798257600,
       "dry_run": true,
       "order_id": "PAPER-WETUSDT-1798257672"
-    },
-    {
-      "symbol": "FOGOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0015263509031051205,
-      "qty": 917220.2782000001,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0014881921305274924,
-      "tf": "15m",
-      "opened_at": 1798264029,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.001537
-      ],
-      "steps": [
-        {
-          "px": 0.001501,
-          "ts": 1798264029
-        },
-        {
-          "px": 0.001526,
-          "ts": 1798264855
-        },
-        {
-          "px": 0.001533,
-          "ts": 1798265114
-        }
-      ],
-      "entry_candle_ts": 1798263900,
-      "last_leg_candle_ts": 1798265114,
-      "dry_run": true,
-      "order_id": "PAPER-FOGOUSDT-1798264029"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EGLDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 2.726,
-      "qty": 73.3676,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 2.65785,
-      "tf": "15m",
-      "opened_at": 1797578133,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 2.726,
-          "ts": 1797578133
-        }
-      ],
-      "entry_candle_ts": 1797578100,
-      "last_leg_candle_ts": 1797578100,
-      "dry_run": true,
-      "order_id": "PAPER-EGLDUSDT-1797578133",
-      "closed_at": 1797578766,
-      "close_px": 2.657,
-      "pnl_usdt": 5.062362435803371,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "STARUSDT",
       "side": "SELL",
@@ -6908,19 +6843,49 @@
       "pnl_usdt": -8.473545509831744,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "FOGOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0015263509031051205,
+      "qty": 917220.2782000001,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0014881921305274924,
+      "tf": "15m",
+      "opened_at": 1798264029,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.001537
+      ],
+      "steps": [
+        {
+          "px": 0.001501,
+          "ts": 1798264029
+        },
+        {
+          "px": 0.001526,
+          "ts": 1798264855
+        },
+        {
+          "px": 0.001533,
+          "ts": 1798265114
+        }
+      ],
+      "entry_candle_ts": 1798263900,
+      "last_leg_candle_ts": 1798265114,
+      "dry_run": true,
+      "order_id": "PAPER-FOGOUSDT-1798264029",
+      "closed_at": 1798265914,
+      "close_px": 0.001467,
+      "pnl_usdt": 54.437851858398126,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798149900,
-      "side": "LONG",
-      "upper": 3623.2939492196897,
-      "open": 3619.57,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9896,6 +9861,15 @@
       "side": "SELL",
       "upper": 0.0015267454240323422,
       "open": 0.001549,
+      "reported": false
+    },
+    {
+      "symbol": "MEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798265700,
+      "side": "SELL",
+      "upper": 0.035654605235329484,
+      "open": 0.0359,
       "reported": false
     }
   ],
