@@ -6862,36 +6862,6 @@
   ],
   "pending": [
     {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1798151100,
-      "side": "SELL",
-      "upper": 47.949927670817615,
-      "open": 48.01,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "STONKUSDT",
-      "tf": "15m",
-      "candle_ts": 1798151400,
-      "side": "SELL",
-      "upper": 0.06659251482547832,
-      "open": 0.06698,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ZCSHUSDT",
-      "tf": "15m",
-      "candle_ts": 1798151400,
-      "side": "SELL",
-      "upper": 20.899872289067496,
-      "open": 20.83,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ZECUSDT",
       "tf": "15m",
       "candle_ts": 1798151400,
@@ -9839,7 +9809,8 @@
       "side": "LONG",
       "upper": 0.223677584080356,
       "open": 0.21833,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9848,6 +9819,33 @@
       "side": "LONG",
       "upper": 0.22597943962611286,
       "open": 0.21833,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798269300,
+      "side": "LONG",
+      "upper": 0.22363303797501624,
+      "open": 0.2175,
+      "reported": false
+    },
+    {
+      "symbol": "ZKCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798269300,
+      "side": "SELL",
+      "upper": 0.019884151021463875,
+      "open": 0.02008,
+      "reported": false
+    },
+    {
+      "symbol": "EIDOUSDT",
+      "tf": "15m",
+      "candle_ts": 1798269300,
+      "side": "SELL",
+      "upper": 10.500651096649916,
+      "open": 10.585,
       "reported": false
     }
   ],
@@ -10298,18 +10296,9 @@
     "CYBERLEEKUSDT": 1798310801,
     "CAPETHUSDT": 1798310881
   },
-  "last_trade_report_ts": 1798268197,
+  "last_trade_report_ts": 1798269102,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798070819,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798070822,
       "kind": "gap_result",
@@ -13894,6 +13883,15 @@
     },
     {
       "ts": 1798268583,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798269406,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
