@@ -1,108 +1,5 @@
 {
-  "open_trades": [
-    {
-      "symbol": "LITUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 2.6683983652820027,
-      "qty": 524.6593,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 2.6016884061499526,
-      "tf": "15m",
-      "opened_at": 1798231507,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        2.633,
-        2.702
-      ],
-      "steps": [
-        {
-          "px": 2.6315,
-          "ts": 1798231507
-        },
-        {
-          "px": 2.628,
-          "ts": 1798231709
-        },
-        {
-          "px": 2.6986,
-          "ts": 1798237208
-        }
-      ],
-      "entry_candle_ts": 1798231500,
-      "last_leg_candle_ts": 1798237208,
-      "dry_run": true,
-      "order_id": "PAPER-LITUSDT-1798231507"
-    },
-    {
-      "symbol": "BLENDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03741138696608389,
-      "qty": 37421.7615,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.036476102291931795,
-      "tf": "15m",
-      "opened_at": 1798234348,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.03745
-      ],
-      "steps": [
-        {
-          "px": 0.03742,
-          "ts": 1798234348
-        },
-        {
-          "px": 0.03735,
-          "ts": 1798234472
-        },
-        {
-          "px": 0.03744,
-          "ts": 1798235159
-        }
-      ],
-      "entry_candle_ts": 1798234200,
-      "last_leg_candle_ts": 1798235100,
-      "dry_run": true,
-      "order_id": "PAPER-BLENDUSDT-1798234348"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 50159.5,
-      "qty": 0.011961840000000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 48905.5125,
-      "tf": "15m",
-      "opened_at": 1798237070,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        50228.5
-      ],
-      "steps": [
-        {
-          "px": 50159.5,
-          "ts": 1798237070
-        },
-        {
-          "px": 50159.5,
-          "ts": 1798237089
-        }
-      ],
-      "entry_candle_ts": 1798236900,
-      "last_leg_candle_ts": 1798237089,
-      "dry_run": true,
-      "order_id": "PAPER-BTCUSDT-1798237070"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
     {
       "symbol": "NOTUSDT",
@@ -9590,7 +9487,8 @@
       "side": "SELL",
       "upper": 0.008224944227258942,
       "open": 0.00849,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9609,7 +9507,8 @@
       "side": "SELL",
       "upper": 0.06203602907300054,
       "open": 0.06429,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "IDOLUSDT",
@@ -9618,7 +9517,8 @@
       "side": "SELL",
       "upper": 0.027434427823186648,
       "open": 0.027741,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9922,17 +9822,6 @@
     }
   ],
   "paper_days": [
-    {
-      "from": 1795565212,
-      "to": 1795651554,
-      "start": 1000.0,
-      "realized": 5.9739,
-      "unrealized_closed": -89.7346,
-      "net": -83.7606,
-      "trades": 37,
-      "tp_trades": 29,
-      "reset_trades": 8
-    },
     {
       "from": 1795651554,
       "to": 1795737865,
@@ -10251,10 +10140,21 @@
       "trades": 20,
       "tp_trades": 14,
       "reset_trades": 6
+    },
+    {
+      "from": 1798157200,
+      "to": 1798243473,
+      "start": 1000.0,
+      "realized": -113.3168,
+      "unrealized_closed": 22.559,
+      "net": -90.7578,
+      "trades": 32,
+      "tp_trades": 29,
+      "reset_trades": 3
     }
   ],
-  "paper_session_start": 1798157200,
-  "last_daily_report_date": "2026-12-25",
+  "paper_session_start": 1798243473,
+  "last_daily_report_date": "2026-12-26",
   "kline_blacklist": {
     "SOYBEANUSDT": 1794376183,
     "UBIKUSDT": 1794387803,
@@ -10368,36 +10268,9 @@
     "FIGHT1USDT": 1798281090,
     "STONKBROKERUSDT": 1798285704
   },
-  "last_trade_report_ts": 1798242516,
+  "last_trade_report_ts": 1798243471,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798039036,
-      "kind": "gap_result",
-      "symbol": "ANUUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798039039,
-      "kind": "gap_result",
-      "symbol": "ETHWUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798039942,
-      "kind": "gap_result",
-      "symbol": "ANUUUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798039945,
       "kind": "gap_result",
@@ -13970,6 +13843,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798243461,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798243464,
+      "kind": "gap_result",
+      "symbol": "CATIUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798243467,
+      "kind": "gap_result",
+      "symbol": "IDOLUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
