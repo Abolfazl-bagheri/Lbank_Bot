@@ -6931,16 +6931,6 @@
       "tf": "5m",
       "candle_ts": 1798162500,
       "side": "LONG",
-      "upper": 3623.0602484093693,
-      "open": 3621.75,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798162500,
-      "side": "LONG",
       "upper": 3623.064037065229,
       "open": 3621.92,
       "reported": true,
@@ -9893,7 +9883,8 @@
       "side": "SELL",
       "upper": 0.013526164300114218,
       "open": 0.01407,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9902,7 +9893,8 @@
       "side": "LONG",
       "upper": 0.25105597937758545,
       "open": 0.2311,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POWERUSDT",
@@ -9911,6 +9903,16 @@
       "side": "SELL",
       "upper": 0.14003470933870027,
       "open": 0.1424,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798278300,
+      "side": "LONG",
+      "upper": 0.2516844500407835,
+      "open": 0.23406,
       "reported": false
     }
   ],
@@ -10363,33 +10365,6 @@
   "last_trade_report_ts": 1798278014,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798092330,
-      "kind": "gap_result",
-      "symbol": "NOTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798092335,
-      "kind": "gap_result",
-      "symbol": "HYUNDAIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798092338,
-      "kind": "gap_result",
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798092340,
       "kind": "gap_result",
@@ -13958,6 +13933,33 @@
       "ts": 1798277530,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798278390,
+      "kind": "gap_result",
+      "symbol": "AIGENSYNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798278393,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798278395,
+      "kind": "gap_result",
+      "symbol": "POWERUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
