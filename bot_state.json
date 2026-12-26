@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "FOGOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.001542,
-      "qty": 129701.6861,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00150345,
-      "tf": "4h",
-      "opened_at": 1798272074,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.001542,
-          "ts": 1798272074
-        }
-      ],
-      "entry_candle_ts": 1798272000,
-      "last_leg_candle_ts": 1798272000,
-      "dry_run": true,
-      "order_id": "PAPER-FOGOUSDT-1798272074"
-    },
-    {
       "symbol": "IDOLUSDT",
       "side": "SELL",
       "status": "open",
@@ -77,36 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AXISUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0626,
-      "qty": 3194.8882,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.061035,
-      "tf": "4h",
-      "opened_at": 1797580928,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0626,
-          "ts": 1797580928
-        }
-      ],
-      "entry_candle_ts": 1797580800,
-      "last_leg_candle_ts": 1797580800,
-      "dry_run": true,
-      "order_id": "PAPER-AXISUSDT-1797580928",
-      "closed_at": 1797586351,
-      "close_px": 0.0652,
-      "pnl_usdt": -8.30670926517569,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ICNTUSDT",
       "side": "SELL",
@@ -6860,6 +6805,36 @@
       "closed_at": 1798281610,
       "close_px": 0.03318,
       "pnl_usdt": 5.9081602807838385,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "FOGOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.001542,
+      "qty": 129701.6861,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00150345,
+      "tf": "4h",
+      "opened_at": 1798272074,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.001542,
+          "ts": 1798272074
+        }
+      ],
+      "entry_candle_ts": 1798272000,
+      "last_leg_candle_ts": 1798272000,
+      "dry_run": true,
+      "order_id": "PAPER-FOGOUSDT-1798272074",
+      "closed_at": 1798282582,
+      "close_px": 0.001433,
+      "pnl_usdt": 14.137483787289224,
       "close_reason": "TP50",
       "why": "TP50"
     }
