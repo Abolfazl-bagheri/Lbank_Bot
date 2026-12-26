@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.004492443516514429,
-      "qty": 133557.60580000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004380132428601568,
-      "tf": "1h",
-      "opened_at": 1798250429,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00453
-      ],
-      "steps": [
-        {
-          "px": 0.004448,
-          "ts": 1798250429
-        },
-        {
-          "px": 0.004515,
-          "ts": 1798251636
-        }
-      ],
-      "entry_candle_ts": 1798250400,
-      "last_leg_candle_ts": 1798251636,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798250429"
-    },
-    {
       "symbol": "MOCAUSDT",
       "side": "SELL",
       "status": "open",
@@ -55,45 +24,34 @@
       "last_leg_candle_ts": 1798250400,
       "dry_run": true,
       "order_id": "PAPER-MOCAUSDT-1798250466"
+    },
+    {
+      "symbol": "MEUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.03284,
+      "qty": 6090.134,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.032019,
+      "tf": "1h",
+      "opened_at": 1798254024,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03284,
+          "ts": 1798254024
+        }
+      ],
+      "entry_candle_ts": 1798254000,
+      "last_leg_candle_ts": 1798254000,
+      "dry_run": true,
+      "order_id": "PAPER-MEUSDT-1798254024"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.2166602316473352,
-      "qty": 2769.3131000000003,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.2112437258561518,
-      "tf": "15m",
-      "opened_at": 1797569256,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.218
-      ],
-      "steps": [
-        {
-          "px": 0.215,
-          "ts": 1797569256
-        },
-        {
-          "px": 0.2175,
-          "ts": 1797570682
-        }
-      ],
-      "entry_candle_ts": 1797569100,
-      "last_leg_candle_ts": 1797570682,
-      "dry_run": true,
-      "order_id": "PAPER-MOVRUSDT-1797569256",
-      "closed_at": 1797572415,
-      "close_px": 0.2263,
-      "pnl_usdt": -26.69553599025713,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "STRNUSDT",
       "side": "SELL",
@@ -6832,6 +6790,42 @@
       "pnl_usdt": 7.585440400111159,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.004492443516514429,
+      "qty": 133557.60580000002,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.004380132428601568,
+      "tf": "1h",
+      "opened_at": 1798250429,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00453
+      ],
+      "steps": [
+        {
+          "px": 0.004448,
+          "ts": 1798250429
+        },
+        {
+          "px": 0.004515,
+          "ts": 1798251636
+        }
+      ],
+      "entry_candle_ts": 1798250400,
+      "last_leg_candle_ts": 1798251636,
+      "dry_run": true,
+      "order_id": "PAPER-MOVEUSDT-1798250429",
+      "closed_at": 1798253726,
+      "close_px": 0.004716,
+      "pnl_usdt": -29.85766868259114,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10272,7 +10266,7 @@
     "STONKBROKERUSDT": 1798285704,
     "LIGHT1USDT": 1798293792
   },
-  "last_trade_report_ts": 1798252513,
+  "last_trade_report_ts": 1798253727,
   "last_known_version": "2.10.0",
   "lessons": [
     {
