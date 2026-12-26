@@ -1,37 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "PIEVERSEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 4.569599923230707,
-      "qty": 131.3025,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 4.455359925149939,
-      "tf": "4h",
-      "opened_at": 1798300910,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        4.6385
-      ],
-      "steps": [
-        {
-          "px": 4.456,
-          "ts": 1798300910
-        },
-        {
-          "px": 4.6286,
-          "ts": 1798302325
-        }
-      ],
-      "entry_candle_ts": 1798300800,
-      "last_leg_candle_ts": 1798302325,
-      "dry_run": true,
-      "order_id": "PAPER-PIEVERSEUSDT-1798300910"
-    },
-    {
       "symbol": "JELLYJELLYUSDT",
       "side": "SELL",
       "status": "open",
@@ -58,46 +27,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "QNTXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 62.03551008742583,
-      "qty": 22.567700000000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 60.48462233524018,
-      "tf": "15m",
-      "opened_at": 1797604381,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        62.81
-      ],
-      "steps": [
-        {
-          "px": 60.33,
-          "ts": 1797604381
-        },
-        {
-          "px": 62.65,
-          "ts": 1797604829
-        },
-        {
-          "px": 62.17,
-          "ts": 1797605147
-        }
-      ],
-      "entry_candle_ts": 1797604200,
-      "last_leg_candle_ts": 1797605100,
-      "dry_run": true,
-      "order_id": "PAPER-QNTXUSDT-1797604381",
-      "closed_at": 1797606614,
-      "close_px": 64.98,
-      "pnl_usdt": -66.45042285933275,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "EDENUSDT",
       "side": "SELL",
@@ -6854,6 +6783,42 @@
       "closed_at": 1798302950,
       "close_px": 0.010066,
       "pnl_usdt": 5.111326234269126,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 4.569599923230707,
+      "qty": 131.3025,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 4.455359925149939,
+      "tf": "4h",
+      "opened_at": 1798300910,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        4.6385
+      ],
+      "steps": [
+        {
+          "px": 4.456,
+          "ts": 1798300910
+        },
+        {
+          "px": 4.6286,
+          "ts": 1798302325
+        }
+      ],
+      "entry_candle_ts": 1798300800,
+      "last_leg_candle_ts": 1798302325,
+      "dry_run": true,
+      "order_id": "PAPER-PIEVERSEUSDT-1798300910",
+      "closed_at": 1798303726,
+      "close_px": 4.4424,
+      "pnl_usdt": 16.701670872855324,
       "close_reason": "TP50",
       "why": "TP50"
     }
