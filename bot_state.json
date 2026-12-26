@@ -9825,7 +9825,8 @@
       "side": "SELL",
       "upper": 0.025834823251343245,
       "open": 0.02621,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "JELLYJELLYUSDT",
@@ -10261,7 +10262,6 @@
     "OFCUSDT": 1798279349,
     "STONKBROKERUSDT": 1798285704,
     "LIGHT1USDT": 1798293792,
-    "XZNUSDT": 1798305397,
     "APROUSDT": 1798305471,
     "EDGEXUSDT": 1798305496,
     "CANTONUSDT": 1798305501,
@@ -10288,20 +10288,13 @@
     "ZCATUSDT": 1798342287,
     "1000000BABYDOGEUSDT": 1798344324,
     "GALUSDT": 1798345000,
-    "ARROWUSDT": 1798345114
+    "ARROWUSDT": 1798345114,
+    "BARUSDT": 1798348559,
+    "XZNUSDT": 1798348714
   },
   "last_trade_report_ts": 1798305037,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798142763,
-      "kind": "gap_result",
-      "symbol": "BIRBUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798142766,
       "kind": "gap_result",
@@ -13892,6 +13885,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798305411,
+      "kind": "gap_result",
+      "symbol": "JELLYJELLYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
