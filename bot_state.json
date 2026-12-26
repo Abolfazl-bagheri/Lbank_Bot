@@ -1,68 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "PIEVERSEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 4.4559,
-      "qty": 134.65290000000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 4.3445025,
-      "tf": "15m",
-      "opened_at": 1798293631,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        4.4735
-      ],
-      "steps": [
-        {
-          "px": 4.4559,
-          "ts": 1798293631
-        },
-        {
-          "px": 4.4559,
-          "ts": 1798293855
-        }
-      ],
-      "entry_candle_ts": 1798293600,
-      "last_leg_candle_ts": 1798293855,
-      "dry_run": true,
-      "order_id": "PAPER-PIEVERSEUSDT-1798293631"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.07625,
-      "qty": 2622.9508,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.07434375,
-      "tf": "1h",
-      "opened_at": 1797602442,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.07625,
-          "ts": 1797602442
-        }
-      ],
-      "entry_candle_ts": 1797602400,
-      "last_leg_candle_ts": 1797602400,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1797602442",
-      "closed_at": 1797603635,
-      "close_px": 0.07951,
-      "pnl_usdt": -8.550819672131144,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ONDSUSDT",
       "side": "SELL",
@@ -6841,6 +6779,42 @@
       "closed_at": 1798295712,
       "close_px": 0.02047,
       "pnl_usdt": 43.593889177351855,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 4.4559,
+      "qty": 134.65290000000002,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 4.3445025,
+      "tf": "15m",
+      "opened_at": 1798293631,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        4.4735
+      ],
+      "steps": [
+        {
+          "px": 4.4559,
+          "ts": 1798293631
+        },
+        {
+          "px": 4.4559,
+          "ts": 1798293855
+        }
+      ],
+      "entry_candle_ts": 1798293600,
+      "last_leg_candle_ts": 1798293855,
+      "dry_run": true,
+      "order_id": "PAPER-PIEVERSEUSDT-1798293631",
+      "closed_at": 1798295769,
+      "close_px": 4.3392,
+      "pnl_usdt": 15.7139971722884,
       "close_reason": "TP50",
       "why": "TP50"
     }
