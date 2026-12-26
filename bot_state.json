@@ -6947,16 +6947,6 @@
   "pending": [
     {
       "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798162200,
-      "side": "LONG",
-      "upper": 3623.701249422435,
-      "open": 3621.69,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1798162500,
       "side": "LONG",
@@ -9912,7 +9902,8 @@
       "side": "LONG",
       "upper": 0.2504640450622612,
       "open": 0.22862,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AIGENSYNUSDT",
@@ -9930,6 +9921,15 @@
       "side": "LONG",
       "upper": 0.25105597937758545,
       "open": 0.2311,
+      "reported": false
+    },
+    {
+      "symbol": "POWERUSDT",
+      "tf": "15m",
+      "candle_ts": 1798277400,
+      "side": "SELL",
+      "upper": 0.14003470933870027,
+      "open": 0.1424,
       "reported": false
     }
   ],
@@ -10376,20 +10376,13 @@
     "FIGUSDT": 1798312695,
     "ZILUSDT": 1798315585,
     "ARGUSUSDT": 1798319124,
-    "AINBSCUSDT": 1798319789
+    "AINBSCUSDT": 1798319789,
+    "PORUSDT": 1798320689,
+    "ARGUSDT": 1798320718
   },
   "last_trade_report_ts": 1798277113,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798091253,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798092330,
       "kind": "gap_result",
@@ -13974,6 +13967,15 @@
     },
     {
       "ts": 1798276600,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798277530,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
