@@ -26,39 +26,6 @@
       "order_id": "PAPER-IDOLUSDT-1798272083"
     },
     {
-      "symbol": "IDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.022124522460111182,
-      "qty": 63278.2019,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.021571409398608403,
-      "tf": "1h",
-      "opened_at": 1798285541,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02241,
-          "ts": 1798285541
-        },
-        {
-          "px": 0.02146,
-          "ts": 1798286453
-        },
-        {
-          "px": 0.0224,
-          "ts": 1798290028
-        }
-      ],
-      "entry_candle_ts": 1798285500,
-      "last_leg_candle_ts": 1798290000,
-      "dry_run": true,
-      "order_id": "PAPER-IDUSDT-1798285541"
-    },
-    {
       "symbol": "CHIPUSDT",
       "side": "SELL",
       "status": "open",
@@ -98,23 +65,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 4.4559,
-      "qty": 44.8843,
-      "margin": 10.0,
+      "qty": 134.65290000000002,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 4.3445025,
       "tf": "15m",
       "opened_at": 1798293631,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        4.4735
+      ],
       "steps": [
         {
           "px": 4.4559,
           "ts": 1798293631
+        },
+        {
+          "px": 4.4559,
+          "ts": 1798293855
         }
       ],
       "entry_candle_ts": 1798293600,
-      "last_leg_candle_ts": 1798293600,
+      "last_leg_candle_ts": 1798293855,
       "dry_run": true,
       "order_id": "PAPER-PIEVERSEUSDT-1798293631"
     },
@@ -145,36 +118,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.06883,
-      "qty": 2905.7097,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.06710925,
-      "tf": "1h",
-      "opened_at": 1797591655,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.06883,
-          "ts": 1797591655
-        }
-      ],
-      "entry_candle_ts": 1797591600,
-      "last_leg_candle_ts": 1797591600,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1797591655",
-      "closed_at": 1797591955,
-      "close_px": 0.07188,
-      "pnl_usdt": -8.862414644776976,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "ICNTUSDT",
       "side": "SELL",
@@ -6924,6 +6867,44 @@
       "closed_at": 1798293852,
       "close_px": 0.13708,
       "pnl_usdt": 7.674500175377064,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "IDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.022124522460111182,
+      "qty": 63278.2019,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.021571409398608403,
+      "tf": "1h",
+      "opened_at": 1798285541,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02241,
+          "ts": 1798285541
+        },
+        {
+          "px": 0.02146,
+          "ts": 1798286453
+        },
+        {
+          "px": 0.0224,
+          "ts": 1798290028
+        }
+      ],
+      "entry_candle_ts": 1798285500,
+      "last_leg_candle_ts": 1798290000,
+      "dry_run": true,
+      "order_id": "PAPER-IDUSDT-1798285541",
+      "closed_at": 1798293854,
+      "close_px": 0.02146,
+      "pnl_usdt": 42.049786422869545,
       "close_reason": "TP50",
       "why": "TP50"
     }
