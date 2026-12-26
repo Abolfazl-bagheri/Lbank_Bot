@@ -6898,36 +6898,6 @@
     {
       "symbol": "ANUUUSDT",
       "tf": "15m",
-      "candle_ts": 1798092900,
-      "side": "SELL",
-      "upper": 40.486980130846234,
-      "open": 40.47,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798093200,
-      "side": "SELL",
-      "upper": 42.64576281410128,
-      "open": 42.64,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ANUUUSDT",
-      "tf": "15m",
-      "candle_ts": 1798093800,
-      "side": "SELL",
-      "upper": 40.61460123123446,
-      "open": 40.61,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "ANUUUSDT",
-      "tf": "15m",
       "candle_ts": 1798093800,
       "side": "SELL",
       "upper": 40.65646815815608,
@@ -9879,7 +9849,8 @@
       "side": "SELL",
       "upper": 0.003837688621894387,
       "open": 0.00388,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "RONUSDT",
@@ -9888,6 +9859,33 @@
       "side": "SELL",
       "upper": 0.03195287918589738,
       "open": 0.03235,
+      "reported": false
+    },
+    {
+      "symbol": "WETUSDT",
+      "tf": "1h",
+      "candle_ts": 1798246800,
+      "side": "SELL",
+      "upper": 0.04276135298708767,
+      "open": 0.04426,
+      "reported": false
+    },
+    {
+      "symbol": "RONUSDT",
+      "tf": "1h",
+      "candle_ts": 1798246800,
+      "side": "SELL",
+      "upper": 0.03180776948140201,
+      "open": 0.03235,
+      "reported": false
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "tf": "1h",
+      "candle_ts": 1798246800,
+      "side": "SELL",
+      "upper": 0.0038576311925299063,
+      "open": 0.00393,
       "reported": false
     }
   ],
@@ -10341,15 +10339,6 @@
   "last_trade_report_ts": 1798246514,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798042018,
-      "kind": "gap_result",
-      "symbol": "TACUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798043551,
       "kind": "gap_result",
@@ -13940,6 +13929,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798246990,
+      "kind": "gap_result",
+      "symbol": "MOVEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
