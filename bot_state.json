@@ -6854,16 +6854,6 @@
   ],
   "pending": [
     {
-      "symbol": "BMTUSDT",
-      "tf": "1h",
-      "candle_ts": 1798174800,
-      "side": "SELL",
-      "upper": 0.01742591587557338,
-      "open": 0.01772,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CNPYUSDT",
       "tf": "15m",
       "candle_ts": 1798174800,
@@ -9788,7 +9778,8 @@
       "side": "LONG",
       "upper": 0.037971841065532384,
       "open": 0.03434,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STRNUSDT",
@@ -9797,7 +9788,8 @@
       "side": "SELL",
       "upper": 0.05877830757823578,
       "open": 0.06125,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CNPYUSDT",
@@ -9842,6 +9834,15 @@
       "side": "SELL",
       "upper": 0.058056244305310124,
       "open": 0.06125,
+      "reported": false
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798301700,
+      "side": "LONG",
+      "upper": 0.03342482770848401,
+      "open": 0.027669,
       "reported": false
     }
   ],
@@ -10241,7 +10242,6 @@
     "HAJIMIUSDT": 1798070721,
     "AMCUSDT": 1798080594,
     "SKY1USDT": 1798101109,
-    "GALUSDT": 1798101988,
     "GMESTOCKUSDT": 1798113917,
     "QUACKAIUSDT": 1798119976,
     "DRVUSDT": 1798133692,
@@ -10287,29 +10287,12 @@
     "ANSEMUSDT": 1798335107,
     "SYNUSDT": 1798341384,
     "ZCATUSDT": 1798342287,
-    "1000000BABYDOGEUSDT": 1798344324
+    "1000000BABYDOGEUSDT": 1798344324,
+    "GALUSDT": 1798345000
   },
   "last_trade_report_ts": 1798301196,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798110279,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798110621,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798133535,
       "kind": "gap_result",
@@ -13891,6 +13874,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798301813,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798301815,
+      "kind": "gap_result",
+      "symbol": "STRNUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
