@@ -101,64 +101,9 @@
       "last_leg_candle_ts": 1798293855,
       "dry_run": true,
       "order_id": "PAPER-PIEVERSEUSDT-1798293631"
-    },
-    {
-      "symbol": "BLESSUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.010116,
-      "qty": 19770.6603,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0098631,
-      "tf": "1h",
-      "opened_at": 1798293675,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.010116,
-          "ts": 1798293675
-        }
-      ],
-      "entry_candle_ts": 1798293600,
-      "last_leg_candle_ts": 1798293600,
-      "dry_run": true,
-      "order_id": "PAPER-BLESSUSDT-1798293675"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ICNTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.5129,
-      "qty": 389.9396,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.5000775000000001,
-      "tf": "4h",
-      "opened_at": 1797595256,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.5129,
-          "ts": 1797595256
-        }
-      ],
-      "entry_candle_ts": 1797595200,
-      "last_leg_candle_ts": 1797595200,
-      "dry_run": true,
-      "order_id": "PAPER-ICNTUSDT-1797595256",
-      "closed_at": 1797595837,
-      "close_px": 0.5337,
-      "pnl_usdt": -8.110742834860568,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "DRIFTUSDT",
       "side": "SELL",
@@ -6918,6 +6863,36 @@
       "pnl_usdt": 42.049786422869545,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.010116,
+      "qty": 19770.6603,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0098631,
+      "tf": "1h",
+      "opened_at": 1798293675,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.010116,
+          "ts": 1798293675
+        }
+      ],
+      "entry_candle_ts": 1798293600,
+      "last_leg_candle_ts": 1798293600,
+      "dry_run": true,
+      "order_id": "PAPER-BLESSUSDT-1798293675",
+      "closed_at": 1798294722,
+      "close_px": 0.009857,
+      "pnl_usdt": 5.120601028074349,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9864,7 +9839,8 @@
       "side": "SELL",
       "upper": 4.3755380316507235,
       "open": 4.3642,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CHIPUSDT",
@@ -10361,15 +10337,6 @@
   "last_trade_report_ts": 1798294253,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798104750,
-      "kind": "gap_result",
-      "symbol": "GPROUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798105650,
       "kind": "gap_result",
@@ -13960,6 +13927,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798294618,
+      "kind": "gap_result",
+      "symbol": "PIEVERSEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
