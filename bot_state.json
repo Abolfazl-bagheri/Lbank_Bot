@@ -6906,16 +6906,6 @@
       "tf": "5m",
       "candle_ts": 1798108500,
       "side": "LONG",
-      "upper": 3647.2540294100904,
-      "open": 3628.62,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798108500,
-      "side": "LONG",
       "upper": 3647.16664238766,
       "open": 3628.62,
       "reported": true,
@@ -9870,7 +9860,8 @@
       "side": "SELL",
       "upper": 0.03477540902109861,
       "open": 0.03541,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BTCUSDT",
@@ -9879,7 +9870,8 @@
       "side": "LONG",
       "upper": 50224.61199201321,
       "open": 49336.3,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CNPYUSDT",
@@ -9888,6 +9880,16 @@
       "side": "SELL",
       "upper": 0.035215610904461715,
       "open": 0.0351,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798255800,
+      "side": "SELL",
+      "upper": 0.03569092919825915,
+      "open": 0.03625,
       "reported": false
     }
   ],
@@ -10340,33 +10342,6 @@
   "last_trade_report_ts": 1798255538,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798064253,
-      "kind": "gap_result",
-      "symbol": "POLYMARKETUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798064255,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798065139,
-      "kind": "gap_result",
-      "symbol": "POLYMARKETUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798065142,
       "kind": "gap_result",
@@ -13939,6 +13914,33 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798255913,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798255915,
+      "kind": "gap_result",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798255917,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
