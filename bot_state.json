@@ -6891,16 +6891,6 @@
   ],
   "pending": [
     {
-      "symbol": "NESUSDT",
-      "tf": "15m",
-      "candle_ts": 1798163100,
-      "side": "SELL",
-      "upper": 0.06805060895568843,
-      "open": 0.0684,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "DOSUSDT",
       "tf": "15m",
       "candle_ts": 1798163100,
@@ -9859,7 +9849,8 @@
       "side": "LONG",
       "upper": 0.25363587193672466,
       "open": 0.24024,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POWERUSDT",
@@ -9877,6 +9868,15 @@
       "side": "LONG",
       "upper": 0.24739319399076384,
       "open": 0.24024,
+      "reported": false
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798280100,
+      "side": "SELL",
+      "upper": 0.037503488986004564,
+      "open": 0.03798,
       "reported": false
     }
   ],
@@ -10329,15 +10329,6 @@
   "last_trade_report_ts": 1798279889,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798093040,
-      "kind": "gap_result",
-      "symbol": "BRUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798093051,
       "kind": "gap_result",
@@ -13922,6 +13913,15 @@
     },
     {
       "ts": 1798279379,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798280199,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
