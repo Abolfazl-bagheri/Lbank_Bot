@@ -6896,16 +6896,6 @@
   ],
   "pending": [
     {
-      "symbol": "AEVOUSDT",
-      "tf": "1h",
-      "candle_ts": 1798160400,
-      "side": "SELL",
-      "upper": 0.015065626546429824,
-      "open": 0.01524,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "NESUSDT",
       "tf": "15m",
       "candle_ts": 1798161300,
@@ -9864,7 +9854,8 @@
       "side": "LONG",
       "upper": 0.25227225256091096,
       "open": 0.24702,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
@@ -9882,6 +9873,15 @@
       "side": "LONG",
       "upper": 0.24488907373144742,
       "open": 0.24702,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798276500,
+      "side": "LONG",
+      "upper": 0.2504640450622612,
+      "open": 0.22862,
       "reported": false
     }
   ],
@@ -10329,20 +10329,12 @@
     "CAPETHUSDT": 1798310881,
     "FIGUSDT": 1798312695,
     "ZILUSDT": 1798315585,
-    "ARGUSUSDT": 1798319124
+    "ARGUSUSDT": 1798319124,
+    "AINBSCUSDT": 1798319789
   },
   "last_trade_report_ts": 1798276213,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798091250,
-      "kind": "gap_result",
-      "symbol": "TRIAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798091253,
       "kind": "gap_result",
@@ -13927,6 +13919,15 @@
     },
     {
       "ts": 1798275780,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798276600,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
