@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1798244118,
+  "updated_at": 1798244130,
   "signals": [
-    {
-      "kind": "SELL",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 15.43,
-      "ts": 1798232448
-    },
-    {
-      "kind": "SELL",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 6.43,
-      "ts": 1798232469
-    },
     {
       "kind": "POS",
       "symbol": "—",
@@ -1402,15 +1388,43 @@
       "tf": "15m",
       "gap": 4.85,
       "ts": 1798244118
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1798244122
+    },
+    {
+      "kind": "SELL",
+      "symbol": "AUCTIONUSDT",
+      "tf": "15m",
+      "gap": 2.31,
+      "ts": 1798244130
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "symbol": "WETUSDT",
+      "side": "SELL",
+      "entry": 0.04432,
+      "tp": 0.043212,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.04432,
+      "pnl": -0.24,
+      "tf": "15m"
+    }
+  ],
   "start": 1000.0,
   "session_start": 1798243473,
   "realized": 6.328,
   "closed_n": 1,
-  "open_upnl": 0,
-  "equity": 1006.328,
+  "open_upnl": -0.24,
+  "equity": 1006.088,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
