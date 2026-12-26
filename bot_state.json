@@ -99,76 +99,9 @@
       "last_leg_candle_ts": 1798277400,
       "dry_run": true,
       "order_id": "PAPER-POWERUSDT-1798277470"
-    },
-    {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03722605714209703,
-      "qty": 16117.7424,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0362954057135446,
-      "tf": "15m",
-      "opened_at": 1798280230,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03722
-      ],
-      "steps": [
-        {
-          "px": 0.03744,
-          "ts": 1798280230
-        },
-        {
-          "px": 0.03712,
-          "ts": 1798280411
-        }
-      ],
-      "entry_candle_ts": 1798280100,
-      "last_leg_candle_ts": 1798280411,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798280230"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BANUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.05492808643273069,
-      "qty": 10923.3735,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.05355488427191243,
-      "tf": "4h",
-      "opened_at": 1797580904,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.05551
-      ],
-      "steps": [
-        {
-          "px": 0.05397,
-          "ts": 1797580904
-        },
-        {
-          "px": 0.05542,
-          "ts": 1797581213
-        }
-      ],
-      "entry_candle_ts": 1797580800,
-      "last_leg_candle_ts": 1797581213,
-      "dry_run": true,
-      "order_id": "PAPER-BANUSDT-1797580904",
-      "closed_at": 1797583913,
-      "close_px": 0.05711,
-      "pnl_usdt": -23.833856691237038,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BANUSDT",
       "side": "SELL",
@@ -6918,19 +6851,45 @@
       "pnl_usdt": -58.70734897148598,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03722605714209703,
+      "qty": 16117.7424,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0362954057135446,
+      "tf": "15m",
+      "opened_at": 1798280230,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.03722
+      ],
+      "steps": [
+        {
+          "px": 0.03744,
+          "ts": 1798280230
+        },
+        {
+          "px": 0.03712,
+          "ts": 1798280411
+        }
+      ],
+      "entry_candle_ts": 1798280100,
+      "last_leg_candle_ts": 1798280411,
+      "dry_run": true,
+      "order_id": "PAPER-COLLECTUSDT-1798280230",
+      "closed_at": 1798281198,
+      "close_px": 0.03569,
+      "pnl_usdt": 24.757773345165493,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "BATUSDT",
-      "tf": "15m",
-      "candle_ts": 1798163100,
-      "side": "SELL",
-      "upper": 0.06772779594766826,
-      "open": 0.07025,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "NESUSDT",
       "tf": "15m",
@@ -9898,7 +9857,8 @@
       "side": "SELL",
       "upper": 0.037503488986004564,
       "open": 0.03798,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COLLECTUSDT",
@@ -9907,6 +9867,16 @@
       "side": "SELL",
       "upper": 0.03738627555417167,
       "open": 0.03801,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798281000,
+      "side": "SELL",
+      "upper": 0.0039564808595787685,
+      "open": 0.00399,
       "reported": false
     }
   ],
@@ -10331,7 +10301,6 @@
     "1000000BABYDOGEUSDT": 1798272282,
     "OFCUSDT": 1798279349,
     "ZCATUSDT": 1798280280,
-    "FIGHT1USDT": 1798281090,
     "STONKBROKERUSDT": 1798285704,
     "LIGHT1USDT": 1798293792,
     "SPORTFUNUSDT": 1798300910,
@@ -10354,29 +10323,12 @@
     "AINBSCUSDT": 1798319789,
     "PORUSDT": 1798320689,
     "ARGUSDT": 1798320718,
-    "COREUSDT": 1798321746
+    "COREUSDT": 1798321746,
+    "FIGHT1USDT": 1798324373
   },
-  "last_trade_report_ts": 1798279889,
+  "last_trade_report_ts": 1798280794,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798093051,
-      "kind": "gap_result",
-      "symbol": "BLURUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798093525,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798093945,
       "kind": "gap_result",
@@ -13954,6 +13906,24 @@
       "ts": 1798280199,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798281093,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798281095,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
