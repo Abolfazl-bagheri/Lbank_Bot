@@ -6872,16 +6872,6 @@
   ],
   "pending": [
     {
-      "symbol": "PROVEUSDT",
-      "tf": "1h",
-      "candle_ts": 1798106400,
-      "side": "SELL",
-      "upper": 0.10546591699728254,
-      "open": 0.106,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ZECUSDT",
       "tf": "15m",
       "candle_ts": 1798106400,
@@ -9848,7 +9838,8 @@
       "side": "SELL",
       "upper": 0.007009051602063382,
       "open": 0.007089,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BLUAIUSDT",
@@ -9857,6 +9848,16 @@
       "side": "SELL",
       "upper": 0.00702498640108049,
       "open": 0.007089,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "TACUSDT",
+      "tf": "15m",
+      "candle_ts": 1798252200,
+      "side": "LONG",
+      "upper": 0.000618066286338673,
+      "open": 0.00058,
       "reported": false
     }
   ],
@@ -10309,24 +10310,6 @@
   "last_trade_report_ts": 1798251612,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798062454,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798062458,
-      "kind": "gap_result",
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798062461,
       "kind": "gap_result",
@@ -13908,6 +13891,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798252302,
+      "kind": "gap_result",
+      "symbol": "BLUAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798252305,
+      "kind": "gap_result",
+      "symbol": "BLUAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
