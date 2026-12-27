@@ -4,16 +4,18 @@
       "symbol": "YOFCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 9.703324169070939,
-      "qty": 61.8344,
-      "margin": 30.0,
+      "entry": 9.707137807447737,
+      "qty": 144.2237,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 9.460741064844164,
+      "tp_price": 9.464459362261543,
       "tf": "15m",
       "opened_at": 1798331555,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        9.742
+      ],
       "steps": [
         {
           "px": 9.69,
@@ -22,10 +24,14 @@
         {
           "px": 9.71,
           "ts": 1798334150
+        },
+        {
+          "px": 9.71,
+          "ts": 1798334205
         }
       ],
       "entry_candle_ts": 1798331400,
-      "last_leg_candle_ts": 1798334100,
+      "last_leg_candle_ts": 1798334205,
       "dry_run": true,
       "order_id": "PAPER-YOFCUSDT-1798331555"
     },
@@ -6896,15 +6902,6 @@
   ],
   "pending": [
     {
-      "symbol": "COREUSDT",
-      "tf": "4h",
-      "candle_ts": 1798185600,
-      "side": "SELL",
-      "upper": 0.006119473243778724,
-      "open": 0.0063,
-      "reported": false
-    },
-    {
       "symbol": "TUTUSDT",
       "tf": "4h",
       "candle_ts": 1798185600,
@@ -9828,7 +9825,8 @@
       "side": "SELL",
       "upper": 0.004575576312600216,
       "open": 0.004641,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BIGTIMEUSDT",
@@ -9855,7 +9853,8 @@
       "side": "LONG",
       "upper": 0.21754563126879464,
       "open": 0.20742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9882,6 +9881,15 @@
       "side": "SELL",
       "upper": 0.020897854285636324,
       "open": 0.02123,
+      "reported": false
+    },
+    {
+      "symbol": "YOFCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798334100,
+      "side": "SELL",
+      "upper": 9.424,
+      "open": 9.424,
       "reported": false
     }
   ],
@@ -10333,24 +10341,6 @@
   "last_trade_report_ts": 1798333606,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798158335,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798158729,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798158732,
       "kind": "gap_result",
@@ -13926,6 +13916,24 @@
     },
     {
       "ts": 1798333371,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798334201,
+      "kind": "gap_result",
+      "symbol": "BIGTIMEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798334203,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
