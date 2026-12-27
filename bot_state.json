@@ -36,41 +36,6 @@
       "order_id": "PAPER-YOFCUSDT-1798331555"
     },
     {
-      "symbol": "PIPPINUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.010849960709246523,
-      "qty": 129032.7253,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.01057871169151536,
-      "tf": "1h",
-      "opened_at": 1798372873,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01075
-      ],
-      "steps": [
-        {
-          "px": 0.01068,
-          "ts": 1798372873
-        },
-        {
-          "px": 0.01072,
-          "ts": 1798373472
-        },
-        {
-          "px": 0.01096,
-          "ts": 1798376458
-        }
-      ],
-      "entry_candle_ts": 1798372800,
-      "last_leg_candle_ts": 1798376400,
-      "dry_run": true,
-      "order_id": "PAPER-PIPPINUSDT-1798372873"
-    },
-    {
       "symbol": "BEATUSDT",
       "side": "SELL",
       "status": "open",
@@ -197,36 +162,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AEONUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0157,
-      "qty": 12738.8535,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.015307499999999998,
-      "tf": "1h",
-      "opened_at": 1797757340,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0157,
-          "ts": 1797757340
-        }
-      ],
-      "entry_candle_ts": 1797757200,
-      "last_leg_candle_ts": 1797757200,
-      "dry_run": true,
-      "order_id": "PAPER-AEONUSDT-1797757340",
-      "closed_at": 1797759311,
-      "close_px": 0.0153,
-      "pnl_usdt": 5.095541401273877,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "SKYAIUSDT",
       "side": "SELL",
@@ -6898,6 +6833,46 @@
       "pnl_usdt": 10.738255033557039,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PIPPINUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.010849960709246523,
+      "qty": 129032.7253,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.01057871169151536,
+      "tf": "1h",
+      "opened_at": 1798372873,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.01075
+      ],
+      "steps": [
+        {
+          "px": 0.01068,
+          "ts": 1798372873
+        },
+        {
+          "px": 0.01072,
+          "ts": 1798373472
+        },
+        {
+          "px": 0.01096,
+          "ts": 1798376458
+        }
+      ],
+      "entry_candle_ts": 1798372800,
+      "last_leg_candle_ts": 1798376400,
+      "dry_run": true,
+      "order_id": "PAPER-PIPPINUSDT-1798372873",
+      "closed_at": 1798377999,
+      "close_px": 0.01129,
+      "pnl_usdt": -56.77946893668054,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -9880,7 +9855,8 @@
       "side": "SELL",
       "upper": 0.004638495764859593,
       "open": 0.00469,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MAGMAUSDT",
@@ -9889,7 +9865,8 @@
       "side": "SELL",
       "upper": 0.4517117828844459,
       "open": 0.40688,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10304,7 +10281,6 @@
     "SPORTFUNUSDT": 1798358602,
     "JUVUSDT": 1798362338,
     "ARGUSUSDT": 1798363001,
-    "COREUSDT": 1798365825,
     "PUNDIXUSDT": 1798373140,
     "SKY1USDT": 1798373868,
     "ANSEMUSDT": 1798381074,
@@ -10336,29 +10312,12 @@
     "LONGXIAUSDT": 1798416172,
     "AINBSCUSDT": 1798416325,
     "ZKSYNCUSDT": 1798416314,
-    "FIGUSDT": 1798419894
+    "FIGUSDT": 1798419894,
+    "COREUSDT": 1798421485
   },
-  "last_trade_report_ts": 1798377098,
+  "last_trade_report_ts": 1798377999,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798185909,
-      "kind": "gap_result",
-      "symbol": "COREUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798185911,
-      "kind": "gap_result",
-      "symbol": "COREUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798186616,
       "kind": "gap_result",
@@ -13936,6 +13895,24 @@
       "ts": 1798377401,
       "kind": "gap_result",
       "symbol": "DYMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798378295,
+      "kind": "gap_result",
+      "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798378297,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
