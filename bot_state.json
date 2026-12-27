@@ -36,37 +36,6 @@
       "order_id": "PAPER-YOFCUSDT-1798331555"
     },
     {
-      "symbol": "BIGTIMEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.004730556803679328,
-      "qty": 126834.96360000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004612292883587345,
-      "tf": "15m",
-      "opened_at": 1798333224,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.004793
-      ],
-      "steps": [
-        {
-          "px": 0.004646,
-          "ts": 1798333224
-        },
-        {
-          "px": 0.004774,
-          "ts": 1798333590
-        }
-      ],
-      "entry_candle_ts": 1798333200,
-      "last_leg_candle_ts": 1798333590,
-      "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1798333224"
-    },
-    {
       "symbol": "DOSUSDT",
       "side": "SELL",
       "status": "open",
@@ -124,36 +93,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0909,
-      "qty": 2200.22,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0886275,
-      "tf": "1h",
-      "opened_at": 1797609683,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0909,
-          "ts": 1797609683
-        }
-      ],
-      "entry_candle_ts": 1797609600,
-      "last_leg_candle_ts": 1797609600,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1797609683",
-      "closed_at": 1797611570,
-      "close_px": 0.0947,
-      "pnl_usdt": -8.360836083608387,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "FFUSDT",
       "side": "SELL",
@@ -6904,29 +6843,45 @@
       "pnl_usdt": 5.202185792349734,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.004730556803679328,
+      "qty": 126834.96360000002,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.004612292883587345,
+      "tf": "15m",
+      "opened_at": 1798333224,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.004793
+      ],
+      "steps": [
+        {
+          "px": 0.004646,
+          "ts": 1798333224
+        },
+        {
+          "px": 0.004774,
+          "ts": 1798333590
+        }
+      ],
+      "entry_candle_ts": 1798333200,
+      "last_leg_candle_ts": 1798333590,
+      "dry_run": true,
+      "order_id": "PAPER-BIGTIMEUSDT-1798333224",
+      "closed_at": 1798335988,
+      "close_px": 0.00495,
+      "pnl_usdt": -27.833069817488774,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "candle_ts": 1798185600,
-      "side": "LONG",
-      "upper": 0.20984196187650583,
-      "open": 0.19563,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "COREUSDT",
-      "tf": "15m",
-      "candle_ts": 1798186500,
-      "side": "SELL",
-      "upper": 0.006323160952615406,
-      "open": 0.0063,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "INITUSDT",
       "tf": "15m",
@@ -9887,7 +9842,8 @@
       "side": "LONG",
       "upper": 0.21075798877805135,
       "open": 0.20543,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "YOFCUSDT",
@@ -9896,6 +9852,25 @@
       "side": "SELL",
       "upper": 9.424,
       "open": 9.424,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798335900,
+      "side": "SELL",
+      "upper": 0.004098020935780287,
+      "open": 0.00412,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798335900,
+      "side": "LONG",
+      "upper": 0.2103994800608551,
+      "open": 0.20465,
       "reported": false
     }
   ],
@@ -10345,24 +10320,6 @@
   "last_trade_report_ts": 1798335621,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798159222,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798159224,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798159227,
       "kind": "gap_result",
@@ -13938,6 +13895,24 @@
     },
     {
       "ts": 1798335083,
+      "kind": "gap_result",
+      "symbol": "YOFCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798335985,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798335987,
       "kind": "gap_result",
       "symbol": "YOFCUSDT",
       "tf": "15m",
