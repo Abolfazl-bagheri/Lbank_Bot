@@ -139,24 +139,30 @@
       "symbol": "AIOTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.05189,
-      "qty": 3854.3072,
-      "margin": 10.0,
+      "entry": 0.05210953461495692,
+      "qty": 11514.207600000002,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.05059275,
+      "tp_price": 0.050806796249582994,
       "tf": "4h",
       "opened_at": 1798387269,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.05241
+      ],
       "steps": [
         {
           "px": 0.05189,
           "ts": 1798387269
+        },
+        {
+          "px": 0.05222,
+          "ts": 1798388192
         }
       ],
       "entry_candle_ts": 1798387200,
-      "last_leg_candle_ts": 1798387200,
+      "last_leg_candle_ts": 1798388192,
       "dry_run": true,
       "order_id": "PAPER-AIOTUSDT-1798387269"
     },
@@ -6927,26 +6933,6 @@
   ],
   "pending": [
     {
-      "symbol": "MOVEUSDT",
-      "tf": "1h",
-      "candle_ts": 1798250400,
-      "side": "SELL",
-      "upper": 0.004259251378780961,
-      "open": 0.00445,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "MEUSDT",
-      "tf": "1h",
-      "candle_ts": 1798250400,
-      "side": "SELL",
-      "upper": 0.031000200217213513,
-      "open": 0.0317,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MOCAUSDT",
       "tf": "1h",
       "candle_ts": 1798250400,
@@ -9914,6 +9900,24 @@
       "side": "SELL",
       "upper": 0.0002786822211494372,
       "open": 0.0002817,
+      "reported": false
+    },
+    {
+      "symbol": "THEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798388100,
+      "side": "SELL",
+      "upper": 0.0214523756483025,
+      "open": 0.0219,
+      "reported": false
+    },
+    {
+      "symbol": "DRIFTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798388100,
+      "side": "SELL",
+      "upper": 0.0064612998728232765,
+      "open": 0.00654,
       "reported": false
     }
   ],
