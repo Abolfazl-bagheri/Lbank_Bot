@@ -84,9 +84,81 @@
       "last_leg_candle_ts": 1798344000,
       "dry_run": true,
       "order_id": "PAPER-BIGTIMEUSDT-1798344065"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.004210899489200697,
+      "qty": 142487.3715,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.004105627001970679,
+      "tf": "4h",
+      "opened_at": 1798344079,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00419
+      ],
+      "steps": [
+        {
+          "px": 0.004272,
+          "ts": 1798344079
+        },
+        {
+          "px": 0.004181,
+          "ts": 1798345209
+        }
+      ],
+      "entry_candle_ts": 1798344000,
+      "last_leg_candle_ts": 1798345209,
+      "dry_run": true,
+      "order_id": "PAPER-SAHARAUSDT-1798344079"
     }
   ],
   "trade_history": [
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0707115796729463,
+      "qty": 19798.737500000003,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.06894379018112265,
+      "tf": "4h",
+      "opened_at": 1797681646,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.07075,
+        0.0713
+      ],
+      "steps": [
+        {
+          "px": 0.06949,
+          "ts": 1797681646
+        },
+        {
+          "px": 0.07062,
+          "ts": 1797685827
+        },
+        {
+          "px": 0.07107,
+          "ts": 1797686410
+        }
+      ],
+      "entry_candle_ts": 1797681600,
+      "last_leg_candle_ts": 1797686410,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1797681646",
+      "closed_at": 1797707128,
+      "close_px": 0.0736,
+      "pnl_usdt": -57.18707567527715,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
     {
       "symbol": "ICNTUSDT",
       "side": "SELL",
@@ -6705,9 +6777,9 @@
       "last_leg_candle_ts": 1798344900,
       "dry_run": true,
       "order_id": "PAPER-PROMUSDT-1798344932",
-      "closed_at": 1798347343,
-      "close_px": 4.086,
-      "pnl_usdt": 8.842105263157897,
+      "closed_at": 1798346971,
+      "close_px": 4.045,
+      "pnl_usdt": 10.760233918128675,
       "close_reason": "TP50",
       "why": "TP50"
     },
@@ -6715,95 +6787,59 @@
       "symbol": "MAGMAUSDT",
       "side": "SELL",
       "status": "closed",
-      "entry": 0.30662,
-      "qty": 652.2732,
+      "entry": 0.30606,
+      "qty": 653.4666,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.2989545,
+      "tp_price": 0.29840849999999997,
       "tf": "1h",
-      "opened_at": 1798347636,
+      "opened_at": 1798347620,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.30662,
-          "ts": 1798347636
+          "px": 0.30606,
+          "ts": 1798347620
         }
       ],
       "entry_candle_ts": 1798347600,
       "last_leg_candle_ts": 1798347600,
       "dry_run": true,
-      "order_id": "PAPER-MAGMAUSDT-1798347636",
-      "closed_at": 1798347912,
-      "close_px": 0.35294,
-      "pnl_usdt": -30.213293327245438,
+      "order_id": "PAPER-MAGMAUSDT-1798347620",
+      "closed_at": 1798347917,
+      "close_px": 0.31896,
+      "pnl_usdt": -8.429719662811229,
       "close_reason": "STOP",
       "why": "STOP"
-    },
-    {
-      "symbol": "SAHARAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004210899489200697,
-      "qty": 142487.3715,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004105627001970679,
-      "tf": "4h",
-      "opened_at": 1798344079,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00419
-      ],
-      "steps": [
-        {
-          "px": 0.004272,
-          "ts": 1798344079
-        },
-        {
-          "px": 0.004181,
-          "ts": 1798345209
-        }
-      ],
-      "entry_candle_ts": 1798344000,
-      "last_leg_candle_ts": 1798345209,
-      "dry_run": true,
-      "order_id": "PAPER-SAHARAUSDT-1798344079",
-      "closed_at": 1798348831,
-      "close_px": 0.004104,
-      "pnl_usdt": 15.231827234278882,
-      "close_reason": "TP50",
-      "why": "TP50"
     },
     {
       "symbol": "BEATUSDT",
       "side": "SELL",
       "status": "closed",
-      "entry": 0.04826,
-      "qty": 4144.2188,
+      "entry": 0.04812,
+      "qty": 4156.276,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.0470535,
+      "tp_price": 0.046917,
       "tf": "1h",
-      "opened_at": 1798347683,
+      "opened_at": 1798347637,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.04826,
-          "ts": 1798347683
+          "px": 0.04812,
+          "ts": 1798347637
         }
       ],
       "entry_candle_ts": 1798347600,
       "last_leg_candle_ts": 1798347600,
       "dry_run": true,
-      "order_id": "PAPER-BEATUSDT-1798347683",
-      "closed_at": 1798348831,
-      "close_px": 0.05035,
-      "pnl_usdt": -8.661417322834652,
+      "order_id": "PAPER-BEATUSDT-1798347637",
+      "closed_at": 1798348807,
+      "close_px": 0.05008,
+      "pnl_usdt": -8.1463009143807,
       "close_reason": "STOP",
       "why": "STOP"
     }
@@ -9789,7 +9825,7 @@
       "tf": "1h",
       "candle_ts": 1798347600,
       "side": "SELL",
-      "upper": 0.30020746771095674,
+      "upper": 0.30017997227926296,
       "open": 0.30612,
       "reported": false
     },
@@ -9798,7 +9834,7 @@
       "tf": "1h",
       "candle_ts": 1798347600,
       "side": "SELL",
-      "upper": 0.04683158584038361,
+      "upper": 0.04693139078435013,
       "open": 0.0481,
       "reported": false
     }
@@ -10241,11 +10277,11 @@
     "WOTAMALAILEUSDT": 1798387333,
     "GALUSDT": 1798388275,
     "PORUSDT": 1798389183,
-    "OROCHIUSDT": 1798390090,
-    "ARROWUSDT": 1798390112,
-    "BARUSDT": 1798391911
+    "ARROWUSDT": 1798389959,
+    "OROCHIUSDT": 1798389970,
+    "BARUSDT": 1798391823
   },
-  "last_trade_report_ts": 1798348264,
+  "last_trade_report_ts": 1798348899,
   "last_known_version": "2.10.0",
   "lessons": [
     {
@@ -13777,7 +13813,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798346926,
+      "ts": 1798346784,
       "kind": "gap_result",
       "symbol": "PROMUSDT",
       "tf": "15m",
@@ -13786,7 +13822,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798346929,
+      "ts": 1798346786,
       "kind": "gap_result",
       "symbol": "BEATUSDT",
       "tf": "15m",
@@ -13795,7 +13831,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798346938,
+      "ts": 1798346789,
       "kind": "gap_result",
       "symbol": "YBUSDT",
       "tf": "15m",
@@ -13804,7 +13840,7 @@
       "note": "miss"
     },
     {
-      "ts": 1798346941,
+      "ts": 1798346791,
       "kind": "gap_result",
       "symbol": "PROMUSDT",
       "tf": "15m",
@@ -13813,7 +13849,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798346945,
+      "ts": 1798346793,
       "kind": "gap_result",
       "symbol": "BEATUSDT",
       "tf": "15m",
@@ -13822,7 +13858,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798346961,
+      "ts": 1798346795,
       "kind": "gap_result",
       "symbol": "YBUSDT",
       "tf": "15m",
@@ -13831,7 +13867,7 @@
       "note": "miss"
     },
     {
-      "ts": 1798347837,
+      "ts": 1798347762,
       "kind": "gap_result",
       "symbol": "WOTAMALAILEUSDT",
       "tf": "1h",
@@ -13840,7 +13876,7 @@
       "note": "filled"
     },
     {
-      "ts": 1798347848,
+      "ts": 1798347764,
       "kind": "gap_result",
       "symbol": "MAGMAUSDT",
       "tf": "1h",
