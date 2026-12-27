@@ -165,6 +165,31 @@
       "last_leg_candle_ts": 1798387200,
       "dry_run": true,
       "order_id": "PAPER-MAGMAUSDT-1798387277"
+    },
+    {
+      "symbol": "THEUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.02615,
+      "qty": 7648.1836,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.025496249999999998,
+      "tf": "15m",
+      "opened_at": 1798391804,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02615,
+          "ts": 1798391804
+        }
+      ],
+      "entry_candle_ts": 1798391700,
+      "last_leg_candle_ts": 1798391700,
+      "dry_run": true,
+      "order_id": "PAPER-THEUSDT-1798391804"
     }
   ],
   "trade_history": [
@@ -9839,7 +9864,8 @@
       "side": "SELL",
       "upper": 0.024672830065213897,
       "open": 0.0254,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "THEUSDT",
@@ -10314,15 +10340,6 @@
   "last_trade_report_ts": 1798391413,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798193826,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798193829,
       "kind": "gap_result",
@@ -13907,6 +13924,15 @@
     },
     {
       "ts": 1798390973,
+      "kind": "gap_result",
+      "symbol": "THEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798391780,
       "kind": "gap_result",
       "symbol": "THEUSDT",
       "tf": "15m",
