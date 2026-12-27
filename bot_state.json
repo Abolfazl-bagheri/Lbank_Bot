@@ -6933,26 +6933,6 @@
   ],
   "pending": [
     {
-      "symbol": "WETUSDT",
-      "tf": "1h",
-      "candle_ts": 1798196400,
-      "side": "SELL",
-      "upper": 0.03826881901448983,
-      "open": 0.03819,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798198200,
-      "side": "LONG",
-      "upper": 0.21723335961199766,
-      "open": 0.21235,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "INITUSDT",
       "tf": "15m",
       "candle_ts": 1798218900,
@@ -9849,7 +9829,8 @@
       "side": "SELL",
       "upper": 0.29872287105539175,
       "open": 0.31598,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "WOTAMALAILEUSDT",
@@ -9921,6 +9902,24 @@
       "side": "SELL",
       "upper": 0.046747450206985564,
       "open": 0.0477,
+      "reported": false
+    },
+    {
+      "symbol": "PROMUSDT",
+      "tf": "15m",
+      "candle_ts": 1798344900,
+      "side": "SELL",
+      "upper": 4.1779559624003655,
+      "open": 4.27,
+      "reported": false
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798344900,
+      "side": "SELL",
+      "upper": 0.31446492806805554,
+      "open": 0.31699,
       "reported": false
     }
   ],
@@ -10369,15 +10368,6 @@
   "last_trade_report_ts": 1798344378,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798167861,
-      "kind": "gap_result",
-      "symbol": "SKYAIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798167865,
       "kind": "gap_result",
@@ -13962,6 +13952,15 @@
     },
     {
       "ts": 1798344282,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798345008,
       "kind": "gap_result",
       "symbol": "MAGMAUSDT",
       "tf": "15m",
