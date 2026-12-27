@@ -9840,7 +9840,8 @@
       "side": "SELL",
       "upper": 0.011000951204089188,
       "open": 0.011138,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANUSDT",
@@ -9858,7 +9859,8 @@
       "side": "SELL",
       "upper": 0.02939284019009501,
       "open": 0.0297,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10276,7 +10278,6 @@
     "SYNUSDT": 1798384657,
     "OROCHIUSDT": 1798390090,
     "ARROWUSDT": 1798390112,
-    "BARUSDT": 1798391911,
     "EDGEXUSDT": 1798395529,
     "APROUSDT": 1798401936,
     "BIANRENSHENGUSDT": 1798401873,
@@ -10309,29 +10310,12 @@
     "DRVUSDT": 1798445134,
     "MEMECOINUSDT": 1798445151,
     "NEIRO1USDT": 1798445153,
-    "HOTUSDT": 1798445126
+    "HOTUSDT": 1798445126,
+    "CITYUSDT": 1798445803
   },
   "last_trade_report_ts": 1798401991,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798221804,
-      "kind": "gap_result",
-      "symbol": "WETUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798221808,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798221819,
       "kind": "gap_result",
@@ -13910,6 +13894,24 @@
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798402614,
+      "kind": "gap_result",
+      "symbol": "XDPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798402625,
+      "kind": "gap_result",
+      "symbol": "PARTIUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
