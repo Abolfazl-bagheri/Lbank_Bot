@@ -6846,46 +6846,6 @@
   ],
   "pending": [
     {
-      "symbol": "TACUSDT",
-      "tf": "15m",
-      "candle_ts": 1798180200,
-      "side": "LONG",
-      "upper": 0.0005809058579189808,
-      "open": 0.000539,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "COREUSDT",
-      "tf": "15m",
-      "candle_ts": 1798181100,
-      "side": "SELL",
-      "upper": 0.00605148576007893,
-      "open": 0.00608,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SUPERUSDT",
-      "tf": "1h",
-      "candle_ts": 1798182000,
-      "side": "SELL",
-      "upper": 0.10748293593807016,
-      "open": 0.1118,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "TUTUSDT",
-      "tf": "1h",
-      "candle_ts": 1798182000,
-      "side": "SELL",
-      "upper": 0.010815125146815565,
-      "open": 0.010945,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "EVAAUSDT",
       "tf": "1h",
       "candle_ts": 1798182000,
@@ -9760,7 +9720,8 @@
       "side": "SELL",
       "upper": 184.93232434495445,
       "open": 188.6,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "JELLYJELLYUSDT",
@@ -9769,7 +9730,8 @@
       "side": "SELL",
       "upper": 0.0258842269394387,
       "open": 0.02635,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DYMUSDT",
@@ -9778,7 +9740,8 @@
       "side": "SELL",
       "upper": 0.008785182938035789,
       "open": 0.00916,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9839,6 +9802,42 @@
       "open": 0.20783,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "CFGUSDT",
+      "tf": "15m",
+      "candle_ts": 1798329600,
+      "side": "SELL",
+      "upper": 0.06145576076004173,
+      "open": 0.05769,
+      "reported": false
+    },
+    {
+      "symbol": "CFGUSDT",
+      "tf": "1h",
+      "candle_ts": 1798329600,
+      "side": "SELL",
+      "upper": 0.061653218043575035,
+      "open": 0.05769,
+      "reported": false
+    },
+    {
+      "symbol": "CFGUSDT",
+      "tf": "4h",
+      "candle_ts": 1798329600,
+      "side": "SELL",
+      "upper": 0.06254839402304184,
+      "open": 0.05769,
+      "reported": false
+    },
+    {
+      "symbol": "TRUTHUSDT",
+      "tf": "4h",
+      "candle_ts": 1798329600,
+      "side": "LONG",
+      "upper": 0.008200671698149553,
+      "open": 0.004594,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10282,38 +10281,13 @@
     "FIGUSDT": 1798362330,
     "JUVUSDT": 1798362338,
     "ARGUSUSDT": 1798363001,
-    "COREUSDT": 1798365825
+    "COREUSDT": 1798365825,
+    "ARCSOLUSDT": 1798372978,
+    "ZILUSDT": 1798373029
   },
-  "last_trade_report_ts": 1798328495,
+  "last_trade_report_ts": 1798329852,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798148836,
-      "kind": "gap_result",
-      "symbol": "CARDSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798149821,
-      "kind": "gap_result",
-      "symbol": "STRNUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798150222,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798150224,
       "kind": "gap_result",
@@ -13883,6 +13857,33 @@
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798329846,
+      "kind": "gap_result",
+      "symbol": "TAOUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798329848,
+      "kind": "gap_result",
+      "symbol": "JELLYJELLYUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798329850,
+      "kind": "gap_result",
+      "symbol": "DYMUSDT",
+      "tf": "4h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
