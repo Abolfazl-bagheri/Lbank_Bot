@@ -159,6 +159,31 @@
       "last_leg_candle_ts": 1798344900,
       "dry_run": true,
       "order_id": "PAPER-BEATUSDT-1798344916"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 4.275,
+      "qty": 46.7836,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 4.168125,
+      "tf": "15m",
+      "opened_at": 1798344932,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 4.275,
+          "ts": 1798344932
+        }
+      ],
+      "entry_candle_ts": 1798344900,
+      "last_leg_candle_ts": 1798344900,
+      "dry_run": true,
+      "order_id": "PAPER-PROMUSDT-1798344932"
     }
   ],
   "trade_history": [
@@ -6908,16 +6933,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798193700,
-      "side": "LONG",
-      "upper": 0.20955128939523007,
-      "open": 0.20795,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "WETUSDT",
       "tf": "1h",
       "candle_ts": 1798196400,
@@ -9897,6 +9912,15 @@
       "side": "SELL",
       "upper": 0.07924674144368397,
       "open": 0.08046,
+      "reported": false
+    },
+    {
+      "symbol": "BEATUSDT",
+      "tf": "15m",
+      "candle_ts": 1798344900,
+      "side": "SELL",
+      "upper": 0.046747450206985564,
+      "open": 0.0477,
       "reported": false
     }
   ],
