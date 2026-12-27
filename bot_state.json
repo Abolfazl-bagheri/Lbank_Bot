@@ -101,6 +101,31 @@
       "last_leg_candle_ts": 1798378507,
       "dry_run": true,
       "order_id": "PAPER-BANUSDT-1798372962"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.008002,
+      "qty": 24993.7516,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00780195,
+      "tf": "15m",
+      "opened_at": 1798385553,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.008002,
+          "ts": 1798385553
+        }
+      ],
+      "entry_candle_ts": 1798385400,
+      "last_leg_candle_ts": 1798385400,
+      "dry_run": true,
+      "order_id": "PAPER-HOMEUSDT-1798385553"
     }
   ],
   "trade_history": [
@@ -6819,16 +6844,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798247700,
-      "side": "LONG",
-      "upper": 0.21512616236119064,
-      "open": 0.20118,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SPORTFUNUSDT",
       "tf": "15m",
       "candle_ts": 1798247700,
@@ -9808,6 +9823,16 @@
       "side": "LONG",
       "upper": 0.21763934014420858,
       "open": 0.20639,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798385400,
+      "side": "SELL",
+      "upper": 0.0276194413081951,
+      "open": 0.02755,
       "reported": false
     }
   ],
@@ -10258,18 +10283,9 @@
     "CTKUSDT": 1798425085,
     "CARDSUSDT": 1798427745
   },
-  "last_trade_report_ts": 1798384295,
+  "last_trade_report_ts": 1798385196,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798189421,
-      "kind": "gap_result",
-      "symbol": "COREUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798189424,
       "kind": "gap_result",
@@ -13856,6 +13872,15 @@
       "ts": 1798383786,
       "kind": "gap_result",
       "symbol": "BLESSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798385480,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
