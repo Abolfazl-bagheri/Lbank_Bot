@@ -36,31 +36,6 @@
       "order_id": "PAPER-YOFCUSDT-1798331555"
     },
     {
-      "symbol": "PIXELUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002878,
-      "qty": 69492.7033,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00280605,
-      "tf": "15m",
-      "opened_at": 1798363839,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.002878,
-          "ts": 1798363839
-        }
-      ],
-      "entry_candle_ts": 1798363800,
-      "last_leg_candle_ts": 1798363800,
-      "dry_run": true,
-      "order_id": "PAPER-PIXELUSDT-1798363839"
-    },
-    {
       "symbol": "MAGMAUSDT",
       "side": "SELL",
       "status": "open",
@@ -87,36 +62,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CYSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04882,
-      "qty": 4096.6817,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0475995,
-      "tf": "1h",
-      "opened_at": 1797750066,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04882,
-          "ts": 1797750066
-        }
-      ],
-      "entry_candle_ts": 1797750000,
-      "last_leg_candle_ts": 1797750000,
-      "dry_run": true,
-      "order_id": "PAPER-CYSUSDT-1797750066",
-      "closed_at": 1797750311,
-      "close_px": 0.04707,
-      "pnl_usdt": 7.169192953707503,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "EGLDUSDT",
       "side": "SELL",
@@ -6795,19 +6740,39 @@
       "pnl_usdt": -7.931893687707649,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002878,
+      "qty": 69492.7033,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.00280605,
+      "tf": "15m",
+      "opened_at": 1798363839,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.002878,
+          "ts": 1798363839
+        }
+      ],
+      "entry_candle_ts": 1798363800,
+      "last_leg_candle_ts": 1798363800,
+      "dry_run": true,
+      "order_id": "PAPER-PIXELUSDT-1798363839",
+      "closed_at": 1798371992,
+      "close_px": 0.00275,
+      "pnl_usdt": 8.895066018068109,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798235100,
-      "side": "SELL",
-      "upper": 49697.24761569322,
-      "open": 49773.5,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "BLENDUSDT",
       "tf": "15m",
@@ -9789,6 +9754,16 @@
       "side": "LONG",
       "upper": 0.20930197726379185,
       "open": 0.20824,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "PROMUSDT",
+      "tf": "15m",
+      "candle_ts": 1798371900,
+      "side": "SELL",
+      "upper": 4.301752526374447,
+      "open": 4.342,
       "reported": false
     }
   ],
@@ -10240,15 +10215,6 @@
   "last_trade_report_ts": 1798367660,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798183926,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798183928,
       "kind": "gap_result",
@@ -13835,6 +13801,15 @@
       "ts": 1798367541,
       "kind": "gap_result",
       "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798371991,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
