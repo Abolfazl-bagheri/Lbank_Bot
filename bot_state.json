@@ -6886,16 +6886,6 @@
   "pending": [
     {
       "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798225200,
-      "side": "LONG",
-      "upper": 0.22545650996401156,
-      "open": 0.21461,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "INITUSDT",
       "tf": "1h",
       "candle_ts": 1798225200,
       "side": "LONG",
@@ -9796,7 +9786,8 @@
       "side": "SELL",
       "upper": 0.30020746771095674,
       "open": 0.30612,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BEATUSDT",
@@ -9805,7 +9796,8 @@
       "side": "SELL",
       "upper": 0.04683158584038361,
       "open": 0.0481,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BIANRENSHENGUSDT",
@@ -9824,7 +9816,8 @@
       "side": "SELL",
       "upper": 0.06369965336452856,
       "open": 0.06419,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "STRKUSDT",
@@ -9833,7 +9826,8 @@
       "side": "SELL",
       "upper": 0.06362752210122906,
       "open": 0.06419,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BEATUSDT",
@@ -9869,6 +9863,15 @@
       "side": "SELL",
       "upper": 0.5639375810570851,
       "open": 0.5703,
+      "reported": false
+    },
+    {
+      "symbol": "STRKUSDT",
+      "tf": "1h",
+      "candle_ts": 1798351200,
+      "side": "SELL",
+      "upper": 0.06299931229671162,
+      "open": 0.06414,
       "reported": false
     }
   ],
@@ -10315,45 +10318,9 @@
     "XZNUSDT": 1798392713,
     "B3USDT": 1798393613
   },
-  "last_trade_report_ts": 1798350079,
+  "last_trade_report_ts": 1798351476,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798172729,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798173135,
-      "kind": "gap_result",
-      "symbol": "CVCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798173141,
-      "kind": "gap_result",
-      "symbol": "PLAYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798173621,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798173628,
       "kind": "gap_result",
@@ -13917,6 +13884,42 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798351454,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798351457,
+      "kind": "gap_result",
+      "symbol": "BEATUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798351466,
+      "kind": "gap_result",
+      "symbol": "STRKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798351469,
+      "kind": "gap_result",
+      "symbol": "STRKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
