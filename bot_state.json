@@ -190,70 +190,9 @@
       "last_leg_candle_ts": 1798387200,
       "dry_run": true,
       "order_id": "PAPER-MAGMAUSDT-1798387277"
-    },
-    {
-      "symbol": "THEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02192,
-      "qty": 9124.0876,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.021372,
-      "tf": "15m",
-      "opened_at": 1798388129,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02192,
-          "ts": 1798388129
-        }
-      ],
-      "entry_candle_ts": 1798388100,
-      "last_leg_candle_ts": 1798388100,
-      "dry_run": true,
-      "order_id": "PAPER-THEUSDT-1798388129"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.13103999999999996,
-      "qty": 4578.7546,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.12776399999999996,
-      "tf": "15m",
-      "opened_at": 1797768917,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.13155
-      ],
-      "steps": [
-        {
-          "px": 0.13104,
-          "ts": 1797768917
-        },
-        {
-          "px": 0.13104,
-          "ts": 1797769038
-        }
-      ],
-      "entry_candle_ts": 1797768900,
-      "last_leg_candle_ts": 1797769038,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797768917",
-      "closed_at": 1797769233,
-      "close_px": 0.12533,
-      "pnl_usdt": 26.144688644688493,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "PROSUSDT",
       "side": "SELL",
@@ -6929,6 +6868,36 @@
       "pnl_usdt": 5.835962145110418,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "THEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02192,
+      "qty": 9124.0876,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.021372,
+      "tf": "15m",
+      "opened_at": 1798388129,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02192,
+          "ts": 1798388129
+        }
+      ],
+      "entry_candle_ts": 1798388100,
+      "last_leg_candle_ts": 1798388100,
+      "dry_run": true,
+      "order_id": "PAPER-THEUSDT-1798388129",
+      "closed_at": 1798388371,
+      "close_px": 0.02125,
+      "pnl_usdt": 6.11313868613136,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10334,7 +10303,6 @@
     "SKY1USDT": 1798373868,
     "ANSEMUSDT": 1798381074,
     "SYNUSDT": 1798384657,
-    "GALUSDT": 1798388275,
     "PORUSDT": 1798389183,
     "OROCHIUSDT": 1798390090,
     "ARROWUSDT": 1798390112,
@@ -10369,7 +10337,8 @@
     "NIULAIUSDT": 1798430593,
     "ARCSOLUSDT": 1798430615,
     "ZILUSDT": 1798430672,
-    "WOTAMALAILEUSDT": 1798430765
+    "WOTAMALAILEUSDT": 1798430765,
+    "GALUSDT": 1798431557
   },
   "last_trade_report_ts": 1798387506,
   "last_known_version": "2.10.0",
