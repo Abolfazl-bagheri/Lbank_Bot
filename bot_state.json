@@ -6842,16 +6842,6 @@
   ],
   "pending": [
     {
-      "symbol": "COLLECTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798255800,
-      "side": "SELL",
-      "upper": 0.03569092919825915,
-      "open": 0.03625,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "INITUSDT",
       "tf": "15m",
       "candle_ts": 1798256700,
@@ -9804,7 +9794,8 @@
       "side": "SELL",
       "upper": 0.20423702795630874,
       "open": 0.2064,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "VISTUSDT",
@@ -9813,7 +9804,8 @@
       "side": "SELL",
       "upper": 53.56532299948085,
       "open": 53.64,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CSOPSKHYNIX2LUSDT",
@@ -9822,7 +9814,8 @@
       "side": "SELL",
       "upper": 1.7050000058400443,
       "open": 1.705,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "VISTUSDT",
@@ -9831,6 +9824,15 @@
       "side": "SELL",
       "upper": 53.85550756282181,
       "open": 53.89,
+      "reported": false
+    },
+    {
+      "symbol": "CSOPSKHYNIX2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1798408800,
+      "side": "SELL",
+      "upper": 1.7050000058400443,
+      "open": 1.705,
       "reported": false
     }
   ],
@@ -10281,38 +10283,12 @@
     "NEIRO1USDT": 1798445153,
     "HOTUSDT": 1798445126,
     "CITYUSDT": 1798445803,
-    "AI1USDT": 1798449501
+    "AI1USDT": 1798449501,
+    "XTENUSDT": 1798452200
   },
-  "last_trade_report_ts": 1798407708,
+  "last_trade_report_ts": 1798409033,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798221819,
-      "kind": "gap_result",
-      "symbol": "TOWNSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798222611,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798223523,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798224410,
       "kind": "gap_result",
@@ -13881,6 +13857,33 @@
       "ts": 1798402625,
       "kind": "gap_result",
       "symbol": "PARTIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798409014,
+      "kind": "gap_result",
+      "symbol": "ARXUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798409025,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798409027,
+      "kind": "gap_result",
+      "symbol": "CSOPSKHYNIX2LUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
