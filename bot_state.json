@@ -6927,16 +6927,6 @@
   ],
   "pending": [
     {
-      "symbol": "WETUSDT",
-      "tf": "15m",
-      "candle_ts": 1798244100,
-      "side": "SELL",
-      "upper": 0.042169668433292756,
-      "open": 0.04416,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "AUCTIONUSDT",
       "tf": "15m",
       "candle_ts": 1798244100,
@@ -9823,7 +9813,8 @@
       "side": "SELL",
       "upper": 0.01050132316154388,
       "open": 0.01066,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MAGMAUSDT",
@@ -9886,7 +9877,8 @@
       "side": "SELL",
       "upper": 0.00909152115320741,
       "open": 0.00901,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AIOTUSDT",
@@ -9913,6 +9905,15 @@
       "side": "SELL",
       "upper": 0.010794917510289817,
       "open": 0.01095,
+      "reported": false
+    },
+    {
+      "symbol": "AIOTUSDT",
+      "tf": "1h",
+      "candle_ts": 1798376400,
+      "side": "SELL",
+      "upper": 0.049682333823642094,
+      "open": 0.05158,
       "reported": false
     }
   ],
@@ -10364,24 +10365,6 @@
   "last_trade_report_ts": 1798376186,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798185899,
-      "kind": "gap_result",
-      "symbol": "EVAAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798185901,
-      "kind": "gap_result",
-      "symbol": "CATIUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798185904,
       "kind": "gap_result",
@@ -13959,6 +13942,24 @@
       "ts": 1798373150,
       "kind": "gap_result",
       "symbol": "PROMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798376596,
+      "kind": "gap_result",
+      "symbol": "PIPPINUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798376599,
+      "kind": "gap_result",
+      "symbol": "DYMUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
