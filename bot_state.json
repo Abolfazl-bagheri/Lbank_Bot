@@ -6908,26 +6908,6 @@
   ],
   "pending": [
     {
-      "symbol": "0GUSDT",
-      "tf": "15m",
-      "candle_ts": 1798186500,
-      "side": "SELL",
-      "upper": 0.07332604060142532,
-      "open": 0.0735,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "COREUSDT",
-      "tf": "15m",
-      "candle_ts": 1798186500,
-      "side": "SELL",
-      "upper": 0.006323160952615406,
-      "open": 0.0063,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "AKEUSDT",
       "tf": "15m",
       "candle_ts": 1798186500,
@@ -9791,7 +9771,8 @@
       "side": "SELL",
       "upper": 0.004476241741633466,
       "open": 0.004641,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DOSUSDT",
@@ -9800,7 +9781,8 @@
       "side": "SELL",
       "upper": 0.05760309218102552,
       "open": 0.0581,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9819,7 +9801,8 @@
       "side": "LONG",
       "upper": 0.24650219322918143,
       "open": 0.20742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DOSUSDT",
@@ -9828,7 +9811,8 @@
       "side": "SELL",
       "upper": 0.05764178257059785,
       "open": 0.0581,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "IDUSDT",
@@ -9877,7 +9861,8 @@
       "side": "SELL",
       "upper": 0.004098020935780287,
       "open": 0.00412,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9886,7 +9871,8 @@
       "side": "LONG",
       "upper": 0.2103994800608551,
       "open": 0.20465,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "YOFCUSDT",
@@ -9895,6 +9881,25 @@
       "side": "SELL",
       "upper": 9.424,
       "open": 9.424,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "tf": "1h",
+      "candle_ts": 1798336800,
+      "side": "SELL",
+      "upper": 0.004900370666047926,
+      "open": 0.005129,
+      "reported": false
+    },
+    {
+      "symbol": "NVDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798336800,
+      "side": "SELL",
+      "upper": 4.6170795652181535,
+      "open": 4.59,
       "reported": false
     }
   ],
@@ -10343,69 +10348,6 @@
   "last_trade_report_ts": 1798336563,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798159227,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798159230,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798159641,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798159653,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798159664,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798159667,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798160601,
-      "kind": "gap_result",
-      "symbol": "STRNUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798160604,
       "kind": "gap_result",
@@ -13936,6 +13878,69 @@
     },
     {
       "ts": 1798335987,
+      "kind": "gap_result",
+      "symbol": "YOFCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798336977,
+      "kind": "gap_result",
+      "symbol": "BIGTIMEUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798336979,
+      "kind": "gap_result",
+      "symbol": "DOSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798336981,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798336983,
+      "kind": "gap_result",
+      "symbol": "DOSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798336985,
+      "kind": "gap_result",
+      "symbol": "SAHARAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798336987,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798336989,
       "kind": "gap_result",
       "symbol": "YOFCUSDT",
       "tf": "15m",
