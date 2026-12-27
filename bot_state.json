@@ -9812,7 +9812,8 @@
       "side": "SELL",
       "upper": 0.03752180539382169,
       "open": 0.038,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLUAIUSDT",
@@ -10291,15 +10292,6 @@
   "last_trade_report_ts": 1798380192,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798187519,
-      "kind": "gap_result",
-      "symbol": "0GUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798187522,
       "kind": "gap_result",
@@ -13890,6 +13882,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798380983,
+      "kind": "gap_result",
+      "symbol": "HOLOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
