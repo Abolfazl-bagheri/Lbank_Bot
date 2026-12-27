@@ -111,87 +111,36 @@
       "order_id": "PAPER-THEUSDT-1798401698"
     },
     {
-      "symbol": "XDPUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01118,
-      "qty": 17889.0877,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0109005,
-      "tf": "15m",
-      "opened_at": 1798401717,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01118,
-          "ts": 1798401717
-        }
-      ],
-      "entry_candle_ts": 1798401600,
-      "last_leg_candle_ts": 1798401600,
-      "dry_run": true,
-      "order_id": "PAPER-XDPUSDT-1798401717"
-    },
-    {
       "symbol": "CSOPSKHYNIX2LUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 1.738,
-      "qty": 115.0748,
-      "margin": 10.0,
+      "entry": 1.7339953916185025,
+      "qty": 346.0217,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 1.69455,
+      "tp_price": 1.69064550682804,
       "tf": "15m",
       "opened_at": 1798407956,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 1.738,
           "ts": 1798407956
+        },
+        {
+          "px": 1.732,
+          "ts": 1798408907
         }
       ],
       "entry_candle_ts": 1798407900,
-      "last_leg_candle_ts": 1798407900,
+      "last_leg_candle_ts": 1798408800,
       "dry_run": true,
       "order_id": "PAPER-CSOPSKHYNIX2LUSDT-1798407956"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "LUNAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0308,
-      "qty": 6493.5065,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03003,
-      "tf": "4h",
-      "opened_at": 1797796879,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0308,
-          "ts": 1797796879
-        }
-      ],
-      "entry_candle_ts": 1797796800,
-      "last_leg_candle_ts": 1797796800,
-      "dry_run": true,
-      "order_id": "PAPER-LUNAUSDT-1797796879",
-      "closed_at": 1797799224,
-      "close_px": 0.03003,
-      "pnl_usdt": 4.999999999999999,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "PHAUSDT",
       "side": "SELL",
@@ -6859,19 +6808,39 @@
       "pnl_usdt": -55.15390915841269,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "XDPUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01118,
+      "qty": 17889.0877,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0109005,
+      "tf": "15m",
+      "opened_at": 1798401717,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01118,
+          "ts": 1798401717
+        }
+      ],
+      "entry_candle_ts": 1798401600,
+      "last_leg_candle_ts": 1798401600,
+      "dry_run": true,
+      "order_id": "PAPER-XDPUSDT-1798401717",
+      "closed_at": 1798408307,
+      "close_px": 0.0109,
+      "pnl_usdt": 5.008944543828278,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CNPYUSDT",
-      "tf": "15m",
-      "candle_ts": 1798254900,
-      "side": "SELL",
-      "upper": 0.035215610904461715,
-      "open": 0.0351,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "COLLECTUSDT",
       "tf": "15m",
@@ -9854,6 +9823,15 @@
       "upper": 1.7050000058400443,
       "open": 1.705,
       "reported": false
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "1h",
+      "candle_ts": 1798408800,
+      "side": "SELL",
+      "upper": 53.85550756282181,
+      "open": 53.89,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10250,7 +10228,6 @@
     "GMESTOCKUSDT": 1798113917,
     "QUACKAIUSDT": 1798119976,
     "BNCSTOCKUSDT": 1798142736,
-    "XTENUSDT": 1798176708,
     "METEORAUSDT": 1798193936,
     "UP2USDT": 1798200320,
     "FLOCK1USDT": 1798201910,
