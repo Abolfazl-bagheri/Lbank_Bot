@@ -36,35 +36,6 @@
       "order_id": "PAPER-YOFCUSDT-1798331555"
     },
     {
-      "symbol": "BIGTIMEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005373575581394615,
-      "qty": 111657.49710000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.00523923619185975,
-      "tf": "4h",
-      "opened_at": 1798344065,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005405,
-          "ts": 1798344065
-        },
-        {
-          "px": 0.005358,
-          "ts": 1798358486
-        }
-      ],
-      "entry_candle_ts": 1798344000,
-      "last_leg_candle_ts": 1798358400,
-      "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1798344065"
-    },
-    {
       "symbol": "MAGMAUSDT",
       "side": "SELL",
       "status": "open",
@@ -141,40 +112,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RESOLVUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.013026624073622484,
-      "qty": 46059.516,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.01270095847178192,
-      "tf": "1h",
-      "opened_at": 1797740136,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01306,
-          "ts": 1797740136
-        },
-        {
-          "px": 0.01301,
-          "ts": 1797742845
-        }
-      ],
-      "entry_candle_ts": 1797740100,
-      "last_leg_candle_ts": 1797742800,
-      "dry_run": true,
-      "order_id": "PAPER-RESOLVUSDT-1797740136",
-      "closed_at": 1797743830,
-      "close_px": 0.01243,
-      "pnl_usdt": 27.48021606751898,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CYSUSDT",
       "side": "SELL",
@@ -6866,6 +6803,40 @@
       "pnl_usdt": 8.372641509433956,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005373575581394615,
+      "qty": 111657.49710000001,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.00523923619185975,
+      "tf": "4h",
+      "opened_at": 1798344065,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.005405,
+          "ts": 1798344065
+        },
+        {
+          "px": 0.005358,
+          "ts": 1798358486
+        }
+      ],
+      "entry_candle_ts": 1798344000,
+      "last_leg_candle_ts": 1798358400,
+      "dry_run": true,
+      "order_id": "PAPER-BIGTIMEUSDT-1798344065",
+      "closed_at": 1798363021,
+      "close_px": 0.005584,
+      "pnl_usdt": -23.495463914264725,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
