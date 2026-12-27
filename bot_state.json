@@ -61,31 +61,6 @@
       "order_id": "PAPER-MAGMAUSDT-1798387277"
     },
     {
-      "symbol": "RIVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 1.3873,
-      "qty": 144.1649,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 1.3526175,
-      "tf": "4h",
-      "opened_at": 1798401688,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.3873,
-          "ts": 1798401688
-        }
-      ],
-      "entry_candle_ts": 1798401600,
-      "last_leg_candle_ts": 1798401600,
-      "dry_run": true,
-      "order_id": "PAPER-RIVERUSDT-1798401688"
-    },
-    {
       "symbol": "THEUSDT",
       "side": "SELL",
       "status": "open",
@@ -145,42 +120,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "PHAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.02882,
-      "qty": 20818.8758,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0280995,
-      "tf": "1h",
-      "opened_at": 1797800446,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.02893
-      ],
-      "steps": [
-        {
-          "px": 0.02882,
-          "ts": 1797800446
-        },
-        {
-          "px": 0.02882,
-          "ts": 1797800600
-        }
-      ],
-      "entry_candle_ts": 1797800400,
-      "last_leg_candle_ts": 1797800600,
-      "dry_run": true,
-      "order_id": "PAPER-PHAUSDT-1797800446",
-      "closed_at": 1797800723,
-      "close_px": 0.02807,
-      "pnl_usdt": 15.614156835530824,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "JELLYJELLYUSDT",
       "side": "SELL",
@@ -6842,29 +6781,39 @@
       "pnl_usdt": 5.008944543828278,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 1.3873,
+      "qty": 144.1649,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 1.3526175,
+      "tf": "4h",
+      "opened_at": 1798401688,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 1.3873,
+          "ts": 1798401688
+        }
+      ],
+      "entry_candle_ts": 1798401600,
+      "last_leg_candle_ts": 1798401600,
+      "dry_run": true,
+      "order_id": "PAPER-RIVERUSDT-1798401688",
+      "closed_at": 1798410716,
+      "close_px": 1.347,
+      "pnl_usdt": 5.809846464355224,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "COLLECTUSDT",
-      "tf": "1h",
-      "candle_ts": 1798257600,
-      "side": "SELL",
-      "upper": 0.035062758211570615,
-      "open": 0.03563,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BLUAIUSDT",
-      "tf": "4h",
-      "candle_ts": 1798257600,
-      "side": "SELL",
-      "upper": 0.006988641795018767,
-      "open": 0.007121,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "MOCAUSDT",
       "tf": "4h",
@@ -9837,6 +9786,25 @@
       "side": "SELL",
       "upper": 1.7050000058400443,
       "open": 1.705,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CSOPSKHYNIX2LUSDT",
+      "tf": "15m",
+      "candle_ts": 1798410600,
+      "side": "SELL",
+      "upper": 1.7050000058400443,
+      "open": 1.705,
+      "reported": false
+    },
+    {
+      "symbol": "AKEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798410600,
+      "side": "LONG",
+      "upper": 0.0003983981375184047,
+      "open": 0.0003687,
       "reported": false
     }
   ],
@@ -10293,15 +10261,6 @@
   "last_trade_report_ts": 1798410026,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798225497,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798225501,
       "kind": "gap_result",
@@ -13886,6 +13845,15 @@
     },
     {
       "ts": 1798409813,
+      "kind": "gap_result",
+      "symbol": "CSOPSKHYNIX2LUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798410715,
       "kind": "gap_result",
       "symbol": "CSOPSKHYNIX2LUSDT",
       "tf": "15m",
