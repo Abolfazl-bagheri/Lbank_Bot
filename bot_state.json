@@ -6902,26 +6902,6 @@
   ],
   "pending": [
     {
-      "symbol": "TUTUSDT",
-      "tf": "4h",
-      "candle_ts": 1798185600,
-      "side": "SELL",
-      "upper": 0.010669788600231126,
-      "open": 0.010798,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798185600,
-      "side": "LONG",
-      "upper": 0.20650251441238196,
-      "open": 0.19563,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "INITUSDT",
       "tf": "1h",
       "candle_ts": 1798185600,
@@ -9881,12 +9861,32 @@
       "side": "SELL",
       "upper": 0.020897854285636324,
       "open": 0.02123,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "YOFCUSDT",
       "tf": "15m",
       "candle_ts": 1798334100,
+      "side": "SELL",
+      "upper": 9.424,
+      "open": 9.424,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798335000,
+      "side": "LONG",
+      "upper": 0.21075798877805135,
+      "open": 0.20543,
+      "reported": false
+    },
+    {
+      "symbol": "YOFCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798335000,
       "side": "SELL",
       "upper": 9.424,
       "open": 9.424,
@@ -10341,24 +10341,6 @@
   "last_trade_report_ts": 1798334711,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798158732,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798158734,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798159222,
       "kind": "gap_result",
@@ -13936,6 +13918,24 @@
       "ts": 1798334203,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798335081,
+      "kind": "gap_result",
+      "symbol": "IDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798335083,
+      "kind": "gap_result",
+      "symbol": "YOFCUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
