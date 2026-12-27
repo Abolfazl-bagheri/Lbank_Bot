@@ -117,31 +117,6 @@
       "order_id": "PAPER-SAHARAUSDT-1798344079"
     },
     {
-      "symbol": "MAGMAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.30662,
-      "qty": 652.2732,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.2989545,
-      "tf": "1h",
-      "opened_at": 1798347636,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.30662,
-          "ts": 1798347636
-        }
-      ],
-      "entry_candle_ts": 1798347600,
-      "last_leg_candle_ts": 1798347600,
-      "dry_run": true,
-      "order_id": "PAPER-MAGMAUSDT-1798347636"
-    },
-    {
       "symbol": "BEATUSDT",
       "side": "SELL",
       "status": "open",
@@ -168,47 +143,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.06697365181758909,
-      "qty": 20903.7429,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06529931052214936,
-      "tf": "4h",
-      "opened_at": 1797667259,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.06706,
-        0.06764
-      ],
-      "steps": [
-        {
-          "px": 0.0652,
-          "ts": 1797667259
-        },
-        {
-          "px": 0.06686,
-          "ts": 1797667846
-        },
-        {
-          "px": 0.06749,
-          "ts": 1797668217
-        }
-      ],
-      "entry_candle_ts": 1797667200,
-      "last_leg_candle_ts": 1797668217,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1797667259",
-      "closed_at": 1797671831,
-      "close_px": 0.0644,
-      "pnl_usdt": 53.798955960147474,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BIRBUSDT",
       "side": "SELL",
@@ -6914,6 +6848,36 @@
       "pnl_usdt": 8.842105263157897,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.30662,
+      "qty": 652.2732,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.2989545,
+      "tf": "1h",
+      "opened_at": 1798347636,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.30662,
+          "ts": 1798347636
+        }
+      ],
+      "entry_candle_ts": 1798347600,
+      "last_leg_candle_ts": 1798347600,
+      "dry_run": true,
+      "order_id": "PAPER-MAGMAUSDT-1798347636",
+      "closed_at": 1798347912,
+      "close_px": 0.35294,
+      "pnl_usdt": -30.213293327245438,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
