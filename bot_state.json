@@ -6864,16 +6864,6 @@
   ],
   "pending": [
     {
-      "symbol": "IDOLUSDT",
-      "tf": "15m",
-      "candle_ts": 1798302600,
-      "side": "LONG",
-      "upper": 0.03371367208337559,
-      "open": 0.027526,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "DYMUSDT",
       "tf": "15m",
       "candle_ts": 1798303500,
@@ -9773,7 +9763,8 @@
       "side": "LONG",
       "upper": 0.2119708581935305,
       "open": 0.20633,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "GPROUSDT",
@@ -9845,6 +9836,15 @@
       "side": "SELL",
       "upper": 4.67128865141049,
       "open": 4.69,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798431300,
+      "side": "LONG",
+      "upper": 0.2119757281642791,
+      "open": 0.20729,
       "reported": false
     }
   ],
@@ -10299,15 +10299,6 @@
   "last_trade_report_ts": 1798430805,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798256815,
-      "kind": "gap_result",
-      "symbol": "COLLECTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798257910,
       "kind": "gap_result",
@@ -13892,6 +13883,15 @@
     },
     {
       "ts": 1798430797,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798431441,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
