@@ -6804,26 +6804,6 @@
   ],
   "pending": [
     {
-      "symbol": "HOMEUSDT",
-      "tf": "15m",
-      "candle_ts": 1798386300,
-      "side": "SELL",
-      "upper": 0.008048538332232754,
-      "open": 0.008212,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "candle_ts": 1798387200,
-      "side": "LONG",
-      "upper": 0.21990639791960323,
-      "open": 0.21689,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "UBUSDT",
       "tf": "1h",
       "candle_ts": 1798387200,
@@ -9709,7 +9689,8 @@
       "side": "SELL",
       "upper": 0.020089899419210498,
       "open": 0.02036,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HUMAUSDT",
@@ -9727,7 +9708,8 @@
       "side": "SELL",
       "upper": 42.41713665447041,
       "open": 42.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AEVOUSDT",
@@ -9754,7 +9736,8 @@
       "side": "LONG",
       "upper": 0.19584926507816033,
       "open": 0.19109,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PUMPUSDT",
@@ -9763,7 +9746,8 @@
       "side": "SELL",
       "upper": 0.0033539337243312724,
       "open": 0.003378,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INITUSDT",
@@ -9781,6 +9765,24 @@
       "side": "SELL",
       "upper": 0.0033720014476850057,
       "open": 0.003378,
+      "reported": false
+    },
+    {
+      "symbol": "BSPUSDT",
+      "tf": "15m",
+      "candle_ts": 1798492500,
+      "side": "SELL",
+      "upper": 42.42232578012311,
+      "open": 42.16,
+      "reported": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798492500,
+      "side": "SELL",
+      "upper": 48750.725259983454,
+      "open": 48631.4,
       "reported": false
     }
   ],
@@ -10226,47 +10228,13 @@
     "MEMECOINUSDT": 1798534052,
     "NEIRO1USDT": 1798534053,
     "CYBERLEEKUSDT": 1798534056,
-    "RIOTUSDT": 1798534176
+    "RIOTUSDT": 1798534176,
+    "IRENONUSDT": 1798535825,
+    "FIGHT1USDT": 1798535829
   },
   "last_trade_report_ts": 1798492250,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798335985,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798335987,
-      "kind": "gap_result",
-      "symbol": "YOFCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798336977,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798336979,
-      "kind": "gap_result",
-      "symbol": "DOSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798336981,
       "kind": "gap_result",
@@ -13830,6 +13798,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798492649,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798492652,
+      "kind": "gap_result",
+      "symbol": "BSPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798492655,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798492657,
+      "kind": "gap_result",
+      "symbol": "PUMPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
