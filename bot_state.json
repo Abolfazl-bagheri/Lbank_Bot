@@ -6805,16 +6805,6 @@
   ],
   "pending": [
     {
-      "symbol": "PIPPINUSDT",
-      "tf": "4h",
-      "candle_ts": 1798387200,
-      "side": "SELL",
-      "upper": 0.011972612415835967,
-      "open": 0.01268,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "HOMEUSDT",
       "tf": "1h",
       "candle_ts": 1798387200,
@@ -9770,7 +9760,8 @@
       "side": "LONG",
       "upper": 0.07524123188827035,
       "open": 0.0742,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BSPUSDT",
@@ -9779,7 +9770,8 @@
       "side": "SELL",
       "upper": 42.39588793394736,
       "open": 42.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BSPUSDT",
@@ -9787,6 +9779,15 @@
       "candle_ts": 1798495200,
       "side": "SELL",
       "upper": 42.474150482363925,
+      "open": 42.16,
+      "reported": false
+    },
+    {
+      "symbol": "BSPUSDT",
+      "tf": "15m",
+      "candle_ts": 1798496100,
+      "side": "SELL",
+      "upper": 42.37979515584418,
       "open": 42.16,
       "reported": false
     }
@@ -10240,24 +10241,6 @@
   "last_trade_report_ts": 1798495458,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798338708,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798339591,
-      "kind": "gap_result",
-      "symbol": "SAHARAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798339594,
       "kind": "gap_result",
@@ -13833,6 +13816,24 @@
     },
     {
       "ts": 1798495452,
+      "kind": "gap_result",
+      "symbol": "BSPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798496228,
+      "kind": "gap_result",
+      "symbol": "AXISUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798496231,
       "kind": "gap_result",
       "symbol": "BSPUSDT",
       "tf": "15m",
