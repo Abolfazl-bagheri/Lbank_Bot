@@ -9694,7 +9694,8 @@
       "side": "SELL",
       "upper": 42.27858501258816,
       "open": 42.16,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BSPUSDT",
@@ -10183,15 +10184,6 @@
   "last_trade_report_ts": 1798499433,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798343231,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798344267,
       "kind": "gap_result",
@@ -13782,6 +13774,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798499827,
+      "kind": "gap_result",
+      "symbol": "BSPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
