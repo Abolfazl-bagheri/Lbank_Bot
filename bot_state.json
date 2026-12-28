@@ -1,39 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "DAMDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 7.685670245260686,
-      "qty": 182.1572,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 7.493528489129169,
-      "tf": "15m",
-      "opened_at": 1798421452,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 7.7,
-          "ts": 1798421452
-        },
-        {
-          "px": 7.71,
-          "ts": 1798422356
-        },
-        {
-          "px": 7.67,
-          "ts": 1798423310
-        }
-      ],
-      "entry_candle_ts": 1798421400,
-      "last_leg_candle_ts": 1798423200,
-      "dry_run": true,
-      "order_id": "PAPER-DAMDUSDT-1798421452"
-    },
-    {
       "symbol": "NVDUSDT",
       "side": "SELL",
       "status": "open",
@@ -70,39 +37,6 @@
       "order_id": "PAPER-NVDUSDT-1798423356"
     },
     {
-      "symbol": "FRHCUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 196.35469649368864,
-      "qty": 7.13,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 191.4458290813464,
-      "tf": "15m",
-      "opened_at": 1798435865,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 195.73,
-          "ts": 1798435865
-        },
-        {
-          "px": 195.9,
-          "ts": 1798436767
-        },
-        {
-          "px": 196.74,
-          "ts": 1798440359
-        }
-      ],
-      "entry_candle_ts": 1798435800,
-      "last_leg_candle_ts": 1798440300,
-      "dry_run": true,
-      "order_id": "PAPER-FRHCUSDT-1798435865"
-    },
-    {
       "symbol": "HOLOUSDT",
       "side": "SELL",
       "status": "open",
@@ -133,77 +67,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "RDWUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 7.168,
-      "qty": 27.9018,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 6.9888,
-      "tf": "15m",
-      "opened_at": 1797863577,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 7.168,
-          "ts": 1797863577
-        }
-      ],
-      "entry_candle_ts": 1797863400,
-      "last_leg_candle_ts": 1797863400,
-      "dry_run": true,
-      "order_id": "PAPER-RDWUSDT-1797863577",
-      "closed_at": 1797864023,
-      "close_px": 6.917,
-      "pnl_usdt": 7.003348214285724,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
-    {
-      "symbol": "MINIMAXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 32.06452560578994,
-      "qty": 43.662,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 31.26291246564519,
-      "tf": "1h",
-      "opened_at": 1797829255,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        32.13,
-        32.35
-      ],
-      "steps": [
-        {
-          "px": 31.39,
-          "ts": 1797829255
-        },
-        {
-          "px": 32.06,
-          "ts": 1797830438
-        },
-        {
-          "px": 32.24,
-          "ts": 1797830716
-        }
-      ],
-      "entry_candle_ts": 1797829200,
-      "last_leg_candle_ts": 1797830716,
-      "dry_run": true,
-      "order_id": "PAPER-MINIMAXUSDT-1797829255",
-      "closed_at": 1797866485,
-      "close_px": 31.26,
-      "pnl_usdt": 35.12716395537529,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "GPROUSDT",
       "side": "SELL",
@@ -6801,6 +6664,82 @@
       "pnl_usdt": 50.592094112714314,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 7.685670245260686,
+      "qty": 182.1572,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 7.493528489129169,
+      "tf": "15m",
+      "opened_at": 1798421452,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 7.7,
+          "ts": 1798421452
+        },
+        {
+          "px": 7.71,
+          "ts": 1798422356
+        },
+        {
+          "px": 7.67,
+          "ts": 1798423310
+        }
+      ],
+      "entry_candle_ts": 1798421400,
+      "last_leg_candle_ts": 1798423200,
+      "dry_run": true,
+      "order_id": "PAPER-DAMDUSDT-1798421452",
+      "closed_at": 1798490416,
+      "close_px": 7.381,
+      "pnl_usdt": 55.49787198168989,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "FRHCUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 196.35469649368864,
+      "qty": 7.13,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 191.4458290813464,
+      "tf": "15m",
+      "opened_at": 1798435865,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 195.73,
+          "ts": 1798435865
+        },
+        {
+          "px": 195.9,
+          "ts": 1798436767
+        },
+        {
+          "px": 196.74,
+          "ts": 1798440359
+        }
+      ],
+      "entry_candle_ts": 1798435800,
+      "last_leg_candle_ts": 1798440300,
+      "dry_run": true,
+      "order_id": "PAPER-FRHCUSDT-1798435865",
+      "closed_at": 1798490417,
+      "close_px": 186.22,
+      "pnl_usdt": 72.25992219452795,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -10151,7 +10090,6 @@
     "SIMOUSDT": 1797550308,
     "STXSTOCKUSDT": 1797552239,
     "AEHRUSDT": 1797704218,
-    "FWDIUSDT": 1797737625,
     "ONSEMIUSDT": 1797787136,
     "KNTQUSDT": 1797794201,
     "ATMUSDT": 1797798706,
@@ -10169,7 +10107,6 @@
     "FLYUSDT": 1797949145,
     "NGASUSDT": 1797969798,
     "OSCRUSDT": 1797981523,
-    "SPACE1USDT": 1798003948,
     "MONTRAUSDT": 1798041724,
     "SXTUSDT": 1798041853,
     "TRUMPSOLUSDT": 1798048019,
@@ -10210,32 +10147,18 @@
     "TSTUSDT": 1798459434,
     "AINBSCUSDT": 1798460198,
     "BARUSDT": 1798460208,
-    "COREUSDT": 1798464813,
     "HK1888USDT": 1798468328,
     "FIGUSDT": 1798470234,
     "CARDSUSDT": 1798471127,
     "QUACKAIUSDT": 1798471130,
     "OROCHIUSDT": 1798471911,
-    "LIGHT1USDT": 1798471912,
     "ZCATUSDT": 1798472819,
     "APEXUSDT": 1798472826,
     "SKY1USDT": 1798473955,
     "BIANRENSHENGUSDT": 1798473920,
-    "GALUSDT": 1798476416,
     "STONKBROKERUSDT": 1798476418,
-    "PORUSDT": 1798479116,
-    "XZNUSDT": 1798480013,
-    "B3USDT": 1798486473,
     "XTIUSDT": 1798487253,
-    "ZILUSDT": 1798488145,
-    "ARCSOLUSDT": 1798488146,
-    "1000WOJAKUSDT": 1798488384,
     "MASTOCKUSDT": 1798488310,
-    "1000SATSUSDT": 1798488387,
-    "PIPEDOGUSDT": 1798488398,
-    "CYBERLEEKUSDT": 1798488388,
-    "MEMECOINUSDT": 1798489015,
-    "NEIRO1USDT": 1798489016,
     "CITYUSDT": 1798497219
   },
   "last_trade_report_ts": 1798456238,
