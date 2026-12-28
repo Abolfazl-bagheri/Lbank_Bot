@@ -99,75 +99,9 @@
       "last_leg_candle_ts": 1798493400,
       "dry_run": true,
       "order_id": "PAPER-BSPUSDT-1798491695"
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0034933537698100393,
-      "qty": 400761.0143,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.003406019925564788,
-      "tf": "1h",
-      "opened_at": 1798491810,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.003499,
-        0.003522
-      ],
-      "steps": [
-        {
-          "px": 0.003429,
-          "ts": 1798491810
-        },
-        {
-          "px": 0.003493,
-          "ts": 1798491964
-        },
-        {
-          "px": 0.00351,
-          "ts": 1798492844
-        }
-      ],
-      "entry_candle_ts": 1798491600,
-      "last_leg_candle_ts": 1798492844,
-      "dry_run": true,
-      "order_id": "PAPER-PUMPUSDT-1798491810"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TACUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.000592,
-      "qty": 337837.8378,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0005771999999999999,
-      "tf": "15m",
-      "opened_at": 1797903127,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.000592,
-          "ts": 1797903127
-        }
-      ],
-      "entry_candle_ts": 1797903000,
-      "last_leg_candle_ts": 1797903000,
-      "dry_run": true,
-      "order_id": "PAPER-TACUSDT-1797903127",
-      "closed_at": 1797903996,
-      "close_px": 0.000577,
-      "pnl_usdt": 5.0675675675675445,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BANKUSDT",
       "side": "SELL",
@@ -6799,6 +6733,47 @@
       "closed_at": 1798494932,
       "close_px": 0.1456,
       "pnl_usdt": 6.896551724137909,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0034933537698100393,
+      "qty": 400761.0143,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.003406019925564788,
+      "tf": "1h",
+      "opened_at": 1798491810,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.003499,
+        0.003522
+      ],
+      "steps": [
+        {
+          "px": 0.003429,
+          "ts": 1798491810
+        },
+        {
+          "px": 0.003493,
+          "ts": 1798491964
+        },
+        {
+          "px": 0.00351,
+          "ts": 1798492844
+        }
+      ],
+      "entry_candle_ts": 1798491600,
+      "last_leg_candle_ts": 1798492844,
+      "dry_run": true,
+      "order_id": "PAPER-PUMPUSDT-1798491810",
+      "closed_at": 1798496516,
+      "close_px": 0.003405,
+      "pnl_usdt": 35.408746403826505,
       "close_reason": "TP50",
       "why": "TP50"
     }
