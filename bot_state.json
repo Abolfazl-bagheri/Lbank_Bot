@@ -6790,16 +6790,6 @@
     {
       "symbol": "HOMEUSDT",
       "tf": "15m",
-      "candle_ts": 1798385400,
-      "side": "SELL",
-      "upper": 0.007869403275791938,
-      "open": 0.007757,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "HOMEUSDT",
-      "tf": "15m",
       "candle_ts": 1798386300,
       "side": "SELL",
       "upper": 0.008048538332232754,
@@ -9634,7 +9624,8 @@
       "side": "SELL",
       "upper": 0.037458086746196564,
       "open": 0.03813,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9643,7 +9634,8 @@
       "side": "SELL",
       "upper": 0.01637202517553116,
       "open": 0.01659,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HUSDT",
@@ -9652,7 +9644,8 @@
       "side": "SELL",
       "upper": 0.004172644674548262,
       "open": 0.00422,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INITUSDT",
@@ -9670,7 +9663,8 @@
       "side": "LONG",
       "upper": 0.21911904532486562,
       "open": 0.20796,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BSPUSDT",
@@ -9679,7 +9673,8 @@
       "side": "SELL",
       "upper": 42.40402734619113,
       "open": 42.16,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9688,7 +9683,8 @@
       "side": "LONG",
       "upper": 0.19676921162684666,
       "open": 0.19093,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANKUSDT",
@@ -9760,6 +9756,15 @@
       "side": "LONG",
       "upper": 0.2164498328656133,
       "open": 0.19109,
+      "reported": false
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "tf": "1h",
+      "candle_ts": 1798491600,
+      "side": "SELL",
+      "upper": 0.0033720014476850057,
+      "open": 0.003378,
       "reported": false
     }
   ],
@@ -10210,60 +10215,6 @@
   "last_trade_report_ts": 1798491341,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798333369,
-      "kind": "gap_result",
-      "symbol": "DOSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798333371,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798334201,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798334203,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798335081,
-      "kind": "gap_result",
-      "symbol": "IDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798335083,
-      "kind": "gap_result",
-      "symbol": "YOFCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798335985,
       "kind": "gap_result",
@@ -13809,6 +13760,60 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798491864,
+      "kind": "gap_result",
+      "symbol": "HOLOUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798491876,
+      "kind": "gap_result",
+      "symbol": "BANKUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798491886,
+      "kind": "gap_result",
+      "symbol": "HUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798491891,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798491895,
+      "kind": "gap_result",
+      "symbol": "BSPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798491912,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
