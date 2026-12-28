@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "USARUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 6.816640975889547,
-      "qty": 205.3798,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.646224951492308,
-      "tf": "15m",
-      "opened_at": 1798420673,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        6.77,
-        6.89
-      ],
-      "steps": [
-        {
-          "px": 6.721,
-          "ts": 1798420673
-        },
-        {
-          "px": 6.752,
-          "ts": 1798425270
-        },
-        {
-          "px": 6.874,
-          "ts": 1798428736
-        }
-      ],
-      "entry_candle_ts": 1798420500,
-      "last_leg_candle_ts": 1798428736,
-      "dry_run": true,
-      "order_id": "PAPER-USARUSDT-1798420673"
-    },
-    {
       "symbol": "DAMDUSDT",
       "side": "SELL",
       "status": "open",
@@ -140,36 +104,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KATUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.003067,
-      "qty": 65210.3032,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.002990325,
-      "tf": "15m",
-      "opened_at": 1797860746,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.003067,
-          "ts": 1797860746
-        }
-      ],
-      "entry_candle_ts": 1797860700,
-      "last_leg_candle_ts": 1797860700,
-      "dry_run": true,
-      "order_id": "PAPER-KATUSDT-1797860746",
-      "closed_at": 1797861391,
-      "close_px": 0.002907,
-      "pnl_usdt": 10.433648516465603,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "KATUSDT",
       "side": "SELL",
@@ -6797,19 +6731,50 @@
       "pnl_usdt": 36.04115632082307,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "USARUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 6.816640975889547,
+      "qty": 205.3798,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 6.646224951492308,
+      "tf": "15m",
+      "opened_at": 1798420673,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        6.77,
+        6.89
+      ],
+      "steps": [
+        {
+          "px": 6.721,
+          "ts": 1798420673
+        },
+        {
+          "px": 6.752,
+          "ts": 1798425270
+        },
+        {
+          "px": 6.874,
+          "ts": 1798428736
+        }
+      ],
+      "entry_candle_ts": 1798420500,
+      "last_leg_candle_ts": 1798428736,
+      "dry_run": true,
+      "order_id": "PAPER-USARUSDT-1798420673",
+      "closed_at": 1798449534,
+      "close_px": 6.579,
+      "pnl_usdt": 48.80664353926179,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "PIXELUSDT",
-      "tf": "15m",
-      "candle_ts": 1798362900,
-      "side": "SELL",
-      "upper": 0.0027548684918203693,
-      "open": 0.002715,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "PIXELUSDT",
       "tf": "15m",
@@ -9782,6 +9747,15 @@
       "side": "LONG",
       "upper": 0.20961971553034414,
       "open": 0.20605,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798449300,
+      "side": "SELL",
+      "upper": 6.526309660839032,
+      "open": 6.512,
       "reported": false
     }
   ],
