@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1798432354,
+  "updated_at": 1798432366,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "GPROUSDT",
-      "tf": "1h",
-      "gap": 1.02,
-      "ts": 1798423215
-    },
-    {
-      "kind": "SELL",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 4.86,
-      "ts": 1798423265
-    },
     {
       "kind": "SELL",
       "symbol": "XDPUSDT",
@@ -1402,6 +1388,20 @@
       "tf": "15m",
       "gap": 2.58,
       "ts": 1798432354
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1798432359
+    },
+    {
+      "kind": "SELL",
+      "symbol": "CATIUSDT",
+      "tf": "15m",
+      "gap": 1.2,
+      "ts": 1798432366
     }
   ],
   "trades": [
@@ -1469,14 +1469,27 @@
       "px": 0.788,
       "pnl": -12.1781,
       "tf": "1h"
+    },
+    {
+      "symbol": "HOLOUSDT",
+      "side": "SELL",
+      "entry": 0.0377,
+      "tp": 0.0367575,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 0.0377,
+      "pnl": -0.24,
+      "tf": "15m"
     }
   ],
   "start": 1000.0,
   "session_start": 1798416370,
   "realized": 20.9986,
   "closed_n": 5,
-  "open_upnl": -34.7666,
-  "equity": 986.232,
+  "open_upnl": -35.0066,
+  "equity": 985.992,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
