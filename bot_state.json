@@ -6770,16 +6770,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798279200,
-      "side": "LONG",
-      "upper": 0.25363587193672466,
-      "open": 0.24024,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "POWERUSDT",
       "tf": "1h",
       "candle_ts": 1798279200,
@@ -9681,7 +9671,8 @@
       "side": "SELL",
       "upper": 3.328851891263928,
       "open": 3.41,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USARUSDT",
@@ -9690,7 +9681,8 @@
       "side": "SELL",
       "upper": 6.615219134647754,
       "open": 6.71,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "USARUSDT",
@@ -9699,7 +9691,8 @@
       "side": "SELL",
       "upper": 6.611768361465754,
       "open": 6.71,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9738,7 +9731,8 @@
       "side": "LONG",
       "upper": 48.056926613299474,
       "open": 47.42,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9747,7 +9741,8 @@
       "side": "LONG",
       "upper": 48.056926613299474,
       "open": 47.42,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9756,6 +9751,16 @@
       "side": "LONG",
       "upper": 48.059238523748235,
       "open": 47.42,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798421400,
+      "side": "SELL",
+      "upper": 7.519202734550756,
+      "open": 7.5,
       "reported": false
     }
   ],
@@ -10211,60 +10216,6 @@
   "last_trade_report_ts": 1798421152,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798245110,
-      "kind": "gap_result",
-      "symbol": "AUCTIONUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798245112,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798245115,
-      "kind": "gap_result",
-      "symbol": "BLENDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798245118,
-      "kind": "gap_result",
-      "symbol": "MOVEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798246001,
-      "kind": "gap_result",
-      "symbol": "WETUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798246010,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798246013,
       "kind": "gap_result",
@@ -13804,6 +13755,60 @@
     },
     {
       "ts": 1798421126,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798421528,
+      "kind": "gap_result",
+      "symbol": "CRMLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798421532,
+      "kind": "gap_result",
+      "symbol": "USARUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798421535,
+      "kind": "gap_result",
+      "symbol": "USARUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798421537,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798421540,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798421542,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
