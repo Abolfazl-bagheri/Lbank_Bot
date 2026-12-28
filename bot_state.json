@@ -169,24 +169,28 @@
       "symbol": "FRHCUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 195.73,
-      "qty": 1.0218,
-      "margin": 10.0,
+      "entry": 195.84330188987175,
+      "qty": 3.0637,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 190.83675,
+      "tp_price": 190.94721934262495,
       "tf": "15m",
       "opened_at": 1798435865,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 195.73,
           "ts": 1798435865
+        },
+        {
+          "px": 195.9,
+          "ts": 1798436767
         }
       ],
       "entry_candle_ts": 1798435800,
-      "last_leg_candle_ts": 1798435800,
+      "last_leg_candle_ts": 1798436700,
       "dry_run": true,
       "order_id": "PAPER-FRHCUSDT-1798435865"
     }
@@ -6852,26 +6856,6 @@
   ],
   "pending": [
     {
-      "symbol": "CFGUSDT",
-      "tf": "15m",
-      "candle_ts": 1798331400,
-      "side": "SELL",
-      "upper": 0.06401683292020335,
-      "open": 0.06485,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CNPYUSDT",
-      "tf": "15m",
-      "candle_ts": 1798331400,
-      "side": "LONG",
-      "upper": 0.042541128565048505,
-      "open": 0.0355,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "INITUSDT",
       "tf": "15m",
       "candle_ts": 1798331400,
@@ -9835,6 +9819,24 @@
       "upper": 192.68653299727572,
       "open": 192.44,
       "reported": false
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798436700,
+      "side": "SELL",
+      "upper": 7.5,
+      "open": 7.5,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798436700,
+      "side": "LONG",
+      "upper": 0.21164635153129022,
+      "open": 0.20952,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10284,7 +10286,7 @@
     "STONKBROKERUSDT": 1798476418,
     "PORUSDT": 1798479116
   },
-  "last_trade_report_ts": 1798435592,
+  "last_trade_report_ts": 1798436514,
   "last_known_version": "2.10.0",
   "lessons": [
     {
