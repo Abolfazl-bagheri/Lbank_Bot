@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "BELUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.08564,
-      "qty": 2335.3573,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.08349899999999999,
-      "tf": "15m",
-      "opened_at": 1798417034,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08564,
-          "ts": 1798417034
-        }
-      ],
-      "entry_candle_ts": 1798416900,
-      "last_leg_candle_ts": 1798416900,
-      "dry_run": true,
-      "order_id": "PAPER-BELUSDT-1798417034"
-    },
-    {
       "symbol": "USARUSDT",
       "side": "SELL",
       "status": "open",
@@ -147,46 +122,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "LGELECTRONICSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 129.11252939603258,
-      "qty": 10.8433,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 125.88471616113176,
-      "tf": "1h",
-      "opened_at": 1797812121,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        129.66
-      ],
-      "steps": [
-        {
-          "px": 131.32,
-          "ts": 1797812121
-        },
-        {
-          "px": 129.38,
-          "ts": 1797813396
-        },
-        {
-          "px": 128.44,
-          "ts": 1797814849
-        }
-      ],
-      "entry_candle_ts": 1797812100,
-      "last_leg_candle_ts": 1797814800,
-      "dry_run": true,
-      "order_id": "PAPER-LGELECTRONICSUSDT-1797812121",
-      "closed_at": 1797821274,
-      "close_px": 125.85,
-      "pnl_usdt": 35.376436166279454,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "HYUNDAIUSDT",
       "side": "SELL",
@@ -6836,6 +6771,36 @@
       "pnl_usdt": 8.791848617176143,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BELUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.08564,
+      "qty": 2335.3573,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.08349899999999999,
+      "tf": "15m",
+      "opened_at": 1798417034,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.08564,
+          "ts": 1798417034
+        }
+      ],
+      "entry_candle_ts": 1798416900,
+      "last_leg_candle_ts": 1798416900,
+      "dry_run": true,
+      "order_id": "PAPER-BELUSDT-1798417034",
+      "closed_at": 1798425338,
+      "close_px": 0.08948,
+      "pnl_usdt": -8.9677720691266,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
