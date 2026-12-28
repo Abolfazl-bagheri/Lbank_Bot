@@ -124,64 +124,9 @@
       "last_leg_candle_ts": 1798426800,
       "dry_run": true,
       "order_id": "PAPER-CRMLUSDT-1798426856"
-    },
-    {
-      "symbol": "AXISUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0773,
-      "qty": 2587.3221,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.07536749999999999,
-      "tf": "15m",
-      "opened_at": 1798428638,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0773,
-          "ts": 1798428638
-        }
-      ],
-      "entry_candle_ts": 1798428600,
-      "last_leg_candle_ts": 1798428600,
-      "dry_run": true,
-      "order_id": "PAPER-AXISUSDT-1798428638"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FRAXUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.3647,
-      "qty": 548.3959,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.3555825,
-      "tf": "1h",
-      "opened_at": 1797829269,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.3647,
-          "ts": 1797829269
-        }
-      ],
-      "entry_candle_ts": 1797829200,
-      "last_leg_candle_ts": 1797829200,
-      "dry_run": true,
-      "order_id": "PAPER-FRAXUSDT-1797829269",
-      "closed_at": 1797829562,
-      "close_px": 0.3522,
-      "pnl_usdt": 6.854949273375382,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "TWSTUSDT",
       "side": "SELL",
@@ -6820,19 +6765,39 @@
       "pnl_usdt": 6.719367588932803,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AXISUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0773,
+      "qty": 2587.3221,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.07536749999999999,
+      "tf": "15m",
+      "opened_at": 1798428638,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0773,
+          "ts": 1798428638
+        }
+      ],
+      "entry_candle_ts": 1798428600,
+      "last_leg_candle_ts": 1798428600,
+      "dry_run": true,
+      "order_id": "PAPER-AXISUSDT-1798428638",
+      "closed_at": 1798429650,
+      "close_px": 0.074,
+      "pnl_usdt": 8.538163001293654,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "COWUSDT",
-      "tf": "1h",
-      "candle_ts": 1798297200,
-      "side": "SELL",
-      "upper": 0.11992583647953857,
-      "open": 0.1232,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "BELUSDT",
       "tf": "1h",
@@ -9811,6 +9776,16 @@
       "side": "SELL",
       "upper": 0.07543973671942088,
       "open": 0.0762,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798429500,
+      "side": "LONG",
+      "upper": 0.2119574405486169,
+      "open": 0.20566,
       "reported": false
     }
   ],
@@ -10259,20 +10234,13 @@
     "CARDSUSDT": 1798471127,
     "QUACKAIUSDT": 1798471130,
     "OROCHIUSDT": 1798471911,
-    "LIGHT1USDT": 1798471912
+    "LIGHT1USDT": 1798471912,
+    "ZCATUSDT": 1798472819,
+    "APEXUSDT": 1798472826
   },
   "last_trade_report_ts": 1798428387,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798254202,
-      "kind": "gap_result",
-      "symbol": "MOVEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798254208,
       "kind": "gap_result",
@@ -13859,6 +13827,15 @@
       "ts": 1798428734,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798429648,
+      "kind": "gap_result",
+      "symbol": "AXISUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
