@@ -6724,26 +6724,6 @@
   ],
   "pending": [
     {
-      "symbol": "IDOLUSDT",
-      "tf": "4h",
-      "candle_ts": 1798272000,
-      "side": "SELL",
-      "upper": 0.03073112541548226,
-      "open": 0.031368,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "ZKCUSDT",
-      "tf": "4h",
-      "candle_ts": 1798272000,
-      "side": "SELL",
-      "upper": 0.01947432075826103,
-      "open": 0.01977,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MEUSDT",
       "tf": "4h",
       "candle_ts": 1798272000,
@@ -9686,7 +9666,8 @@
       "side": "LONG",
       "upper": 0.005119197292016305,
       "open": 0.004495,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BELUSDT",
@@ -9695,7 +9676,8 @@
       "side": "SELL",
       "upper": 0.08408637288488509,
       "open": 0.08592,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BIGTIMEUSDT",
@@ -9704,7 +9686,8 @@
       "side": "LONG",
       "upper": 0.005116098026791312,
       "open": 0.004495,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AXISUSDT",
@@ -9713,6 +9696,25 @@
       "side": "SELL",
       "upper": 0.07100294903753633,
       "open": 0.0703,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BELUSDT",
+      "tf": "15m",
+      "candle_ts": 1798417800,
+      "side": "SELL",
+      "upper": 0.08512595211427207,
+      "open": 0.08597,
+      "reported": false
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798417800,
+      "side": "LONG",
+      "upper": 0.48741869115321773,
+      "open": 0.43812,
       "reported": false
     }
   ],
@@ -10169,42 +10171,6 @@
   "last_trade_report_ts": 1798417220,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798236164,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798236173,
-      "kind": "gap_result",
-      "symbol": "BLENDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798236176,
-      "kind": "gap_result",
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798236990,
-      "kind": "gap_result",
-      "symbol": "BLENDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798237905,
       "kind": "gap_result",
@@ -13764,6 +13730,42 @@
       "ts": 1798416305,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798417909,
+      "kind": "gap_result",
+      "symbol": "BIGTIMEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798417912,
+      "kind": "gap_result",
+      "symbol": "BELUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798417914,
+      "kind": "gap_result",
+      "symbol": "BIGTIMEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798417919,
+      "kind": "gap_result",
+      "symbol": "AXISUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
