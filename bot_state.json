@@ -73,24 +73,30 @@
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 46.8,
-      "qty": 4.2735,
-      "margin": 10.0,
+      "entry": 46.77999571183533,
+      "qty": 12.826,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 45.629999999999995,
+      "tp_price": 45.61049581903945,
       "tf": "15m",
       "opened_at": 1798501633,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        46.91
+      ],
       "steps": [
         {
           "px": 46.8,
           "ts": 1798501633
+        },
+        {
+          "px": 46.77,
+          "ts": 1798501664
         }
       ],
       "entry_candle_ts": 1798501500,
-      "last_leg_candle_ts": 1798501500,
+      "last_leg_candle_ts": 1798501664,
       "dry_run": true,
       "order_id": "PAPER-CRCLUSDT-1798501633"
     },
@@ -6800,16 +6806,6 @@
   "pending": [
     {
       "symbol": "RIVERUSDT",
-      "tf": "15m",
-      "candle_ts": 1798392600,
-      "side": "SELL",
-      "upper": 1.361539287799697,
-      "open": 1.325,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "RIVERUSDT",
       "tf": "4h",
       "candle_ts": 1798401600,
       "side": "SELL",
@@ -9779,6 +9775,15 @@
       "side": "SELL",
       "upper": 46.68355438103607,
       "open": 46.7,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1798501500,
+      "side": "SELL",
+      "upper": 42.1559919055939,
+      "open": 42.22,
       "reported": false
     }
   ],
