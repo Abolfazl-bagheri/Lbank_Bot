@@ -6769,16 +6769,6 @@
   ],
   "pending": [
     {
-      "symbol": "CHIPUSDT",
-      "tf": "1h",
-      "candle_ts": 1798293600,
-      "side": "SELL",
-      "upper": 0.020729527148388844,
-      "open": 0.02097,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BLESSUSDT",
       "tf": "1h",
       "candle_ts": 1798293600,
@@ -9748,7 +9738,8 @@
       "side": "SELL",
       "upper": 10.03879879903232,
       "open": 10.202,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9757,6 +9748,16 @@
       "side": "LONG",
       "upper": 0.21497128678903896,
       "open": 0.2093,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798425900,
+      "side": "LONG",
+      "upper": 0.21417438304045291,
+      "open": 0.20868,
       "reported": false
     }
   ],
@@ -10212,24 +10213,6 @@
   "last_trade_report_ts": 1798425276,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798250624,
-      "kind": "gap_result",
-      "symbol": "MOVEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798250626,
-      "kind": "gap_result",
-      "symbol": "ORCAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798250637,
       "kind": "gap_result",
@@ -13811,6 +13794,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798426041,
+      "kind": "gap_result",
+      "symbol": "YOFCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798426043,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
