@@ -4,17 +4,18 @@
       "symbol": "USARUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 6.741634934920764,
-      "qty": 88.9992,
-      "margin": 30.0,
+      "entry": 6.816640975889547,
+      "qty": 205.3798,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 6.573094061547745,
+      "tp_price": 6.646224951492308,
       "tf": "15m",
       "opened_at": 1798420673,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        6.77
+        6.77,
+        6.89
       ],
       "steps": [
         {
@@ -24,10 +25,14 @@
         {
           "px": 6.752,
           "ts": 1798425270
+        },
+        {
+          "px": 6.874,
+          "ts": 1798428736
         }
       ],
       "entry_candle_ts": 1798420500,
-      "last_leg_candle_ts": 1798425270,
+      "last_leg_candle_ts": 1798428736,
       "dry_run": true,
       "order_id": "PAPER-USARUSDT-1798420673"
     },
@@ -6820,16 +6825,6 @@
   "pending": [
     {
       "symbol": "COWUSDT",
-      "tf": "15m",
-      "candle_ts": 1798297200,
-      "side": "SELL",
-      "upper": 0.1214037137538436,
-      "open": 0.1232,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "COWUSDT",
       "tf": "1h",
       "candle_ts": 1798297200,
       "side": "SELL",
@@ -9806,6 +9801,16 @@
       "side": "LONG",
       "upper": 0.21284726237313095,
       "open": 0.2063,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "AXISUSDT",
+      "tf": "15m",
+      "candle_ts": 1798428600,
+      "side": "SELL",
+      "upper": 0.07543973671942088,
+      "open": 0.0762,
       "reported": false
     }
   ],
@@ -10254,20 +10259,13 @@
     "HK1888USDT": 1798468328,
     "FIGUSDT": 1798470234,
     "CARDSUSDT": 1798471127,
-    "QUACKAIUSDT": 1798471130
+    "QUACKAIUSDT": 1798471130,
+    "OROCHIUSDT": 1798471911,
+    "LIGHT1USDT": 1798471912
   },
   "last_trade_report_ts": 1798428387,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798253203,
-      "kind": "gap_result",
-      "symbol": "TACUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798254202,
       "kind": "gap_result",
@@ -13852,6 +13850,15 @@
     },
     {
       "ts": 1798427063,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798428734,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
