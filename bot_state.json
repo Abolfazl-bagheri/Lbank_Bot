@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "SILVERUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 42.64537296292912,
-      "qty": 32.829,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 41.57923863885589,
-      "tf": "5m",
-      "opened_at": 1798506327,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        42.59,
-        42.86
-      ],
-      "steps": [
-        {
-          "px": 42.52,
-          "ts": 1798506327
-        },
-        {
-          "px": 42.5,
-          "ts": 1798508037
-        },
-        {
-          "px": 42.75,
-          "ts": 1798533179
-        }
-      ],
-      "entry_candle_ts": 1798506300,
-      "last_leg_candle_ts": 1798533179,
-      "dry_run": true,
-      "order_id": "PAPER-SILVERUSDT-1798506327"
-    },
-    {
       "symbol": "HK0992USDT",
       "side": "SELL",
       "status": "open",
@@ -113,36 +77,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TOWNSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0007545,
-      "qty": 265076.2094,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0007356375,
-      "tf": "15m",
-      "opened_at": 1797975917,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0007545,
-          "ts": 1797975917
-        }
-      ],
-      "entry_candle_ts": 1797975900,
-      "last_leg_candle_ts": 1797975900,
-      "dry_run": true,
-      "order_id": "PAPER-TOWNSUSDT-1797975917",
-      "closed_at": 1797976177,
-      "close_px": 0.0007309,
-      "pnl_usdt": 6.255798542080829,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BTCUSDT",
       "side": "SELL",
@@ -6765,19 +6699,50 @@
       "pnl_usdt": 8.339210479513802,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 42.64537296292912,
+      "qty": 32.829,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 41.57923863885589,
+      "tf": "5m",
+      "opened_at": 1798506327,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        42.59,
+        42.86
+      ],
+      "steps": [
+        {
+          "px": 42.52,
+          "ts": 1798506327
+        },
+        {
+          "px": 42.5,
+          "ts": 1798508037
+        },
+        {
+          "px": 42.75,
+          "ts": 1798533179
+        }
+      ],
+      "entry_candle_ts": 1798506300,
+      "last_leg_candle_ts": 1798533179,
+      "dry_run": true,
+      "order_id": "PAPER-SILVERUSDT-1798506327",
+      "closed_at": 1798566484,
+      "close_px": 41.31,
+      "pnl_usdt": 43.83880402982786,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CRMLUSDT",
-      "tf": "1h",
-      "candle_ts": 1798430400,
-      "side": "SELL",
-      "upper": 3.3646301495104995,
-      "open": 3.415,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "INITUSDT",
       "tf": "15m",
@@ -9748,7 +9713,8 @@
       "side": "LONG",
       "upper": 187.10954797009464,
       "open": 186.4,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "LRCXUSDT",
@@ -9757,6 +9723,16 @@
       "side": "LONG",
       "upper": 187.10954797009464,
       "open": 186.4,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "tf": "15m",
+      "candle_ts": 1798566300,
+      "side": "SELL",
+      "upper": 0.11454294504209366,
+      "open": 0.11582,
       "reported": false
     }
   ],
@@ -10168,11 +10144,9 @@
     "AINBSCUSDT": 1798460198,
     "CARDSUSDT": 1798471127,
     "QUACKAIUSDT": 1798471130,
-    "OROCHIUSDT": 1798471911,
     "ZCATUSDT": 1798472819,
     "APEXUSDT": 1798472826,
     "SKY1USDT": 1798473955,
-    "BIANRENSHENGUSDT": 1798473920,
     "STONKBROKERUSDT": 1798476418,
     "XTIUSDT": 1798487253,
     "MASTOCKUSDT": 1798488310,
@@ -10205,29 +10179,12 @@
     "CTKUSDT": 1798585335,
     "OFCUSDT": 1798585480,
     "ARCSOLUSDT": 1798589151,
-    "HK1888USDT": 1798589775
+    "HK1888USDT": 1798589775,
+    "OROCHIUSDT": 1798609651
   },
   "last_trade_report_ts": 1798545973,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798402625,
-      "kind": "gap_result",
-      "symbol": "PARTIUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798409014,
-      "kind": "gap_result",
-      "symbol": "ARXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798409025,
       "kind": "gap_result",
@@ -13806,6 +13763,24 @@
       "kind": "gap_result",
       "symbol": "MAGMAUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798566479,
+      "kind": "gap_result",
+      "symbol": "LRCXUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798566483,
+      "kind": "gap_result",
+      "symbol": "LRCXUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
