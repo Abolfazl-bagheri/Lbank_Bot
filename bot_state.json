@@ -86,72 +86,9 @@
       "last_leg_candle_ts": 1798528709,
       "dry_run": true,
       "order_id": "PAPER-MUSDT-1798527671"
-    },
-    {
-      "symbol": "BANANAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 2.948,
-      "qty": 67.8426,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 2.8743,
-      "tf": "15m",
-      "opened_at": 1798530332,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 2.948,
-          "ts": 1798530332
-        }
-      ],
-      "entry_candle_ts": 1798530300,
-      "last_leg_candle_ts": 1798530300,
-      "dry_run": true,
-      "order_id": "PAPER-BANANAUSDT-1798530332"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DAMDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 7.238090943495336,
-      "qty": 193.4212,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 7.057138669907952,
-      "tf": "15m",
-      "opened_at": 1797912916,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 7.11,
-          "ts": 1797912916
-        },
-        {
-          "px": 7.22,
-          "ts": 1797919260
-        },
-        {
-          "px": 7.28,
-          "ts": 1797920132
-        }
-      ],
-      "entry_candle_ts": 1797912900,
-      "last_leg_candle_ts": 1797920100,
-      "dry_run": true,
-      "order_id": "PAPER-DAMDUSDT-1797912916",
-      "closed_at": 1797938810,
-      "close_px": 7.52,
-      "pnl_usdt": -54.52717880827545,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "SSPCUSDT",
       "side": "SELL",
@@ -6766,6 +6703,36 @@
       "closed_at": 1798529114,
       "close_px": 0.01073,
       "pnl_usdt": 7.187780772686421,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 2.948,
+      "qty": 67.8426,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 2.8743,
+      "tf": "15m",
+      "opened_at": 1798530332,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 2.948,
+          "ts": 1798530332
+        }
+      ],
+      "entry_candle_ts": 1798530300,
+      "last_leg_candle_ts": 1798530300,
+      "dry_run": true,
+      "order_id": "PAPER-BANANAUSDT-1798530332",
+      "closed_at": 1798530670,
+      "close_px": 2.842,
+      "pnl_usdt": 7.191316146540018,
       "close_reason": "TP50",
       "why": "TP50"
     }
