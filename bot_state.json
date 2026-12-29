@@ -6786,36 +6786,6 @@
     {
       "symbol": "CRCLUSDT",
       "tf": "5m",
-      "candle_ts": 1798420800,
-      "side": "LONG",
-      "upper": 48.00766707896126,
-      "open": 47.56,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1798421100,
-      "side": "LONG",
-      "upper": 48.056926613299474,
-      "open": 47.42,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1798421100,
-      "side": "LONG",
-      "upper": 48.056926613299474,
-      "open": 47.42,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
       "candle_ts": 1798421100,
       "side": "LONG",
       "upper": 48.059238523748235,
@@ -9633,7 +9603,8 @@
       "side": "SELL",
       "upper": 0.008260649776453174,
       "open": 0.00839,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PLAYUSDT",
@@ -9752,7 +9723,8 @@
       "side": "SELL",
       "upper": 0.008810536454620354,
       "open": 0.00889,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PLAYUSDT",
@@ -9761,7 +9733,8 @@
       "side": "SELL",
       "upper": 0.008876540847307275,
       "open": 0.00897,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BANUSDT",
@@ -9770,6 +9743,34 @@
       "side": "SELL",
       "upper": 0.07610990953515501,
       "open": 0.07633,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798538400,
+      "side": "SELL",
+      "upper": 0.009267679149043428,
+      "open": 0.00947,
+      "reported": false
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "tf": "1h",
+      "candle_ts": 1798538400,
+      "side": "SELL",
+      "upper": 0.009065205613133762,
+      "open": 0.00943,
+      "reported": false
+    },
+    {
+      "symbol": "ZEREBROUSDT",
+      "tf": "1h",
+      "candle_ts": 1798538400,
+      "side": "SELL",
+      "upper": 0.022615770683659733,
+      "open": 0.022947,
       "reported": false
     }
   ],
@@ -10225,42 +10226,6 @@
   "last_trade_report_ts": 1798538163,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798380182,
-      "kind": "gap_result",
-      "symbol": "AIOTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798380184,
-      "kind": "gap_result",
-      "symbol": "HOLOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798380186,
-      "kind": "gap_result",
-      "symbol": "HOLOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798380983,
-      "kind": "gap_result",
-      "symbol": "HOLOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798382786,
       "kind": "gap_result",
@@ -13821,6 +13786,42 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798538565,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798538567,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798538569,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798538571,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
