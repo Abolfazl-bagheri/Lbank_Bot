@@ -6733,16 +6733,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "candle_ts": 1798437600,
-      "side": "LONG",
-      "upper": 0.2230451615166363,
-      "open": 0.20771,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ELSAUSDT",
       "tf": "15m",
       "candle_ts": 1798438500,
@@ -9670,7 +9660,8 @@
       "side": "SELL",
       "upper": 0.01081229714869777,
       "open": 0.01098,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XAUTUSDT",
@@ -9719,6 +9710,15 @@
       "side": "SELL",
       "upper": 0.011127771699010679,
       "open": 0.01132,
+      "reported": false
+    },
+    {
+      "symbol": "APRUSDT",
+      "tf": "1h",
+      "candle_ts": 1798581600,
+      "side": "SELL",
+      "upper": 0.022626856992481195,
+      "open": 0.02297,
       "reported": false
     }
   ],
@@ -10169,18 +10169,9 @@
     "NEIRO1USDT": 1798622218,
     "FIGHT1USDT": 1798623214
   },
-  "last_trade_report_ts": 1798580496,
+  "last_trade_report_ts": 1798581824,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798417918,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798417921,
       "kind": "gap_result",
@@ -13771,6 +13762,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798581821,
+      "kind": "gap_result",
+      "symbol": "SAGAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
