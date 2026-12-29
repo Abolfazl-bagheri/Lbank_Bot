@@ -9688,7 +9688,8 @@
       "side": "SELL",
       "upper": 0.004754794597540762,
       "open": 0.00484,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "HYPERUSDT",
@@ -9697,7 +9698,8 @@
       "side": "SELL",
       "upper": 0.03573819150867075,
       "open": 0.0367,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SILVERUSDT",
@@ -10166,27 +10168,9 @@
     "ZILUSDT": 1798545927,
     "1000000BABYDOGEUSDT": 1798545928
   },
-  "last_trade_report_ts": 1798506234,
+  "last_trade_report_ts": 1798507136,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798347837,
-      "kind": "gap_result",
-      "symbol": "WOTAMALAILEUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798347848,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798350430,
       "kind": "gap_result",
@@ -13768,6 +13752,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798507023,
+      "kind": "gap_result",
+      "symbol": "HUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798507026,
+      "kind": "gap_result",
+      "symbol": "HYPERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
