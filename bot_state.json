@@ -6774,16 +6774,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798419900,
-      "side": "SELL",
-      "upper": 3623.4824412617813,
-      "open": 3626.0,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1798419900,
@@ -9742,7 +9732,8 @@
       "side": "SELL",
       "upper": 0.00841066283496577,
       "open": 0.00852,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MAGMAUSDT",
@@ -9751,7 +9742,8 @@
       "side": "SELL",
       "upper": 1.071243922683979,
       "open": 1.08903,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PLAYUSDT",
@@ -9760,6 +9752,16 @@
       "side": "SELL",
       "upper": 0.00842302119097657,
       "open": 0.00852,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798536600,
+      "side": "SELL",
+      "upper": 1.1081887594610986,
+      "open": 1.12667,
       "reported": false
     }
   ],
@@ -10208,38 +10210,13 @@
     "1000WOJAKUSDT": 1798578201,
     "NEIRO1USDT": 1798578204,
     "PIPEDOGUSDT": 1798578206,
-    "CYBERLEEKUSDT": 1798578207
+    "CYBERLEEKUSDT": 1798578207,
+    "FIGHT1USDT": 1798579871,
+    "IRENONUSDT": 1798579876
   },
   "last_trade_report_ts": 1798536111,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798373143,
-      "kind": "gap_result",
-      "symbol": "BEATUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798373145,
-      "kind": "gap_result",
-      "symbol": "BELUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798373148,
-      "kind": "gap_result",
-      "symbol": "PIXELUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798373150,
       "kind": "gap_result",
@@ -13806,6 +13783,33 @@
     },
     {
       "ts": 1798535809,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798536706,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798536708,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798536710,
       "kind": "gap_result",
       "symbol": "PLAYUSDT",
       "tf": "15m",
