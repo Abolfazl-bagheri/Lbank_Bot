@@ -1,31 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "HUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.004781,
-      "qty": 41832.2527,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.004661475,
-      "tf": "15m",
-      "opened_at": 1798506025,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.004781,
-          "ts": 1798506025
-        }
-      ],
-      "entry_candle_ts": 1798506000,
-      "last_leg_candle_ts": 1798506000,
-      "dry_run": true,
-      "order_id": "PAPER-HUSDT-1798506025"
-    },
-    {
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -52,42 +27,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BANKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01267035362912599,
-      "qty": 47354.6373,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.012353594788397839,
-      "tf": "1h",
-      "opened_at": 1797908441,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.01284
-      ],
-      "steps": [
-        {
-          "px": 0.0124,
-          "ts": 1797908441
-        },
-        {
-          "px": 0.01281,
-          "ts": 1797910371
-        }
-      ],
-      "entry_candle_ts": 1797908400,
-      "last_leg_candle_ts": 1797910371,
-      "dry_run": true,
-      "order_id": "PAPER-BANKUSDT-1797908441",
-      "closed_at": 1797912248,
-      "close_px": 0.01229,
-      "pnl_usdt": 18.011508135889,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "GRASSUSDT",
       "side": "SELL",
@@ -6726,6 +6665,36 @@
       "pnl_usdt": -8.96096756459593,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "HUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.004781,
+      "qty": 41832.2527,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.004661475,
+      "tf": "15m",
+      "opened_at": 1798506025,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.004781,
+          "ts": 1798506025
+        }
+      ],
+      "entry_candle_ts": 1798506000,
+      "last_leg_candle_ts": 1798506000,
+      "dry_run": true,
+      "order_id": "PAPER-HUSDT-1798506025",
+      "closed_at": 1798507516,
+      "close_px": 0.004655,
+      "pnl_usdt": 5.270863836017544,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
