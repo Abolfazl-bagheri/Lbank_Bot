@@ -9719,7 +9719,8 @@
       "side": "SELL",
       "upper": 0.3854720647613315,
       "open": 0.3874,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PHAUSDT",
@@ -9728,7 +9729,8 @@
       "side": "SELL",
       "upper": 0.02735861810400026,
       "open": 0.02727,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10181,24 +10183,6 @@
   "last_trade_report_ts": 1798583671,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798418810,
-      "kind": "gap_result",
-      "symbol": "BELUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798418812,
-      "kind": "gap_result",
-      "symbol": "BELUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798418815,
       "kind": "gap_result",
@@ -13776,6 +13760,24 @@
       "ts": 1798583549,
       "kind": "gap_result",
       "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798584448,
+      "kind": "gap_result",
+      "symbol": "ICNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798584451,
+      "kind": "gap_result",
+      "symbol": "PHAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
