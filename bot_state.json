@@ -6759,36 +6759,6 @@
   ],
   "pending": [
     {
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798421400,
-      "side": "SELL",
-      "upper": 7.519202734550756,
-      "open": 7.5,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1798421700,
-      "side": "LONG",
-      "upper": 48.16415160301435,
-      "open": 47.23,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "candle_ts": 1798421700,
-      "side": "LONG",
-      "upper": 48.1842323793764,
-      "open": 47.21,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1798421700,
@@ -9718,7 +9688,8 @@
       "side": "SELL",
       "upper": 0.009267679149043428,
       "open": 0.00947,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PLAYUSDT",
@@ -9745,6 +9716,33 @@
       "side": "SELL",
       "upper": 0.07574923994702962,
       "open": 0.07669,
+      "reported": false
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798539300,
+      "side": "SELL",
+      "upper": 0.00962993233930124,
+      "open": 0.00976,
+      "reported": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1798539300,
+      "side": "LONG",
+      "upper": 0.04898432348865192,
+      "open": 0.036,
+      "reported": false
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798539300,
+      "side": "SELL",
+      "upper": 0.009654899423207807,
+      "open": 0.00976,
       "reported": false
     }
   ],
@@ -10200,15 +10198,6 @@
   "last_trade_report_ts": 1798539069,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798382786,
-      "kind": "gap_result",
-      "symbol": "STRNUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798382788,
       "kind": "gap_result",
@@ -13799,6 +13788,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798539391,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
