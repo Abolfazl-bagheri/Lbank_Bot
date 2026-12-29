@@ -6744,16 +6744,6 @@
   ],
   "pending": [
     {
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798439400,
-      "side": "SELL",
-      "upper": 7.5,
-      "open": 7.5,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "OPENUSDT",
       "tf": "15m",
       "candle_ts": 1798439400,
@@ -9671,7 +9661,8 @@
       "side": "SELL",
       "upper": 0.011127771699010679,
       "open": 0.01132,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "APRUSDT",
@@ -9680,7 +9671,8 @@
       "side": "SELL",
       "upper": 0.022626856992481195,
       "open": 0.02297,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ICNTUSDT",
@@ -9731,6 +9723,15 @@
       "open": 0.02727,
       "reported": true,
       "filled": false
+    },
+    {
+      "symbol": "APRUSDT",
+      "tf": "1h",
+      "candle_ts": 1798585200,
+      "side": "SELL",
+      "upper": 0.023566839687536582,
+      "open": 0.02417,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10183,24 +10184,6 @@
   "last_trade_report_ts": 1798584714,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798418815,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798419813,
-      "kind": "gap_result",
-      "symbol": "SKDDUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798420219,
       "kind": "gap_result",
@@ -13779,6 +13762,24 @@
       "kind": "gap_result",
       "symbol": "PHAUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798585395,
+      "kind": "gap_result",
+      "symbol": "SAGAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798585398,
+      "kind": "gap_result",
+      "symbol": "APRUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
