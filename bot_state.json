@@ -55,70 +55,9 @@
       "last_leg_candle_ts": 1798507800,
       "dry_run": true,
       "order_id": "PAPER-HK0992USDT-1798507982"
-    },
-    {
-      "symbol": "KMNOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01841,
-      "qty": 10863.6611,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.01794975,
-      "tf": "1h",
-      "opened_at": 1798509680,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01841,
-          "ts": 1798509680
-        }
-      ],
-      "entry_candle_ts": 1798509600,
-      "last_leg_candle_ts": 1798509600,
-      "dry_run": true,
-      "order_id": "PAPER-KMNOUSDT-1798509680"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ZESTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1059382439844602,
-      "qty": 5663.6771,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.10328978788484869,
-      "tf": "1h",
-      "opened_at": 1797919267,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.10719
-      ],
-      "steps": [
-        {
-          "px": 0.10399,
-          "ts": 1797919267
-        },
-        {
-          "px": 0.10694,
-          "ts": 1797920498
-        }
-      ],
-      "entry_candle_ts": 1797919200,
-      "last_leg_candle_ts": 1797920498,
-      "dry_run": true,
-      "order_id": "PAPER-ZESTUSDT-1797919267",
-      "closed_at": 1797921144,
-      "close_px": 0.10322,
-      "pnl_usdt": 15.395256041013411,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZESTUSDT",
       "side": "SELL",
@@ -6749,6 +6688,36 @@
       "closed_at": 1798511720,
       "close_px": 0.0742,
       "pnl_usdt": -18.556701030927837,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "KMNOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01841,
+      "qty": 10863.6611,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.01794975,
+      "tf": "1h",
+      "opened_at": 1798509680,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01841,
+          "ts": 1798509680
+        }
+      ],
+      "entry_candle_ts": 1798509600,
+      "last_leg_candle_ts": 1798509600,
+      "dry_run": true,
+      "order_id": "PAPER-KMNOUSDT-1798509680",
+      "closed_at": 1798525213,
+      "close_px": 0.0202,
+      "pnl_usdt": -19.44595328625747,
       "close_reason": "STOP",
       "why": "STOP"
     }
