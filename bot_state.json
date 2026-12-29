@@ -6774,26 +6774,6 @@
   ],
   "pending": [
     {
-      "symbol": "BROCCOLIUSDT",
-      "tf": "15m",
-      "candle_ts": 1798414200,
-      "side": "LONG",
-      "upper": 0.013725170210268974,
-      "open": 0.0132,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "LGELECTRONICSUSDT",
-      "tf": "15m",
-      "candle_ts": 1798414200,
-      "side": "SELL",
-      "upper": 129.6500000763828,
-      "open": 129.65,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "15m",
       "candle_ts": 1798414200,
@@ -9750,7 +9730,8 @@
       "side": "SELL",
       "upper": 0.5002980712073518,
       "open": 0.5055,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MUSDT",
@@ -9759,6 +9740,24 @@
       "side": "SELL",
       "upper": 0.4936646803687678,
       "open": 0.5055,
+      "reported": false
+    },
+    {
+      "symbol": "SQDUSDT",
+      "tf": "15m",
+      "candle_ts": 1798528500,
+      "side": "SELL",
+      "upper": 0.010921745092612185,
+      "open": 0.0111,
+      "reported": false
+    },
+    {
+      "symbol": "RATSUSDT",
+      "tf": "15m",
+      "candle_ts": 1798528500,
+      "side": "SELL",
+      "upper": 1.0268228003527224e-05,
+      "open": 1.039e-05,
       "reported": false
     }
   ],
@@ -10212,15 +10211,6 @@
   "last_trade_report_ts": 1798528269,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798358752,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798358757,
       "kind": "gap_result",
@@ -13811,6 +13801,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798528608,
+      "kind": "gap_result",
+      "symbol": "MUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
