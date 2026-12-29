@@ -6774,16 +6774,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798413600,
-      "side": "LONG",
-      "upper": 3636.1765900633404,
-      "open": 3615.95,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BROCCOLIUSDT",
       "tf": "15m",
       "candle_ts": 1798414200,
@@ -9582,7 +9572,8 @@
       "side": "SELL",
       "upper": 0.018107201746177973,
       "open": 0.01842,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "HK0992USDT",
@@ -9601,7 +9592,8 @@
       "side": "SELL",
       "upper": 19.373576155072787,
       "open": 19.68,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SILVERUSDT",
@@ -9757,6 +9749,15 @@
       "candle_ts": 1798527600,
       "side": "SELL",
       "upper": 0.5002980712073518,
+      "open": 0.5055,
+      "reported": false
+    },
+    {
+      "symbol": "MUSDT",
+      "tf": "1h",
+      "candle_ts": 1798527600,
+      "side": "SELL",
+      "upper": 0.4936646803687678,
       "open": 0.5055,
       "reported": false
     }
@@ -10211,24 +10212,6 @@
   "last_trade_report_ts": 1798527369,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798357668,
-      "kind": "gap_result",
-      "symbol": "EULUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798357670,
-      "kind": "gap_result",
-      "symbol": "EULUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798358752,
       "kind": "gap_result",
@@ -13810,6 +13793,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798527775,
+      "kind": "gap_result",
+      "symbol": "KMNOUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798527777,
+      "kind": "gap_result",
+      "symbol": "HK0992USDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
