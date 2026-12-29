@@ -62,42 +62,6 @@
       "order_id": "PAPER-HK0992USDT-1798507982"
     },
     {
-      "symbol": "MUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.49982696158694195,
-      "qty": 2800.9694,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.4873312875472684,
-      "tf": "1h",
-      "opened_at": 1798527671,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.5046,
-        0.4982
-      ],
-      "steps": [
-        {
-          "px": 0.505,
-          "ts": 1798527671
-        },
-        {
-          "px": 0.504,
-          "ts": 1798528709
-        },
-        {
-          "px": 0.4965,
-          "ts": 1798531001
-        }
-      ],
-      "entry_candle_ts": 1798527600,
-      "last_leg_candle_ts": 1798531001,
-      "dry_run": true,
-      "order_id": "PAPER-MUSDT-1798527671"
-    },
-    {
       "symbol": "EDENUSDT",
       "side": "SELL",
       "status": "open",
@@ -124,36 +88,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "POWERUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.178,
-      "qty": 1123.5955,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.17354999999999998,
-      "tf": "15m",
-      "opened_at": 1797964224,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.178,
-          "ts": 1797964224
-        }
-      ],
-      "entry_candle_ts": 1797964200,
-      "last_leg_candle_ts": 1797964200,
-      "dry_run": true,
-      "order_id": "PAPER-POWERUSDT-1797964224",
-      "closed_at": 1797964535,
-      "close_px": 0.17144,
-      "pnl_usdt": 7.370786516853914,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BANKUSDT",
       "side": "SELL",
@@ -6758,6 +6692,47 @@
       "closed_at": 1798532375,
       "close_px": 0.3764,
       "pnl_usdt": 5.478036175710593,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "MUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.49982696158694195,
+      "qty": 2800.9694,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.4873312875472684,
+      "tf": "1h",
+      "opened_at": 1798527671,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.5046,
+        0.4982
+      ],
+      "steps": [
+        {
+          "px": 0.505,
+          "ts": 1798527671
+        },
+        {
+          "px": 0.504,
+          "ts": 1798528709
+        },
+        {
+          "px": 0.4965,
+          "ts": 1798531001
+        }
+      ],
+      "entry_candle_ts": 1798527600,
+      "last_leg_candle_ts": 1798531001,
+      "dry_run": true,
+      "order_id": "PAPER-MUSDT-1798527671",
+      "closed_at": 1798533368,
+      "close_px": 0.4873,
+      "pnl_usdt": 35.087635460953685,
       "close_reason": "TP50",
       "why": "TP50"
     }
