@@ -4,17 +4,18 @@
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 42.506664588572846,
-      "qty": 14.1155,
-      "margin": 30.0,
+      "entry": 42.64537296292912,
+      "qty": 32.829,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 41.44399797385852,
+      "tp_price": 41.57923863885589,
       "tf": "5m",
       "opened_at": 1798506327,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        42.59
+        42.59,
+        42.86
       ],
       "steps": [
         {
@@ -24,10 +25,14 @@
         {
           "px": 42.5,
           "ts": 1798508037
+        },
+        {
+          "px": 42.75,
+          "ts": 1798533179
         }
       ],
       "entry_candle_ts": 1798506300,
-      "last_leg_candle_ts": 1798508037,
+      "last_leg_candle_ts": 1798533179,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1798506327"
     },
@@ -9747,7 +9752,8 @@
       "side": "SELL",
       "upper": 0.05210999466371366,
       "open": 0.05318,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10202,15 +10208,6 @@
   "last_trade_report_ts": 1798532414,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798365831,
-      "kind": "gap_result",
-      "symbol": "PIXELUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798366634,
       "kind": "gap_result",
@@ -13798,6 +13795,15 @@
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798533085,
+      "kind": "gap_result",
+      "symbol": "EDENUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
