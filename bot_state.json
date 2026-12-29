@@ -119,23 +119,29 @@
       "side": "SELL",
       "status": "open",
       "entry": 0.02287,
-      "qty": 8745.0809,
-      "margin": 10.0,
+      "qty": 26235.242700000003,
+      "margin": 30.0,
       "leverage": 20,
       "tp_price": 0.022298250000000002,
       "tf": "15m",
       "opened_at": 1798577141,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.02295
+      ],
       "steps": [
         {
           "px": 0.02287,
           "ts": 1798577141
+        },
+        {
+          "px": 0.02287,
+          "ts": 1798577233
         }
       ],
       "entry_candle_ts": 1798577100,
-      "last_leg_candle_ts": 1798577100,
+      "last_leg_candle_ts": 1798577233,
       "dry_run": true,
       "order_id": "PAPER-APRUSDT-1798577141"
     }
@@ -6808,16 +6814,6 @@
   ],
   "pending": [
     {
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798436700,
-      "side": "SELL",
-      "upper": 192.91507675740598,
-      "open": 192.87,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "ELSAUSDT",
       "tf": "15m",
       "candle_ts": 1798437600,
@@ -9796,6 +9792,15 @@
       "upper": 0.011159408090820132,
       "open": 0.01154,
       "reported": false
+    },
+    {
+      "symbol": "APRUSDT",
+      "tf": "15m",
+      "candle_ts": 1798577100,
+      "side": "SELL",
+      "upper": 0.02242796177119621,
+      "open": 0.02279,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10243,7 +10248,8 @@
     "AI1USDT": 1798613330,
     "BIANRENSHENGUSDT": 1798617853,
     "1000000BABYDOGEUSDT": 1798617938,
-    "ZILUSDT": 1798617948
+    "ZILUSDT": 1798617948,
+    "RGTIUSDT": 1798620405
   },
   "last_trade_report_ts": 1798576825,
   "last_known_version": "2.10.0",
