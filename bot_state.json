@@ -93,31 +93,6 @@
       "order_id": "PAPER-MUSDT-1798527671"
     },
     {
-      "symbol": "BANKUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02479,
-      "qty": 8067.7693,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.024170249999999997,
-      "tf": "4h",
-      "opened_at": 1798531244,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02479,
-          "ts": 1798531244
-        }
-      ],
-      "entry_candle_ts": 1798531200,
-      "last_leg_candle_ts": 1798531200,
-      "dry_run": true,
-      "order_id": "PAPER-BANKUSDT-1798531244"
-    },
-    {
       "symbol": "KMNOUSDT",
       "side": "SELL",
       "status": "open",
@@ -169,46 +144,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SSPCUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 6.662850736388028,
-      "qty": 210.1202,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 6.496279467978327,
-      "tf": "15m",
-      "opened_at": 1797924666,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        6.695
-      ],
-      "steps": [
-        {
-          "px": 6.652,
-          "ts": 1797924666
-        },
-        {
-          "px": 6.672,
-          "ts": 1797924993
-        },
-        {
-          "px": 6.661,
-          "ts": 1797925569
-        }
-      ],
-      "entry_candle_ts": 1797924600,
-      "last_leg_candle_ts": 1797925500,
-      "dry_run": true,
-      "order_id": "PAPER-SSPCUSDT-1797924666",
-      "closed_at": 1797960801,
-      "close_px": 7.044,
-      "pnl_usdt": -80.08718642645648,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "POWERUSDT",
       "side": "SELL",
@@ -6815,19 +6750,39 @@
       "pnl_usdt": 7.191316146540018,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02479,
+      "qty": 8067.7693,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.024170249999999997,
+      "tf": "4h",
+      "opened_at": 1798531244,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02479,
+          "ts": 1798531244
+        }
+      ],
+      "entry_candle_ts": 1798531200,
+      "last_leg_candle_ts": 1798531200,
+      "dry_run": true,
+      "order_id": "PAPER-BANKUSDT-1798531244",
+      "closed_at": 1798531584,
+      "close_px": 0.02365,
+      "pnl_usdt": 9.197256958450978,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "THEUSDT",
-      "tf": "4h",
-      "candle_ts": 1798416000,
-      "side": "SELL",
-      "upper": 0.023351890411469057,
-      "open": 0.0238,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SKDDUSDT",
       "tf": "1h",
@@ -9808,6 +9763,15 @@
       "side": "SELL",
       "upper": 0.17647738052580436,
       "open": 0.17837,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798531500,
+      "side": "LONG",
+      "upper": 3609.968638705232,
+      "open": 3602.0,
       "reported": false
     }
   ],
