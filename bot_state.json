@@ -80,70 +80,9 @@
       "last_leg_candle_ts": 1798570800,
       "dry_run": true,
       "order_id": "PAPER-BASEDUSDT-1798570846"
-    },
-    {
-      "symbol": "SAGAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01076,
-      "qty": 55762.0818,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.010491,
-      "tf": "15m",
-      "opened_at": 1798570886,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.01079
-      ],
-      "steps": [
-        {
-          "px": 0.01076,
-          "ts": 1798570886
-        },
-        {
-          "px": 0.01076,
-          "ts": 1798571041
-        }
-      ],
-      "entry_candle_ts": 1798570800,
-      "last_leg_candle_ts": 1798571041,
-      "dry_run": true,
-      "order_id": "PAPER-SAGAUSDT-1798570886"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "TOWNSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0007429,
-      "qty": 269215.2376,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0007243275,
-      "tf": "15m",
-      "opened_at": 1797995725,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0007429,
-          "ts": 1797995725
-        }
-      ],
-      "entry_candle_ts": 1797995700,
-      "last_leg_candle_ts": 1797995700,
-      "dry_run": true,
-      "order_id": "PAPER-TOWNSUSDT-1797995725",
-      "closed_at": 1797996040,
-      "close_px": 0.0007722,
-      "pnl_usdt": -7.8880064611657055,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "TOWNSUSDT",
       "side": "SELL",
@@ -6778,39 +6717,45 @@
       "pnl_usdt": -57.09151540520566,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01076,
+      "qty": 55762.0818,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.010491,
+      "tf": "15m",
+      "opened_at": 1798570886,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01079
+      ],
+      "steps": [
+        {
+          "px": 0.01076,
+          "ts": 1798570886
+        },
+        {
+          "px": 0.01076,
+          "ts": 1798571041
+        }
+      ],
+      "entry_candle_ts": 1798570800,
+      "last_leg_candle_ts": 1798571041,
+      "dry_run": true,
+      "order_id": "PAPER-SAGAUSDT-1798570886",
+      "closed_at": 1798571120,
+      "close_px": 0.01029,
+      "pnl_usdt": 26.208178438661704,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "HOLOUSDT",
-      "tf": "15m",
-      "candle_ts": 1798432200,
-      "side": "SELL",
-      "upper": 0.03775187267985325,
-      "open": 0.03859,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798432200,
-      "side": "LONG",
-      "upper": 0.21174807753258423,
-      "open": 0.20683,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798432200,
-      "side": "SELL",
-      "upper": 7.582369507846382,
-      "open": 7.5,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "HOLOUSDT",
       "tf": "15m",
@@ -9770,6 +9715,33 @@
       "side": "SELL",
       "upper": 0.010397394139799268,
       "open": 0.01056,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798571100,
+      "side": "LONG",
+      "upper": 3548.3814889728665,
+      "open": 3539.06,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798571100,
+      "side": "LONG",
+      "upper": 3548.3814889728665,
+      "open": 3539.06,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798571100,
+      "side": "LONG",
+      "upper": 3548.447058829013,
+      "open": 3538.44,
       "reported": false
     }
   ],
