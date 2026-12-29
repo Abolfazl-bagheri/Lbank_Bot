@@ -60,74 +60,9 @@
       "last_leg_candle_ts": 1798507800,
       "dry_run": true,
       "order_id": "PAPER-HK0992USDT-1798507982"
-    },
-    {
-      "symbol": "EDENUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0532,
-      "qty": 3759.3985,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.05187,
-      "tf": "15m",
-      "opened_at": 1798532114,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0532,
-          "ts": 1798532114
-        }
-      ],
-      "entry_candle_ts": 1798532100,
-      "last_leg_candle_ts": 1798532100,
-      "dry_run": true,
-      "order_id": "PAPER-EDENUSDT-1798532114"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BANKUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.015081279377127046,
-      "qty": 92830.3207,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.01470424739269887,
-      "tf": "4h",
-      "opened_at": 1797967822,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01532
-      ],
-      "steps": [
-        {
-          "px": 0.01522,
-          "ts": 1797967822
-        },
-        {
-          "px": 0.01528,
-          "ts": 1797968121
-        },
-        {
-          "px": 0.01495,
-          "ts": 1797969690
-        }
-      ],
-      "entry_candle_ts": 1797967800,
-      "last_leg_candle_ts": 1797969600,
-      "dry_run": true,
-      "order_id": "PAPER-BANKUSDT-1797967822",
-      "closed_at": 1797970225,
-      "close_px": 0.01453,
-      "pnl_usdt": 51.17544133214579,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZECUSDT",
       "side": "SELL",
@@ -6735,69 +6670,39 @@
       "pnl_usdt": 35.087635460953685,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0532,
+      "qty": 3759.3985,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.05187,
+      "tf": "15m",
+      "opened_at": 1798532114,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0532,
+          "ts": 1798532114
+        }
+      ],
+      "entry_candle_ts": 1798532100,
+      "last_leg_candle_ts": 1798532100,
+      "dry_run": true,
+      "order_id": "PAPER-EDENUSDT-1798532114",
+      "closed_at": 1798534097,
+      "close_px": 0.05175,
+      "pnl_usdt": 5.451127819548872,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "AKEUSDT",
-      "tf": "4h",
-      "candle_ts": 1798416000,
-      "side": "LONG",
-      "upper": 0.00041605929758425995,
-      "open": 0.0003526,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "4h",
-      "candle_ts": 1798416000,
-      "side": "LONG",
-      "upper": 3638.415877446472,
-      "open": 3608.15,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "4h",
-      "candle_ts": 1798416000,
-      "side": "LONG",
-      "upper": 3658.819889268869,
-      "open": 3628.17,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BIGTIMEUSDT",
-      "tf": "15m",
-      "candle_ts": 1798416900,
-      "side": "LONG",
-      "upper": 0.005118360105689278,
-      "open": 0.004495,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "BELUSDT",
-      "tf": "15m",
-      "candle_ts": 1798416900,
-      "side": "SELL",
-      "upper": 0.08408637288488509,
-      "open": 0.08592,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "BIGTIMEUSDT",
-      "tf": "15m",
-      "candle_ts": 1798416900,
-      "side": "LONG",
-      "upper": 0.00511468984391633,
-      "open": 0.004495,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "MAGMAUSDT",
       "tf": "15m",
@@ -9729,6 +9634,61 @@
       "open": 0.05318,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1798533600,
+      "side": "SELL",
+      "upper": 42.91751024101926,
+      "open": 42.91,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "IONQUSDT",
+      "tf": "15m",
+      "candle_ts": 1798533900,
+      "side": "SELL",
+      "upper": 31.36,
+      "open": 31.36,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1798533900,
+      "side": "SELL",
+      "upper": 42.945410598686216,
+      "open": 42.97,
+      "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "candle_ts": 1798533900,
+      "side": "SELL",
+      "upper": 42.9058485216922,
+      "open": 42.97,
+      "reported": false
+    },
+    {
+      "symbol": "BANUSDT",
+      "tf": "15m",
+      "candle_ts": 1798533900,
+      "side": "SELL",
+      "upper": 0.07344816892085987,
+      "open": 0.07376,
+      "reported": false
+    },
+    {
+      "symbol": "IONQUSDT",
+      "tf": "15m",
+      "candle_ts": 1798533900,
+      "side": "SELL",
+      "upper": 31.36,
+      "open": 31.36,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10150,10 +10110,7 @@
     "XTIUSDT": 1798487253,
     "MASTOCKUSDT": 1798488310,
     "CITYUSDT": 1798497219,
-    "COREUSDT": 1798533954,
-    "SPACE1USDT": 1798533978,
     "GALUSDT": 1798533984,
-    "B3USDT": 1798533995,
     "XZNUSDT": 1798534011,
     "LIGHT1USDT": 1798534023,
     "FWDIUSDT": 1798534026,
@@ -10178,20 +10135,14 @@
     "MEDIATEKUSDT": 1798551104,
     "AI1USDT": 1798569986,
     "HK0992USDT": 1798574603,
-    "WOTAMALAILEUSDT": 1798574625
+    "WOTAMALAILEUSDT": 1798574625,
+    "SPACE1USDT": 1798577276,
+    "B3USDT": 1798577283,
+    "COREUSDT": 1798577284
   },
   "last_trade_report_ts": 1798533334,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798366634,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798367532,
       "kind": "gap_result",
@@ -13779,6 +13730,15 @@
       "kind": "gap_result",
       "symbol": "EDENUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798533991,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
