@@ -55,75 +55,9 @@
       "last_leg_candle_ts": 1798569413,
       "dry_run": true,
       "order_id": "PAPER-AIOUSDT-1798567240"
-    },
-    {
-      "symbol": "BASEDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06474953632117138,
-      "qty": 21621.7765,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.06313079791314209,
-      "tf": "1h",
-      "opened_at": 1798567254,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.06471,
-        0.06516
-      ],
-      "steps": [
-        {
-          "px": 0.06455,
-          "ts": 1798567254
-        },
-        {
-          "px": 0.06455,
-          "ts": 1798567450
-        },
-        {
-          "px": 0.0649,
-          "ts": 1798567611
-        }
-      ],
-      "entry_candle_ts": 1798567200,
-      "last_leg_candle_ts": 1798567611,
-      "dry_run": true,
-      "order_id": "PAPER-BASEDUSDT-1798567254"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BULLAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.005232,
-      "qty": 38226.2997,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.005101199999999999,
-      "tf": "1h",
-      "opened_at": 1797976838,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005232,
-          "ts": 1797976838
-        }
-      ],
-      "entry_candle_ts": 1797976800,
-      "last_leg_candle_ts": 1797976800,
-      "dry_run": true,
-      "order_id": "PAPER-BULLAUSDT-1797976838",
-      "closed_at": 1797981920,
-      "close_px": 0.0051,
-      "pnl_usdt": 5.045871559633,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "TOWNSUSDT",
       "side": "SELL",
@@ -6747,6 +6681,47 @@
       "pnl_usdt": 9.223300970873789,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BASEDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06474953632117138,
+      "qty": 21621.7765,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.06313079791314209,
+      "tf": "1h",
+      "opened_at": 1798567254,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.06471,
+        0.06516
+      ],
+      "steps": [
+        {
+          "px": 0.06455,
+          "ts": 1798567254
+        },
+        {
+          "px": 0.06455,
+          "ts": 1798567450
+        },
+        {
+          "px": 0.0649,
+          "ts": 1798567611
+        }
+      ],
+      "entry_candle_ts": 1798567200,
+      "last_leg_candle_ts": 1798567611,
+      "dry_run": true,
+      "order_id": "PAPER-BASEDUSDT-1798567254",
+      "closed_at": 1798569691,
+      "close_px": 0.06739,
+      "pnl_usdt": -57.09151540520566,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
