@@ -57,31 +57,6 @@
       "order_id": "PAPER-HK0992USDT-1798507982"
     },
     {
-      "symbol": "BANKUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02596,
-      "qty": 7704.1602,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.025311,
-      "tf": "1h",
-      "opened_at": 1798527634,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02596,
-          "ts": 1798527634
-        }
-      ],
-      "entry_candle_ts": 1798527600,
-      "last_leg_candle_ts": 1798527600,
-      "dry_run": true,
-      "order_id": "PAPER-BANKUSDT-1798527634"
-    },
-    {
       "symbol": "MUSDT",
       "side": "SELL",
       "status": "open",
@@ -108,36 +83,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "STOUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01646,
-      "qty": 12150.6683,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0160485,
-      "tf": "15m",
-      "opened_at": 1797924647,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01646,
-          "ts": 1797924647
-        }
-      ],
-      "entry_candle_ts": 1797924600,
-      "last_leg_candle_ts": 1797924600,
-      "dry_run": true,
-      "order_id": "PAPER-STOUSDT-1797924647",
-      "closed_at": 1797924896,
-      "close_px": 0.01589,
-      "pnl_usdt": 6.9258809234507615,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "NVDUSDT",
       "side": "SELL",
@@ -6770,6 +6715,36 @@
       "pnl_usdt": 12.158393753485782,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02596,
+      "qty": 7704.1602,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.025311,
+      "tf": "1h",
+      "opened_at": 1798527634,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02596,
+          "ts": 1798527634
+        }
+      ],
+      "entry_candle_ts": 1798527600,
+      "last_leg_candle_ts": 1798527600,
+      "dry_run": true,
+      "order_id": "PAPER-BANKUSDT-1798527634",
+      "closed_at": 1798527935,
+      "close_px": 0.0271,
+      "pnl_usdt": -8.782742681047754,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
