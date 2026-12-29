@@ -95,74 +95,9 @@
       "last_leg_candle_ts": 1798536600,
       "dry_run": true,
       "order_id": "PAPER-MAGMAUSDT-1798535721"
-    },
-    {
-      "symbol": "PLAYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.009364500309977,
-      "qty": 149500.7692,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.009130387802227575,
-      "tf": "15m",
-      "opened_at": 1798537618,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.00931
-      ],
-      "steps": [
-        {
-          "px": 0.009133,
-          "ts": 1798537618
-        },
-        {
-          "px": 0.009285,
-          "ts": 1798538156
-        },
-        {
-          "px": 0.009465,
-          "ts": 1798538410
-        }
-      ],
-      "entry_candle_ts": 1798537500,
-      "last_leg_candle_ts": 1798538400,
-      "dry_run": true,
-      "order_id": "PAPER-PLAYUSDT-1798537618"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.12842,
-      "qty": 1557.3898,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1252095,
-      "tf": "15m",
-      "opened_at": 1797970565,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.12842,
-          "ts": 1797970565
-        }
-      ],
-      "entry_candle_ts": 1797970500,
-      "last_leg_candle_ts": 1797970500,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1797970565",
-      "closed_at": 1797970825,
-      "close_px": 0.12213,
-      "pnl_usdt": 9.795981934278156,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ZECUSDT",
       "side": "SELL",
@@ -6778,6 +6713,46 @@
       "closed_at": 1798537223,
       "close_px": 0.008869,
       "pnl_usdt": -54.32389338534094,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.009364500309977,
+      "qty": 149500.7692,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.009130387802227575,
+      "tf": "15m",
+      "opened_at": 1798537618,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.00931
+      ],
+      "steps": [
+        {
+          "px": 0.009133,
+          "ts": 1798537618
+        },
+        {
+          "px": 0.009285,
+          "ts": 1798538156
+        },
+        {
+          "px": 0.009465,
+          "ts": 1798538410
+        }
+      ],
+      "entry_candle_ts": 1798537500,
+      "last_leg_candle_ts": 1798538400,
+      "dry_run": true,
+      "order_id": "PAPER-PLAYUSDT-1798537618",
+      "closed_at": 1798538751,
+      "close_px": 0.009827,
+      "pnl_usdt": -69.14405943714374,
       "close_reason": "STOP",
       "why": "STOP"
     }
