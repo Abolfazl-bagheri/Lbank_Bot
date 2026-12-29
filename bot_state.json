@@ -90,24 +90,30 @@
       "symbol": "MAGMAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 1.10296,
-      "qty": 181.3302,
-      "margin": 10.0,
+      "entry": 1.1029599999999997,
+      "qty": 543.9907000000001,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 1.075386,
+      "tp_price": 1.0753859999999997,
       "tf": "15m",
       "opened_at": 1798535721,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        1.10472
+      ],
       "steps": [
         {
           "px": 1.10296,
           "ts": 1798535721
+        },
+        {
+          "px": 1.10296,
+          "ts": 1798535812
         }
       ],
       "entry_candle_ts": 1798535700,
-      "last_leg_candle_ts": 1798535700,
+      "last_leg_candle_ts": 1798535812,
       "dry_run": true,
       "order_id": "PAPER-MAGMAUSDT-1798535721"
     }
@@ -6754,16 +6760,6 @@
   ],
   "pending": [
     {
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "candle_ts": 1798417800,
-      "side": "LONG",
-      "upper": 0.48719473912335504,
-      "open": 0.43812,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MOVEUSDT",
       "tf": "1h",
       "candle_ts": 1798419600,
@@ -9723,7 +9719,8 @@
       "side": "SELL",
       "upper": 0.008265692695814944,
       "open": 0.00839,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PLAYUSDT",
@@ -9741,6 +9738,15 @@
       "side": "SELL",
       "upper": 0.00841066283496577,
       "open": 0.00852,
+      "reported": false
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798535700,
+      "side": "SELL",
+      "upper": 1.071243922683979,
+      "open": 1.08903,
       "reported": false
     }
   ],
@@ -10196,15 +10202,6 @@
   "last_trade_report_ts": 1798535206,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798373141,
-      "kind": "gap_result",
-      "symbol": "BIGTIMEUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798373143,
       "kind": "gap_result",
@@ -13791,6 +13788,15 @@
       "ts": 1798535033,
       "kind": "gap_result",
       "symbol": "IONQUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798535809,
+      "kind": "gap_result",
+      "symbol": "PLAYUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
