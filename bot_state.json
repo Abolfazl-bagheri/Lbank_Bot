@@ -86,72 +86,9 @@
       "last_leg_candle_ts": 1798528709,
       "dry_run": true,
       "order_id": "PAPER-MUSDT-1798527671"
-    },
-    {
-      "symbol": "SQDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01113,
-      "qty": 17969.4519,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.010851749999999999,
-      "tf": "15m",
-      "opened_at": 1798528517,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01113,
-          "ts": 1798528517
-        }
-      ],
-      "entry_candle_ts": 1798528500,
-      "last_leg_candle_ts": 1798528500,
-      "dry_run": true,
-      "order_id": "PAPER-SQDUSDT-1798528517"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "NVDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 5.018993056222763,
-      "qty": 278.9404,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 4.893518229817194,
-      "tf": "15m",
-      "opened_at": 1797919250,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 5.023,
-          "ts": 1797919250
-        },
-        {
-          "px": 5.027,
-          "ts": 1797920118
-        },
-        {
-          "px": 5.014,
-          "ts": 1797921160
-        }
-      ],
-      "entry_candle_ts": 1797919200,
-      "last_leg_candle_ts": 1797921000,
-      "dry_run": true,
-      "order_id": "PAPER-NVDUSDT-1797919250",
-      "closed_at": 1797938440,
-      "close_px": 5.225,
-      "pnl_usdt": -57.46366214445107,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "DAMDUSDT",
       "side": "SELL",
@@ -6776,6 +6713,36 @@
       "pnl_usdt": -8.782742681047754,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "SQDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01113,
+      "qty": 17969.4519,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.010851749999999999,
+      "tf": "15m",
+      "opened_at": 1798528517,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.01113,
+          "ts": 1798528517
+        }
+      ],
+      "entry_candle_ts": 1798528500,
+      "last_leg_candle_ts": 1798528500,
+      "dry_run": true,
+      "order_id": "PAPER-SQDUSDT-1798528517",
+      "closed_at": 1798529114,
+      "close_px": 0.01073,
+      "pnl_usdt": 7.187780772686421,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
