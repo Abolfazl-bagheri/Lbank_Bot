@@ -6827,16 +6827,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798491600,
-      "side": "LONG",
-      "upper": 0.19584926507816033,
-      "open": 0.19109,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PUMPUSDT",
       "tf": "15m",
       "candle_ts": 1798491600,
@@ -9699,7 +9689,8 @@
       "side": "SELL",
       "upper": 0.035227457676717464,
       "open": 0.03626,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SILVERUSDT",
@@ -9778,7 +9769,8 @@
       "side": "SELL",
       "upper": 260.8053311299002,
       "open": 264.35,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9787,7 +9779,8 @@
       "side": "LONG",
       "upper": 46.17789228676429,
       "open": 44.98,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYPHUSDT",
@@ -9814,6 +9807,15 @@
       "side": "SELL",
       "upper": 19.163211596645795,
       "open": 19.448,
+      "reported": false
+    },
+    {
+      "symbol": "AKAMUSDT",
+      "tf": "1h",
+      "candle_ts": 1798642800,
+      "side": "SELL",
+      "upper": 127.41488461656843,
+      "open": 126.85,
       "reported": false
     }
   ],
@@ -10264,36 +10266,9 @@
     "EDGEXUSDT": 1798683615,
     "BBXUSDT": 1798685220
   },
-  "last_trade_report_ts": 1798641338,
+  "last_trade_report_ts": 1798643125,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798442252,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798442717,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798442720,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798442723,
       "kind": "gap_result",
@@ -13863,6 +13838,33 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798643113,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798643116,
+      "kind": "gap_result",
+      "symbol": "MRNAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798643119,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
