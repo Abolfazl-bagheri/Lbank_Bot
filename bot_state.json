@@ -76,24 +76,30 @@
       "symbol": "AKAMUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 129.4,
-      "qty": 1.5456,
-      "margin": 10.0,
+      "entry": 128.88564668227613,
+      "qty": 4.6553,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 126.165,
+      "tp_price": 125.66350551521923,
       "tf": "1h",
       "opened_at": 1798642992,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        128.96
+      ],
       "steps": [
         {
           "px": 129.4,
           "ts": 1798642992
+        },
+        {
+          "px": 128.63,
+          "ts": 1798647508
         }
       ],
       "entry_candle_ts": 1798642800,
-      "last_leg_candle_ts": 1798642800,
+      "last_leg_candle_ts": 1798647508,
       "dry_run": true,
       "order_id": "PAPER-AKAMUSDT-1798642992"
     },
@@ -6906,16 +6912,6 @@
   ],
   "pending": [
     {
-      "symbol": "BSPUSDT",
-      "tf": "4h",
-      "candle_ts": 1798502400,
-      "side": "SELL",
-      "upper": 42.469774348730596,
-      "open": 42.78,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "PUMPUSDT",
       "tf": "4h",
       "candle_ts": 1798502400,
@@ -9722,7 +9718,8 @@
       "side": "SELL",
       "upper": 5.624653485358442,
       "open": 6.15641,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CYPHUSDT",
@@ -9785,7 +9782,8 @@
       "side": "SELL",
       "upper": 0.007536437723412491,
       "open": 0.00714,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SSPCUSDT",
@@ -9794,7 +9792,8 @@
       "side": "SELL",
       "upper": 6.581440542230532,
       "open": 6.6,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DASHUSDT",
@@ -9848,7 +9847,8 @@
       "side": "LONG",
       "upper": 3554.668245972622,
       "open": 3528.79,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MAGMAUSDT",
@@ -9884,6 +9884,15 @@
       "side": "SELL",
       "upper": 0.007725615013810321,
       "open": 0.00797,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798647300,
+      "side": "SELL",
+      "upper": 6.608590754289058,
+      "open": 6.6,
       "reported": false
     }
   ],
@@ -10339,42 +10348,6 @@
   "last_trade_report_ts": 1798646879,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798444075,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798444078,
-      "kind": "gap_result",
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798444081,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798444092,
-      "kind": "gap_result",
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798444095,
       "kind": "gap_result",
@@ -13938,6 +13911,42 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798647488,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798647492,
+      "kind": "gap_result",
+      "symbol": "ACTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798647495,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798647506,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
