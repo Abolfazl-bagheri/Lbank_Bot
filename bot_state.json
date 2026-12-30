@@ -72,31 +72,6 @@
       "order_id": "PAPER-BANUSDT-1798601444"
     },
     {
-      "symbol": "AIOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02797,
-      "qty": 7150.5184,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.027270749999999996,
-      "tf": "4h",
-      "opened_at": 1798603300,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02797,
-          "ts": 1798603300
-        }
-      ],
-      "entry_candle_ts": 1798603200,
-      "last_leg_candle_ts": 1798603200,
-      "dry_run": true,
-      "order_id": "PAPER-AIOUSDT-1798603300"
-    },
-    {
       "symbol": "YBUSDT",
       "side": "SELL",
       "status": "open",
@@ -125,24 +100,30 @@
       "symbol": "CETUSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0178,
-      "qty": 11235.9551,
-      "margin": 10.0,
+      "entry": 0.017632549388719335,
+      "qty": 34027.9779,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.017355,
+      "tp_price": 0.017191735654001353,
       "tf": "15m",
       "opened_at": 1798604265,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.01757
+      ],
       "steps": [
         {
           "px": 0.0178,
           "ts": 1798604265
+        },
+        {
+          "px": 0.01755,
+          "ts": 1798604463
         }
       ],
       "entry_candle_ts": 1798604100,
-      "last_leg_candle_ts": 1798604100,
+      "last_leg_candle_ts": 1798604463,
       "dry_run": true,
       "order_id": "PAPER-CETUSUSDT-1798604265"
     },
@@ -173,47 +154,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "KOMAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.013256228268646012,
-      "qty": 105610.7342,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.012924822561929861,
-      "tf": "4h",
-      "opened_at": 1798041710,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01312,
-        0.013478
-      ],
-      "steps": [
-        {
-          "px": 0.012932,
-          "ts": 1798041710
-        },
-        {
-          "px": 0.013076,
-          "ts": 1798042222
-        },
-        {
-          "px": 0.013433,
-          "ts": 1798043204
-        }
-      ],
-      "entry_candle_ts": 1798041600,
-      "last_leg_candle_ts": 1798043204,
-      "dry_run": true,
-      "order_id": "PAPER-KOMAUSDT-1798041710",
-      "closed_at": 1798043718,
-      "close_px": 0.013858,
-      "pnl_usdt": -63.553554361178406,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "USARUSDT",
       "side": "SELL",
@@ -6863,6 +6803,36 @@
       "closed_at": 1798603822,
       "close_px": 0.01727,
       "pnl_usdt": -8.7009063444109,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "AIOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02797,
+      "qty": 7150.5184,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.027270749999999996,
+      "tf": "4h",
+      "opened_at": 1798603300,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02797,
+          "ts": 1798603300
+        }
+      ],
+      "entry_candle_ts": 1798603200,
+      "last_leg_candle_ts": 1798603200,
+      "dry_run": true,
+      "order_id": "PAPER-AIOUSDT-1798603300",
+      "closed_at": 1798604426,
+      "close_px": 0.02918,
+      "pnl_usdt": -8.652127279227763,
       "close_reason": "STOP",
       "why": "STOP"
     }
