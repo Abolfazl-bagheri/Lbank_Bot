@@ -1,39 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "ACUUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.08522964320058787,
-      "qty": 16426.2098,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.08309890212057318,
-      "tf": "1h",
-      "opened_at": 1798597866,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08239,
-          "ts": 1798597866
-        },
-        {
-          "px": 0.08484,
-          "ts": 1798598753
-        },
-        {
-          "px": 0.08617,
-          "ts": 1798599673
-        }
-      ],
-      "entry_candle_ts": 1798597800,
-      "last_leg_candle_ts": 1798599600,
-      "dry_run": true,
-      "order_id": "PAPER-ACUUSDT-1798597866"
-    },
-    {
       "symbol": "SHELLUSDT",
       "side": "SELL",
       "status": "open",
@@ -68,24 +35,30 @@
       "symbol": "BANANAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 3.977,
-      "qty": 50.2892,
-      "margin": 10.0,
+      "entry": 4.006887266248259,
+      "qty": 149.7422,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 3.8775749999999998,
+      "tp_price": 3.906715084592052,
       "tf": "15m",
       "opened_at": 1798601433,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        4.027
+      ],
       "steps": [
         {
           "px": 3.977,
           "ts": 1798601433
+        },
+        {
+          "px": 4.022,
+          "ts": 1798602647
         }
       ],
       "entry_candle_ts": 1798601400,
-      "last_leg_candle_ts": 1798601400,
+      "last_leg_candle_ts": 1798602647,
       "dry_run": true,
       "order_id": "PAPER-BANANAUSDT-1798601433"
     },
@@ -126,36 +99,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "GPROUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.517,
-      "qty": 386.8472,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.504075,
-      "tf": "15m",
-      "opened_at": 1798039873,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.517,
-          "ts": 1798039873
-        }
-      ],
-      "entry_candle_ts": 1798039800,
-      "last_leg_candle_ts": 1798039800,
-      "dry_run": true,
-      "order_id": "PAPER-GPROUSDT-1798039873",
-      "closed_at": 1798040123,
-      "close_px": 0.504,
-      "pnl_usdt": 5.029013539651842,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CRMLUSDT",
       "side": "SELL",
@@ -6804,6 +6747,44 @@
       "pnl_usdt": -8.611619476554168,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ACUUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.08522964320058787,
+      "qty": 16426.2098,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.08309890212057318,
+      "tf": "1h",
+      "opened_at": 1798597866,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.08239,
+          "ts": 1798597866
+        },
+        {
+          "px": 0.08484,
+          "ts": 1798598753
+        },
+        {
+          "px": 0.08617,
+          "ts": 1798599673
+        }
+      ],
+      "entry_candle_ts": 1798597800,
+      "last_leg_candle_ts": 1798599600,
+      "dry_run": true,
+      "order_id": "PAPER-ACUUSDT-1798597866",
+      "closed_at": 1798602646,
+      "close_px": 0.0829,
+      "pnl_usdt": 38.26720796128506,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
