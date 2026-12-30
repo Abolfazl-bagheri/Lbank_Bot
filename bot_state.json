@@ -6808,16 +6808,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1798442400,
-      "side": "LONG",
-      "upper": 3616.173733165377,
-      "open": 3606.28,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1798442400,
@@ -9781,7 +9771,8 @@
       "side": "SELL",
       "upper": 3.9095299283735407,
       "open": 3.92,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANUSDT",
@@ -9790,6 +9781,16 @@
       "side": "SELL",
       "upper": 0.08226120059548782,
       "open": 0.08378,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "BANUSDT",
+      "tf": "15m",
+      "candle_ts": 1798602300,
+      "side": "SELL",
+      "upper": 0.08613231855753734,
+      "open": 0.08832,
       "reported": false
     }
   ],
@@ -10238,29 +10239,12 @@
     "LIGHT1USDT": 1798636649,
     "CARDSUSDT": 1798638437,
     "EDGEXUSDT": 1798639458,
-    "OFCUSDT": 1798641134
+    "OFCUSDT": 1798641134,
+    "CAPETHUSDT": 1798645678
   },
   "last_trade_report_ts": 1798601733,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798422019,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798422021,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798422024,
       "kind": "gap_result",
@@ -13838,6 +13822,24 @@
       "ts": 1798600655,
       "kind": "gap_result",
       "symbol": "ACUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798602499,
+      "kind": "gap_result",
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798602502,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
