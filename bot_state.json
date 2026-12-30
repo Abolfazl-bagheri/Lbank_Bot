@@ -6835,36 +6835,6 @@
   ],
   "pending": [
     {
-      "symbol": "AXISUSDT",
-      "tf": "15m",
-      "candle_ts": 1798511400,
-      "side": "SELL",
-      "upper": 0.08034879503767299,
-      "open": 0.0806,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "AEVOUSDT",
-      "tf": "15m",
-      "candle_ts": 1798525800,
-      "side": "SELL",
-      "upper": 0.017618479045058096,
-      "open": 0.01788,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MUSDT",
-      "tf": "15m",
-      "candle_ts": 1798525800,
-      "side": "SELL",
-      "upper": 0.4877895068788334,
-      "open": 0.4931,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MUSDT",
       "tf": "15m",
       "candle_ts": 1798525800,
@@ -9810,7 +9780,8 @@
       "side": "SELL",
       "upper": 0.01595524162530271,
       "open": 0.01597,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "KGENUSDT",
@@ -9819,6 +9790,33 @@
       "side": "LONG",
       "upper": 0.08471302015657929,
       "open": 0.07452,
+      "reported": false
+    },
+    {
+      "symbol": "ENJUSDT",
+      "tf": "15m",
+      "candle_ts": 1798665300,
+      "side": "SELL",
+      "upper": 0.023155490822319453,
+      "open": 0.02381,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798665300,
+      "side": "LONG",
+      "upper": 0.203670340484027,
+      "open": 0.19553,
+      "reported": false
+    },
+    {
+      "symbol": "TRIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798665300,
+      "side": "SELL",
+      "upper": 0.0022605082054885785,
+      "open": 0.002234,
       "reported": false
     }
   ],
@@ -10267,20 +10265,13 @@
     "HAJIMIUSDT": 1798689937,
     "1000000BABYDOGEUSDT": 1798690020,
     "ZILUSDT": 1798690023,
-    "OFCUSDT": 1798695147
+    "OFCUSDT": 1798695147,
+    "ANSEMUSDT": 1798708570,
+    "AI1USDT": 1798708651
   },
   "last_trade_report_ts": 1798665026,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798447635,
-      "kind": "gap_result",
-      "symbol": "BANUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798448635,
       "kind": "gap_result",
@@ -13871,6 +13862,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798665471,
+      "kind": "gap_result",
+      "symbol": "ENJUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
