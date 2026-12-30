@@ -106,70 +106,9 @@
       "last_leg_candle_ts": 1798639564,
       "dry_run": true,
       "order_id": "PAPER-ZCSHUSDT-1798608621"
-    },
-    {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03879,
-      "qty": 5155.968,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03782025,
-      "tf": "15m",
-      "opened_at": 1798640121,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03879,
-          "ts": 1798640121
-        }
-      ],
-      "entry_candle_ts": 1798640100,
-      "last_leg_candle_ts": 1798640100,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798640121"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FOLKSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 2.797291195711566,
-      "qty": 214.4932,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 2.727358915818777,
-      "tf": "1h",
-      "opened_at": 1798135362,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        2.815
-      ],
-      "steps": [
-        {
-          "px": 2.782,
-          "ts": 1798135362
-        },
-        {
-          "px": 2.805,
-          "ts": 1798139445
-        }
-      ],
-      "entry_candle_ts": 1798135200,
-      "last_leg_candle_ts": 1798139445,
-      "dry_run": true,
-      "order_id": "PAPER-FOLKSUSDT-1798135362",
-      "closed_at": 1798140019,
-      "close_px": 2.702,
-      "pnl_usdt": 20.439315547338193,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "CTRUSDT",
       "side": "SELL",
@@ -6804,6 +6743,36 @@
       "pnl_usdt": -24.882881632762558,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03879,
+      "qty": 5155.968,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03782025,
+      "tf": "15m",
+      "opened_at": 1798640121,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03879,
+          "ts": 1798640121
+        }
+      ],
+      "entry_candle_ts": 1798640100,
+      "last_leg_candle_ts": 1798640100,
+      "dry_run": true,
+      "order_id": "PAPER-COLLECTUSDT-1798640121",
+      "closed_at": 1798640431,
+      "close_px": 0.04071,
+      "pnl_usdt": -9.899458623356562,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
@@ -10247,7 +10216,8 @@
     "NEIRO1USDT": 1798678074,
     "CANTONUSDT": 1798681622,
     "CARDSUSDT": 1798681797,
-    "OGFANUSDT": 1798683440
+    "OGFANUSDT": 1798683440,
+    "EDGEXUSDT": 1798683615
   },
   "last_trade_report_ts": 1798639513,
   "last_known_version": "2.10.0",
