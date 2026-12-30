@@ -6713,26 +6713,6 @@
   ],
   "pending": [
     {
-      "symbol": "DAMDUSDT",
-      "tf": "1h",
-      "candle_ts": 1798441200,
-      "side": "SELL",
-      "upper": 7.560707059067779,
-      "open": 7.5,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "FRHCUSDT",
-      "tf": "1h",
-      "candle_ts": 1798441200,
-      "side": "SELL",
-      "upper": 194.30808471549562,
-      "open": 193.63,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CRCLUSDT",
       "tf": "5m",
       "candle_ts": 1798441800,
@@ -9620,7 +9600,8 @@
       "side": "SELL",
       "upper": 0.023566839687536582,
       "open": 0.02417,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XAUTUSDT",
@@ -9689,7 +9670,8 @@
       "side": "SELL",
       "upper": 4.0466796431125065,
       "open": 4.09534,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AKAMUSDT",
@@ -9698,6 +9680,25 @@
       "side": "SELL",
       "upper": 121.01,
       "open": 121.01,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798596000,
+      "side": "SELL",
+      "upper": 4.1882730644945685,
+      "open": 4.21909,
+      "reported": false
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "tf": "1h",
+      "candle_ts": 1798596000,
+      "side": "SELL",
+      "upper": 0.03204992745234702,
+      "open": 0.03238,
       "reported": false
     }
   ],
@@ -10146,38 +10147,12 @@
     "CTKUSDT": 1798628704,
     "CANTONUSDT": 1798636647,
     "LIGHT1USDT": 1798636649,
-    "CARDSUSDT": 1798638437
+    "CARDSUSDT": 1798638437,
+    "EDGEXUSDT": 1798639458
   },
   "last_trade_report_ts": 1798595780,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798421121,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798421124,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798421126,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798421528,
       "kind": "gap_result",
@@ -13746,6 +13721,33 @@
       "ts": 1798595266,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798596279,
+      "kind": "gap_result",
+      "symbol": "APRUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798596281,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798596284,
+      "kind": "gap_result",
+      "symbol": "AKAMUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
