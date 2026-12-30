@@ -6777,16 +6777,6 @@
   ],
   "pending": [
     {
-      "symbol": "BTCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798492500,
-      "side": "SELL",
-      "upper": 48750.725259983454,
-      "open": 48631.4,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BSPUSDT",
       "tf": "15m",
       "candle_ts": 1798493400,
@@ -9736,7 +9726,8 @@
       "side": "SELL",
       "upper": 19.32811469305834,
       "open": 19.558,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POPCATUSDT",
@@ -9745,7 +9736,8 @@
       "side": "SELL",
       "upper": 0.0250795614604592,
       "open": 0.02528,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9754,7 +9746,8 @@
       "side": "LONG",
       "upper": 46.37479492756807,
       "open": 44.64,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYPHUSDT",
@@ -9763,6 +9756,16 @@
       "side": "SELL",
       "upper": 19.31414185912518,
       "open": 19.558,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798644600,
+      "side": "LONG",
+      "upper": 46.507927990469454,
+      "open": 44.36,
       "reported": false
     }
   ],
@@ -10216,42 +10219,6 @@
   "last_trade_report_ts": 1798644030,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798442725,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798442731,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798442734,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798442737,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798442740,
       "kind": "gap_result",
@@ -13815,6 +13782,42 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798644761,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798644764,
+      "kind": "gap_result",
+      "symbol": "POPCATUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798644768,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798644772,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
