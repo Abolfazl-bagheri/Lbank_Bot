@@ -6821,26 +6821,6 @@
   ],
   "pending": [
     {
-      "symbol": "PUMPUSDT",
-      "tf": "4h",
-      "candle_ts": 1798502400,
-      "side": "SELL",
-      "upper": 0.00345813967060642,
-      "open": 0.003495,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "HYPERUSDT",
-      "tf": "15m",
-      "candle_ts": 1798505100,
-      "side": "SELL",
-      "upper": 0.03465782494479072,
-      "open": 0.0343,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "HUSDT",
       "tf": "15m",
       "candle_ts": 1798506000,
@@ -9766,7 +9746,8 @@
       "side": "SELL",
       "upper": 5.881346699420867,
       "open": 5.87412,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AIOUSDT",
@@ -9775,7 +9756,8 @@
       "side": "SELL",
       "upper": 0.030216137366049597,
       "open": 0.03052,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANANAUSDT",
@@ -9784,7 +9766,8 @@
       "side": "SELL",
       "upper": 5.096262555478953,
       "open": 5.265,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ACTUSDT",
@@ -9793,7 +9776,8 @@
       "side": "SELL",
       "upper": 0.007725615013810321,
       "open": 0.00797,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SSPCUSDT",
@@ -9802,6 +9786,25 @@
       "side": "SELL",
       "upper": 6.608590754289058,
       "open": 6.6,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798648200,
+      "side": "SELL",
+      "upper": 5.334672664403384,
+      "open": 5.494,
+      "reported": false
+    },
+    {
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798648200,
+      "side": "SELL",
+      "upper": 6.690591240548869,
+      "open": 6.715,
       "reported": false
     }
   ],
@@ -10257,51 +10260,6 @@
   "last_trade_report_ts": 1798647923,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798444095,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798445213,
-      "kind": "gap_result",
-      "symbol": "BANKUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798445215,
-      "kind": "gap_result",
-      "symbol": "BANUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798445218,
-      "kind": "gap_result",
-      "symbol": "GPROUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798445223,
-      "kind": "gap_result",
-      "symbol": "BELUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798445226,
       "kind": "gap_result",
@@ -13856,6 +13814,51 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798648384,
+      "kind": "gap_result",
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798648387,
+      "kind": "gap_result",
+      "symbol": "AIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798648390,
+      "kind": "gap_result",
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798648394,
+      "kind": "gap_result",
+      "symbol": "ACTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798648396,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
