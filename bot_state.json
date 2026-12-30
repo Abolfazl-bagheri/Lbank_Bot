@@ -73,31 +73,6 @@
       "order_id": "PAPER-ZCSHUSDT-1798608621"
     },
     {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04043,
-      "qty": 4946.8217,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03941925,
-      "tf": "1h",
-      "opened_at": 1798642868,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04043,
-          "ts": 1798642868
-        }
-      ],
-      "entry_candle_ts": 1798642800,
-      "last_leg_candle_ts": 1798642800,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798642868"
-    },
-    {
       "symbol": "AKAMUSDT",
       "side": "SELL",
       "status": "open",
@@ -124,36 +99,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "4USDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.010401,
-      "qty": 19228.9203,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.010140975,
-      "tf": "4h",
-      "opened_at": 1798142476,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.010401,
-          "ts": 1798142476
-        }
-      ],
-      "entry_candle_ts": 1798142400,
-      "last_leg_candle_ts": 1798142400,
-      "dry_run": true,
-      "order_id": "PAPER-4USDT-1798142476",
-      "closed_at": 1798157190,
-      "close_px": 0.009961,
-      "pnl_usdt": 8.460724930295186,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BATUSDT",
       "side": "SELL",
@@ -6796,6 +6741,36 @@
       "closed_at": 1798643444,
       "close_px": 20.167,
       "pnl_usdt": -7.810809418311121,
+      "close_reason": "STOP",
+      "why": "STOP"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04043,
+      "qty": 4946.8217,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03941925,
+      "tf": "1h",
+      "opened_at": 1798642868,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04043,
+          "ts": 1798642868
+        }
+      ],
+      "entry_candle_ts": 1798642800,
+      "last_leg_candle_ts": 1798642800,
+      "dry_run": true,
+      "order_id": "PAPER-COLLECTUSDT-1798642868",
+      "closed_at": 1798644100,
+      "close_px": 0.04251,
+      "pnl_usdt": -10.28938906752411,
       "close_reason": "STOP",
       "why": "STOP"
     }
