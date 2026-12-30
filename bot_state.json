@@ -127,31 +127,6 @@
       "order_id": "PAPER-SSPCUSDT-1798645640"
     },
     {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03686,
-      "qty": 5425.936,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0359385,
-      "tf": "4h",
-      "opened_at": 1798646481,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03686,
-          "ts": 1798646481
-        }
-      ],
-      "entry_candle_ts": 1798646400,
-      "last_leg_candle_ts": 1798646400,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798646481"
-    },
-    {
       "symbol": "STRKUSDT",
       "side": "SELL",
       "status": "open",
@@ -200,43 +175,34 @@
       "last_leg_candle_ts": 1798646400,
       "dry_run": true,
       "order_id": "PAPER-KGENUSDT-1798646502"
-    }
-  ],
-  "trade_history": [
+    },
     {
-      "symbol": "NESUSDT",
+      "symbol": "AIOUSDT",
       "side": "SELL",
-      "status": "closed",
-      "entry": 0.06862389813294732,
-      "qty": 8743.3098,
-      "margin": 30.0,
+      "status": "open",
+      "entry": 0.03073,
+      "qty": 6508.2981,
+      "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.06690830067962364,
-      "tf": "1h",
-      "opened_at": 1798162231,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "tp_price": 0.02996175,
+      "tf": "15m",
+      "opened_at": 1798647334,
+      "adds": 0,
+      "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.0675,
-          "ts": 1798162231
-        },
-        {
-          "px": 0.0692,
-          "ts": 1798164081
+          "px": 0.03073,
+          "ts": 1798647334
         }
       ],
-      "entry_candle_ts": 1798162200,
-      "last_leg_candle_ts": 1798164000,
+      "entry_candle_ts": 1798647300,
+      "last_leg_candle_ts": 1798647300,
       "dry_run": true,
-      "order_id": "PAPER-NESUSDT-1798162231",
-      "closed_at": 1798166443,
-      "close_px": 0.0669,
-      "pnl_usdt": 15.072575413371803,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
+      "order_id": "PAPER-AIOUSDT-1798647334"
+    }
+  ],
+  "trade_history": [
     {
       "symbol": "SKYAIUSDT",
       "side": "SELL",
@@ -6877,29 +6843,39 @@
       "pnl_usdt": -9.466878940499917,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03686,
+      "qty": 5425.936,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0359385,
+      "tf": "4h",
+      "opened_at": 1798646481,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03686,
+          "ts": 1798646481
+        }
+      ],
+      "entry_candle_ts": 1798646400,
+      "last_leg_candle_ts": 1798646400,
+      "dry_run": true,
+      "order_id": "PAPER-COLLECTUSDT-1798646481",
+      "closed_at": 1798647022,
+      "close_px": 0.04016,
+      "pnl_usdt": -17.9055887140532,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "FRAXUSDT",
-      "tf": "4h",
-      "candle_ts": 1798502400,
-      "side": "SELL",
-      "upper": 0.511442277046961,
-      "open": 0.5252,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "VVVUSDT",
-      "tf": "4h",
-      "candle_ts": 1798502400,
-      "side": "SELL",
-      "upper": 36.418054409852296,
-      "open": 36.75,
-      "reported": true,
-      "filled": false
-    },
     {
       "symbol": "PENDLEUSDT",
       "tf": "1h",
@@ -9864,6 +9840,24 @@
       "side": "SELL",
       "upper": 6.620363737007838,
       "open": 6.6,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798647000,
+      "side": "LONG",
+      "upper": 3554.668245972622,
+      "open": 3528.79,
+      "reported": false
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798647300,
+      "side": "SELL",
+      "upper": 5.881346699420867,
+      "open": 5.87412,
       "reported": false
     }
   ],
