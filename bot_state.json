@@ -106,41 +106,6 @@
       "order_id": "PAPER-SSPCUSDT-1798645640"
     },
     {
-      "symbol": "CNPYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04296944124318697,
-      "qty": 32581.293999999998,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.041895205212107295,
-      "tf": "1h",
-      "opened_at": 1798651836,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0433
-      ],
-      "steps": [
-        {
-          "px": 0.0424,
-          "ts": 1798651836
-        },
-        {
-          "px": 0.0428,
-          "ts": 1798653664
-        },
-        {
-          "px": 0.0432,
-          "ts": 1798655149
-        }
-      ],
-      "entry_candle_ts": 1798651800,
-      "last_leg_candle_ts": 1798655149,
-      "dry_run": true,
-      "order_id": "PAPER-CNPYUSDT-1798651836"
-    },
-    {
       "symbol": "ENJUSDT",
       "side": "SELL",
       "status": "open",
@@ -167,36 +132,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "REDUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08843,
-      "qty": 2261.6759,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.08621925,
-      "tf": "15m",
-      "opened_at": 1798180227,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08843,
-          "ts": 1798180227
-        }
-      ],
-      "entry_candle_ts": 1798180200,
-      "last_leg_candle_ts": 1798180200,
-      "dry_run": true,
-      "order_id": "PAPER-REDUSDT-1798180227",
-      "closed_at": 1798180514,
-      "close_px": 0.0856,
-      "pnl_usdt": 6.4005428022164415,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "COREUSDT",
       "side": "SELL",
@@ -6831,6 +6766,46 @@
       "pnl_usdt": -44.226328395267224,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "CNPYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04296944124318697,
+      "qty": 32581.293999999998,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.041895205212107295,
+      "tf": "1h",
+      "opened_at": 1798651836,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.0433
+      ],
+      "steps": [
+        {
+          "px": 0.0424,
+          "ts": 1798651836
+        },
+        {
+          "px": 0.0428,
+          "ts": 1798653664
+        },
+        {
+          "px": 0.0432,
+          "ts": 1798655149
+        }
+      ],
+      "entry_candle_ts": 1798651800,
+      "last_leg_candle_ts": 1798655149,
+      "dry_run": true,
+      "order_id": "PAPER-CNPYUSDT-1798651836",
+      "closed_at": 1798665598,
+      "close_px": 0.0416,
+      "pnl_usdt": 44.61816781864117,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
