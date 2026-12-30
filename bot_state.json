@@ -1,72 +1,6 @@
 {
-  "open_trades": [
-    {
-      "symbol": "ZRXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06950000000000002,
-      "qty": 8633.093499999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06776250000000002,
-      "tf": "15m",
-      "opened_at": 1798593363,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.06962
-      ],
-      "steps": [
-        {
-          "px": 0.0695,
-          "ts": 1798593363
-        },
-        {
-          "px": 0.0695,
-          "ts": 1798593480
-        }
-      ],
-      "entry_candle_ts": 1798593300,
-      "last_leg_candle_ts": 1798593480,
-      "dry_run": true,
-      "order_id": "PAPER-ZRXUSDT-1798593363"
-    }
-  ],
+  "open_trades": [],
   "trade_history": [
-    {
-      "symbol": "CRMLUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 3.1626295892377856,
-      "qty": 189.7156,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 3.0835638495068407,
-      "tf": "1h",
-      "opened_at": 1798037279,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 3.178,
-          "ts": 1798037279
-        },
-        {
-          "px": 3.155,
-          "ts": 1798038084
-        }
-      ],
-      "entry_candle_ts": 1798037100,
-      "last_leg_candle_ts": 1798038000,
-      "dry_run": true,
-      "order_id": "PAPER-CRMLUSDT-1798037279",
-      "closed_at": 1798038362,
-      "close_px": 3.061,
-      "pnl_usdt": 19.280713033917902,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "USARUSDT",
       "side": "SELL",
@@ -6713,6 +6647,42 @@
       "pnl_usdt": -60.629284057535045,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ZRXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06950000000000002,
+      "qty": 8633.093499999999,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.06776250000000002,
+      "tf": "15m",
+      "opened_at": 1798593363,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.06962
+      ],
+      "steps": [
+        {
+          "px": 0.0695,
+          "ts": 1798593363
+        },
+        {
+          "px": 0.0695,
+          "ts": 1798593480
+        }
+      ],
+      "entry_candle_ts": 1798593300,
+      "last_leg_candle_ts": 1798593480,
+      "dry_run": true,
+      "order_id": "PAPER-ZRXUSDT-1798593363",
+      "closed_at": 1798593918,
+      "close_px": 0.0674,
+      "pnl_usdt": 18.12949640287785,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
