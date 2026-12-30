@@ -137,70 +137,9 @@
       "last_leg_candle_ts": 1798610768,
       "dry_run": true,
       "order_id": "PAPER-ZCSHUSDT-1798608621"
-    },
-    {
-      "symbol": "COWUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.1431,
-      "qty": 1397.624,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1395225,
-      "tf": "1h",
-      "opened_at": 1798635666,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1431,
-          "ts": 1798635666
-        }
-      ],
-      "entry_candle_ts": 1798635600,
-      "last_leg_candle_ts": 1798635600,
-      "dry_run": true,
-      "order_id": "PAPER-COWUSDT-1798635666"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.3548,
-      "qty": 1691.0936000000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.34593,
-      "tf": "4h",
-      "opened_at": 1798099304,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.35568
-      ],
-      "steps": [
-        {
-          "px": 0.3548,
-          "ts": 1798099304
-        },
-        {
-          "px": 0.3548,
-          "ts": 1798099594
-        }
-      ],
-      "entry_candle_ts": 1798099200,
-      "last_leg_candle_ts": 1798099594,
-      "dry_run": true,
-      "order_id": "PAPER-BRUSDT-1798099304",
-      "closed_at": 1798103494,
-      "close_px": 0.3458,
-      "pnl_usdt": 15.219842164599786,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "ANUUUSDT",
       "side": "SELL",
@@ -6837,6 +6776,36 @@
       "pnl_usdt": 17.532467532467514,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "COWUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.1431,
+      "qty": 1397.624,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.1395225,
+      "tf": "1h",
+      "opened_at": 1798635666,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1431,
+          "ts": 1798635666
+        }
+      ],
+      "entry_candle_ts": 1798635600,
+      "last_leg_candle_ts": 1798635600,
+      "dry_run": true,
+      "order_id": "PAPER-COWUSDT-1798635666",
+      "closed_at": 1798636270,
+      "close_px": 0.1487,
+      "pnl_usdt": -7.826694619147441,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
