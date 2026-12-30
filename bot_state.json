@@ -40,17 +40,18 @@
       "symbol": "REZUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0024584985681251567,
-      "qty": 244051.39289999998,
-      "margin": 30.0,
+      "entry": 0.002426475286751217,
+      "qty": 576968.5797,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.0023970361039220276,
+      "tp_price": 0.0023658134045824366,
       "tf": "1h",
       "opened_at": 1798606962,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.002478
+        0.002478,
+        0.002411
       ],
       "steps": [
         {
@@ -60,10 +61,14 @@
         {
           "px": 0.002473,
           "ts": 1798607428
+        },
+        {
+          "px": 0.002403,
+          "ts": 1798608323
         }
       ],
       "entry_candle_ts": 1798606800,
-      "last_leg_candle_ts": 1798607428,
+      "last_leg_candle_ts": 1798608323,
       "dry_run": true,
       "order_id": "PAPER-REZUSDT-1798606962"
     },
@@ -9749,7 +9754,8 @@
       "side": "SELL",
       "upper": 45.72394969663633,
       "open": 45.83,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10205,15 +10211,6 @@
   "last_trade_report_ts": 1798607868,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798430783,
-      "kind": "gap_result",
-      "symbol": "BELUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798430786,
       "kind": "gap_result",
@@ -13800,6 +13797,15 @@
       "ts": 1798607865,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798608321,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
       "tf": "5m",
       "gap": 0.0,
       "filled": true,
