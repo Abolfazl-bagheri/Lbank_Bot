@@ -140,24 +140,28 @@
       "symbol": "CNPYUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0424,
-      "qty": 4716.9811,
-      "margin": 10.0,
+      "entry": 0.0426658307216808,
+      "qty": 14062.7755,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.04134,
-      "tf": "15m",
+      "tp_price": 0.041599184953638776,
+      "tf": "1h",
       "opened_at": 1798651836,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.0424,
           "ts": 1798651836
+        },
+        {
+          "px": 0.0428,
+          "ts": 1798653664
         }
       ],
       "entry_candle_ts": 1798651800,
-      "last_leg_candle_ts": 1798651800,
+      "last_leg_candle_ts": 1798653600,
       "dry_run": true,
       "order_id": "PAPER-CNPYUSDT-1798651836"
     },
@@ -6846,16 +6850,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1798510200,
-      "side": "LONG",
-      "upper": 3621.878610245133,
-      "open": 3605.2,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1798510200,
@@ -9830,6 +9824,15 @@
       "side": "SELL",
       "upper": 0.029956185898184773,
       "open": 0.03077,
+      "reported": false
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "tf": "1h",
+      "candle_ts": 1798653600,
+      "side": "SELL",
+      "upper": 6.887419996672927,
+      "open": 7.00957,
       "reported": false
     }
   ],
