@@ -37,41 +37,6 @@
       "order_id": "PAPER-SHELLUSDT-1798599779"
     },
     {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 45.789967554555446,
-      "qty": 30.5744,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 44.64521836569156,
-      "tf": "15m",
-      "opened_at": 1798608012,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        45.85
-      ],
-      "steps": [
-        {
-          "px": 45.83,
-          "ts": 1798608012
-        },
-        {
-          "px": 45.73,
-          "ts": 1798608090
-        },
-        {
-          "px": 45.81,
-          "ts": 1798608741
-        }
-      ],
-      "entry_candle_ts": 1798608000,
-      "last_leg_candle_ts": 1798608600,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1798608012"
-    },
-    {
       "symbol": "ZCSHUSDT",
       "side": "SELL",
       "status": "open",
@@ -109,36 +74,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CTRUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.017429,
-      "qty": 11475.1277,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.016993275,
-      "tf": "15m",
-      "opened_at": 1798144221,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.017429,
-          "ts": 1798144221
-        }
-      ],
-      "entry_candle_ts": 1798144200,
-      "last_leg_candle_ts": 1798144200,
-      "dry_run": true,
-      "order_id": "PAPER-CTRUSDT-1798144221",
-      "closed_at": 1798144822,
-      "close_px": 0.016784,
-      "pnl_usdt": 7.401457341212918,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "GALAUSDT",
       "side": "SELL",
@@ -6773,19 +6708,49 @@
       "pnl_usdt": -9.899458623356562,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 45.789967554555446,
+      "qty": 30.5744,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 44.64521836569156,
+      "tf": "15m",
+      "opened_at": 1798608012,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        45.85
+      ],
+      "steps": [
+        {
+          "px": 45.83,
+          "ts": 1798608012
+        },
+        {
+          "px": 45.73,
+          "ts": 1798608090
+        },
+        {
+          "px": 45.81,
+          "ts": 1798608741
+        }
+      ],
+      "entry_candle_ts": 1798608000,
+      "last_leg_candle_ts": 1798608600,
+      "dry_run": true,
+      "order_id": "PAPER-CRCLUSDT-1798608012",
+      "closed_at": 1798641633,
+      "close_px": 44.6,
+      "pnl_usdt": 36.38252362578675,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798490700,
-      "side": "LONG",
-      "upper": 0.19676921162684666,
-      "open": 0.19093,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "BANKUSDT",
       "tf": "15m",
@@ -9767,6 +9732,16 @@
       "side": "LONG",
       "upper": 46.29345717009595,
       "open": 44.94,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1798641600,
+      "side": "LONG",
+      "upper": 46.48252192953831,
+      "open": 44.63,
       "reported": false
     }
   ],
@@ -10220,15 +10195,6 @@
   "last_trade_report_ts": 1798641338,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798442230,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798442233,
       "kind": "gap_result",
@@ -13819,6 +13785,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798641633,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
