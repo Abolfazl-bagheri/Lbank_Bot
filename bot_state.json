@@ -6797,16 +6797,6 @@
   "pending": [
     {
       "symbol": "HK0992USDT",
-      "tf": "15m",
-      "candle_ts": 1798509600,
-      "side": "SELL",
-      "upper": 19.467512962113343,
-      "open": 19.68,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "HK0992USDT",
       "tf": "1h",
       "candle_ts": 1798509600,
       "side": "SELL",
@@ -9763,7 +9753,8 @@
       "side": "SELL",
       "upper": 6.780813279110932,
       "open": 6.741,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "NAORISUSDT",
@@ -9781,6 +9772,15 @@
       "side": "SELL",
       "upper": 6.668035273414894,
       "open": 6.741,
+      "reported": false
+    },
+    {
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798650900,
+      "side": "SELL",
+      "upper": 0.04027116667818044,
+      "open": 0.0407,
       "reported": false
     }
   ],
@@ -10235,15 +10235,6 @@
   "last_trade_report_ts": 1798650324,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798445828,
-      "kind": "gap_result",
-      "symbol": "BANUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798445831,
       "kind": "gap_result",
@@ -13834,6 +13825,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798651057,
+      "kind": "gap_result",
+      "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
