@@ -106,24 +106,28 @@
       "symbol": "COLLECTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.03613,
-      "qty": 5535.566,
-      "margin": 10.0,
+      "entry": 0.03616997787000184,
+      "qty": 16588.343,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.03522675,
+      "tp_price": 0.03526572842325179,
       "tf": "15m",
       "opened_at": 1798638345,
-      "adds": 0,
-      "last_leg_margin": 10.0,
+      "adds": 1,
+      "last_leg_margin": 20.0,
       "used_res_levels": [],
       "steps": [
         {
           "px": 0.03613,
           "ts": 1798638345
+        },
+        {
+          "px": 0.03619,
+          "ts": 1798639285
         }
       ],
       "entry_candle_ts": 1798638300,
-      "last_leg_candle_ts": 1798638300,
+      "last_leg_candle_ts": 1798639200,
       "dry_run": true,
       "order_id": "PAPER-COLLECTUSDT-1798638345"
     }
@@ -6799,16 +6803,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798454700,
-      "side": "LONG",
-      "upper": 0.20932314374977107,
-      "open": 0.20747,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PREDICTUSDT",
       "tf": "15m",
       "candle_ts": 1798454700,
@@ -9788,6 +9782,15 @@
       "upper": 0.03430629495559522,
       "open": 0.0358,
       "reported": false
+    },
+    {
+      "symbol": "STRKUSDT",
+      "tf": "15m",
+      "candle_ts": 1798639200,
+      "side": "SELL",
+      "upper": 0.07168193995608636,
+      "open": 0.07221,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10219,7 +10222,6 @@
     "FIGHT1USDT": 1798623214,
     "CTKUSDT": 1798628704,
     "LIGHT1USDT": 1798636649,
-    "CARDSUSDT": 1798638437,
     "EDGEXUSDT": 1798639458,
     "OFCUSDT": 1798641134,
     "CAPETHUSDT": 1798645678,
@@ -10236,7 +10238,8 @@
     "MEMECOINUSDT": 1798678065,
     "CYBERLEEKUSDT": 1798678073,
     "NEIRO1USDT": 1798678074,
-    "CANTONUSDT": 1798681622
+    "CANTONUSDT": 1798681622,
+    "CARDSUSDT": 1798681797
   },
   "last_trade_report_ts": 1798638473,
   "last_known_version": "2.10.0",
