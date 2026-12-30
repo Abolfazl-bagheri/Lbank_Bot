@@ -6752,26 +6752,6 @@
   ],
   "pending": [
     {
-      "symbol": "BANKUSDT",
-      "tf": "15m",
-      "candle_ts": 1798491600,
-      "side": "SELL",
-      "upper": 0.020089899419210498,
-      "open": 0.02036,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "HUMAUSDT",
-      "tf": "1h",
-      "candle_ts": 1798491600,
-      "side": "SELL",
-      "upper": 0.005638473122336115,
-      "open": 0.00575,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "BSPUSDT",
       "tf": "15m",
       "candle_ts": 1798491600,
@@ -9723,7 +9703,8 @@
       "side": "SELL",
       "upper": 0.005926413639521823,
       "open": 0.00592,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9742,6 +9723,25 @@
       "side": "LONG",
       "upper": 46.48252192953831,
       "open": 44.63,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "MRNAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798641900,
+      "side": "SELL",
+      "upper": 260.8053311299002,
+      "open": 264.35,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798641900,
+      "side": "LONG",
+      "upper": 46.17789228676429,
+      "open": 44.98,
       "reported": false
     }
   ],
@@ -10189,29 +10189,12 @@
     "CANTONUSDT": 1798681622,
     "CARDSUSDT": 1798681797,
     "OGFANUSDT": 1798683440,
-    "EDGEXUSDT": 1798683615
+    "EDGEXUSDT": 1798683615,
+    "BBXUSDT": 1798685220
   },
   "last_trade_report_ts": 1798641338,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798442233,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798442244,
-      "kind": "gap_result",
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798442252,
       "kind": "gap_result",
@@ -13787,6 +13770,24 @@
     },
     {
       "ts": 1798641633,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798642050,
+      "kind": "gap_result",
+      "symbol": "MAVUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798642054,
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
