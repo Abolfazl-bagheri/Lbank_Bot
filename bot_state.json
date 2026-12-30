@@ -37,42 +37,6 @@
       "order_id": "PAPER-SHELLUSDT-1798599779"
     },
     {
-      "symbol": "REZUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.002426475286751217,
-      "qty": 576968.5797,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0023658134045824366,
-      "tf": "1h",
-      "opened_at": 1798606962,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.002478,
-        0.002411
-      ],
-      "steps": [
-        {
-          "px": 0.00243,
-          "ts": 1798606962
-        },
-        {
-          "px": 0.002473,
-          "ts": 1798607428
-        },
-        {
-          "px": 0.002403,
-          "ts": 1798608323
-        }
-      ],
-      "entry_candle_ts": 1798606800,
-      "last_leg_candle_ts": 1798608323,
-      "dry_run": true,
-      "order_id": "PAPER-REZUSDT-1798606962"
-    },
-    {
       "symbol": "CRCLUSDT",
       "side": "SELL",
       "status": "open",
@@ -140,47 +104,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "ANUUUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 41.66994725782353,
-      "qty": 33.59739999999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 40.62819857637794,
-      "tf": "15m",
-      "opened_at": 1798093968,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        41.24,
-        42.17
-      ],
-      "steps": [
-        {
-          "px": 41.28,
-          "ts": 1798093968
-        },
-        {
-          "px": 41.14,
-          "ts": 1798094977
-        },
-        {
-          "px": 42.04,
-          "ts": 1798098626
-        }
-      ],
-      "entry_candle_ts": 1798093800,
-      "last_leg_candle_ts": 1798098626,
-      "dry_run": true,
-      "order_id": "PAPER-ANUUUSDT-1798093968",
-      "closed_at": 1798131958,
-      "close_px": 43.3,
-      "pnl_usdt": -54.76546022310106,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "CATIUSDT",
       "side": "SELL",
@@ -6806,6 +6729,47 @@
       "pnl_usdt": -7.826694619147441,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "REZUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.002426475286751217,
+      "qty": 576968.5797,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.0023658134045824366,
+      "tf": "1h",
+      "opened_at": 1798606962,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.002478,
+        0.002411
+      ],
+      "steps": [
+        {
+          "px": 0.00243,
+          "ts": 1798606962
+        },
+        {
+          "px": 0.002473,
+          "ts": 1798607428
+        },
+        {
+          "px": 0.002403,
+          "ts": 1798608323
+        }
+      ],
+      "entry_candle_ts": 1798606800,
+      "last_leg_candle_ts": 1798608323,
+      "dry_run": true,
+      "order_id": "PAPER-REZUSDT-1798606962",
+      "closed_at": 1798638087,
+      "close_px": 0.002362,
+      "pnl_usdt": 37.200214625947915,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
