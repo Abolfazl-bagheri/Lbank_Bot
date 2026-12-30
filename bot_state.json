@@ -6763,16 +6763,6 @@
   "pending": [
     {
       "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798533900,
-      "side": "SELL",
-      "upper": 42.945410598686216,
-      "open": 42.97,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
       "tf": "15m",
       "candle_ts": 1798533900,
       "side": "SELL",
@@ -9731,7 +9721,8 @@
       "side": "SELL",
       "upper": 0.012198983344572601,
       "open": 0.012375,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9740,7 +9731,8 @@
       "side": "LONG",
       "upper": 0.20192823085508715,
       "open": 0.1983,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BLESSUSDT",
@@ -9749,6 +9741,15 @@
       "side": "SELL",
       "upper": 0.012175137450392523,
       "open": 0.012375,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798672500,
+      "side": "LONG",
+      "upper": 0.20214015926293422,
+      "open": 0.19973,
       "reported": false
     }
   ],
@@ -10204,24 +10205,6 @@
   "last_trade_report_ts": 1798671917,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798453022,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798454421,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798454424,
       "kind": "gap_result",
@@ -13797,6 +13780,24 @@
     },
     {
       "ts": 1798671865,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798672641,
+      "kind": "gap_result",
+      "symbol": "BLESSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798672644,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
