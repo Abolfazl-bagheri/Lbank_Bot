@@ -6802,46 +6802,6 @@
   ],
   "pending": [
     {
-      "symbol": "PUMPUSDT",
-      "tf": "15m",
-      "candle_ts": 1798491600,
-      "side": "SELL",
-      "upper": 0.0033539337243312724,
-      "open": 0.003378,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "candle_ts": 1798491600,
-      "side": "LONG",
-      "upper": 0.2164498328656133,
-      "open": 0.19109,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PUMPUSDT",
-      "tf": "1h",
-      "candle_ts": 1798491600,
-      "side": "SELL",
-      "upper": 0.0033720014476850057,
-      "open": 0.003378,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "BSPUSDT",
-      "tf": "15m",
-      "candle_ts": 1798492500,
-      "side": "SELL",
-      "upper": 42.42232578012311,
-      "open": 42.16,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "15m",
       "candle_ts": 1798492500,
@@ -9764,7 +9724,8 @@
       "side": "SELL",
       "upper": 18.97405175472332,
       "open": 19.448,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "COLLECTUSDT",
@@ -9791,6 +9752,42 @@
       "side": "SELL",
       "upper": 127.41488461656843,
       "open": 126.85,
+      "reported": false
+    },
+    {
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "candle_ts": 1798643700,
+      "side": "SELL",
+      "upper": 19.32811469305834,
+      "open": 19.558,
+      "reported": false
+    },
+    {
+      "symbol": "POPCATUSDT",
+      "tf": "15m",
+      "candle_ts": 1798643700,
+      "side": "SELL",
+      "upper": 0.0250795614604592,
+      "open": 0.02528,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798643700,
+      "side": "LONG",
+      "upper": 46.37479492756807,
+      "open": 44.64,
+      "reported": false
+    },
+    {
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "candle_ts": 1798643700,
+      "side": "SELL",
+      "upper": 19.31414185912518,
+      "open": 19.558,
       "reported": false
     }
   ],
@@ -10238,20 +10235,12 @@
     "CARDSUSDT": 1798681797,
     "OGFANUSDT": 1798683440,
     "EDGEXUSDT": 1798683615,
-    "BBXUSDT": 1798685220
+    "BBXUSDT": 1798685220,
+    "CTKUSDT": 1798687032
   },
   "last_trade_report_ts": 1798643125,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798442723,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798442725,
       "kind": "gap_result",
@@ -13842,6 +13831,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798643858,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
