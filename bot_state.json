@@ -6771,16 +6771,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798442400,
-      "side": "LONG",
-      "upper": 42.27021033562154,
-      "open": 41.8,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1798442400,
@@ -9688,7 +9678,8 @@
       "side": "SELL",
       "upper": 0.03204992745234702,
       "open": 0.03238,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ACUUSDT",
@@ -9717,7 +9708,8 @@
       "side": "SELL",
       "upper": 0.08299826982826831,
       "open": 0.08431,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ACUUSDT",
@@ -9753,6 +9745,15 @@
       "side": "SELL",
       "upper": 0.015396724589169984,
       "open": 0.01561,
+      "reported": false
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "tf": "1h",
+      "candle_ts": 1798599600,
+      "side": "SELL",
+      "upper": 0.027220079026917088,
+      "open": 0.02756,
       "reported": false
     }
   ],
@@ -10204,27 +10205,9 @@
     "EDGEXUSDT": 1798639458,
     "OFCUSDT": 1798641134
   },
-  "last_trade_report_ts": 1798598515,
+  "last_trade_report_ts": 1798599916,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798421537,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798421540,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798421542,
       "kind": "gap_result",
@@ -13806,6 +13789,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798599910,
+      "kind": "gap_result",
+      "symbol": "ZAMAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798599912,
+      "kind": "gap_result",
+      "symbol": "ACUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
