@@ -6846,16 +6846,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798510200,
-      "side": "LONG",
-      "upper": 3603.630393510324,
-      "open": 3586.87,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1798510200,
@@ -9821,7 +9811,8 @@
       "side": "SELL",
       "upper": 0.0415895749202428,
       "open": 0.0422,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MYXUSDT",
@@ -9830,6 +9821,15 @@
       "side": "SELL",
       "upper": 0.03362289382031476,
       "open": 0.034,
+      "reported": false
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798652700,
+      "side": "SELL",
+      "upper": 0.029956185898184773,
+      "open": 0.03077,
       "reported": false
     }
   ],
@@ -10285,15 +10285,6 @@
   "last_trade_report_ts": 1798652137,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798446737,
-      "kind": "gap_result",
-      "symbol": "BLESSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798446740,
       "kind": "gap_result",
@@ -13878,6 +13869,15 @@
     },
     {
       "ts": 1798651978,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798652869,
       "kind": "gap_result",
       "symbol": "CNPYUSDT",
       "tf": "15m",
