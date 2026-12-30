@@ -6806,26 +6806,6 @@
   ],
   "pending": [
     {
-      "symbol": "BANKUSDT",
-      "tf": "1h",
-      "candle_ts": 1798527600,
-      "side": "SELL",
-      "upper": 0.025257728943575142,
-      "open": 0.02602,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MUSDT",
-      "tf": "15m",
-      "candle_ts": 1798527600,
-      "side": "SELL",
-      "upper": 0.5002980712073518,
-      "open": 0.5055,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MUSDT",
       "tf": "1h",
       "candle_ts": 1798527600,
@@ -9781,7 +9761,8 @@
       "side": "SELL",
       "upper": 0.016356779653007334,
       "open": 0.01664,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9792,6 +9773,24 @@
       "open": 43.72,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798667100,
+      "side": "SELL",
+      "upper": 48908.4743962772,
+      "open": 48998.4,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798667100,
+      "side": "SELL",
+      "upper": 43.80451271608419,
+      "open": 43.84,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10246,15 +10245,6 @@
   "last_trade_report_ts": 1798666849,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798448679,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798448685,
       "kind": "gap_result",
@@ -13842,6 +13832,15 @@
       "kind": "gap_result",
       "symbol": "CRCLUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798667247,
+      "kind": "gap_result",
+      "symbol": "SCRUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
