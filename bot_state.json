@@ -6809,15 +6809,6 @@
   "pending": [
     {
       "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798455600,
-      "side": "LONG",
-      "upper": 0.2093725358695456,
-      "open": 0.20796,
-      "reported": false
-    },
-    {
-      "symbol": "INITUSDT",
       "tf": "1h",
       "candle_ts": 1798455600,
       "side": "LONG",
@@ -9749,7 +9740,8 @@
       "side": "SELL",
       "upper": 0.07168193995608636,
       "open": 0.07221,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "COLLECTUSDT",
@@ -9758,7 +9750,8 @@
       "side": "SELL",
       "upper": 0.03530879875527443,
       "open": 0.03626,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "COLLECTUSDT",
@@ -9798,6 +9791,15 @@
       "open": 41.46,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798640100,
+      "side": "SELL",
+      "upper": 0.03798876416458752,
+      "open": 0.03943,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10244,29 +10246,12 @@
     "CYBERLEEKUSDT": 1798678073,
     "NEIRO1USDT": 1798678074,
     "CANTONUSDT": 1798681622,
-    "CARDSUSDT": 1798681797
+    "CARDSUSDT": 1798681797,
+    "OGFANUSDT": 1798683440
   },
   "last_trade_report_ts": 1798639513,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798441439,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798441441,
-      "kind": "gap_result",
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798441444,
       "kind": "gap_result",
@@ -13848,6 +13833,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798640280,
+      "kind": "gap_result",
+      "symbol": "STRKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798640284,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
