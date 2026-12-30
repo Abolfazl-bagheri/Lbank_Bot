@@ -6821,16 +6821,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798510200,
-      "side": "LONG",
-      "upper": 42.544833144180934,
-      "open": 42.06,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "GOLDUSDT",
       "tf": "5m",
       "candle_ts": 1798510200,
@@ -9796,7 +9786,8 @@
       "side": "SELL",
       "upper": 0.04027116667818044,
       "open": 0.0407,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CNPYUSDT",
@@ -9805,6 +9796,16 @@
       "side": "SELL",
       "upper": 0.040210736396599216,
       "open": 0.0407,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798651800,
+      "side": "SELL",
+      "upper": 0.0415895749202428,
+      "open": 0.0422,
       "reported": false
     }
   ],
@@ -10254,29 +10255,12 @@
     "XNYUSDT": 1798689909,
     "HAJIMIUSDT": 1798689937,
     "1000000BABYDOGEUSDT": 1798690020,
-    "ZILUSDT": 1798690023
+    "ZILUSDT": 1798690023,
+    "OFCUSDT": 1798695147
   },
   "last_trade_report_ts": 1798651224,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798445831,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798445834,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798446737,
       "kind": "gap_result",
@@ -13854,6 +13838,24 @@
       "ts": 1798651057,
       "kind": "gap_result",
       "symbol": "SSPCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798651975,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798651978,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": false,
