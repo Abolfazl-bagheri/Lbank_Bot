@@ -6819,26 +6819,6 @@
   ],
   "pending": [
     {
-      "symbol": "FRHCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798443000,
-      "side": "SELL",
-      "upper": 194.00207567283582,
-      "open": 191.92,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "candle_ts": 1798443000,
-      "side": "LONG",
-      "upper": 0.2101800009713596,
-      "open": 0.20848,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BTCUSDT",
       "tf": "15m",
       "candle_ts": 1798443000,
@@ -9788,7 +9768,8 @@
       "side": "SELL",
       "upper": 0.029840200888414745,
       "open": 0.03003,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANANAUSDT",
@@ -9797,7 +9778,8 @@
       "side": "SELL",
       "upper": 4.596566484097224,
       "open": 4.758,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BANANAUSDT",
@@ -9806,6 +9788,24 @@
       "side": "SELL",
       "upper": 5.370579403613891,
       "open": 5.721,
+      "reported": false
+    },
+    {
+      "symbol": "AIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1798605900,
+      "side": "SELL",
+      "upper": 0.031068038141808075,
+      "open": 0.0318,
+      "reported": false
+    },
+    {
+      "symbol": "HAEDALUSDT",
+      "tf": "15m",
+      "candle_ts": 1798605900,
+      "side": "SELL",
+      "upper": 0.01626755173617036,
+      "open": 0.01655,
       "reported": false
     }
   ],
@@ -10262,24 +10262,6 @@
   "last_trade_report_ts": 1798605649,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798425156,
-      "kind": "gap_result",
-      "symbol": "BANKUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798426041,
-      "kind": "gap_result",
-      "symbol": "YOFCUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798426043,
       "kind": "gap_result",
@@ -13861,6 +13843,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798606066,
+      "kind": "gap_result",
+      "symbol": "AIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798606076,
+      "kind": "gap_result",
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
