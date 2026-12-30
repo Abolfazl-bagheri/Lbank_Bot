@@ -106,31 +106,6 @@
       "order_id": "PAPER-SSPCUSDT-1798645640"
     },
     {
-      "symbol": "ENJUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.02385,
-      "qty": 8385.7442,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.02325375,
-      "tf": "15m",
-      "opened_at": 1798665353,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.02385,
-          "ts": 1798665353
-        }
-      ],
-      "entry_candle_ts": 1798665300,
-      "last_leg_candle_ts": 1798665300,
-      "dry_run": true,
-      "order_id": "PAPER-ENJUSDT-1798665353"
-    },
-    {
       "symbol": "SCRUSDT",
       "side": "SELL",
       "status": "open",
@@ -157,46 +132,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006049119044174033,
-      "qty": 231438.659,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.0058978910680696816,
-      "tf": "15m",
-      "opened_at": 1798164132,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.00592
-      ],
-      "steps": [
-        {
-          "px": 0.00597,
-          "ts": 1798164132
-        },
-        {
-          "px": 0.005904,
-          "ts": 1798164413
-        },
-        {
-          "px": 0.006145,
-          "ts": 1798181144
-        }
-      ],
-      "entry_candle_ts": 1798164000,
-      "last_leg_candle_ts": 1798181100,
-      "dry_run": true,
-      "order_id": "PAPER-COREUSDT-1798164132",
-      "closed_at": 1798182333,
-      "close_px": 0.006297,
-      "pnl_usdt": -57.36923601967873,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "XDPUSDT",
       "side": "SELL",
@@ -6831,19 +6766,39 @@
       "pnl_usdt": 44.61816781864117,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.02385,
+      "qty": 8385.7442,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.02325375,
+      "tf": "15m",
+      "opened_at": 1798665353,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.02385,
+          "ts": 1798665353
+        }
+      ],
+      "entry_candle_ts": 1798665300,
+      "last_leg_candle_ts": 1798665300,
+      "dry_run": true,
+      "order_id": "PAPER-ENJUSDT-1798665353",
+      "closed_at": 1798666359,
+      "close_px": 0.023,
+      "pnl_usdt": 7.127882599580714,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "MUSDT",
-      "tf": "15m",
-      "candle_ts": 1798525800,
-      "side": "SELL",
-      "upper": 0.48706576589159595,
-      "open": 0.4931,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "ICNTUSDT",
       "tf": "1h",
@@ -9790,7 +9745,8 @@
       "side": "LONG",
       "upper": 0.08471302015657929,
       "open": 0.07452,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ENJUSDT",
@@ -9799,7 +9755,8 @@
       "side": "SELL",
       "upper": 0.023155490822319453,
       "open": 0.02381,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9808,7 +9765,8 @@
       "side": "LONG",
       "upper": 0.203670340484027,
       "open": 0.19553,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TRIAUSDT",
@@ -9817,6 +9775,16 @@
       "side": "SELL",
       "upper": 0.0022605082054885785,
       "open": 0.002234,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SCRUSDT",
+      "tf": "15m",
+      "candle_ts": 1798666200,
+      "side": "SELL",
+      "upper": 0.016356779653007334,
+      "open": 0.01664,
       "reported": false
     }
   ],
@@ -10272,42 +10240,6 @@
   "last_trade_report_ts": 1798665927,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798448635,
-      "kind": "gap_result",
-      "symbol": "DAMDUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798448638,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798448649,
-      "kind": "gap_result",
-      "symbol": "AIOTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798448652,
-      "kind": "gap_result",
-      "symbol": "BANUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798448659,
       "kind": "gap_result",
@@ -13867,6 +13799,42 @@
       "ts": 1798665471,
       "kind": "gap_result",
       "symbol": "ENJUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798666348,
+      "kind": "gap_result",
+      "symbol": "KGENUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798666352,
+      "kind": "gap_result",
+      "symbol": "ENJUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798666355,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798666358,
+      "kind": "gap_result",
+      "symbol": "TRIAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
