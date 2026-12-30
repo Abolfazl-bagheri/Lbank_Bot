@@ -164,35 +164,6 @@
       "order_id": "PAPER-OPNUSDT-1798608635"
     },
     {
-      "symbol": "MYXUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.030108704132211894,
-      "qty": 19927.7922,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.029355986528906596,
-      "tf": "1h",
-      "opened_at": 1798609530,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03039,
-          "ts": 1798609530
-        },
-        {
-          "px": 0.02997,
-          "ts": 1798610514
-        }
-      ],
-      "entry_candle_ts": 1798609500,
-      "last_leg_candle_ts": 1798610400,
-      "dry_run": true,
-      "order_id": "PAPER-MYXUSDT-1798609530"
-    },
-    {
       "symbol": "BEATUSDT",
       "side": "SELL",
       "status": "open",
@@ -223,36 +194,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BMTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.01728,
-      "qty": 11574.0741,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.016848,
-      "tf": "15m",
-      "opened_at": 1798097563,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.01728,
-          "ts": 1798097563
-        }
-      ],
-      "entry_candle_ts": 1798097400,
-      "last_leg_candle_ts": 1798097400,
-      "dry_run": true,
-      "order_id": "PAPER-BMTUSDT-1798097563",
-      "closed_at": 1798097743,
-      "close_px": 0.01683,
-      "pnl_usdt": 5.2083333333333215,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BMTUSDT",
       "side": "SELL",
@@ -6887,19 +6828,43 @@
       "pnl_usdt": -9.206255532605482,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "MYXUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.030108704132211894,
+      "qty": 19927.7922,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.029355986528906596,
+      "tf": "1h",
+      "opened_at": 1798609530,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03039,
+          "ts": 1798609530
+        },
+        {
+          "px": 0.02997,
+          "ts": 1798610514
+        }
+      ],
+      "entry_candle_ts": 1798609500,
+      "last_leg_candle_ts": 1798610400,
+      "dry_run": true,
+      "order_id": "PAPER-MYXUSDT-1798609530",
+      "closed_at": 1798613254,
+      "close_px": 0.03151,
+      "pnl_usdt": -27.924732893879572,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798449300,
-      "side": "SELL",
-      "upper": 6.526309660839032,
-      "open": 6.512,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "BANKUSDT",
       "tf": "15m",
@@ -9873,6 +9838,16 @@
       "side": "SELL",
       "upper": 0.054826508649427785,
       "open": 0.0551,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "CHILLGUYUSDT",
+      "tf": "15m",
+      "candle_ts": 1798613100,
+      "side": "SELL",
+      "upper": 0.007546704547445366,
+      "open": 0.007629,
       "reported": false
     }
   ],
@@ -10329,15 +10304,6 @@
   "last_trade_report_ts": 1798612601,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798434254,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798435021,
       "kind": "gap_result",
@@ -13928,6 +13894,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798613252,
+      "kind": "gap_result",
+      "symbol": "DOSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
