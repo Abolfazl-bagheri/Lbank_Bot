@@ -6777,16 +6777,6 @@
   ],
   "pending": [
     {
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "candle_ts": 1798455600,
-      "side": "LONG",
-      "upper": 0.21911904532486562,
-      "open": 0.20796,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "BSPUSDT",
       "tf": "15m",
       "candle_ts": 1798490700,
@@ -9768,6 +9758,16 @@
       "side": "SELL",
       "upper": 0.03798876416458752,
       "open": 0.03943,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "MAVUSDT",
+      "tf": "15m",
+      "candle_ts": 1798641000,
+      "side": "SELL",
+      "upper": 0.005926413639521823,
+      "open": 0.00592,
       "reported": false
     }
   ],
@@ -10221,15 +10221,6 @@
   "last_trade_report_ts": 1798640438,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798441444,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798442230,
       "kind": "gap_result",
@@ -13814,6 +13805,15 @@
     },
     {
       "ts": 1798640284,
+      "kind": "gap_result",
+      "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798641157,
       "kind": "gap_result",
       "symbol": "COLLECTUSDT",
       "tf": "15m",
