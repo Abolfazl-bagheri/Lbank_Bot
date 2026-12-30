@@ -6762,36 +6762,6 @@
   ],
   "pending": [
     {
-      "symbol": "EDENUSDT",
-      "tf": "15m",
-      "candle_ts": 1798532100,
-      "side": "SELL",
-      "upper": 0.05210999466371366,
-      "open": 0.05318,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798533600,
-      "side": "SELL",
-      "upper": 42.91751024101926,
-      "open": 42.91,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "IONQUSDT",
-      "tf": "15m",
-      "candle_ts": 1798533900,
-      "side": "SELL",
-      "upper": 31.36,
-      "open": 31.36,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "5m",
       "candle_ts": 1798533900,
@@ -9631,7 +9601,8 @@
       "side": "SELL",
       "upper": 0.02136910895546805,
       "open": 0.02227,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ENAUSDT",
@@ -9750,6 +9721,34 @@
       "side": "LONG",
       "upper": 0.2023347394125146,
       "open": 0.19689,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "tf": "15m",
+      "candle_ts": 1798671600,
+      "side": "SELL",
+      "upper": 0.012198983344572601,
+      "open": 0.012375,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798671600,
+      "side": "LONG",
+      "upper": 0.20192823085508715,
+      "open": 0.1983,
+      "reported": false
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "tf": "1h",
+      "candle_ts": 1798671600,
+      "side": "SELL",
+      "upper": 0.012175137450392523,
+      "open": 0.012375,
       "reported": false
     }
   ],
@@ -10138,7 +10137,6 @@
     "JUVUSDT": 1798362338,
     "ARGUSUSDT": 1798363001,
     "SYNUSDT": 1798384657,
-    "ARROWUSDT": 1798390112,
     "APROUSDT": 1798401936,
     "ZKSYNCUSDT": 1798416314,
     "O1USDT": 1798428856,
@@ -10200,29 +10198,12 @@
     "OFCUSDT": 1798695147,
     "ANSEMUSDT": 1798708570,
     "AI1USDT": 1798708651,
-    "B3USDT": 1798709679
+    "B3USDT": 1798709679,
+    "ARROWUSDT": 1798715044
   },
-  "last_trade_report_ts": 1798670977,
+  "last_trade_report_ts": 1798671917,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798452244,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798453020,
-      "kind": "gap_result",
-      "symbol": "JELLYJELLYUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798453022,
       "kind": "gap_result",
@@ -13804,6 +13785,24 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798671859,
+      "kind": "gap_result",
+      "symbol": "ENJUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798671865,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
