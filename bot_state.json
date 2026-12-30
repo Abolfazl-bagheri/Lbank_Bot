@@ -6827,16 +6827,6 @@
   ],
   "pending": [
     {
-      "symbol": "BLESSUSDT",
-      "tf": "15m",
-      "candle_ts": 1798445700,
-      "side": "SELL",
-      "upper": 0.012358155357479415,
-      "open": 0.012502,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SSPCUSDT",
       "tf": "15m",
       "candle_ts": 1798446600,
@@ -9683,7 +9673,8 @@
       "side": "SELL",
       "upper": 16.994678422469516,
       "open": 17.096,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BANANAUSDT",
@@ -9692,7 +9683,8 @@
       "side": "SELL",
       "upper": 6.4294892421094785,
       "open": 6.506,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZCSHUSDT",
@@ -9701,7 +9693,8 @@
       "side": "SELL",
       "upper": 24.05412025051764,
       "open": 24.37,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "METISUSDT",
@@ -9710,7 +9703,8 @@
       "side": "SELL",
       "upper": 1.8230346360419707,
       "open": 1.84,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BEATUSDT",
@@ -9719,7 +9713,8 @@
       "side": "SELL",
       "upper": 0.046615289452738455,
       "open": 0.0471,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CRCLUSDT",
@@ -9801,6 +9796,15 @@
       "side": "SELL",
       "upper": 48634.97538957403,
       "open": 48689.9,
+      "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "15m",
+      "candle_ts": 1798608600,
+      "side": "SELL",
+      "upper": 45.726455906285025,
+      "open": 45.83,
       "reported": false
     }
   ],
@@ -10254,54 +10258,9 @@
     "ACUUSDT": 1798646624,
     "BASUSDT": 1798646697
   },
-  "last_trade_report_ts": 1798607868,
+  "last_trade_report_ts": 1798608782,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798430786,
-      "kind": "gap_result",
-      "symbol": "CRMLUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798430788,
-      "kind": "gap_result",
-      "symbol": "AXISUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798430791,
-      "kind": "gap_result",
-      "symbol": "XDPUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798430794,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798430797,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798431441,
       "kind": "gap_result",
@@ -13856,6 +13815,51 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798608769,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798608772,
+      "kind": "gap_result",
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798608775,
+      "kind": "gap_result",
+      "symbol": "ZCSHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798608778,
+      "kind": "gap_result",
+      "symbol": "METISUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798608781,
+      "kind": "gap_result",
+      "symbol": "BEATUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
