@@ -37,24 +37,30 @@
       "symbol": "SHELLUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.02767,
-      "qty": 7228.0448,
-      "margin": 10.0,
+      "entry": 0.027368364825723114,
+      "qty": 21923.1219,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.02697825,
+      "tp_price": 0.026684155705080037,
       "tf": "1h",
       "opened_at": 1798599779,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.02728
+      ],
       "steps": [
         {
           "px": 0.02767,
           "ts": 1798599779
+        },
+        {
+          "px": 0.02722,
+          "ts": 1798600656
         }
       ],
       "entry_candle_ts": 1798599600,
-      "last_leg_candle_ts": 1798599600,
+      "last_leg_candle_ts": 1798600656,
       "dry_run": true,
       "order_id": "PAPER-SHELLUSDT-1798599779"
     }
@@ -9689,7 +9695,8 @@
       "side": "SELL",
       "upper": 0.08500878983945763,
       "open": 0.0858,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ACUUSDT",
@@ -10179,15 +10186,6 @@
   "last_trade_report_ts": 1798599916,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798421542,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798422019,
       "kind": "gap_result",
@@ -13772,6 +13770,15 @@
     },
     {
       "ts": 1798599912,
+      "kind": "gap_result",
+      "symbol": "ACUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798600655,
       "kind": "gap_result",
       "symbol": "ACUUSDT",
       "tf": "15m",
