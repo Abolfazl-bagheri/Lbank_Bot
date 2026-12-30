@@ -115,6 +115,31 @@
       "last_leg_candle_ts": 1798603200,
       "dry_run": true,
       "order_id": "PAPER-YBUSDT-1798603325"
+    },
+    {
+      "symbol": "CETUSUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.0178,
+      "qty": 11235.9551,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.017355,
+      "tf": "15m",
+      "opened_at": 1798604265,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0178,
+          "ts": 1798604265
+        }
+      ],
+      "entry_candle_ts": 1798604100,
+      "last_leg_candle_ts": 1798604100,
+      "dry_run": true,
+      "order_id": "PAPER-CETUSUSDT-1798604265"
     }
   ],
   "trade_history": [
@@ -9767,7 +9792,8 @@
       "side": "SELL",
       "upper": 0.08788783568125257,
       "open": 0.08926,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CETUSUSDT",
@@ -10259,15 +10285,6 @@
   "last_trade_report_ts": 1798603639,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798425142,
-      "kind": "gap_result",
-      "symbol": "MINIMAXUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798425144,
       "kind": "gap_result",
@@ -13858,6 +13875,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798604246,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
