@@ -6818,16 +6818,6 @@
       "tf": "5m",
       "candle_ts": 1798572900,
       "side": "LONG",
-      "upper": 3548.357340293898,
-      "open": 3532.85,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798572900,
-      "side": "LONG",
       "upper": 3548.2050690708666,
       "open": 3532.85,
       "reported": true,
@@ -9781,7 +9771,8 @@
       "side": "SELL",
       "upper": 0.018527253045391778,
       "open": 0.01908,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "ZKPUSDT",
@@ -9790,7 +9781,8 @@
       "side": "SELL",
       "upper": 0.025823739232018948,
       "open": 0.0258,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ZKPUSDT",
@@ -9799,6 +9791,16 @@
       "side": "SELL",
       "upper": 0.02585326853379924,
       "open": 0.0258,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1798702200,
+      "side": "SELL",
+      "upper": 0.019477763092655934,
+      "open": 0.0201,
       "reported": false
     }
   ],
@@ -10250,33 +10252,6 @@
   "last_trade_report_ts": 1798701936,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798529500,
-      "kind": "gap_result",
-      "symbol": "RATSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798529502,
-      "kind": "gap_result",
-      "symbol": "RATSUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798531466,
-      "kind": "gap_result",
-      "symbol": "FRAXUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798531469,
       "kind": "gap_result",
@@ -13849,6 +13824,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798702319,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798702321,
+      "kind": "gap_result",
+      "symbol": "ZKPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798702323,
+      "kind": "gap_result",
+      "symbol": "ZKPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
