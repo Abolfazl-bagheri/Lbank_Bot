@@ -6771,16 +6771,6 @@
   ],
   "pending": [
     {
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "candle_ts": 1798542000,
-      "side": "SELL",
-      "upper": 1.371113122237662,
-      "open": 1.3888,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "PLAYUSDT",
       "tf": "1h",
       "candle_ts": 1798542000,
@@ -9750,7 +9740,8 @@
       "side": "SELL",
       "upper": 5.994493190713658,
       "open": 6.225,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XCUUSDT",
@@ -9759,6 +9750,15 @@
       "side": "SELL",
       "upper": 5.963650010616555,
       "open": 6.225,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798695000,
+      "side": "LONG",
+      "upper": 3576.4258082402303,
+      "open": 3556.12,
       "reported": false
     }
   ],
@@ -10186,13 +10186,8 @@
     "XTENUSDT": 1798678026,
     "CARDSUSDT": 1798681797,
     "EDGEXUSDT": 1798683615,
-    "CTKUSDT": 1798687032,
     "UP2USDT": 1798688072,
-    "ZENUSDT": 1798689854,
     "XNYUSDT": 1798689909,
-    "HAJIMIUSDT": 1798689937,
-    "1000000BABYDOGEUSDT": 1798690020,
-    "ZILUSDT": 1798690023,
     "OFCUSDT": 1798695147,
     "ANSEMUSDT": 1798708570,
     "AI1USDT": 1798708651,
@@ -10211,20 +10206,12 @@
     "METEORAUSDT": 1798722327,
     "CANTONUSDT": 1798726747,
     "OGFANUSDT": 1798727513,
-    "BBXUSDT": 1798728541
+    "BBXUSDT": 1798728541,
+    "CTKUSDT": 1798738284
   },
-  "last_trade_report_ts": 1798685813,
+  "last_trade_report_ts": 1798695110,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798502775,
-      "kind": "gap_result",
-      "symbol": "SSPCUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798502778,
       "kind": "gap_result",
@@ -13812,6 +13799,15 @@
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
       "tf": "5m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798695107,
+      "kind": "gap_result",
+      "symbol": "XCUUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": false,
       "note": "miss"
