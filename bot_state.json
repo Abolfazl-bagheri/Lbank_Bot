@@ -9580,7 +9580,8 @@
       "side": "LONG",
       "upper": 0.06216098463801991,
       "open": 0.0513,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CNPYUSDT",
@@ -9589,7 +9590,8 @@
       "side": "LONG",
       "upper": 0.062126444583851255,
       "open": 0.0513,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10039,29 +10041,12 @@
     "JUVUSDT": 1798791418,
     "CANTONUSDT": 1798791429,
     "COREUSDT": 1798795171,
-    "SAFE1USDT": 1798799534
+    "SAFE1USDT": 1798799534,
+    "OFCUSDT": 1798803121
   },
   "last_trade_report_ts": 1798759616,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798571024,
-      "kind": "gap_result",
-      "symbol": "AIOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798571027,
-      "kind": "gap_result",
-      "symbol": "CETUSUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798571029,
       "kind": "gap_result",
@@ -13639,6 +13624,24 @@
       "ts": 1798758237,
       "kind": "gap_result",
       "symbol": "XDPUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798759939,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798759951,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
