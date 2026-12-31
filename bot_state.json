@@ -125,17 +125,18 @@
       "symbol": "SYRUPUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.0712560641432836,
-      "qty": 8420.336,
-      "margin": 30.0,
+      "entry": 0.07153179635980819,
+      "qty": 19571.716,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 0.06947466253970151,
+      "tp_price": 0.06974350145081298,
       "tf": "1h",
       "opened_at": 1798678992,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        0.07136
+        0.07136,
+        0.07192
       ],
       "steps": [
         {
@@ -145,10 +146,14 @@
         {
           "px": 0.07111,
           "ts": 1798679432
+        },
+        {
+          "px": 0.07174,
+          "ts": 1798680769
         }
       ],
       "entry_candle_ts": 1798678800,
-      "last_leg_candle_ts": 1798679432,
+      "last_leg_candle_ts": 1798680769,
       "dry_run": true,
       "order_id": "PAPER-SYRUPUSDT-1798678992"
     },
@@ -6854,16 +6859,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1798540500,
-      "side": "LONG",
-      "upper": 3629.884368880545,
-      "open": 3599.48,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "5m",
       "candle_ts": 1798540500,
@@ -9816,7 +9811,8 @@
       "side": "SELL",
       "upper": 0.13004912895175683,
       "open": 0.1368,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "INITUSDT",
@@ -9825,7 +9821,8 @@
       "side": "LONG",
       "upper": 0.2028753313010762,
       "open": 0.19374,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SILVERUSDT",
@@ -9834,6 +9831,16 @@
       "side": "LONG",
       "upper": 40.70322471643011,
       "open": 40.38,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "PROVEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798680600,
+      "side": "SELL",
+      "upper": 0.14210645504098454,
+      "open": 0.1485,
       "reported": false
     }
   ],
@@ -10291,33 +10298,6 @@
   "last_trade_report_ts": 1798680087,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798495445,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798495447,
-      "kind": "gap_result",
-      "symbol": "PUMPUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798495450,
-      "kind": "gap_result",
-      "symbol": "DNAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798495452,
       "kind": "gap_result",
@@ -13886,6 +13866,33 @@
       "ts": 1798679857,
       "kind": "gap_result",
       "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798680754,
+      "kind": "gap_result",
+      "symbol": "PROVEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798680763,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798680766,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
