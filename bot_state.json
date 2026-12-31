@@ -165,31 +165,6 @@
       "order_id": "PAPER-AEROUSDT-1798704133"
     },
     {
-      "symbol": "STARUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.03874,
-      "qty": 5162.6226,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.03777149999999999,
-      "tf": "15m",
-      "opened_at": 1798708520,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.03874,
-          "ts": 1798708520
-        }
-      ],
-      "entry_candle_ts": 1798708500,
-      "last_leg_candle_ts": 1798708500,
-      "dry_run": true,
-      "order_id": "PAPER-STARUSDT-1798708520"
-    },
-    {
       "symbol": "TURBOUSDT",
       "side": "SELL",
       "status": "open",
@@ -216,36 +191,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "WETUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.04125,
-      "qty": 4848.4848,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.04021875,
-      "tf": "4h",
-      "opened_at": 1798257672,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04125,
-          "ts": 1798257672
-        }
-      ],
-      "entry_candle_ts": 1798257600,
-      "last_leg_candle_ts": 1798257600,
-      "dry_run": true,
-      "order_id": "PAPER-WETUSDT-1798257672",
-      "closed_at": 1798268585,
-      "close_px": 0.04012,
-      "pnl_usdt": 5.478787878787874,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BLUAIUSDT",
       "side": "SELL",
@@ -6802,19 +6747,39 @@
       "pnl_usdt": 15.114109111375791,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "STARUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.03874,
+      "qty": 5162.6226,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.03777149999999999,
+      "tf": "15m",
+      "opened_at": 1798708520,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.03874,
+          "ts": 1798708520
+        }
+      ],
+      "entry_candle_ts": 1798708500,
+      "last_leg_candle_ts": 1798708500,
+      "dry_run": true,
+      "order_id": "PAPER-STARUSDT-1798708520",
+      "closed_at": 1798708727,
+      "close_px": 0.04415,
+      "pnl_usdt": -27.92978833247293,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "AKAMUSDT",
-      "tf": "15m",
-      "candle_ts": 1798595100,
-      "side": "SELL",
-      "upper": 121.01,
-      "open": 121.01,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "MAGMAUSDT",
       "tf": "15m",
@@ -9786,6 +9751,15 @@
       "side": "SELL",
       "upper": 0.03750832032749581,
       "open": 0.03939,
+      "reported": false
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "tf": "15m",
+      "candle_ts": 1798708500,
+      "side": "SELL",
+      "upper": 0.0005728099979416042,
+      "open": 0.000582,
       "reported": false
     }
   ],
