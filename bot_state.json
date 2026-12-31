@@ -168,68 +168,9 @@
       "last_leg_candle_ts": 1798710709,
       "dry_run": true,
       "order_id": "PAPER-AEROUSDT-1798704133"
-    },
-    {
-      "symbol": "STARUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.056622066335392976,
-      "qty": 10596.575499999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.05520651467700815,
-      "tf": "15m",
-      "opened_at": 1798710324,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.05793,
-          "ts": 1798710324
-        },
-        {
-          "px": 0.05599,
-          "ts": 1798711225
-        }
-      ],
-      "entry_candle_ts": 1798710300,
-      "last_leg_candle_ts": 1798711200,
-      "dry_run": true,
-      "order_id": "PAPER-STARUSDT-1798710324"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.00493,
-      "qty": 40567.9513,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00480675,
-      "tf": "4h",
-      "opened_at": 1798272059,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.00493,
-          "ts": 1798272059
-        }
-      ],
-      "entry_candle_ts": 1798272000,
-      "last_leg_candle_ts": 1798272000,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798272059",
-      "closed_at": 1798275099,
-      "close_px": 0.005188,
-      "pnl_usdt": -10.466531440162255,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "AIGENSYNUSDT",
       "side": "SELL",
@@ -6774,6 +6715,40 @@
       "pnl_usdt": -19.842584921292442,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "STARUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.056622066335392976,
+      "qty": 10596.575499999999,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.05520651467700815,
+      "tf": "15m",
+      "opened_at": 1798710324,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.05793,
+          "ts": 1798710324
+        },
+        {
+          "px": 0.05599,
+          "ts": 1798711225
+        }
+      ],
+      "entry_candle_ts": 1798710300,
+      "last_leg_candle_ts": 1798711200,
+      "dry_run": true,
+      "order_id": "PAPER-STARUSDT-1798710324",
+      "closed_at": 1798711533,
+      "close_px": 0.05409,
+      "pnl_usdt": 26.83123205424506,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
