@@ -109,31 +109,6 @@
       "order_id": "PAPER-SILVERUSDT-1798685791"
     },
     {
-      "symbol": "XCUUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 6.212,
-      "qty": 32.1958,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 6.056699999999999,
-      "tf": "15m",
-      "opened_at": 1798686080,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 6.212,
-          "ts": 1798686080
-        }
-      ],
-      "entry_candle_ts": 1798686000,
-      "last_leg_candle_ts": 1798686000,
-      "dry_run": true,
-      "order_id": "PAPER-XCUUSDT-1798686080"
-    },
-    {
       "symbol": "AEROUSDT",
       "side": "SELL",
       "status": "open",
@@ -171,42 +146,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "AIGENSYNUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.014015669856457934,
-      "qty": 42809.2275,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.013665278110046485,
-      "tf": "15m",
-      "opened_at": 1798277424,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.01414
-      ],
-      "steps": [
-        {
-          "px": 0.01385,
-          "ts": 1798277424
-        },
-        {
-          "px": 0.0141,
-          "ts": 1798277626
-        }
-      ],
-      "entry_candle_ts": 1798277400,
-      "last_leg_candle_ts": 1798277626,
-      "dry_run": true,
-      "order_id": "PAPER-AIGENSYNUSDT-1798277424",
-      "closed_at": 1798277710,
-      "close_px": 0.01366,
-      "pnl_usdt": 15.225951813957142,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "COLLECTUSDT",
       "side": "SELL",
@@ -6749,6 +6688,36 @@
       "pnl_usdt": 26.83123205424506,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "XCUUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 6.212,
+      "qty": 32.1958,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 6.056699999999999,
+      "tf": "15m",
+      "opened_at": 1798686080,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 6.212,
+          "ts": 1798686080
+        }
+      ],
+      "entry_candle_ts": 1798686000,
+      "last_leg_candle_ts": 1798686000,
+      "dry_run": true,
+      "order_id": "PAPER-XCUUSDT-1798686080",
+      "closed_at": 1798711904,
+      "close_px": 6.056,
+      "pnl_usdt": 5.022537025112675,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9708,7 +9677,8 @@
       "side": "SELL",
       "upper": 0.05606903234898506,
       "open": 0.05794,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TURBOUSDT",
@@ -10190,15 +10160,6 @@
   "last_trade_report_ts": 1798711415,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798540522,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798540820,
       "kind": "gap_result",
@@ -13785,6 +13746,15 @@
       "ts": 1798711408,
       "kind": "gap_result",
       "symbol": "COLLECTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798712194,
+      "kind": "gap_result",
+      "symbol": "STARUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
