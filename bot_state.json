@@ -6760,26 +6760,6 @@
   ],
   "pending": [
     {
-      "symbol": "GOLDUSDT",
-      "tf": "15m",
-      "candle_ts": 1798541100,
-      "side": "LONG",
-      "upper": 3635.3278228562644,
-      "open": 3598.14,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "candle_ts": 1798541100,
-      "side": "SELL",
-      "upper": 1.3290369023578368,
-      "open": 1.30234,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "MAGMAUSDT",
       "tf": "15m",
       "candle_ts": 1798542000,
@@ -9690,7 +9670,8 @@
       "side": "SELL",
       "upper": 0.1280661112150286,
       "open": 0.1335,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANUSDT",
@@ -9709,7 +9690,8 @@
       "side": "SELL",
       "upper": 0.1893946740057298,
       "open": 0.1975,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AEONUSDT",
@@ -9718,7 +9700,8 @@
       "side": "SELL",
       "upper": 0.013226511187237604,
       "open": 0.01331,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "GOLDUSDT",
@@ -9727,7 +9710,8 @@
       "side": "SELL",
       "upper": 3565.100939593093,
       "open": 3568.94,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SILVERUSDT",
@@ -9736,7 +9720,8 @@
       "side": "SELL",
       "upper": 41.37083003245313,
       "open": 41.53,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PENGUUSDT",
@@ -9745,6 +9730,24 @@
       "side": "SELL",
       "upper": 0.003807826555872489,
       "open": 0.003839,
+      "reported": false
+    },
+    {
+      "symbol": "XCUUSDT",
+      "tf": "15m",
+      "candle_ts": 1798686000,
+      "side": "SELL",
+      "upper": 5.994493190713658,
+      "open": 6.225,
+      "reported": false
+    },
+    {
+      "symbol": "XCUUSDT",
+      "tf": "1h",
+      "candle_ts": 1798686000,
+      "side": "SELL",
+      "upper": 5.963650010616555,
+      "open": 6.225,
       "reported": false
     }
   ],
@@ -10202,51 +10205,6 @@
   "last_trade_report_ts": 1798685813,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798502745,
-      "kind": "gap_result",
-      "symbol": "SKDDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798502748,
-      "kind": "gap_result",
-      "symbol": "AIOTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798502750,
-      "kind": "gap_result",
-      "symbol": "BANKUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798502761,
-      "kind": "gap_result",
-      "symbol": "BANUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798502772,
-      "kind": "gap_result",
-      "symbol": "NVDUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798502775,
       "kind": "gap_result",
@@ -13801,6 +13759,51 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798686252,
+      "kind": "gap_result",
+      "symbol": "PROVEUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798686254,
+      "kind": "gap_result",
+      "symbol": "SOMIUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798686257,
+      "kind": "gap_result",
+      "symbol": "AEONUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798686260,
+      "kind": "gap_result",
+      "symbol": "GOLDUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798686263,
+      "kind": "gap_result",
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
