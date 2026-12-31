@@ -68,31 +68,6 @@
       "order_id": "PAPER-MSTUUSDT-1798678948"
     },
     {
-      "symbol": "PROVEUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.1345,
-      "qty": 1486.9888,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.13113750000000002,
-      "tf": "1h",
-      "opened_at": 1798682458,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1345,
-          "ts": 1798682458
-        }
-      ],
-      "entry_candle_ts": 1798682400,
-      "last_leg_candle_ts": 1798682400,
-      "dry_run": true,
-      "order_id": "PAPER-PROVEUSDT-1798682458"
-    },
-    {
       "symbol": "SILVERUSDT",
       "side": "SELL",
       "status": "open",
@@ -116,39 +91,34 @@
       "last_leg_candle_ts": 1798685100,
       "dry_run": true,
       "order_id": "PAPER-SILVERUSDT-1798685791"
-    }
-  ],
-  "trade_history": [
+    },
     {
-      "symbol": "CATIUSDT",
+      "symbol": "XCUUSDT",
       "side": "SELL",
-      "status": "closed",
-      "entry": 0.06457,
-      "qty": 3097.4137,
+      "status": "open",
+      "entry": 6.212,
+      "qty": 32.1958,
       "margin": 10.0,
       "leverage": 20,
-      "tp_price": 0.06295575,
-      "tf": "4h",
-      "opened_at": 1798228870,
+      "tp_price": 6.056699999999999,
+      "tf": "15m",
+      "opened_at": 1798686080,
       "adds": 0,
       "last_leg_margin": 10.0,
       "used_res_levels": [],
       "steps": [
         {
-          "px": 0.06457,
-          "ts": 1798228870
+          "px": 6.212,
+          "ts": 1798686080
         }
       ],
-      "entry_candle_ts": 1798228800,
-      "last_leg_candle_ts": 1798228800,
+      "entry_candle_ts": 1798686000,
+      "last_leg_candle_ts": 1798686000,
       "dry_run": true,
-      "order_id": "PAPER-CATIUSDT-1798228870",
-      "closed_at": 1798229904,
-      "close_px": 0.06267,
-      "pnl_usdt": 5.885085953229051,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
+      "order_id": "PAPER-XCUUSDT-1798686080"
+    }
+  ],
+  "trade_history": [
     {
       "symbol": "PLAYUSDT",
       "side": "SELL",
@@ -6756,29 +6726,39 @@
       "pnl_usdt": 7.755102040816323,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "PROVEUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.1345,
+      "qty": 1486.9888,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.13113750000000002,
+      "tf": "1h",
+      "opened_at": 1798682458,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.1345,
+          "ts": 1798682458
+        }
+      ],
+      "entry_candle_ts": 1798682400,
+      "last_leg_candle_ts": 1798682400,
+      "dry_run": true,
+      "order_id": "PAPER-PROVEUSDT-1798682458",
+      "closed_at": 1798685812,
+      "close_px": 0.1297,
+      "pnl_usdt": 7.137546468401484,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1798541100,
-      "side": "LONG",
-      "upper": 3.9672857574155103,
-      "open": 3.951,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798541100,
-      "side": "LONG",
-      "upper": 3617.643466088211,
-      "open": 3581.13,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "GOLDUSDT",
       "tf": "15m",
@@ -9748,6 +9728,24 @@
       "upper": 3565.100939593093,
       "open": 3568.94,
       "reported": false
+    },
+    {
+      "symbol": "SILVERUSDT",
+      "tf": "5m",
+      "candle_ts": 1798685700,
+      "side": "SELL",
+      "upper": 41.37083003245313,
+      "open": 41.53,
+      "reported": false
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "tf": "1h",
+      "candle_ts": 1798686000,
+      "side": "SELL",
+      "upper": 0.003807826555872489,
+      "open": 0.003839,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10201,7 +10199,7 @@
     "OGFANUSDT": 1798727513,
     "BBXUSDT": 1798728541
   },
-  "last_trade_report_ts": 1798684910,
+  "last_trade_report_ts": 1798685813,
   "last_known_version": "2.10.0",
   "lessons": [
     {
