@@ -9584,7 +9584,8 @@
       "side": "SELL",
       "upper": 0.010744394331956208,
       "open": 0.01088,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BOTUSDT",
@@ -9593,7 +9594,8 @@
       "side": "SELL",
       "upper": 23.293523357313106,
       "open": 23.52,
-      "reported": false
+      "reported": true,
+      "filled": false
     }
   ],
   "paper_days": [
@@ -10047,27 +10049,9 @@
     "JUVUSDT": 1798791418,
     "CANTONUSDT": 1798791429
   },
-  "last_trade_report_ts": 1798749642,
+  "last_trade_report_ts": 1798750566,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798545856,
-      "kind": "gap_result",
-      "symbol": "KMNOUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798545858,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798545860,
       "kind": "gap_result",
@@ -13649,6 +13633,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798751040,
+      "kind": "gap_result",
+      "symbol": "TSTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798751043,
+      "kind": "gap_result",
+      "symbol": "BOTUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
