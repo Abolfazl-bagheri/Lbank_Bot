@@ -6843,16 +6843,6 @@
   ],
   "pending": [
     {
-      "symbol": "CSOPSAMSUNG2LUSDT",
-      "tf": "15m",
-      "candle_ts": 1798540200,
-      "side": "LONG",
-      "upper": 3.972139067461295,
-      "open": 3.951,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SKYAIUSDT",
       "tf": "15m",
       "candle_ts": 1798540200,
@@ -9579,7 +9569,8 @@
       "side": "SELL",
       "upper": 0.0024576182648344738,
       "open": 0.002473,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CNPYUSDT",
@@ -9722,7 +9713,8 @@
       "side": "SELL",
       "upper": 0.10908637945512006,
       "open": 0.1149,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9731,7 +9723,8 @@
       "side": "LONG",
       "upper": 0.20239907848586194,
       "open": 0.19785,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PROVEUSDT",
@@ -9821,6 +9814,15 @@
       "side": "SELL",
       "upper": 0.06952263547243011,
       "open": 0.07033,
+      "reported": false
+    },
+    {
+      "symbol": "NIULAIUSDT",
+      "tf": "1h",
+      "candle_ts": 1798678800,
+      "side": "SELL",
+      "upper": 0.03614159911095081,
+      "open": 0.03656,
       "reported": false
     }
   ],
@@ -10273,38 +10275,12 @@
     "NEIRO1USDT": 1798721410,
     "1000SATSUSDT": 1798721411,
     "MEMECOINUSDT": 1798721415,
-    "CYBERLEEKUSDT": 1798721420
+    "CYBERLEEKUSDT": 1798721420,
+    "METEORAUSDT": 1798722327
   },
-  "last_trade_report_ts": 1798677691,
+  "last_trade_report_ts": 1798679165,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798492652,
-      "kind": "gap_result",
-      "symbol": "BSPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798492655,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798492657,
-      "kind": "gap_result",
-      "symbol": "PUMPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798493535,
       "kind": "gap_result",
@@ -13877,6 +13853,33 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798679142,
+      "kind": "gap_result",
+      "symbol": "TRIAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798679154,
+      "kind": "gap_result",
+      "symbol": "PROVEUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798679157,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
