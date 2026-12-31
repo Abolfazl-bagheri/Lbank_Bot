@@ -163,70 +163,9 @@
       "last_leg_candle_ts": 1798706433,
       "dry_run": true,
       "order_id": "PAPER-AEROUSDT-1798704133"
-    },
-    {
-      "symbol": "TURBOUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0005837,
-      "qty": 342641.768,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0005691075000000001,
-      "tf": "15m",
-      "opened_at": 1798708647,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0005837,
-          "ts": 1798708647
-        }
-      ],
-      "entry_candle_ts": 1798708500,
-      "last_leg_candle_ts": 1798708500,
-      "dry_run": true,
-      "order_id": "PAPER-TURBOUSDT-1798708647"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BLUAIUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006993544884314056,
-      "qty": 85793.40090000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0068187062622062046,
-      "tf": "4h",
-      "opened_at": 1798257658,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.006994
-      ],
-      "steps": [
-        {
-          "px": 0.007035,
-          "ts": 1798257658
-        },
-        {
-          "px": 0.006973,
-          "ts": 1798259778
-        }
-      ],
-      "entry_candle_ts": 1798257600,
-      "last_leg_candle_ts": 1798259778,
-      "dry_run": true,
-      "order_id": "PAPER-BLUAIUSDT-1798257658",
-      "closed_at": 1798271792,
-      "close_px": 0.006714,
-      "pnl_usdt": 23.98310633061511,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "PLAYUSDT",
       "side": "SELL",
@@ -6777,6 +6716,36 @@
       "pnl_usdt": -27.92978833247293,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0005837,
+      "qty": 342641.768,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0005691075000000001,
+      "tf": "15m",
+      "opened_at": 1798708647,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0005837,
+          "ts": 1798708647
+        }
+      ],
+      "entry_candle_ts": 1798708500,
+      "last_leg_candle_ts": 1798708500,
+      "dry_run": true,
+      "order_id": "PAPER-TURBOUSDT-1798708647",
+      "closed_at": 1798709119,
+      "close_px": 0.0005561,
+      "pnl_usdt": 9.456912797670041,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9749,7 +9718,8 @@
       "side": "LONG",
       "upper": 45.42666122541324,
       "open": 45.06,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CRCLUSDT",
@@ -9758,7 +9728,8 @@
       "side": "LONG",
       "upper": 45.43061447696643,
       "open": 45.06,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10212,24 +10183,6 @@
   "last_trade_report_ts": 1798708012,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798537219,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798537221,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798537595,
       "kind": "gap_result",
@@ -13808,6 +13761,24 @@
       "kind": "gap_result",
       "symbol": "WOTAMALAILEUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798709115,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798709117,
+      "kind": "gap_result",
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
