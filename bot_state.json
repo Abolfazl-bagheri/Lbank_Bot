@@ -134,37 +134,6 @@
       "order_id": "PAPER-XCUUSDT-1798686080"
     },
     {
-      "symbol": "ZAMAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04295863060766479,
-      "qty": 13966.9257,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.04188466484247317,
-      "tf": "1h",
-      "opened_at": 1798696871,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.04345
-      ],
-      "steps": [
-        {
-          "px": 0.04233,
-          "ts": 1798696871
-        },
-        {
-          "px": 0.04328,
-          "ts": 1798697484
-        }
-      ],
-      "entry_candle_ts": 1798696800,
-      "last_leg_candle_ts": 1798697484,
-      "dry_run": true,
-      "order_id": "PAPER-ZAMAUSDT-1798696871"
-    },
-    {
       "symbol": "TURBOUSDT",
       "side": "SELL",
       "status": "open",
@@ -241,46 +210,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "CNPYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03582571339250614,
-      "qty": 39078.0773,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.03493007055769349,
-      "tf": "15m",
-      "opened_at": 1798230624,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0355
-      ],
-      "steps": [
-        {
-          "px": 0.0356,
-          "ts": 1798230624
-        },
-        {
-          "px": 0.0354,
-          "ts": 1798230981
-        },
-        {
-          "px": 0.0361,
-          "ts": 1798231625
-        }
-      ],
-      "entry_candle_ts": 1798230600,
-      "last_leg_candle_ts": 1798231500,
-      "dry_run": true,
-      "order_id": "PAPER-CNPYUSDT-1798230624",
-      "closed_at": 1798233925,
-      "close_px": 0.0348,
-      "pnl_usdt": 40.08290731787566,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "GUNUSDT",
       "side": "SELL",
@@ -6878,6 +6807,42 @@
       "pnl_usdt": -9.871970367984552,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04295863060766479,
+      "qty": 13966.9257,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.04188466484247317,
+      "tf": "1h",
+      "opened_at": 1798696871,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.04345
+      ],
+      "steps": [
+        {
+          "px": 0.04233,
+          "ts": 1798696871
+        },
+        {
+          "px": 0.04328,
+          "ts": 1798697484
+        }
+      ],
+      "entry_candle_ts": 1798696800,
+      "last_leg_candle_ts": 1798697484,
+      "dry_run": true,
+      "order_id": "PAPER-ZAMAUSDT-1798696871",
+      "closed_at": 1798698012,
+      "close_px": 0.0416,
+      "pnl_usdt": 18.975892691826854,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
