@@ -134,31 +134,6 @@
       "order_id": "PAPER-XCUUSDT-1798686080"
     },
     {
-      "symbol": "MINAUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04904,
-      "qty": 4078.3034,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.047814,
-      "tf": "1h",
-      "opened_at": 1798704053,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04904,
-          "ts": 1798704053
-        }
-      ],
-      "entry_candle_ts": 1798704000,
-      "last_leg_candle_ts": 1798704000,
-      "dry_run": true,
-      "order_id": "PAPER-MINAUSDT-1798704053"
-    },
-    {
       "symbol": "CNPYUSDT",
       "side": "SELL",
       "status": "open",
@@ -235,42 +210,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004492443516514429,
-      "qty": 133557.60580000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004380132428601568,
-      "tf": "1h",
-      "opened_at": 1798250429,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00453
-      ],
-      "steps": [
-        {
-          "px": 0.004448,
-          "ts": 1798250429
-        },
-        {
-          "px": 0.004515,
-          "ts": 1798251636
-        }
-      ],
-      "entry_candle_ts": 1798250400,
-      "last_leg_candle_ts": 1798251636,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798250429",
-      "closed_at": 1798253726,
-      "close_px": 0.004716,
-      "pnl_usdt": -29.85766868259114,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MEUSDT",
       "side": "SELL",
@@ -6850,6 +6789,36 @@
       "closed_at": 1798702534,
       "close_px": 0.02548,
       "pnl_usdt": 52.195704660176865,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "MINAUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04904,
+      "qty": 4078.3034,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.047814,
+      "tf": "1h",
+      "opened_at": 1798704053,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04904,
+          "ts": 1798704053
+        }
+      ],
+      "entry_candle_ts": 1798704000,
+      "last_leg_candle_ts": 1798704000,
+      "dry_run": true,
+      "order_id": "PAPER-MINAUSDT-1798704053",
+      "closed_at": 1798704393,
+      "close_px": 0.04751,
+      "pnl_usdt": 6.2398042414355785,
       "close_reason": "TP50",
       "why": "TP50"
     }
