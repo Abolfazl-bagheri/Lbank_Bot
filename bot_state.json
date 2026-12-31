@@ -26,31 +26,6 @@
       "order_id": "PAPER-CRCLUSDT-1798676755"
     },
     {
-      "symbol": "ARKMUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.07201,
-      "qty": 2777.392,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.07020975,
-      "tf": "15m",
-      "opened_at": 1798677039,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.07201,
-          "ts": 1798677039
-        }
-      ],
-      "entry_candle_ts": 1798677000,
-      "last_leg_candle_ts": 1798677000,
-      "dry_run": true,
-      "order_id": "PAPER-ARKMUSDT-1798677039"
-    },
-    {
       "symbol": "BANANAS31USDT",
       "side": "SELL",
       "status": "open",
@@ -77,46 +52,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COREUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006370130996307025,
-      "qty": 219775.70020000002,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.006210877721399349,
-      "tf": "15m",
-      "opened_at": 1798182929,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.00639
-      ],
-      "steps": [
-        {
-          "px": 0.006355,
-          "ts": 1798182929
-        },
-        {
-          "px": 0.006382,
-          "ts": 1798183542
-        },
-        {
-          "px": 0.006368,
-          "ts": 1798183819
-        }
-      ],
-      "entry_candle_ts": 1798182900,
-      "last_leg_candle_ts": 1798183800,
-      "dry_run": true,
-      "order_id": "PAPER-COREUSDT-1798182929",
-      "closed_at": 1798187812,
-      "close_px": 0.006618,
-      "pnl_usdt": -54.47558384142213,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "TUTUSDT",
       "side": "SELL",
@@ -6731,6 +6666,36 @@
       "closed_at": 1798670496,
       "close_px": 0.02148,
       "pnl_usdt": 6.049661399548537,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "ARKMUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.07201,
+      "qty": 2777.392,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.07020975,
+      "tf": "15m",
+      "opened_at": 1798677039,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.07201,
+          "ts": 1798677039
+        }
+      ],
+      "entry_candle_ts": 1798677000,
+      "last_leg_candle_ts": 1798677000,
+      "dry_run": true,
+      "order_id": "PAPER-ARKMUSDT-1798677039",
+      "closed_at": 1798677296,
+      "close_px": 0.06987,
+      "pnl_usdt": 5.943618941813646,
       "close_reason": "TP50",
       "why": "TP50"
     }
