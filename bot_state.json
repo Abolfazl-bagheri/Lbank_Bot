@@ -109,42 +109,6 @@
       "order_id": "PAPER-SILVERUSDT-1798685791"
     },
     {
-      "symbol": "AEROUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.43470920987037065,
-      "qty": 3220.5437,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.42384147962361135,
-      "tf": "4h",
-      "opened_at": 1798704133,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.4318,
-        0.4375
-      ],
-      "steps": [
-        {
-          "px": 0.4375,
-          "ts": 1798704133
-        },
-        {
-          "px": 0.4302,
-          "ts": 1798706433
-        },
-        {
-          "px": 0.4363,
-          "ts": 1798710709
-        }
-      ],
-      "entry_candle_ts": 1798704000,
-      "last_leg_candle_ts": 1798710709,
-      "dry_run": true,
-      "order_id": "PAPER-AEROUSDT-1798704133"
-    },
-    {
       "symbol": "BIRBUSDT",
       "side": "SELL",
       "status": "open",
@@ -171,42 +135,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.03722605714209703,
-      "qty": 16117.7424,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0362954057135446,
-      "tf": "15m",
-      "opened_at": 1798280230,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.03722
-      ],
-      "steps": [
-        {
-          "px": 0.03744,
-          "ts": 1798280230
-        },
-        {
-          "px": 0.03712,
-          "ts": 1798280411
-        }
-      ],
-      "entry_candle_ts": 1798280100,
-      "last_leg_candle_ts": 1798280411,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798280230",
-      "closed_at": 1798281198,
-      "close_px": 0.03569,
-      "pnl_usdt": 24.757773345165493,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MEUSDT",
       "side": "SELL",
@@ -6732,6 +6660,47 @@
       "pnl_usdt": 7.306854365677898,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "AEROUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.43470920987037065,
+      "qty": 3220.5437,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.42384147962361135,
+      "tf": "4h",
+      "opened_at": 1798704133,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.4318,
+        0.4375
+      ],
+      "steps": [
+        {
+          "px": 0.4375,
+          "ts": 1798704133
+        },
+        {
+          "px": 0.4302,
+          "ts": 1798706433
+        },
+        {
+          "px": 0.4363,
+          "ts": 1798710709
+        }
+      ],
+      "entry_candle_ts": 1798704000,
+      "last_leg_candle_ts": 1798710709,
+      "dry_run": true,
+      "order_id": "PAPER-AEROUSDT-1798704133",
+      "closed_at": 1798715205,
+      "close_px": 0.4525,
+      "pnl_usdt": -57.296016776153316,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
