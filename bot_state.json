@@ -134,31 +134,6 @@
       "order_id": "PAPER-XCUUSDT-1798686080"
     },
     {
-      "symbol": "COLLECTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.04442,
-      "qty": 4502.4764,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0433095,
-      "tf": "4h",
-      "opened_at": 1798704078,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.04442,
-          "ts": 1798704078
-        }
-      ],
-      "entry_candle_ts": 1798704000,
-      "last_leg_candle_ts": 1798704000,
-      "dry_run": true,
-      "order_id": "PAPER-COLLECTUSDT-1798704078"
-    },
-    {
       "symbol": "AEROUSDT",
       "side": "SELL",
       "status": "open",
@@ -219,45 +194,34 @@
       "last_leg_candle_ts": 1798706829,
       "dry_run": true,
       "order_id": "PAPER-KGENUSDT-1798705937"
+    },
+    {
+      "symbol": "WOTAMALAILEUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.007112,
+      "qty": 28121.4848,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0069342,
+      "tf": "15m",
+      "opened_at": 1798707688,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.007112,
+          "ts": 1798707688
+        }
+      ],
+      "entry_candle_ts": 1798707600,
+      "last_leg_candle_ts": 1798707600,
+      "dry_run": true,
+      "order_id": "PAPER-WOTAMALAILEUSDT-1798707688"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0052545648106956415,
-      "qty": 114186.43059999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.005123200690428251,
-      "tf": "1h",
-      "opened_at": 1798261267,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.00529
-      ],
-      "steps": [
-        {
-          "px": 0.005222,
-          "ts": 1798261267
-        },
-        {
-          "px": 0.005271,
-          "ts": 1798261518
-        }
-      ],
-      "entry_candle_ts": 1798261200,
-      "last_leg_candle_ts": 1798261518,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798261267",
-      "closed_at": 1798262325,
-      "close_px": 0.005089,
-      "pnl_usdt": 18.90525476347369,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MOCAUSDT",
       "side": "SELL",
@@ -6818,29 +6782,39 @@
       "pnl_usdt": 5.259087393658164,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.04442,
+      "qty": 4502.4764,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0433095,
+      "tf": "4h",
+      "opened_at": 1798704078,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.04442,
+          "ts": 1798704078
+        }
+      ],
+      "entry_candle_ts": 1798704000,
+      "last_leg_candle_ts": 1798704000,
+      "dry_run": true,
+      "order_id": "PAPER-COLLECTUSDT-1798704078",
+      "closed_at": 1798707109,
+      "close_px": 0.04617,
+      "pnl_usdt": -7.879333633498432,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798587300,
-      "side": "LONG",
-      "upper": 3541.8260697402256,
-      "open": 3537.63,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798587300,
-      "side": "LONG",
-      "upper": 3541.910758106899,
-      "open": 3537.74,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "ZRXUSDT",
       "tf": "15m",
@@ -9806,6 +9780,24 @@
       "upper": 0.08183045973625125,
       "open": 0.08288,
       "reported": false
+    },
+    {
+      "symbol": "TURBOUSDT",
+      "tf": "1h",
+      "candle_ts": 1798707600,
+      "side": "SELL",
+      "upper": 0.0005237226265481325,
+      "open": 0.0005286,
+      "reported": false
+    },
+    {
+      "symbol": "MINAUSDT",
+      "tf": "1h",
+      "candle_ts": 1798707600,
+      "side": "SELL",
+      "upper": 0.04858030479276837,
+      "open": 0.04921,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10213,7 +10205,6 @@
     "TRUMPSOLUSDT": 1798540300,
     "ASEUSDT": 1798551089,
     "MEDIATEKUSDT": 1798551104,
-    "WOTAMALAILEUSDT": 1798574625,
     "SPACE1USDT": 1798577276,
     "COREUSDT": 1798577284,
     "RIOTUSDT": 1798578198,
@@ -10258,7 +10249,7 @@
     "ZILUSDT": 1798747536,
     "STONKBROKERUSDT": 1798749095
   },
-  "last_trade_report_ts": 1798706205,
+  "last_trade_report_ts": 1798707112,
   "last_known_version": "2.10.0",
   "lessons": [
     {
