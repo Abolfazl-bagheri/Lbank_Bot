@@ -37,31 +37,6 @@
       "order_id": "PAPER-SILVERUSDT-1798685791"
     },
     {
-      "symbol": "C98USDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.010449,
-      "qty": 19140.5876,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.010187775,
-      "tf": "15m",
-      "opened_at": 1798751730,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.010449,
-          "ts": 1798751730
-        }
-      ],
-      "entry_candle_ts": 1798751700,
-      "last_leg_candle_ts": 1798751700,
-      "dry_run": true,
-      "order_id": "PAPER-C98USDT-1798751730"
-    },
-    {
       "symbol": "XAIUSDT",
       "side": "SELL",
       "status": "open",
@@ -88,36 +63,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "COWUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.1239,
-      "qty": 1614.205,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1208025,
-      "tf": "15m",
-      "opened_at": 1798296426,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.1239,
-          "ts": 1798296426
-        }
-      ],
-      "entry_candle_ts": 1798296300,
-      "last_leg_candle_ts": 1798296300,
-      "dry_run": true,
-      "order_id": "PAPER-COWUSDT-1798296426",
-      "closed_at": 1798296934,
-      "close_px": 0.1291,
-      "pnl_usdt": -8.39386602098466,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "STRNUSDT",
       "side": "SELL",
@@ -6647,19 +6592,39 @@
       "pnl_usdt": 6.795469686875415,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "C98USDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.010449,
+      "qty": 19140.5876,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.010187775,
+      "tf": "15m",
+      "opened_at": 1798751730,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.010449,
+          "ts": 1798751730
+        }
+      ],
+      "entry_candle_ts": 1798751700,
+      "last_leg_candle_ts": 1798751700,
+      "dry_run": true,
+      "order_id": "PAPER-C98USDT-1798751730",
+      "closed_at": 1798751982,
+      "close_px": 0.011307,
+      "pnl_usdt": -16.42262417456215,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798607400,
-      "side": "SELL",
-      "upper": 41.41575759213963,
-      "open": 41.46,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -9643,6 +9608,15 @@
       "upper": 0.06145028479541972,
       "open": 0.0622,
       "reported": false
+    },
+    {
+      "symbol": "XAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1798751700,
+      "side": "SELL",
+      "upper": 0.0046359596467942625,
+      "open": 0.004698,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10093,7 +10067,8 @@
     "ZKSYNCUSDT": 1798790659,
     "USOUSDT": 1798790724,
     "JUVUSDT": 1798791418,
-    "CANTONUSDT": 1798791429
+    "CANTONUSDT": 1798791429,
+    "COREUSDT": 1798795171
   },
   "last_trade_report_ts": 1798751477,
   "last_known_version": "2.10.0",
