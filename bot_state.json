@@ -6733,26 +6733,6 @@
   ],
   "pending": [
     {
-      "symbol": "PLAYUSDT",
-      "tf": "15m",
-      "candle_ts": 1798538400,
-      "side": "SELL",
-      "upper": 0.009267679149043428,
-      "open": 0.00947,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "PLAYUSDT",
-      "tf": "1h",
-      "candle_ts": 1798538400,
-      "side": "SELL",
-      "upper": 0.009065205613133762,
-      "open": 0.00943,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ZEREBROUSDT",
       "tf": "1h",
       "candle_ts": 1798538400,
@@ -9692,7 +9672,8 @@
       "side": "SELL",
       "upper": 0.06930049811534605,
       "open": 0.0721,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9701,7 +9682,8 @@
       "side": "LONG",
       "upper": 0.2024888057640459,
       "open": 0.19725,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANANAS31USDT",
@@ -9710,7 +9692,8 @@
       "side": "SELL",
       "upper": 0.005501580552004951,
       "open": 0.005497,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "MOGUSDT",
@@ -9719,6 +9702,25 @@
       "side": "SELL",
       "upper": 5.032780173835007e-08,
       "open": 5.03e-08,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "PROVEUSDT",
+      "tf": "15m",
+      "candle_ts": 1798677900,
+      "side": "SELL",
+      "upper": 0.10908637945512006,
+      "open": 0.1149,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798677900,
+      "side": "LONG",
+      "upper": 0.20239907848586194,
+      "open": 0.19785,
       "reported": false
     }
   ],
@@ -10171,47 +10173,12 @@
     "B3USDT": 1798709679,
     "ARROWUSDT": 1798715044,
     "ACUUSDT": 1798718563,
-    "CHRUSDT": 1798718690
+    "CHRUSDT": 1798718690,
+    "SAFE1USDT": 1798721240
   },
   "last_trade_report_ts": 1798677691,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798491891,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798491895,
-      "kind": "gap_result",
-      "symbol": "BSPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798491912,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798492649,
-      "kind": "gap_result",
-      "symbol": "BANKUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798492652,
       "kind": "gap_result",
@@ -13775,6 +13742,42 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798678060,
+      "kind": "gap_result",
+      "symbol": "ARKMUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798678069,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798678073,
+      "kind": "gap_result",
+      "symbol": "BANANAS31USDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798678076,
+      "kind": "gap_result",
+      "symbol": "MOGUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
