@@ -37,41 +37,6 @@
       "order_id": "PAPER-CRCLUSDT-1798676755"
     },
     {
-      "symbol": "BANANAS31USDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.005649057050528424,
-      "qty": 247828.9718,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.005507830624265213,
-      "tf": "1h",
-      "opened_at": 1798677056,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.005565
-      ],
-      "steps": [
-        {
-          "px": 0.005587,
-          "ts": 1798677056
-        },
-        {
-          "px": 0.005548,
-          "ts": 1798677368
-        },
-        {
-          "px": 0.005717,
-          "ts": 1798678922
-        }
-      ],
-      "entry_candle_ts": 1798677000,
-      "last_leg_candle_ts": 1798678800,
-      "dry_run": true,
-      "order_id": "PAPER-BANANAS31USDT-1798677056"
-    },
-    {
       "symbol": "PYTHUSDT",
       "side": "SELL",
       "status": "open",
@@ -165,47 +130,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "PLAYUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.006895819140007432,
-      "qty": 203021.5659,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.006723423661507246,
-      "tf": "4h",
-      "opened_at": 1798171293,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.00682,
-        0.00701
-      ],
-      "steps": [
-        {
-          "px": 0.006713,
-          "ts": 1798171293
-        },
-        {
-          "px": 0.006807,
-          "ts": 1798171588
-        },
-        {
-          "px": 0.006989,
-          "ts": 1798171858
-        }
-      ],
-      "entry_candle_ts": 1798171200,
-      "last_leg_candle_ts": 1798171858,
-      "dry_run": true,
-      "order_id": "PAPER-PLAYUSDT-1798171293",
-      "closed_at": 1798218614,
-      "close_px": 0.008398,
-      "pnl_usdt": -304.9751104677794,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "TOWNSUSDT",
       "side": "SELL",
@@ -6807,6 +6731,46 @@
       "pnl_usdt": 10.966415352981503,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "BANANAS31USDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.005649057050528424,
+      "qty": 247828.9718,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.005507830624265213,
+      "tf": "1h",
+      "opened_at": 1798677056,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.005565
+      ],
+      "steps": [
+        {
+          "px": 0.005587,
+          "ts": 1798677056
+        },
+        {
+          "px": 0.005548,
+          "ts": 1798677368
+        },
+        {
+          "px": 0.005717,
+          "ts": 1798678922
+        }
+      ],
+      "entry_candle_ts": 1798677000,
+      "last_leg_candle_ts": 1798678800,
+      "dry_run": true,
+      "order_id": "PAPER-BANANAS31USDT-1798677056",
+      "closed_at": 1798681636,
+      "close_px": 0.005503,
+      "pnl_usdt": 36.19716864439638,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9793,7 +9757,8 @@
       "side": "SELL",
       "upper": 0.14210645504098454,
       "open": 0.1485,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10250,15 +10215,6 @@
   "last_trade_report_ts": 1798680997,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798495452,
-      "kind": "gap_result",
-      "symbol": "BSPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798496228,
       "kind": "gap_result",
@@ -13845,6 +13801,15 @@
       "ts": 1798680766,
       "kind": "gap_result",
       "symbol": "SILVERUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798681635,
+      "kind": "gap_result",
+      "symbol": "PROVEUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
