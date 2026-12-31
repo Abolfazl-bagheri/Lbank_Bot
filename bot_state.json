@@ -6785,16 +6785,6 @@
   ],
   "pending": [
     {
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798582500,
-      "side": "SELL",
-      "upper": 0.3762280606251177,
-      "open": 0.3808,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "STRNUSDT",
       "tf": "15m",
       "candle_ts": 1798582500,
@@ -9749,7 +9739,8 @@
       "side": "SELL",
       "upper": 1.2747055836261194,
       "open": 1.281,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ESPORTSUSDT",
@@ -9758,7 +9749,8 @@
       "side": "SELL",
       "upper": 0.006235009609490897,
       "open": 0.0063,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "FLUIDUSDT",
@@ -9767,6 +9759,16 @@
       "side": "SELL",
       "upper": 1.2709136020198064,
       "open": 1.281,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "ESPORTSUSDT",
+      "tf": "15m",
+      "candle_ts": 1798705800,
+      "side": "SELL",
+      "upper": 0.006374627300039338,
+      "open": 0.00647,
       "reported": false
     }
   ],
@@ -10217,38 +10219,12 @@
     "ZENUSDT": 1798747384,
     "APEXUSDT": 1798747538,
     "1000000BABYDOGEUSDT": 1798747532,
-    "ZILUSDT": 1798747536
+    "ZILUSDT": 1798747536,
+    "STONKBROKERUSDT": 1798749095
   },
   "last_trade_report_ts": 1798705290,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798534297,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798535024,
-      "kind": "gap_result",
-      "symbol": "CHILLGUYUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798535026,
-      "kind": "gap_result",
-      "symbol": "IONQUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798535028,
       "kind": "gap_result",
@@ -13818,6 +13794,33 @@
       "kind": "gap_result",
       "symbol": "ZKPUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798705912,
+      "kind": "gap_result",
+      "symbol": "FLUIDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798705914,
+      "kind": "gap_result",
+      "symbol": "ESPORTSUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798705916,
+      "kind": "gap_result",
+      "symbol": "FLUIDUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
