@@ -134,37 +134,6 @@
       "order_id": "PAPER-XCUUSDT-1798686080"
     },
     {
-      "symbol": "ENJUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.0259992337167839,
-      "qty": 23077.6032,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.025349252873864303,
-      "tf": "15m",
-      "opened_at": 1798697745,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.02596
-      ],
-      "steps": [
-        {
-          "px": 0.0262,
-          "ts": 1798697745
-        },
-        {
-          "px": 0.0259,
-          "ts": 1798698067
-        }
-      ],
-      "entry_candle_ts": 1798697700,
-      "last_leg_candle_ts": 1798698067,
-      "dry_run": true,
-      "order_id": "PAPER-ENJUSDT-1798697745"
-    },
-    {
       "symbol": "ZKPUSDT",
       "side": "SELL",
       "status": "open",
@@ -216,36 +185,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.003802,
-      "qty": 52603.8927,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.0037069499999999997,
-      "tf": "15m",
-      "opened_at": 1798244277,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.003802,
-          "ts": 1798244277
-        }
-      ],
-      "entry_candle_ts": 1798244100,
-      "last_leg_candle_ts": 1798244100,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798244277",
-      "closed_at": 1798247181,
-      "close_px": 0.004104,
-      "pnl_usdt": -15.886375591793803,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "WETUSDT",
       "side": "SELL",
@@ -6839,19 +6778,45 @@
       "pnl_usdt": 6.144842721287478,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.0259992337167839,
+      "qty": 23077.6032,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.025349252873864303,
+      "tf": "15m",
+      "opened_at": 1798697745,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.02596
+      ],
+      "steps": [
+        {
+          "px": 0.0262,
+          "ts": 1798697745
+        },
+        {
+          "px": 0.0259,
+          "ts": 1798698067
+        }
+      ],
+      "entry_candle_ts": 1798697700,
+      "last_leg_candle_ts": 1798698067,
+      "dry_run": true,
+      "order_id": "PAPER-ENJUSDT-1798697745",
+      "closed_at": 1798699731,
+      "close_px": 0.02526,
+      "pnl_usdt": 17.059742410177655,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "BANANAUSDT",
-      "tf": "15m",
-      "candle_ts": 1798571700,
-      "side": "SELL",
-      "upper": 3.6244861103467105,
-      "open": 3.657,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9827,6 +9792,15 @@
       "side": "SELL",
       "upper": 0.025021805447373733,
       "open": 0.02538,
+      "reported": false
+    },
+    {
+      "symbol": "MINAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798699500,
+      "side": "SELL",
+      "upper": 0.04099540220807195,
+      "open": 0.04207,
       "reported": false
     }
   ],
