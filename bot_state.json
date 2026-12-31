@@ -9685,7 +9685,8 @@
       "side": "SELL",
       "upper": 0.19427768370046627,
       "open": 0.1975,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "PROVEUSDT",
@@ -9703,7 +9704,8 @@
       "side": "LONG",
       "upper": 0.10738970679621188,
       "open": 0.09949,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SOMIUSDT",
@@ -10146,7 +10148,6 @@
     "OROCHIUSDT": 1798654779,
     "APEXUSDT": 1798678018,
     "XTENUSDT": 1798678026,
-    "CANTONUSDT": 1798681622,
     "CARDSUSDT": 1798681797,
     "OGFANUSDT": 1798683440,
     "EDGEXUSDT": 1798683615,
@@ -10173,29 +10174,12 @@
     "1000SATSUSDT": 1798721411,
     "MEMECOINUSDT": 1798721415,
     "CYBERLEEKUSDT": 1798721420,
-    "METEORAUSDT": 1798722327
+    "METEORAUSDT": 1798722327,
+    "CANTONUSDT": 1798726747
   },
   "last_trade_report_ts": 1798683093,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798499827,
-      "kind": "gap_result",
-      "symbol": "BSPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798502743,
-      "kind": "gap_result",
-      "symbol": "SOXSUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798502745,
       "kind": "gap_result",
@@ -13774,6 +13758,24 @@
       "kind": "gap_result",
       "symbol": "NIULAIUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798683428,
+      "kind": "gap_result",
+      "symbol": "SOMIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798683430,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
