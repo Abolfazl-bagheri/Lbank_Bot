@@ -1,42 +1,6 @@
 {
   "open_trades": [
     {
-      "symbol": "CRCLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 45.2690136841901,
-      "qty": 30.926199999999998,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 44.13728834208535,
-      "tf": "5m",
-      "opened_at": 1798676755,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        45.14,
-        45.68
-      ],
-      "steps": [
-        {
-          "px": 44.74,
-          "ts": 1798676755
-        },
-        {
-          "px": 44.98,
-          "ts": 1798678523
-        },
-        {
-          "px": 45.55,
-          "ts": 1798679492
-        }
-      ],
-      "entry_candle_ts": 1798676700,
-      "last_leg_candle_ts": 1798679492,
-      "dry_run": true,
-      "order_id": "PAPER-CRCLUSDT-1798676755"
-    },
-    {
       "symbol": "MSTUUSDT",
       "side": "SELL",
       "status": "open",
@@ -135,36 +99,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "FOGOUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.001542,
-      "qty": 129701.6861,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00150345,
-      "tf": "4h",
-      "opened_at": 1798272074,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.001542,
-          "ts": 1798272074
-        }
-      ],
-      "entry_candle_ts": 1798272000,
-      "last_leg_candle_ts": 1798272000,
-      "dry_run": true,
-      "order_id": "PAPER-FOGOUSDT-1798272074",
-      "closed_at": 1798282582,
-      "close_px": 0.001433,
-      "pnl_usdt": 14.137483787289224,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "2ZUSDT",
       "side": "SELL",
@@ -6701,19 +6635,50 @@
       "pnl_usdt": 5.296985815602845,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 45.2690136841901,
+      "qty": 30.926199999999998,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 44.13728834208535,
+      "tf": "5m",
+      "opened_at": 1798676755,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        45.14,
+        45.68
+      ],
+      "steps": [
+        {
+          "px": 44.74,
+          "ts": 1798676755
+        },
+        {
+          "px": 44.98,
+          "ts": 1798678523
+        },
+        {
+          "px": 45.55,
+          "ts": 1798679492
+        }
+      ],
+      "entry_candle_ts": 1798676700,
+      "last_leg_candle_ts": 1798679492,
+      "dry_run": true,
+      "order_id": "PAPER-CRCLUSDT-1798676755",
+      "closed_at": 1798739320,
+      "close_px": 43.55,
+      "pnl_usdt": 53.16261526384082,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "CETUSUSDT",
-      "tf": "15m",
-      "candle_ts": 1798604100,
-      "side": "SELL",
-      "upper": 0.017288808469481318,
-      "open": 0.01718,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "BANANAUSDT",
       "tf": "15m",
@@ -9678,7 +9643,8 @@
       "side": "SELL",
       "upper": 21.558138380679182,
       "open": 21.547,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CYPHUSDT",
@@ -9687,6 +9653,16 @@
       "side": "SELL",
       "upper": 21.543086287273468,
       "open": 21.547,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "TRIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798739100,
+      "side": "SELL",
+      "upper": 0.004328538300091249,
+      "open": 0.004527,
       "reported": false
     }
   ],
@@ -10125,29 +10101,23 @@
     "ZILUSDT": 1798747536,
     "STONKBROKERUSDT": 1798749095,
     "ANSEMUSDT": 1798752693,
-    "AI1USDT": 1798752694
+    "AI1USDT": 1798752694,
+    "O1USDT": 1798782410,
+    "XTIUSDT": 1798782431,
+    "METEORAUSDT": 1798782450,
+    "CTKUSDT": 1798782460,
+    "XBRUSDT": 1798782461,
+    "CARDSUSDT": 1798782467,
+    "PIPEDOGUSDT": 1798782490,
+    "1000WOJAKUSDT": 1798782491,
+    "NEIRO1USDT": 1798782493,
+    "1000SATSUSDT": 1798782494,
+    "MEMECOINUSDT": 1798782495,
+    "CYBERLEEKUSDT": 1798782496
   },
   "last_trade_report_ts": 1798716316,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798540831,
-      "kind": "gap_result",
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798540833,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798540835,
       "kind": "gap_result",
@@ -13726,6 +13696,24 @@
       "kind": "gap_result",
       "symbol": "ESPORTSUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798739316,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798739319,
+      "kind": "gap_result",
+      "symbol": "CYPHUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
