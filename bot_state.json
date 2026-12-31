@@ -182,68 +182,9 @@
       "last_leg_candle_ts": 1798704000,
       "dry_run": true,
       "order_id": "PAPER-AEROUSDT-1798704133"
-    },
-    {
-      "symbol": "FLUIDUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 1.293,
-      "qty": 154.679,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 1.260675,
-      "tf": "15m",
-      "opened_at": 1798705031,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 1.293,
-          "ts": 1798705031
-        }
-      ],
-      "entry_candle_ts": 1798704900,
-      "last_leg_candle_ts": 1798704900,
-      "dry_run": true,
-      "order_id": "PAPER-FLUIDUSDT-1798705031"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MOVEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004700129495408598,
-      "qty": 127656.05729999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004582626258023382,
-      "tf": "4h",
-      "opened_at": 1798254041,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.004772,
-          "ts": 1798254041
-        },
-        {
-          "px": 0.004665,
-          "ts": 1798257694
-        }
-      ],
-      "entry_candle_ts": 1798254000,
-      "last_leg_candle_ts": 1798257600,
-      "dry_run": true,
-      "order_id": "PAPER-MOVEUSDT-1798254041",
-      "closed_at": 1798259178,
-      "close_px": 0.004954,
-      "pnl_usdt": -32.408107670999286,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MOVEUSDT",
       "side": "SELL",
@@ -6808,6 +6749,36 @@
       "closed_at": 1798705213,
       "close_px": 0.0559,
       "pnl_usdt": 6.908462867012095,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "FLUIDUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 1.293,
+      "qty": 154.679,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 1.260675,
+      "tf": "15m",
+      "opened_at": 1798705031,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 1.293,
+          "ts": 1798705031
+        }
+      ],
+      "entry_candle_ts": 1798704900,
+      "last_leg_candle_ts": 1798704900,
+      "dry_run": true,
+      "order_id": "PAPER-FLUIDUSDT-1798705031",
+      "closed_at": 1798705513,
+      "close_px": 1.259,
+      "pnl_usdt": 5.259087393658164,
       "close_reason": "TP50",
       "why": "TP50"
     }
