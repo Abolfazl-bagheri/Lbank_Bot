@@ -60,70 +60,9 @@
       "last_leg_candle_ts": 1798784746,
       "dry_run": true,
       "order_id": "PAPER-RATSUSDT-1798782464"
-    },
-    {
-      "symbol": "ACUUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.12639,
-      "qty": 1582.4037,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.12323025,
-      "tf": "15m",
-      "opened_at": 1798786835,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.12639,
-          "ts": 1798786835
-        }
-      ],
-      "entry_candle_ts": 1798786800,
-      "last_leg_candle_ts": 1798786800,
-      "dry_run": true,
-      "order_id": "PAPER-ACUUSDT-1798786835"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BIGTIMEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.004730556803679328,
-      "qty": 126834.96360000002,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.004612292883587345,
-      "tf": "15m",
-      "opened_at": 1798333224,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.004793
-      ],
-      "steps": [
-        {
-          "px": 0.004646,
-          "ts": 1798333224
-        },
-        {
-          "px": 0.004774,
-          "ts": 1798333590
-        }
-      ],
-      "entry_candle_ts": 1798333200,
-      "last_leg_candle_ts": 1798333590,
-      "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1798333224",
-      "closed_at": 1798335988,
-      "close_px": 0.00495,
-      "pnl_usdt": -27.833069817488774,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "IDUSDT",
       "side": "SELL",
@@ -6658,29 +6597,39 @@
       "pnl_usdt": -31.24080181405672,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "ACUUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.12639,
+      "qty": 1582.4037,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.12323025,
+      "tf": "15m",
+      "opened_at": 1798786835,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.12639,
+          "ts": 1798786835
+        }
+      ],
+      "entry_candle_ts": 1798786800,
+      "last_leg_candle_ts": 1798786800,
+      "dry_run": true,
+      "order_id": "PAPER-ACUUSDT-1798786835",
+      "closed_at": 1798810340,
+      "close_px": 0.11455,
+      "pnl_usdt": 18.735659466729967,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798673100,
-      "side": "LONG",
-      "upper": 3529.6385165888464,
-      "open": 3519.75,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798673100,
-      "side": "LONG",
-      "upper": 3529.6026340123353,
-      "open": 3519.75,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -9536,7 +9485,8 @@
       "side": "LONG",
       "upper": 0.19492393451709947,
       "open": 0.19039,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "ACUUSDT",
@@ -9545,7 +9495,8 @@
       "side": "SELL",
       "upper": 0.12381440749600392,
       "open": 0.12695,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "CHIPUSDT",
@@ -9648,6 +9599,24 @@
       "side": "LONG",
       "upper": 3568.6382760740753,
       "open": 3568.41,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798810200,
+      "side": "LONG",
+      "upper": 0.19145865104799908,
+      "open": 0.18969,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798810200,
+      "side": "LONG",
+      "upper": 3567.8942270875978,
+      "open": 3567.41,
       "reported": false
     }
   ],
@@ -10074,18 +10043,14 @@
     "CARDSUSDT": 1798782467,
     "ARROWUSDT": 1798787037,
     "STARUSDT": 1798790524,
-    "KOMAUSDT": 1798790541,
     "TSTUSDT": 1798790568,
-    "DRVUSDT": 1798790763,
     "ZKSYNCUSDT": 1798790659,
     "USOUSDT": 1798790724,
     "JUVUSDT": 1798791418,
     "CANTONUSDT": 1798791429,
-    "COREUSDT": 1798795171,
     "SAFE1USDT": 1798799534,
     "OFCUSDT": 1798803121,
     "HK1888USDT": 1798809391,
-    "FIGUSDT": 1798809401,
     "PORUSDT": 1798809412,
     "GOATSEUSUSDT": 1798811188,
     "OGFANUSDT": 1798814895,
@@ -10104,29 +10069,14 @@
     "1000SATSUSDT": 1798826614,
     "NEIRO1USDT": 1798826618,
     "MEMECOINUSDT": 1798826619,
-    "CYBERLEEKUSDT": 1798826617
+    "CYBERLEEKUSDT": 1798826617,
+    "DRVUSDT": 1798853489,
+    "COREUSDT": 1798853500,
+    "FIGUSDT": 1798853506
   },
   "last_trade_report_ts": 1798787011,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798635884,
-      "kind": "gap_result",
-      "symbol": "MYXUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798635887,
-      "kind": "gap_result",
-      "symbol": "KGENUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798635890,
       "kind": "gap_result",
@@ -13708,6 +13658,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798810328,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798810330,
+      "kind": "gap_result",
+      "symbol": "ACUUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
