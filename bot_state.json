@@ -6773,26 +6773,6 @@
       "tf": "5m",
       "candle_ts": 1798695300,
       "side": "LONG",
-      "upper": 42.37576783974466,
-      "open": 41.78,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798695300,
-      "side": "LONG",
-      "upper": 3576.042088651227,
-      "open": 3556.01,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798695300,
-      "side": "LONG",
       "upper": 42.37390773686681,
       "open": 41.78,
       "reported": true,
@@ -8495,7 +8475,8 @@
       "side": "SELL",
       "upper": 0.00885615286384994,
       "open": 0.00917,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DRIFTUSDT",
@@ -8504,7 +8485,8 @@
       "side": "SELL",
       "upper": 0.006708105392458672,
       "open": 0.00697,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "CETUSUSDT",
@@ -9689,7 +9671,8 @@
       "side": "SELL",
       "upper": 0.0036830864780932203,
       "open": 0.003724,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "XAUTUSDT",
@@ -9738,7 +9721,8 @@
       "side": "LONG",
       "upper": 3568.62124847092,
       "open": 3565.9,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "POPCATUSDT",
@@ -9756,6 +9740,24 @@
       "side": "SELL",
       "upper": 0.05110694969438742,
       "open": 0.05168,
+      "reported": false
+    },
+    {
+      "symbol": "USUSDT",
+      "tf": "4h",
+      "candle_ts": 1798819200,
+      "side": "SELL",
+      "upper": 0.0028635343803633177,
+      "open": 0.003082,
+      "reported": false
+    },
+    {
+      "symbol": "DGAIUSDT",
+      "tf": "4h",
+      "candle_ts": 1798819200,
+      "side": "SELL",
+      "upper": 0.7649159844421227,
+      "open": 0.7713,
       "reported": false
     }
   ],
@@ -10187,7 +10189,6 @@
     "LIGHT1USDT": 1798815879,
     "WOTAMALAILEUSDT": 1798819348,
     "LONGXIAUSDT": 1798819437,
-    "1000000BABYDOGEUSDT": 1798819470,
     "BULLAUSDT": 1798819581,
     "QUACKAIUSDT": 1798822982,
     "EDGEXUSDT": 1798823786,
@@ -10207,47 +10208,17 @@
     "SPACE1USDT": 1798856210,
     "KOPNUSDT": 1798859010,
     "TRUMPSOLUSDT": 1798859931,
-    "CANTONUSDT": 1798860711
+    "CANTONUSDT": 1798860711,
+    "STARUSDT": 1798862529,
+    "PLAYUSDT": 1798862533,
+    "KOMAUSDT": 1798862590,
+    "XNYUSDT": 1798862635,
+    "NIULAIUSDT": 1798862640,
+    "ZKSYNCUSDT": 1798862690
   },
-  "last_trade_report_ts": 1798818444,
+  "last_trade_report_ts": 1798819545,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798648384,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798648387,
-      "kind": "gap_result",
-      "symbol": "AIOUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798648390,
-      "kind": "gap_result",
-      "symbol": "BANANAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798648394,
-      "kind": "gap_result",
-      "symbol": "ACTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798648396,
       "kind": "gap_result",
@@ -13805,6 +13776,42 @@
     },
     {
       "ts": 1798818440,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798819521,
+      "kind": "gap_result",
+      "symbol": "C98USDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798819523,
+      "kind": "gap_result",
+      "symbol": "DRIFTUSDT",
+      "tf": "4h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798819534,
+      "kind": "gap_result",
+      "symbol": "PENGUUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798819536,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "15m",
