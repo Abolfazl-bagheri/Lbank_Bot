@@ -1,5 +1,31 @@
 {
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "KMNOUSDT",
+      "side": "SELL",
+      "status": "open",
+      "entry": 0.0215,
+      "qty": 9302.3256,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.0209625,
+      "tf": "1h",
+      "opened_at": 1798768833,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0215,
+          "ts": 1798768833
+        }
+      ],
+      "entry_candle_ts": 1798768800,
+      "last_leg_candle_ts": 1798768800,
+      "dry_run": true,
+      "order_id": "PAPER-KMNOUSDT-1798768833"
+    }
+  ],
   "trade_history": [
     {
       "symbol": "DYMUSDT",
@@ -9543,7 +9569,8 @@
       "side": "LONG",
       "upper": 3569.6286723963567,
       "open": 3565.71,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -10009,15 +10036,6 @@
   "last_trade_report_ts": 1798768104,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798573652,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798573661,
       "kind": "gap_result",
@@ -13602,6 +13620,15 @@
     },
     {
       "ts": 1798768010,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798768298,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
