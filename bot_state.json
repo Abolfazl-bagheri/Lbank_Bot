@@ -29,17 +29,18 @@
       "symbol": "RATSUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 1.0859537465309873e-05,
-      "qty": 55250971.9605,
-      "margin": 30.0,
+      "entry": 1.0984429427857101e-05,
+      "qty": 127453138.0255,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 1.0588049028677125e-05,
+      "tp_price": 1.0709818692160674e-05,
       "tf": "15m",
       "opened_at": 1798782464,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        1.094e-05
+        1.094e-05,
+        1.112e-05
       ],
       "steps": [
         {
@@ -49,10 +50,14 @@
         {
           "px": 1.091e-05,
           "ts": 1798784508
+        },
+        {
+          "px": 1.108e-05,
+          "ts": 1798784746
         }
       ],
       "entry_candle_ts": 1798782300,
-      "last_leg_candle_ts": 1798784508,
+      "last_leg_candle_ts": 1798784746,
       "dry_run": true,
       "order_id": "PAPER-RATSUSDT-1798782464"
     }
@@ -6629,26 +6634,6 @@
   "pending": [
     {
       "symbol": "SSPCUSDT",
-      "tf": "15m",
-      "candle_ts": 1798650000,
-      "side": "SELL",
-      "upper": 6.780813279110932,
-      "open": 6.741,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "NAORISUSDT",
-      "tf": "1h",
-      "candle_ts": 1798650000,
-      "side": "SELL",
-      "upper": 0.018332120291029562,
-      "open": 0.01881,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SSPCUSDT",
       "tf": "1h",
       "candle_ts": 1798650000,
       "side": "SELL",
@@ -9580,7 +9565,8 @@
       "side": "LONG",
       "upper": 3568.631409231641,
       "open": 3568.32,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9589,7 +9575,8 @@
       "side": "LONG",
       "upper": 3568.6692668923424,
       "open": 3568.55,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9598,7 +9585,8 @@
       "side": "LONG",
       "upper": 3568.6692668923424,
       "open": 3568.55,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9607,7 +9595,8 @@
       "side": "LONG",
       "upper": 3568.6692668923424,
       "open": 3568.55,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9616,6 +9605,25 @@
       "side": "LONG",
       "upper": 3568.6692668923424,
       "open": 3568.55,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798784700,
+      "side": "LONG",
+      "upper": 3568.7467273861785,
+      "open": 3568.66,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798784700,
+      "side": "LONG",
+      "upper": 3568.7467273861785,
+      "open": 3568.66,
       "reported": false
     }
   ],
@@ -10077,51 +10085,6 @@
   "last_trade_report_ts": 1798783901,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798608775,
-      "kind": "gap_result",
-      "symbol": "ZCSHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798608778,
-      "kind": "gap_result",
-      "symbol": "METISUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798608781,
-      "kind": "gap_result",
-      "symbol": "BEATUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798609680,
-      "kind": "gap_result",
-      "symbol": "ZCSHUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798609682,
-      "kind": "gap_result",
-      "symbol": "OPNUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798609685,
       "kind": "gap_result",
@@ -13670,6 +13633,51 @@
     },
     {
       "ts": 1798784417,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798784717,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798784719,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798784721,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798784723,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798784725,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
