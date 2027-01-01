@@ -6710,16 +6710,6 @@
   ],
   "pending": [
     {
-      "symbol": "TURBOUSDT",
-      "tf": "4h",
-      "candle_ts": 1798704000,
-      "side": "SELL",
-      "upper": 0.0004838751915086378,
-      "open": 0.0004952,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "ZKPUSDT",
       "tf": "4h",
       "candle_ts": 1798704000,
@@ -9686,7 +9676,8 @@
       "side": "SELL",
       "upper": 0.01830742693118188,
       "open": 0.0185,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TRIAUSDT",
@@ -9695,6 +9686,16 @@
       "side": "LONG",
       "upper": 0.00299616516611265,
       "open": 0.002724,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1798842600,
+      "side": "SELL",
+      "upper": 0.018991862287061505,
+      "open": 0.01968,
       "reported": false
     }
   ],
@@ -10147,29 +10148,12 @@
     "XTENUSDT": 1798874195,
     "GALUSDT": 1798883208,
     "OGFANUSDT": 1798883209,
-    "XTIUSDT": 1798885026
+    "XTIUSDT": 1798885026,
+    "XBRUSDT": 1798885913
   },
-  "last_trade_report_ts": 1798841521,
+  "last_trade_report_ts": 1798842750,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798672644,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798673548,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798673550,
       "kind": "gap_result",
@@ -13747,6 +13731,24 @@
       "ts": 1798841066,
       "kind": "gap_result",
       "symbol": "BTCUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798842744,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798842746,
+      "kind": "gap_result",
+      "symbol": "TRIAUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
