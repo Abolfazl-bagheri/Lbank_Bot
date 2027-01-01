@@ -102,17 +102,18 @@
       "symbol": "VVVUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 37.1539053321857,
-      "qty": 16.1491,
-      "margin": 30.0,
+      "entry": 37.30833346924201,
+      "qty": 37.5252,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 36.22505769888106,
+      "tp_price": 36.375625132510955,
       "tf": "1h",
       "opened_at": 1798812172,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        37.152
+        37.152,
+        37.565
       ],
       "steps": [
         {
@@ -122,10 +123,14 @@
         {
           "px": 37.112,
           "ts": 1798812636
+        },
+        {
+          "px": 37.425,
+          "ts": 1798814186
         }
       ],
       "entry_candle_ts": 1798812000,
-      "last_leg_candle_ts": 1798812636,
+      "last_leg_candle_ts": 1798814186,
       "dry_run": true,
       "order_id": "PAPER-VVVUSDT-1798812172"
     }
@@ -6699,46 +6704,6 @@
   ],
   "pending": [
     {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798679100,
-      "side": "LONG",
-      "upper": 3525.218110752206,
-      "open": 3509.8,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "GOLDUSDT",
-      "tf": "5m",
-      "candle_ts": 1798679100,
-      "side": "LONG",
-      "upper": 3535.1938865348698,
-      "open": 3519.52,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798679100,
-      "side": "LONG",
-      "upper": 40.65199122781872,
-      "open": 40.28,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "PROVEUSDT",
-      "tf": "15m",
-      "candle_ts": 1798679700,
-      "side": "SELL",
-      "upper": 0.13004912895175683,
-      "open": 0.1368,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "INITUSDT",
       "tf": "15m",
       "candle_ts": 1798679700,
@@ -9685,6 +9650,42 @@
       "upper": 3568.072825603568,
       "open": 3566.66,
       "reported": false
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "tf": "5m",
+      "candle_ts": 1798814100,
+      "side": "LONG",
+      "upper": 44.851332173199886,
+      "open": 44.08,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798814100,
+      "side": "LONG",
+      "upper": 3568.51900590638,
+      "open": 3565.17,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798814100,
+      "side": "LONG",
+      "upper": 3568.484224577561,
+      "open": 3565.17,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798814100,
+      "side": "LONG",
+      "upper": 3568.35355271771,
+      "open": 3565.17,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10140,7 +10141,7 @@
     "GOATSEUSUSDT": 1798854529,
     "SPACE1USDT": 1798856210
   },
-  "last_trade_report_ts": 1798813227,
+  "last_trade_report_ts": 1798814130,
   "last_known_version": "2.10.0",
   "lessons": [
     {
