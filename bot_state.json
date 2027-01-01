@@ -138,37 +138,6 @@
       "order_id": "PAPER-TURBOUSDT-1798821909"
     },
     {
-      "symbol": "PRLUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06742587508464336,
-      "qty": 8898.6609,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06574022820752727,
-      "tf": "15m",
-      "opened_at": 1798822062,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.06711
-      ],
-      "steps": [
-        {
-          "px": 0.06844,
-          "ts": 1798822062
-        },
-        {
-          "px": 0.06693,
-          "ts": 1798822565
-        }
-      ],
-      "entry_candle_ts": 1798821900,
-      "last_leg_candle_ts": 1798822565,
-      "dry_run": true,
-      "order_id": "PAPER-PRLUSDT-1798822062"
-    },
-    {
       "symbol": "TUTUSDT",
       "side": "SELL",
       "status": "open",
@@ -195,36 +164,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MAGMAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.25037,
-      "qty": 798.8177,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.24411075,
-      "tf": "15m",
-      "opened_at": 1798340433,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.25037,
-          "ts": 1798340433
-        }
-      ],
-      "entry_candle_ts": 1798340400,
-      "last_leg_candle_ts": 1798340400,
-      "dry_run": true,
-      "order_id": "PAPER-MAGMAUSDT-1798340433",
-      "closed_at": 1798340688,
-      "close_px": 0.23967,
-      "pnl_usdt": 8.547349922115261,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BIGTIMEUSDT",
       "side": "SELL",
@@ -6766,6 +6705,42 @@
       "closed_at": 1798823061,
       "close_px": 0.1183,
       "pnl_usdt": 7.26621049201693,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "PRLUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06742587508464336,
+      "qty": 8898.6609,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.06574022820752727,
+      "tf": "15m",
+      "opened_at": 1798822062,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.06711
+      ],
+      "steps": [
+        {
+          "px": 0.06844,
+          "ts": 1798822062
+        },
+        {
+          "px": 0.06693,
+          "ts": 1798822565
+        }
+      ],
+      "entry_candle_ts": 1798821900,
+      "last_leg_candle_ts": 1798822565,
+      "dry_run": true,
+      "order_id": "PAPER-PRLUSDT-1798822062",
+      "closed_at": 1798823181,
+      "close_px": 0.06554,
+      "pnl_usdt": 16.781762926555263,
       "close_reason": "TP50",
       "why": "TP50"
     }
