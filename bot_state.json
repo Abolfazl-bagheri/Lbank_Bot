@@ -6622,16 +6622,6 @@
   ],
   "pending": [
     {
-      "symbol": "AKAMUSDT",
-      "tf": "1h",
-      "candle_ts": 1798642800,
-      "side": "SELL",
-      "upper": 127.41488461656843,
-      "open": 126.85,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "CYPHUSDT",
       "tf": "15m",
       "candle_ts": 1798643700,
@@ -9578,7 +9568,8 @@
       "side": "LONG",
       "upper": 0.19430339779468656,
       "open": 0.19202,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DRIFTUSDT",
@@ -9614,6 +9605,15 @@
       "side": "SELL",
       "upper": 0.015058056567275444,
       "open": 0.01519,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798776900,
+      "side": "LONG",
+      "upper": 0.19429457388926308,
+      "open": 0.19201,
       "reported": false
     }
   ],
@@ -10023,7 +10023,6 @@
     "RGTIUSDT": 1798620405,
     "FIGHT1USDT": 1798623214,
     "CAPETHUSDT": 1798645678,
-    "OROCHIUSDT": 1798654779,
     "XTENUSDT": 1798678026,
     "EDGEXUSDT": 1798683615,
     "UP2USDT": 1798688072,
@@ -10075,15 +10074,6 @@
   "last_trade_report_ts": 1798776300,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798602499,
-      "kind": "gap_result",
-      "symbol": "BANANAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798602502,
       "kind": "gap_result",
@@ -13668,6 +13658,15 @@
     },
     {
       "ts": 1798776294,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798776995,
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "15m",
