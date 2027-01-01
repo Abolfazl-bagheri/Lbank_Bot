@@ -1,22 +1,8 @@
 {
   "mode": "PAPER",
   "version": "2.10.0",
-  "updated_at": 1798844510,
+  "updated_at": 1798844552,
   "signals": [
-    {
-      "kind": "GAP",
-      "symbol": "TURBOUSDT",
-      "tf": "15m",
-      "gap": 1.66,
-      "ts": 1798823637
-    },
-    {
-      "kind": "GAP",
-      "symbol": "LITUSDT",
-      "tf": "15m",
-      "gap": 1.54,
-      "ts": 1798823642
-    },
     {
       "kind": "GAP",
       "symbol": "CNPYUSDT",
@@ -1402,6 +1388,20 @@
       "tf": "15m",
       "gap": 1.96,
       "ts": 1798844510
+    },
+    {
+      "kind": "POS",
+      "symbol": "—",
+      "tf": "—",
+      "gap": 0.0,
+      "ts": 1798844516
+    },
+    {
+      "kind": "SELL",
+      "symbol": "DAMDUSDT",
+      "tf": "1h",
+      "gap": 1.49,
+      "ts": 1798844552
     }
   ],
   "trades": [
@@ -1430,14 +1430,27 @@
       "px": 9.76,
       "pnl": -1.063,
       "tf": "15m"
+    },
+    {
+      "symbol": "DAMDUSDT",
+      "side": "SELL",
+      "entry": 8.051,
+      "tp": 7.849725,
+      "adds": 0,
+      "pele": 1,
+      "margin": 10.0,
+      "lev": 20,
+      "px": 8.051,
+      "pnl": -0.24,
+      "tf": "15m"
     }
   ],
   "start": 1000.0,
   "session_start": 1798766125,
   "realized": 298.7982,
   "closed_n": 22,
-  "open_upnl": 1.0834,
-  "equity": 1299.8816,
+  "open_upnl": 0.8434,
+  "equity": 1299.6416,
   "lev": 20,
   "margin_leg": 10.0,
   "tp_pct": 50.0,
