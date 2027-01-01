@@ -6560,26 +6560,6 @@
   ],
   "pending": [
     {
-      "symbol": "UBUSDT",
-      "tf": "1h",
-      "candle_ts": 1798635600,
-      "side": "SELL",
-      "upper": 0.07913416439648323,
-      "open": 0.07993,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798637100,
-      "side": "LONG",
-      "upper": 41.06416461698312,
-      "open": 40.77,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "SILVERUSDT",
       "tf": "5m",
       "candle_ts": 1798637100,
@@ -9542,7 +9522,8 @@
       "side": "LONG",
       "upper": 3570.423699742365,
       "open": 3565.82,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "DRIFTUSDT",
@@ -9551,6 +9532,25 @@
       "side": "SELL",
       "upper": 0.006305837621501728,
       "open": 0.00635,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798771500,
+      "side": "LONG",
+      "upper": 3570.431902731591,
+      "open": 3566.15,
+      "reported": false
+    },
+    {
+      "symbol": "TRIAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798771500,
+      "side": "LONG",
+      "upper": 0.00357700566019639,
+      "open": 0.003185,
       "reported": false
     }
   ],
@@ -10002,29 +10002,12 @@
     "HK1888USDT": 1798809391,
     "FIGUSDT": 1798809401,
     "PORUSDT": 1798809412,
-    "GOATSEUSUSDT": 1798811188
+    "GOATSEUSUSDT": 1798811188,
+    "OGFANUSDT": 1798814895
   },
   "last_trade_report_ts": 1798770912,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798583547,
-      "kind": "gap_result",
-      "symbol": "STRNUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798583549,
-      "kind": "gap_result",
-      "symbol": "ICNTUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798584448,
       "kind": "gap_result",
@@ -13606,6 +13589,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798771609,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798771611,
+      "kind": "gap_result",
+      "symbol": "DRIFTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
