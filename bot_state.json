@@ -6744,26 +6744,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798685700,
-      "side": "SELL",
-      "upper": 41.37083003245313,
-      "open": 41.53,
-      "reported": true,
-      "filled": false
-    },
-    {
-      "symbol": "PENGUUSDT",
-      "tf": "1h",
-      "candle_ts": 1798686000,
-      "side": "SELL",
-      "upper": 0.003807826555872489,
-      "open": 0.003839,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XCUUSDT",
       "tf": "15m",
       "candle_ts": 1798686000,
@@ -9723,7 +9703,8 @@
       "side": "LONG",
       "upper": 3568.5817710700358,
       "open": 3566.7,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "C98USDT",
@@ -9732,6 +9713,24 @@
       "side": "LONG",
       "upper": 0.0086973600164975,
       "open": 0.00776,
+      "reported": false
+    },
+    {
+      "symbol": "AXISUSDT",
+      "tf": "15m",
+      "candle_ts": 1798817400,
+      "side": "SELL",
+      "upper": 0.07089356020974316,
+      "open": 0.0706,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798817400,
+      "side": "LONG",
+      "upper": 3568.559085869882,
+      "open": 3566.82,
       "reported": false
     }
   ],
@@ -10184,20 +10183,12 @@
     "GOATSEUSUSDT": 1798854529,
     "SPACE1USDT": 1798856210,
     "KOPNUSDT": 1798859010,
-    "TRUMPSOLUSDT": 1798859931
+    "TRUMPSOLUSDT": 1798859931,
+    "CANTONUSDT": 1798860711
   },
   "last_trade_report_ts": 1798817154,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798647488,
-      "kind": "gap_result",
-      "symbol": "MAGMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798647492,
       "kind": "gap_result",
@@ -13782,6 +13773,15 @@
     },
     {
       "ts": 1798815844,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798817542,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "15m",
