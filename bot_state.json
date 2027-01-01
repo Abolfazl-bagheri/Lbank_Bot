@@ -136,72 +136,9 @@
       "last_leg_candle_ts": 1798825500,
       "dry_run": true,
       "order_id": "PAPER-JELLYJELLYUSDT-1798824630"
-    },
-    {
-      "symbol": "CNPYUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.06619519519087495,
-      "qty": 9064.101999999999,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.06454031531110307,
-      "tf": "1h",
-      "opened_at": 1798825647,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.067,
-          "ts": 1798825647
-        },
-        {
-          "px": 0.0658,
-          "ts": 1798826462
-        }
-      ],
-      "entry_candle_ts": 1798825500,
-      "last_leg_candle_ts": 1798826400,
-      "dry_run": true,
-      "order_id": "PAPER-CNPYUSDT-1798825647"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "SAHARAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.0044454532470403684,
-      "qty": 134969.3645,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0043343169158643596,
-      "tf": "1h",
-      "opened_at": 1798339521,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.004516,
-          "ts": 1798339521
-        },
-        {
-          "px": 0.004411,
-          "ts": 1798340467
-        }
-      ],
-      "entry_candle_ts": 1798339500,
-      "last_leg_candle_ts": 1798340400,
-      "dry_run": true,
-      "order_id": "PAPER-SAHARAUSDT-1798339521",
-      "closed_at": 1798342904,
-      "close_px": 0.004324,
-      "pnl_usdt": 16.39246757858423,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "MAGMAUSDT",
       "side": "SELL",
@@ -6763,6 +6700,40 @@
       "pnl_usdt": 17.501121030313566,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "CNPYUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.06619519519087495,
+      "qty": 9064.101999999999,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.06454031531110307,
+      "tf": "1h",
+      "opened_at": 1798825647,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.067,
+          "ts": 1798825647
+        },
+        {
+          "px": 0.0658,
+          "ts": 1798826462
+        }
+      ],
+      "entry_candle_ts": 1798825500,
+      "last_leg_candle_ts": 1798826400,
+      "dry_run": true,
+      "order_id": "PAPER-CNPYUSDT-1798825647",
+      "closed_at": 1798827438,
+      "close_px": 0.0644,
+      "pnl_usdt": 16.271832289625966,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9715,7 +9686,8 @@
       "side": "SELL",
       "upper": 0.06510451697498772,
       "open": 0.0672,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "JELLYJELLYUSDT",
@@ -10202,20 +10174,18 @@
     "SANTOSUSDT": 1798863402,
     "BIO1USDT": 1798863410,
     "ANSEMUSDT": 1798866981,
-    "HNTUSDT": 1798868923
+    "HNTUSDT": 1798868923,
+    "OROCHIUSDT": 1798870545,
+    "CYBERLEEKUSDT": 1798870608,
+    "PIPEDOGUSDT": 1798870609,
+    "NEIRO1USDT": 1798870610,
+    "1000SATSUSDT": 1798870611,
+    "1000WOJAKUSDT": 1798870613,
+    "MEMECOINUSDT": 1798870617
   },
   "last_trade_report_ts": 1798826646,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798669949,
-      "kind": "gap_result",
-      "symbol": "ENAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798669957,
       "kind": "gap_result",
@@ -13802,6 +13772,15 @@
       "ts": 1798826640,
       "kind": "gap_result",
       "symbol": "JELLYJELLYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798827436,
+      "kind": "gap_result",
+      "symbol": "CNPYUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
