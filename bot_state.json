@@ -68,42 +68,6 @@
       "order_id": "PAPER-RATSUSDT-1798782464"
     },
     {
-      "symbol": "VVVUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 37.30833346924201,
-      "qty": 37.5252,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 36.375625132510955,
-      "tf": "1h",
-      "opened_at": 1798812172,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        37.152,
-        37.565
-      ],
-      "steps": [
-        {
-          "px": 37.238,
-          "ts": 1798812172
-        },
-        {
-          "px": 37.112,
-          "ts": 1798812636
-        },
-        {
-          "px": 37.425,
-          "ts": 1798814186
-        }
-      ],
-      "entry_candle_ts": 1798812000,
-      "last_leg_candle_ts": 1798814186,
-      "dry_run": true,
-      "order_id": "PAPER-VVVUSDT-1798812172"
-    },
-    {
       "symbol": "AXISUSDT",
       "side": "SELL",
       "status": "open",
@@ -194,47 +158,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "DOSUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.057579974372140456,
-      "qty": 24314.0087,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.05614047501283694,
-      "tf": "1h",
-      "opened_at": 1798333407,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.0579,
-        0.0573
-      ],
-      "steps": [
-        {
-          "px": 0.0589,
-          "ts": 1798333407
-        },
-        {
-          "px": 0.0577,
-          "ts": 1798335655
-        },
-        {
-          "px": 0.0572,
-          "ts": 1798337142
-        }
-      ],
-      "entry_candle_ts": 1798333200,
-      "last_leg_candle_ts": 1798337142,
-      "dry_run": true,
-      "order_id": "PAPER-DOSUSDT-1798333407",
-      "closed_at": 1798337423,
-      "close_px": 0.0561,
-      "pnl_usdt": 35.98410981577554,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "WOTAMALAILEUSDT",
       "side": "SELL",
@@ -6769,29 +6692,50 @@
       "pnl_usdt": 39.74967371471907,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 37.30833346924201,
+      "qty": 37.5252,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 36.375625132510955,
+      "tf": "1h",
+      "opened_at": 1798812172,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        37.152,
+        37.565
+      ],
+      "steps": [
+        {
+          "px": 37.238,
+          "ts": 1798812172
+        },
+        {
+          "px": 37.112,
+          "ts": 1798812636
+        },
+        {
+          "px": 37.425,
+          "ts": 1798814186
+        }
+      ],
+      "entry_candle_ts": 1798812000,
+      "last_leg_candle_ts": 1798814186,
+      "dry_run": true,
+      "order_id": "PAPER-VVVUSDT-1798812172",
+      "closed_at": 1798820343,
+      "close_px": 39.263,
+      "pnl_usdt": -73.34911234556371,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798695300,
-      "side": "LONG",
-      "upper": 42.37767917547202,
-      "open": 41.78,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798695300,
-      "side": "LONG",
-      "upper": 42.37390773686681,
-      "open": 41.78,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "SILVERUSDT",
       "tf": "5m",
@@ -9761,6 +9705,24 @@
       "side": "SELL",
       "upper": 9.871178888784086e-05,
       "open": 0.0001002,
+      "reported": false
+    },
+    {
+      "symbol": "POPCATUSDT",
+      "tf": "15m",
+      "candle_ts": 1798820100,
+      "side": "SELL",
+      "upper": 0.033859286472466325,
+      "open": 0.03331,
+      "reported": false
+    },
+    {
+      "symbol": "NAORISUSDT",
+      "tf": "15m",
+      "candle_ts": 1798820100,
+      "side": "SELL",
+      "upper": 0.018962458598157254,
+      "open": 0.01886,
       "reported": false
     }
   ],
