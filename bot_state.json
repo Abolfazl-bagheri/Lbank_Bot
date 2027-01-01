@@ -9668,7 +9668,8 @@
       "side": "SELL",
       "upper": 7.893000021321357,
       "open": 7.893,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "DAMDUSDT",
@@ -10153,15 +10154,6 @@
   "last_trade_report_ts": 1798844690,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798675592,
-      "kind": "gap_result",
-      "symbol": "CYPHUSDT",
-      "tf": "4h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798675595,
       "kind": "gap_result",
@@ -13752,6 +13744,15 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798845442,
+      "kind": "gap_result",
+      "symbol": "DAMDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
