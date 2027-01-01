@@ -4,24 +4,30 @@
       "symbol": "DRIFTUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.006496,
-      "qty": 30788.1773,
-      "margin": 10.0,
+      "entry": 0.006590638887538602,
+      "qty": 91038.215,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.0063336,
+      "tp_price": 0.006425872915350137,
       "tf": "1h",
       "opened_at": 1798772470,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.00666
+      ],
       "steps": [
         {
           "px": 0.006496,
           "ts": 1798772470
+        },
+        {
+          "px": 0.006639,
+          "ts": 1798773648
         }
       ],
       "entry_candle_ts": 1798772400,
-      "last_leg_candle_ts": 1798772400,
+      "last_leg_candle_ts": 1798773648,
       "dry_run": true,
       "order_id": "PAPER-DRIFTUSDT-1798772470"
     }
@@ -6586,16 +6592,6 @@
   ],
   "pending": [
     {
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "candle_ts": 1798639500,
-      "side": "SELL",
-      "upper": 41.39658980630759,
-      "open": 41.46,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "COLLECTUSDT",
       "tf": "15m",
       "candle_ts": 1798640100,
@@ -9578,6 +9574,15 @@
       "side": "LONG",
       "upper": 0.0005904297324759728,
       "open": 0.00058,
+      "reported": false
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798773600,
+      "side": "LONG",
+      "upper": 3566.873801191799,
+      "open": 3566.46,
       "reported": false
     }
   ],
