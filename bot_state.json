@@ -55,75 +55,9 @@
       "last_leg_candle_ts": 1798840800,
       "dry_run": true,
       "order_id": "PAPER-PRLUSDT-1798840846"
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01909142310630221,
-      "qty": 73331.35889999999,
-      "margin": 70.0,
-      "leverage": 20,
-      "tp_price": 0.018614137528644655,
-      "tf": "15m",
-      "opened_at": 1798841742,
-      "adds": 2,
-      "last_leg_margin": 40.0,
-      "used_res_levels": [
-        0.01895,
-        0.01938
-      ],
-      "steps": [
-        {
-          "px": 0.01859,
-          "ts": 1798841742
-        },
-        {
-          "px": 0.01888,
-          "ts": 1798842024
-        },
-        {
-          "px": 0.01933,
-          "ts": 1798842387
-        }
-      ],
-      "entry_candle_ts": 1798841700,
-      "last_leg_candle_ts": 1798842387,
-      "dry_run": true,
-      "order_id": "PAPER-SKYAIUSDT-1798841742"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MAGMAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.30662,
-      "qty": 652.2732,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.2989545,
-      "tf": "1h",
-      "opened_at": 1798347636,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.30662,
-          "ts": 1798347636
-        }
-      ],
-      "entry_candle_ts": 1798347600,
-      "last_leg_candle_ts": 1798347600,
-      "dry_run": true,
-      "order_id": "PAPER-MAGMAUSDT-1798347636",
-      "closed_at": 1798347912,
-      "close_px": 0.35294,
-      "pnl_usdt": -30.213293327245438,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "SAHARAUSDT",
       "side": "SELL",
@@ -6704,6 +6638,47 @@
       "closed_at": 1798839663,
       "close_px": 0.0703,
       "pnl_usdt": 35.2192982373609,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01909142310630221,
+      "qty": 73331.35889999999,
+      "margin": 70.0,
+      "leverage": 20,
+      "tp_price": 0.018614137528644655,
+      "tf": "15m",
+      "opened_at": 1798841742,
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        0.01895,
+        0.01938
+      ],
+      "steps": [
+        {
+          "px": 0.01859,
+          "ts": 1798841742
+        },
+        {
+          "px": 0.01888,
+          "ts": 1798842024
+        },
+        {
+          "px": 0.01933,
+          "ts": 1798842387
+        }
+      ],
+      "entry_candle_ts": 1798841700,
+      "last_leg_candle_ts": 1798842387,
+      "dry_run": true,
+      "order_id": "PAPER-SKYAIUSDT-1798841742",
+      "closed_at": 1798842928,
+      "close_px": 0.01839,
+      "pnl_usdt": 51.43630955928745,
       "close_reason": "TP50",
       "why": "TP50"
     }
