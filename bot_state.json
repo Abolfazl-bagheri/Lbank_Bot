@@ -71,24 +71,30 @@
       "symbol": "CASHCATUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 0.05251,
-      "qty": 3808.7983,
-      "margin": 10.0,
+      "entry": 0.05268304772178876,
+      "qty": 11388.8627,
+      "margin": 30.0,
       "leverage": 20,
-      "tp_price": 0.05119725,
+      "tp_price": 0.05136597152874404,
       "tf": "1h",
       "opened_at": 1798812067,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.05286
+      ],
       "steps": [
         {
           "px": 0.05251,
           "ts": 1798812067
+        },
+        {
+          "px": 0.05277,
+          "ts": 1798813535
         }
       ],
       "entry_candle_ts": 1798812000,
-      "last_leg_candle_ts": 1798812000,
+      "last_leg_candle_ts": 1798813535,
       "dry_run": true,
       "order_id": "PAPER-CASHCATUSDT-1798812067"
     },
@@ -6693,16 +6699,6 @@
   ],
   "pending": [
     {
-      "symbol": "PYTHUSDT",
-      "tf": "1h",
-      "candle_ts": 1798678800,
-      "side": "SELL",
-      "upper": 0.04147688348463458,
-      "open": 0.04234,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "MSTUUSDT",
       "tf": "1h",
       "candle_ts": 1798678800,
@@ -9658,7 +9654,8 @@
       "side": "LONG",
       "upper": 3567.8277682473067,
       "open": 3567.12,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9667,7 +9664,8 @@
       "side": "LONG",
       "upper": 3567.8277682473067,
       "open": 3567.12,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "XAUTUSDT",
@@ -9675,6 +9673,16 @@
       "candle_ts": 1798813200,
       "side": "LONG",
       "upper": 3567.8274723792924,
+      "open": 3567.13,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "candle_ts": 1798813500,
+      "side": "LONG",
+      "upper": 3567.8043264145754,
       "open": 3567.13,
       "reported": false
     }
@@ -10135,33 +10143,6 @@
   "last_trade_report_ts": 1798813227,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798642050,
-      "kind": "gap_result",
-      "symbol": "MAVUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798642054,
-      "kind": "gap_result",
-      "symbol": "CRCLUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798643113,
-      "kind": "gap_result",
-      "symbol": "COLLECTUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798643116,
       "kind": "gap_result",
@@ -13728,6 +13709,33 @@
     },
     {
       "ts": 1798813037,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798813529,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798813531,
+      "kind": "gap_result",
+      "symbol": "XAUTUSDT",
+      "tf": "5m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798813533,
       "kind": "gap_result",
       "symbol": "XAUTUSDT",
       "tf": "5m",
