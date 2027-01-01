@@ -103,37 +103,6 @@
       "order_id": "PAPER-AXISUSDT-1798814765"
     },
     {
-      "symbol": "TUTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.01108328313252595,
-      "qty": 54135.5835,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0108062010542128,
-      "tf": "15m",
-      "opened_at": 1798822840,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [
-        0.011126
-      ],
-      "steps": [
-        {
-          "px": 0.01105,
-          "ts": 1798822840
-        },
-        {
-          "px": 0.0111,
-          "ts": 1798824026
-        }
-      ],
-      "entry_candle_ts": 1798822800,
-      "last_leg_candle_ts": 1798824026,
-      "dry_run": true,
-      "order_id": "PAPER-TUTUSDT-1798822840"
-    },
-    {
       "symbol": "JELLYJELLYUSDT",
       "side": "SELL",
       "status": "open",
@@ -160,36 +129,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "WOTAMALAILEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.007013,
-      "qty": 28518.4657,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.006837675,
-      "tf": "1h",
-      "opened_at": 1798340455,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.007013,
-          "ts": 1798340455
-        }
-      ],
-      "entry_candle_ts": 1798340400,
-      "last_leg_candle_ts": 1798340400,
-      "dry_run": true,
-      "order_id": "PAPER-WOTAMALAILEUSDT-1798340455",
-      "closed_at": 1798341971,
-      "close_px": 0.007297,
-      "pnl_usdt": -8.099244260658763,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "SAHARAUSDT",
       "side": "SELL",
@@ -6747,6 +6686,42 @@
       "closed_at": 1798824023,
       "close_px": 0.0006123,
       "pnl_usdt": 43.51326391470475,
+      "close_reason": "TP50",
+      "why": "TP50"
+    },
+    {
+      "symbol": "TUTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.01108328313252595,
+      "qty": 54135.5835,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0108062010542128,
+      "tf": "15m",
+      "opened_at": 1798822840,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [
+        0.011126
+      ],
+      "steps": [
+        {
+          "px": 0.01105,
+          "ts": 1798822840
+        },
+        {
+          "px": 0.0111,
+          "ts": 1798824026
+        }
+      ],
+      "entry_candle_ts": 1798822800,
+      "last_leg_candle_ts": 1798824026,
+      "dry_run": true,
+      "order_id": "PAPER-TUTUSDT-1798822840",
+      "closed_at": 1798824847,
+      "close_px": 0.01076,
+      "pnl_usdt": 17.501121030313566,
       "close_reason": "TP50",
       "why": "TP50"
     }
