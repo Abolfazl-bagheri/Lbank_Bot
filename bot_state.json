@@ -6672,26 +6672,6 @@
   ],
   "pending": [
     {
-      "symbol": "COLLECTUSDT",
-      "tf": "15m",
-      "candle_ts": 1798710300,
-      "side": "LONG",
-      "upper": 0.047550566404958056,
-      "open": 0.04102,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "STARUSDT",
-      "tf": "15m",
-      "candle_ts": 1798711200,
-      "side": "SELL",
-      "upper": 0.05606903234898506,
-      "open": 0.05794,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "TURBOUSDT",
       "tf": "1h",
       "candle_ts": 1798711200,
@@ -9653,7 +9633,8 @@
       "side": "SELL",
       "upper": 0.014931257535333444,
       "open": 0.01497,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "SPKUSDT",
@@ -9662,6 +9643,25 @@
       "side": "SELL",
       "upper": 0.014931257535333444,
       "open": 0.01497,
+      "reported": true,
+      "filled": false
+    },
+    {
+      "symbol": "SPKUSDT",
+      "tf": "15m",
+      "candle_ts": 1798868700,
+      "side": "SELL",
+      "upper": 0.015073555613195155,
+      "open": 0.01514,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798868700,
+      "side": "LONG",
+      "upper": 0.19587872088646333,
+      "open": 0.19443,
       "reported": false
     }
   ],
@@ -10123,24 +10123,6 @@
   "last_trade_report_ts": 1798867903,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798680763,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798680766,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798681635,
       "kind": "gap_result",
@@ -13722,6 +13704,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798868790,
+      "kind": "gap_result",
+      "symbol": "SPKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798868792,
+      "kind": "gap_result",
+      "symbol": "SPKUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
