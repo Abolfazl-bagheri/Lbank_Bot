@@ -6673,16 +6673,6 @@
   ],
   "pending": [
     {
-      "symbol": "TURBOUSDT",
-      "tf": "15m",
-      "candle_ts": 1798708500,
-      "side": "SELL",
-      "upper": 0.0005708482635904052,
-      "open": 0.000582,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "STARUSDT",
       "tf": "15m",
       "candle_ts": 1798708500,
@@ -9653,7 +9643,8 @@
       "side": "SELL",
       "upper": 0.1058063108111815,
       "open": 0.107,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "SKYAIUSDT",
@@ -9662,6 +9653,16 @@
       "side": "SELL",
       "upper": 0.020192017508215896,
       "open": 0.01992,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "candle_ts": 1798854300,
+      "side": "SELL",
+      "upper": 0.020792644144614694,
+      "open": 0.02114,
       "reported": false
     }
   ],
@@ -10116,29 +10117,13 @@
     "AGTUSDT": 1798891346,
     "LONGXIAUSDT": 1798891416,
     "DODOUSDT": 1798891509,
-    "1000000BABYDOGEUSDT": 1798891524
+    "1000000BABYDOGEUSDT": 1798891524,
+    "ARROWUSDT": 1798897602,
+    "FIGUSDT": 1798897612
   },
   "last_trade_report_ts": 1798853670,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798678073,
-      "kind": "gap_result",
-      "symbol": "BANANAS31USDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798678076,
-      "kind": "gap_result",
-      "symbol": "MOGUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798679142,
       "kind": "gap_result",
@@ -13716,6 +13701,24 @@
       "ts": 1798852643,
       "kind": "gap_result",
       "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798854450,
+      "kind": "gap_result",
+      "symbol": "REDUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798854454,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
