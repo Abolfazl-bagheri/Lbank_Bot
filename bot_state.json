@@ -34,68 +34,9 @@
       "last_leg_candle_ts": 1798866997,
       "dry_run": true,
       "order_id": "PAPER-WUXIBIOUSDT-1798851726"
-    },
-    {
-      "symbol": "AVNTUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.05788307746610923,
-      "qty": 10365.7239,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.0564360005294565,
-      "tf": "15m",
-      "opened_at": 1798872319,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.0554,
-          "ts": 1798872319
-        },
-        {
-          "px": 0.05921,
-          "ts": 1798873209
-        }
-      ],
-      "entry_candle_ts": 1798872300,
-      "last_leg_candle_ts": 1798873200,
-      "dry_run": true,
-      "order_id": "PAPER-AVNTUSDT-1798872319"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BELUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.08409,
-      "qty": 2378.4041,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.08198775,
-      "tf": "15m",
-      "opened_at": 1798354838,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.08409,
-          "ts": 1798354838
-        }
-      ],
-      "entry_candle_ts": 1798354800,
-      "last_leg_candle_ts": 1798354800,
-      "dry_run": true,
-      "order_id": "PAPER-BELUSDT-1798354838",
-      "closed_at": 1798355110,
-      "close_px": 0.08874,
-      "pnl_usdt": -11.059579022475923,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "MAGMAUSDT",
       "side": "SELL",
@@ -6672,6 +6613,40 @@
       "pnl_usdt": -8.533862565120314,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "AVNTUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.05788307746610923,
+      "qty": 10365.7239,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.0564360005294565,
+      "tf": "15m",
+      "opened_at": 1798872319,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.0554,
+          "ts": 1798872319
+        },
+        {
+          "px": 0.05921,
+          "ts": 1798873209
+        }
+      ],
+      "entry_candle_ts": 1798872300,
+      "last_leg_candle_ts": 1798873200,
+      "dry_run": true,
+      "order_id": "PAPER-AVNTUSDT-1798872319",
+      "closed_at": 1798874195,
+      "close_px": 0.05626,
+      "pnl_usdt": 16.824372896132413,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
@@ -9627,7 +9602,8 @@
       "side": "SELL",
       "upper": 0.05712758389869597,
       "open": 0.059,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "JELLYJELLYUSDT",
@@ -9636,7 +9612,8 @@
       "side": "SELL",
       "upper": 0.03907779948224551,
       "open": 0.0395,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "AVNTUSDT",
@@ -9654,7 +9631,8 @@
       "side": "LONG",
       "upper": 0.1958088108868852,
       "open": 0.195,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "NXPIUSDT",
@@ -9663,7 +9641,8 @@
       "side": "SELL",
       "upper": 259.54,
       "open": 259.54,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10124,42 +10103,6 @@
   "last_trade_report_ts": 1798873609,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798695319,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798695615,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798695617,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798695620,
-      "kind": "gap_result",
-      "symbol": "SILVERUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798695622,
       "kind": "gap_result",
@@ -13717,6 +13660,42 @@
     },
     {
       "ts": 1798873384,
+      "kind": "gap_result",
+      "symbol": "NXPIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798874188,
+      "kind": "gap_result",
+      "symbol": "AVNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798874190,
+      "kind": "gap_result",
+      "symbol": "JELLYJELLYUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798874192,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798874194,
       "kind": "gap_result",
       "symbol": "NXPIUSDT",
       "tf": "15m",
