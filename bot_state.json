@@ -6682,16 +6682,6 @@
       "tf": "5m",
       "candle_ts": 1798767600,
       "side": "LONG",
-      "upper": 3569.4986393265417,
-      "open": 3566.22,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798767600,
-      "side": "LONG",
       "upper": 3569.501268527892,
       "open": 3566.2,
       "reported": true,
@@ -9616,7 +9606,8 @@
       "side": "SELL",
       "upper": 0.18321200912583072,
       "open": 0.20441,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MUSDT",
@@ -9625,7 +9616,8 @@
       "side": "SELL",
       "upper": 0.43958542073595647,
       "open": 0.4432,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "TAUSDT",
@@ -9634,7 +9626,8 @@
       "side": "SELL",
       "upper": 0.08535036267273616,
       "open": 0.0862,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "INITUSDT",
@@ -9643,7 +9636,8 @@
       "side": "SELL",
       "upper": 0.20759260716713906,
       "open": 0.21035,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "MAGMAUSDT",
@@ -9664,6 +9658,15 @@
       "open": 0.027004,
       "reported": true,
       "filled": false
+    },
+    {
+      "symbol": "ENJUSDT",
+      "tf": "1h",
+      "candle_ts": 1798884000,
+      "side": "SELL",
+      "upper": 0.01964713995361082,
+      "open": 0.0199,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10126,42 +10129,6 @@
   "last_trade_report_ts": 1798883748,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798700626,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798700628,
-      "kind": "gap_result",
-      "symbol": "TURBOUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798700630,
-      "kind": "gap_result",
-      "symbol": "ZKSYNCUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798700632,
-      "kind": "gap_result",
-      "symbol": "MINAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798700635,
       "kind": "gap_result",
@@ -13725,6 +13692,42 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798884155,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798884157,
+      "kind": "gap_result",
+      "symbol": "MUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798884159,
+      "kind": "gap_result",
+      "symbol": "TAUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798884161,
+      "kind": "gap_result",
+      "symbol": "INITUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
