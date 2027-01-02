@@ -6684,16 +6684,6 @@
   ],
   "pending": [
     {
-      "symbol": "CNPYUSDT",
-      "tf": "15m",
-      "candle_ts": 1798758900,
-      "side": "LONG",
-      "upper": 0.062126444583851255,
-      "open": 0.0513,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "XAUTUSDT",
       "tf": "5m",
       "candle_ts": 1798766400,
@@ -9606,7 +9596,8 @@
       "side": "SELL",
       "upper": 0.14869279686996337,
       "open": 0.15064,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "PRLUSDT",
@@ -9615,7 +9606,8 @@
       "side": "SELL",
       "upper": 0.08197857818818431,
       "open": 0.08311,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "BANUSDT",
@@ -9669,6 +9661,15 @@
       "side": "SELL",
       "upper": 0.15806634930319727,
       "open": 0.16223,
+      "reported": false
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798877700,
+      "side": "SELL",
+      "upper": 5.0341877152629335,
+      "open": 5.116,
       "reported": false
     }
   ],
@@ -10134,24 +10135,6 @@
   "last_trade_report_ts": 1798877050,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798697024,
-      "kind": "gap_result",
-      "symbol": "PENGUUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798697027,
-      "kind": "gap_result",
-      "symbol": "XCUUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798697029,
       "kind": "gap_result",
@@ -13729,6 +13712,24 @@
       "ts": 1798877045,
       "kind": "gap_result",
       "symbol": "BANUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798877794,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798877796,
+      "kind": "gap_result",
+      "symbol": "PRLUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
