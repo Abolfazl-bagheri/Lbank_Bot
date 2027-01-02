@@ -6673,16 +6673,6 @@
   ],
   "pending": [
     {
-      "symbol": "STARUSDT",
-      "tf": "15m",
-      "candle_ts": 1798708500,
-      "side": "SELL",
-      "upper": 0.03750832032749581,
-      "open": 0.03939,
-      "reported": true,
-      "filled": false
-    },
-    {
       "symbol": "TURBOUSDT",
       "tf": "15m",
       "candle_ts": 1798708500,
@@ -9634,7 +9624,8 @@
       "side": "LONG",
       "upper": 1.179686930902535e-05,
       "open": 9.68e-06,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "REDUSDT",
@@ -9663,6 +9654,16 @@
       "side": "SELL",
       "upper": 0.020792644144614694,
       "open": 0.02114,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "NESUSDT",
+      "tf": "1h",
+      "candle_ts": 1798855200,
+      "side": "SELL",
+      "upper": 0.060484605229643065,
+      "open": 0.0614,
       "reported": false
     }
   ],
@@ -10121,27 +10122,9 @@
     "ARROWUSDT": 1798897602,
     "FIGUSDT": 1798897612
   },
-  "last_trade_report_ts": 1798853670,
+  "last_trade_report_ts": 1798855533,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798679142,
-      "kind": "gap_result",
-      "symbol": "TRIAUSDT",
-      "tf": "1h",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798679154,
-      "kind": "gap_result",
-      "symbol": "PROVEUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798679157,
       "kind": "gap_result",
@@ -13717,6 +13700,24 @@
     },
     {
       "ts": 1798854454,
+      "kind": "gap_result",
+      "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798855438,
+      "kind": "gap_result",
+      "symbol": "RATSUSDT",
+      "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798855441,
       "kind": "gap_result",
       "symbol": "SKYAIUSDT",
       "tf": "15m",
