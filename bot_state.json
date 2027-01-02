@@ -9613,7 +9613,8 @@
       "side": "LONG",
       "upper": 0.0028691080069749206,
       "open": 0.00273,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10071,18 +10072,9 @@
     "DODOUSDT": 1798891509,
     "1000000BABYDOGEUSDT": 1798891524
   },
-  "last_trade_report_ts": 1798849610,
+  "last_trade_report_ts": 1798850519,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798678060,
-      "kind": "gap_result",
-      "symbol": "ARKMUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798678069,
       "kind": "gap_result",
@@ -13673,6 +13665,15 @@
       "gap": 0.0,
       "filled": false,
       "note": "miss"
+    },
+    {
+      "ts": 1798850834,
+      "kind": "gap_result",
+      "symbol": "ATHUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
     }
   ],
   "tune_history": [],
