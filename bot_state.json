@@ -70,68 +70,9 @@
       "last_leg_candle_ts": 1798878695,
       "dry_run": true,
       "order_id": "PAPER-BANANAUSDT-1798877715"
-    },
-    {
-      "symbol": "BANUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.20143511809234496,
-      "qty": 2978.6266,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.19639924014003635,
-      "tf": "1h",
-      "opened_at": 1798879513,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.20004,
-          "ts": 1798879513
-        },
-        {
-          "px": 0.20214,
-          "ts": 1798880428
-        }
-      ],
-      "entry_candle_ts": 1798879500,
-      "last_leg_candle_ts": 1798880400,
-      "dry_run": true,
-      "order_id": "PAPER-BANUSDT-1798879513"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "MAGMAUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.38239,
-      "qty": 523.0262,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.37283025,
-      "tf": "4h",
-      "opened_at": 1798358469,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.38239,
-          "ts": 1798358469
-        }
-      ],
-      "entry_candle_ts": 1798358400,
-      "last_leg_candle_ts": 1798358400,
-      "dry_run": true,
-      "order_id": "PAPER-MAGMAUSDT-1798358469",
-      "closed_at": 1798364410,
-      "close_px": 0.4005,
-      "pnl_usdt": -9.472005021051814,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "BEATUSDT",
       "side": "SELL",
@@ -6693,19 +6634,43 @@
       "pnl_usdt": -24.63578063037606,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BANUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.20143511809234496,
+      "qty": 2978.6266,
+      "margin": 30.0,
+      "leverage": 20,
+      "tp_price": 0.19639924014003635,
+      "tf": "1h",
+      "opened_at": 1798879513,
+      "adds": 1,
+      "last_leg_margin": 20.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.20004,
+          "ts": 1798879513
+        },
+        {
+          "px": 0.20214,
+          "ts": 1798880428
+        }
+      ],
+      "entry_candle_ts": 1798879500,
+      "last_leg_candle_ts": 1798880400,
+      "dry_run": true,
+      "order_id": "PAPER-BANUSDT-1798879513",
+      "closed_at": 1798880702,
+      "close_px": 0.18177,
+      "pnl_usdt": 58.57504375179443,
+      "close_reason": "TP50",
+      "why": "TP50"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798767300,
-      "side": "LONG",
-      "upper": 3569.4844880833793,
-      "open": 3566.63,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9683,6 +9648,15 @@
       "side": "SELL",
       "upper": 0.08535036267273616,
       "open": 0.0862,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "1h",
+      "candle_ts": 1798880400,
+      "side": "SELL",
+      "upper": 0.20759260716713906,
+      "open": 0.21035,
       "reported": false
     }
   ],
