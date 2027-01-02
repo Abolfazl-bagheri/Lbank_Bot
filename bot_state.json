@@ -6698,16 +6698,6 @@
       "tf": "5m",
       "candle_ts": 1798767600,
       "side": "LONG",
-      "upper": 3569.509381427156,
-      "open": 3566.2,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798767600,
-      "side": "LONG",
       "upper": 3569.512160045494,
       "open": 3566.2,
       "reported": true,
@@ -9671,6 +9661,16 @@
       "side": "SELL",
       "upper": 52.04,
       "open": 52.04,
+      "reported": true,
+      "filled": true
+    },
+    {
+      "symbol": "VISTUSDT",
+      "tf": "15m",
+      "candle_ts": 1798885800,
+      "side": "SELL",
+      "upper": 52.04,
+      "open": 52.04,
       "reported": false
     }
   ],
@@ -10128,20 +10128,12 @@
     "XTENUSDT": 1798922052,
     "CAPETHUSDT": 1798924572,
     "GALUSDT": 1798927496,
-    "XTIUSDT": 1798928313
+    "XTIUSDT": 1798928313,
+    "OROCHIUSDT": 1798929072
   },
   "last_trade_report_ts": 1798885562,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798700635,
-      "kind": "gap_result",
-      "symbol": "ZKPUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
     {
       "ts": 1798700637,
       "kind": "gap_result",
@@ -13729,6 +13721,15 @@
       "kind": "gap_result",
       "symbol": "INITUSDT",
       "tf": "1h",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798885891,
+      "kind": "gap_result",
+      "symbol": "VISTUSDT",
+      "tf": "15m",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
