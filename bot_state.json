@@ -6686,26 +6686,6 @@
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
-      "candle_ts": 1798767600,
-      "side": "LONG",
-      "upper": 3569.509381427156,
-      "open": 3566.2,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798767600,
-      "side": "LONG",
-      "upper": 3569.512160045494,
-      "open": 3566.2,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
       "candle_ts": 1798767900,
       "side": "LONG",
       "upper": 3569.6286723963567,
@@ -9652,7 +9632,8 @@
       "side": "SELL",
       "upper": 0.01964713995361082,
       "open": 0.0199,
-      "reported": false
+      "reported": true,
+      "filled": true
     },
     {
       "symbol": "VISTUSDT",
@@ -9673,6 +9654,24 @@
       "open": 52.04,
       "reported": true,
       "filled": true
+    },
+    {
+      "symbol": "MUSDT",
+      "tf": "15m",
+      "candle_ts": 1798887600,
+      "side": "LONG",
+      "upper": 0.46706575263671324,
+      "open": 0.3479,
+      "reported": false
+    },
+    {
+      "symbol": "ESPORTSUSDT",
+      "tf": "15m",
+      "candle_ts": 1798887600,
+      "side": "SELL",
+      "upper": 0.006668818667781715,
+      "open": 0.00673,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10132,18 +10131,9 @@
     "OROCHIUSDT": 1798929072,
     "XBRUSDT": 1798929232
   },
-  "last_trade_report_ts": 1798886482,
+  "last_trade_report_ts": 1798887746,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798701424,
-      "kind": "gap_result",
-      "symbol": "MINAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798701427,
       "kind": "gap_result",
@@ -13731,6 +13721,15 @@
       "kind": "gap_result",
       "symbol": "VISTUSDT",
       "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798887744,
+      "kind": "gap_result",
+      "symbol": "ENJUSDT",
+      "tf": "1h",
       "gap": 0.0,
       "filled": true,
       "note": "filled"
