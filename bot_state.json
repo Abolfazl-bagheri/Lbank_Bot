@@ -39,17 +39,18 @@
       "symbol": "BANANAUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 5.192182553741271,
-      "qty": 115.5583,
-      "margin": 30.0,
+      "entry": 5.177188687841371,
+      "qty": 270.41700000000003,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 5.0623779898977395,
+      "tp_price": 5.0477589706453365,
       "tf": "15m",
       "opened_at": 1798877715,
-      "adds": 1,
-      "last_leg_margin": 20.0,
+      "adds": 2,
+      "last_leg_margin": 40.0,
       "used_res_levels": [
-        5.242
+        5.242,
+        5.178
       ],
       "steps": [
         {
@@ -59,10 +60,14 @@
         {
           "px": 5.228,
           "ts": 1798878059
+        },
+        {
+          "px": 5.166,
+          "ts": 1798878695
         }
       ],
       "entry_candle_ts": 1798877700,
-      "last_leg_candle_ts": 1798878059,
+      "last_leg_candle_ts": 1798878695,
       "dry_run": true,
       "order_id": "PAPER-BANANAUSDT-1798877715"
     },
@@ -6694,26 +6699,6 @@
       "tf": "5m",
       "candle_ts": 1798766400,
       "side": "LONG",
-      "upper": 3569.670836733373,
-      "open": 3567.25,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798766400,
-      "side": "LONG",
-      "upper": 3569.6613608460625,
-      "open": 3567.36,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798766400,
-      "side": "LONG",
       "upper": 3569.667214016393,
       "open": 3567.36,
       "reported": true,
@@ -9657,7 +9642,8 @@
       "side": "SELL",
       "upper": 0.15806634930319727,
       "open": 0.16223,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "BANANAUSDT",
@@ -9666,7 +9652,8 @@
       "side": "SELL",
       "upper": 5.0341877152629335,
       "open": 5.116,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "TAUSDT",
@@ -9675,6 +9662,24 @@
       "side": "SELL",
       "upper": 0.08653061890368836,
       "open": 0.08746,
+      "reported": false
+    },
+    {
+      "symbol": "BANUSDT",
+      "tf": "15m",
+      "candle_ts": 1798878600,
+      "side": "SELL",
+      "upper": 0.18496680461920864,
+      "open": 0.19671,
+      "reported": false
+    },
+    {
+      "symbol": "ENJUSDT",
+      "tf": "15m",
+      "candle_ts": 1798878600,
+      "side": "SELL",
+      "upper": 0.01830942824317187,
+      "open": 0.01854,
       "reported": false
     }
   ],
@@ -10139,24 +10144,6 @@
   "last_trade_report_ts": 1798877951,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798697029,
-      "kind": "gap_result",
-      "symbol": "KOMAUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": false,
-      "note": "miss"
-    },
-    {
-      "ts": 1798697031,
-      "kind": "gap_result",
-      "symbol": "ENJUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798697832,
       "kind": "gap_result",
@@ -13738,6 +13725,24 @@
       "gap": 0.0,
       "filled": true,
       "note": "filled"
+    },
+    {
+      "ts": 1798878691,
+      "kind": "gap_result",
+      "symbol": "BANUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798878694,
+      "kind": "gap_result",
+      "symbol": "BANANAUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
     }
   ],
   "tune_history": [],
