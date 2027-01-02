@@ -34,64 +34,9 @@
       "last_leg_candle_ts": 1798866997,
       "dry_run": true,
       "order_id": "PAPER-WUXIBIOUSDT-1798851726"
-    },
-    {
-      "symbol": "MUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.4031,
-      "qty": 496.1548,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.3930225,
-      "tf": "15m",
-      "opened_at": 1798867014,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.4031,
-          "ts": 1798867014
-        }
-      ],
-      "entry_candle_ts": 1798866900,
-      "last_leg_candle_ts": 1798866900,
-      "dry_run": true,
-      "order_id": "PAPER-MUSDT-1798867014"
     }
   ],
   "trade_history": [
-    {
-      "symbol": "WOTAMALAILEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.007186,
-      "qty": 27831.8954,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.00700635,
-      "tf": "1h",
-      "opened_at": 1798344049,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.007186,
-          "ts": 1798344049
-        }
-      ],
-      "entry_candle_ts": 1798344000,
-      "last_leg_candle_ts": 1798344000,
-      "dry_run": true,
-      "order_id": "PAPER-WOTAMALAILEUSDT-1798344049",
-      "closed_at": 1798353610,
-      "close_px": 0.006951,
-      "pnl_usdt": 6.540495407737267,
-      "close_reason": "TP50",
-      "why": "TP50"
-    },
     {
       "symbol": "BELUSDT",
       "side": "SELL",
@@ -6668,29 +6613,39 @@
       "pnl_usdt": 6.917960088691792,
       "close_reason": "TP50",
       "why": "TP50"
+    },
+    {
+      "symbol": "MUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.4031,
+      "qty": 496.1548,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.3930225,
+      "tf": "15m",
+      "opened_at": 1798867014,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.4031,
+          "ts": 1798867014
+        }
+      ],
+      "entry_candle_ts": 1798866900,
+      "last_leg_candle_ts": 1798866900,
+      "dry_run": true,
+      "order_id": "PAPER-MUSDT-1798867014",
+      "closed_at": 1798868887,
+      "close_px": 0.4203,
+      "pnl_usdt": -8.533862565120314,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "TURBOUSDT",
-      "tf": "1h",
-      "candle_ts": 1798711200,
-      "side": "SELL",
-      "upper": 0.0005651346181798658,
-      "open": 0.0005894,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "STARUSDT",
-      "tf": "1h",
-      "candle_ts": 1798711200,
-      "side": "SELL",
-      "upper": 0.050325137517378236,
-      "open": 0.05794,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "ESPORTSUSDT",
       "tf": "1h",
@@ -9661,6 +9616,24 @@
       "candle_ts": 1798868700,
       "side": "LONG",
       "upper": 0.19587872088646333,
+      "open": 0.19443,
+      "reported": false
+    },
+    {
+      "symbol": "SPKUSDT",
+      "tf": "15m",
+      "candle_ts": 1798868700,
+      "side": "SELL",
+      "upper": 0.015073555613195155,
+      "open": 0.01514,
+      "reported": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "tf": "15m",
+      "candle_ts": 1798868700,
+      "side": "LONG",
+      "upper": 0.19587735974413334,
       "open": 0.19443,
       "reported": false
     }
