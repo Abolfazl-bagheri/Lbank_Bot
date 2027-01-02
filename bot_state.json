@@ -4,16 +4,18 @@
       "symbol": "WUXIBIOUSDT",
       "side": "SELL",
       "status": "open",
-      "entry": 6.964629726231726,
-      "qty": 86.14949999999999,
-      "margin": 30.0,
+      "entry": 6.971122485664378,
+      "qty": 200.8284,
+      "margin": 70.0,
       "leverage": 20,
-      "tp_price": 6.7905139830759325,
+      "tp_price": 6.796844423522769,
       "tf": "15m",
       "opened_at": 1798851726,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
+      "adds": 2,
+      "last_leg_margin": 40.0,
+      "used_res_levels": [
+        6.996
+      ],
       "steps": [
         {
           "px": 6.942,
@@ -22,10 +24,14 @@
         {
           "px": 6.976,
           "ts": 1798866956
+        },
+        {
+          "px": 6.976,
+          "ts": 1798866997
         }
       ],
       "entry_candle_ts": 1798851600,
-      "last_leg_candle_ts": 1798866900,
+      "last_leg_candle_ts": 1798866997,
       "dry_run": true,
       "order_id": "PAPER-WUXIBIOUSDT-1798851726"
     }
@@ -6641,16 +6647,6 @@
   ],
   "pending": [
     {
-      "symbol": "STRKUSDT",
-      "tf": "15m",
-      "candle_ts": 1798709400,
-      "side": "LONG",
-      "upper": 0.08519691637186323,
-      "open": 0.07692,
-      "reported": true,
-      "filled": true
-    },
-    {
       "symbol": "STARUSDT",
       "tf": "15m",
       "candle_ts": 1798709400,
@@ -9631,6 +9627,15 @@
       "side": "SELL",
       "upper": 9.591,
       "open": 9.591,
+      "reported": false
+    },
+    {
+      "symbol": "WUXIBIOUSDT",
+      "tf": "15m",
+      "candle_ts": 1798866900,
+      "side": "SELL",
+      "upper": 6.818,
+      "open": 6.818,
       "reported": false
     }
   ],
