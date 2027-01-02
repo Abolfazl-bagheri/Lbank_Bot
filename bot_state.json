@@ -72,31 +72,6 @@
       "order_id": "PAPER-BANANAUSDT-1798877715"
     },
     {
-      "symbol": "BANUSDT",
-      "side": "SELL",
-      "status": "open",
-      "entry": 0.19706,
-      "qty": 1014.9193,
-      "margin": 10.0,
-      "leverage": 20,
-      "tp_price": 0.1921335,
-      "tf": "15m",
-      "opened_at": 1798878618,
-      "adds": 0,
-      "last_leg_margin": 10.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.19706,
-          "ts": 1798878618
-        }
-      ],
-      "entry_candle_ts": 1798878600,
-      "last_leg_candle_ts": 1798878600,
-      "dry_run": true,
-      "order_id": "PAPER-BANUSDT-1798878618"
-    },
-    {
       "symbol": "TAUSDT",
       "side": "SELL",
       "status": "open",
@@ -123,40 +98,6 @@
     }
   ],
   "trade_history": [
-    {
-      "symbol": "BIGTIMEUSDT",
-      "side": "SELL",
-      "status": "closed",
-      "entry": 0.005373575581394615,
-      "qty": 111657.49710000001,
-      "margin": 30.0,
-      "leverage": 20,
-      "tp_price": 0.00523923619185975,
-      "tf": "4h",
-      "opened_at": 1798344065,
-      "adds": 1,
-      "last_leg_margin": 20.0,
-      "used_res_levels": [],
-      "steps": [
-        {
-          "px": 0.005405,
-          "ts": 1798344065
-        },
-        {
-          "px": 0.005358,
-          "ts": 1798358486
-        }
-      ],
-      "entry_candle_ts": 1798344000,
-      "last_leg_candle_ts": 1798358400,
-      "dry_run": true,
-      "order_id": "PAPER-BIGTIMEUSDT-1798344065",
-      "closed_at": 1798363021,
-      "close_px": 0.005584,
-      "pnl_usdt": -23.495463914264725,
-      "close_reason": "STOP",
-      "why": "STOP"
-    },
     {
       "symbol": "PIXELUSDT",
       "side": "SELL",
@@ -6716,29 +6657,39 @@
       "pnl_usdt": -20.841535433070845,
       "close_reason": "STOP",
       "why": "STOP"
+    },
+    {
+      "symbol": "BANUSDT",
+      "side": "SELL",
+      "status": "closed",
+      "entry": 0.19706,
+      "qty": 1014.9193,
+      "margin": 10.0,
+      "leverage": 20,
+      "tp_price": 0.1921335,
+      "tf": "15m",
+      "opened_at": 1798878618,
+      "adds": 0,
+      "last_leg_margin": 10.0,
+      "used_res_levels": [],
+      "steps": [
+        {
+          "px": 0.19706,
+          "ts": 1798878618
+        }
+      ],
+      "entry_candle_ts": 1798878600,
+      "last_leg_candle_ts": 1798878600,
+      "dry_run": true,
+      "order_id": "PAPER-BANUSDT-1798878618",
+      "closed_at": 1798878782,
+      "close_px": 0.20485,
+      "pnl_usdt": -7.906221455394286,
+      "close_reason": "STOP",
+      "why": "STOP"
     }
   ],
   "pending": [
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798766400,
-      "side": "LONG",
-      "upper": 3569.667214016393,
-      "open": 3567.36,
-      "reported": true,
-      "filled": true
-    },
-    {
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "candle_ts": 1798766700,
-      "side": "LONG",
-      "upper": 3569.5337691582718,
-      "open": 3567.36,
-      "reported": true,
-      "filled": true
-    },
     {
       "symbol": "XAUTUSDT",
       "tf": "5m",
@@ -9705,6 +9656,24 @@
       "upper": 5.162444839201165,
       "open": 5.17,
       "reported": false
+    },
+    {
+      "symbol": "TAUSDT",
+      "tf": "15m",
+      "candle_ts": 1798878600,
+      "side": "SELL",
+      "upper": 0.08626148240807774,
+      "open": 0.08768,
+      "reported": false
+    },
+    {
+      "symbol": "YOFCUSDT",
+      "tf": "15m",
+      "candle_ts": 1798878600,
+      "side": "SELL",
+      "upper": 9.638809451786656,
+      "open": 9.591,
+      "reported": false
     }
   ],
   "paper_days": [
@@ -10133,7 +10102,6 @@
     "BIO1USDT": 1798863410,
     "OROCHIUSDT": 1798870545,
     "UP2USDT": 1798871494,
-    "XTENUSDT": 1798874195,
     "GALUSDT": 1798883208,
     "OGFANUSDT": 1798883209,
     "XTIUSDT": 1798885026,
@@ -10163,9 +10131,10 @@
     "NGASUSDT": 1798920179,
     "CVXSTOCKUSDT": 1798920187,
     "KOMAUSDT": 1798920328,
-    "AINBSCUSDT": 1798920329
+    "AINBSCUSDT": 1798920329,
+    "XTENUSDT": 1798922052
   },
-  "last_trade_report_ts": 1798877951,
+  "last_trade_report_ts": 1798878862,
   "last_known_version": "2.10.0",
   "lessons": [
     {
