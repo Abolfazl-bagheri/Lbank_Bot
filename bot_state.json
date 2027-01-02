@@ -9653,7 +9653,8 @@
       "side": "SELL",
       "upper": 0.04412306822335908,
       "open": 0.0448,
-      "reported": false
+      "reported": true,
+      "filled": false
     },
     {
       "symbol": "LAYERUSDT",
@@ -9662,7 +9663,8 @@
       "side": "SELL",
       "upper": 0.03473865876012306,
       "open": 0.03452,
-      "reported": false
+      "reported": true,
+      "filled": true
     }
   ],
   "paper_days": [
@@ -10123,24 +10125,6 @@
   "last_trade_report_ts": 1798856464,
   "last_known_version": "2.10.0",
   "lessons": [
-    {
-      "ts": 1798679157,
-      "kind": "gap_result",
-      "symbol": "INITUSDT",
-      "tf": "15m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
-    {
-      "ts": 1798679420,
-      "kind": "gap_result",
-      "symbol": "XAUTUSDT",
-      "tf": "5m",
-      "gap": 0.0,
-      "filled": true,
-      "note": "filled"
-    },
     {
       "ts": 1798679423,
       "kind": "gap_result",
@@ -13718,6 +13702,24 @@
       "ts": 1798855441,
       "kind": "gap_result",
       "symbol": "SKYAIUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": true,
+      "note": "filled"
+    },
+    {
+      "ts": 1798857137,
+      "kind": "gap_result",
+      "symbol": "AVNTUSDT",
+      "tf": "15m",
+      "gap": 0.0,
+      "filled": false,
+      "note": "miss"
+    },
+    {
+      "ts": 1798857139,
+      "kind": "gap_result",
+      "symbol": "LAYERUSDT",
       "tf": "15m",
       "gap": 0.0,
       "filled": true,
